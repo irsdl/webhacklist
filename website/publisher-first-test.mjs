@@ -8,7 +8,7 @@ import {validateLifecycle, validateResearchContext, resultsImportNotBefore} from
 
 const app = await readFile(new URL("app.js", import.meta.url), "utf8");
 const discovery = await readFile(new URL("discovery.js", import.meta.url), "utf8");
-const year = {id:"2026-ai", label:"2026 AI", status:"preliminary", ranked:false, notice:"As of 18 November 2026: incomplete, unranked, not community-vetted, subject to change.", lifecycle:{stage:"preliminary",checked:"2026-11-20",freezeAt:"2027-01-01T00:00:00Z",destination:"https://portswigger.net/research/top-10-web-hacking-techniques",importDelayDays:14,resultsAnnouncedAt:null,resultsAnnouncement:null,resultsImportedAt:null,nomination:null,voting:null}};
+const year = {id:"2026-ai", label:"2026 AI", status:"preliminary", ranked:false, syncedAt:"2026-11-27", notice:"Last synced: 27 November 2026.", lifecycle:{stage:"preliminary",checked:"2026-11-20",freezeAt:"2027-01-01T00:00:00Z",destination:"https://portswigger.net/research/top-10-web-hacking-techniques",importDelayDays:14,resultsAnnouncedAt:null,resultsAnnouncement:null,resultsImportedAt:null,nomination:null,voting:null}};
 const context = parserContext(app, discovery, {years:[year,{id:"2025",status:"final",ranked:true}]}, {}, {});
 const run = code => vm.runInContext(code, context);
 const plain = value => JSON.parse(JSON.stringify(value));
@@ -66,7 +66,7 @@ test("exclusion membership is explicit, survives compaction, and preserves histo
 
 test("annual participation and freeze states use explicit metadata and an injectable time", () => {
   validateLifecycle(year,{years:[year]});
-  for (const [stage,round,label] of [["preliminary",null,null],["nominations-open","nomination","Nominate research"],["voting-open","voting","Vote on research"],["frozen",null,null]]) {
+  for (const [stage,round] of [["preliminary",null],["nominations-open","nomination"],["voting-open","voting"],["frozen",null]]) {
     context.record = structuredClone(year);
     context.record.lifecycle.stage = stage;
     if (round) context.record.lifecycle[round] = {url:`https://portswigger.net/research/2026-${round}`,checked:"2026-12-20",verifiedOpen:true,evidence:"Reviewed open round"};
@@ -74,14 +74,9 @@ test("annual participation and freeze states use explicit metadata and an inject
     run("YEAR_RECORDS = [record]");
     const notice = run("preliminaryNotice('2026-ai', new Date('2026-12-21T00:00:00Z'))");
     assert.match(notice,new RegExp(`data-collection-stage="${stage}"`));
-    assert.equal(notice.includes('class="participation-action"'),Boolean(label));
-    if (label) assert.ok(notice.includes(label));
+    assert.equal(notice.replace(/<[^>]*>/g,""),year.notice,"The banner contains only the last sync date in every lifecycle stage");
     const frozen = run("preliminaryNotice('2026-ai', new Date('2027-01-01T00:00:00Z'))");
-    assert.match(frozen,/frozen snapshot/);
-    assert.match(frozen,/1 January 2027/);
-    assert.doesNotMatch(frozen,/planning estimate|mid-January/);
-    assert.match(frozen,/two weeks after PortSwigger announces the winners/);
-    assert.equal(frozen.includes('class="participation-action"'),Boolean(label),"Verified official participation remains available while local updates are frozen");
+    assert.equal(frozen.replace(/<[^>]*>/g,""),year.notice);
   }
   context.record = structuredClone(year);
   run("YEAR_RECORDS = [record]");
@@ -97,10 +92,8 @@ test("annual participation and freeze states use explicit metadata and an inject
   assert.equal(run("officialImportNotBefore(record)"),"2027-01-29T10:00:00.000Z");
   const waiting = run("preliminaryNotice('2026-ai', new Date('2027-01-29T09:59:59Z'))");
   assert.match(waiting,/data-collection-stage="results-announced"/);
-  assert.match(waiting,/frozen snapshot/);
-  assert.match(waiting,/no earlier than 29 January 2027/);
-  assert.doesNotMatch(waiting,/Official 2026 collection/);
-  assert.match(run("preliminaryNotice('2026-ai', new Date('2027-01-29T10:00:00Z'))"),/waiting period has ended; the results import is pending/);
+  assert.equal(waiting.replace(/<[^>]*>/g,""),year.notice);
+  assert.equal(run("preliminaryNotice('2026-ai', new Date('2027-01-29T10:00:00Z'))").replace(/<[^>]*>/g,""),year.notice);
   const final = {...structuredClone(context.record),id:"2026",status:"final",ranked:true};
   assert.throws(()=>validateLifecycle({id:"2026",status:"final",ranked:true},{years:[],delayedOfficialImports:["2026"]}),/delayed-import lifecycle evidence/);
   final.lifecycle.stage = "official-results";

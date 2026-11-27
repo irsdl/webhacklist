@@ -31,6 +31,7 @@ try {
     await ensureAllCollections();
     globalThis.publisherFixtureId = state.items.find(item => item.year === "2026-ai" && item.mdPath && item.pdfPath && !item.translated).id;
   });
+  const syncNotice = await page.evaluate(() => yearRecordFor("2026-ai").notice);
   for (const viewport of [{width:1440,height:1000},{width:320,height:568}]) {
     await page.setViewportSize(viewport);
     for (const view of ["museum","library","signals","constellation","terminal","evidence","desk","time","favourites"]) {
@@ -42,10 +43,8 @@ try {
         render();
       },view);
       assert.ok(await page.locator("#collection-notice .preliminary-notice").isVisible(),view+": shared notice");
-      assert.match(await page.locator("#collection-notice").innerText(),/1 January 2027/);
-      assert.doesNotMatch(await page.locator("#collection-notice").innerText(),/planning estimate|mid-January/);
-      assert.match(await page.locator("#collection-notice").innerText(),/two weeks after PortSwigger announces the winners/);
-      assert.equal(await page.locator("#collection-notice .participation-action").count(),0);
+      assert.equal(await page.locator("#collection-notice").innerText(),syncNotice,view+": only the last sync date is visible");
+      assert.match(syncNotice,/^Last synced: \d{1,2} [A-Z][a-z]+ \d{4}\.$/);
       await fits(`${view} ${viewport.width}`);
       if (view === "desk" && process.env.WEBSEC_CASE_CAPTURE === "1") console.log(`PUBLISHER_SCREENSHOT ${viewport.width}-collection ${(await page.screenshot()).toString("base64")}`);
       await page.evaluate(() => openArtifact(publisherFixtureId));
@@ -149,7 +148,7 @@ try {
   });
   const standaloneReader = await page.evaluate(() => inSitePdfReaderUrl("https://webhacklist.com/archived-references/pdf/2025/example.pdf").split("?")[0]);
   await page.goto(new URL("research/2026-ai/",base).href);
-  assert.match(await page.locator(".preliminary-notice").innerText(),/1 January 2027/);
+  assert.equal(await page.locator(".preliminary-notice").innerText(),syncNotice);
   const raw = await page.request.get(standaloneReader);
   assert.equal(raw.status(),200);
   assert.match(await raw.text(),/<meta name="robots" content="noindex">/);

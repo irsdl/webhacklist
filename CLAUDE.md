@@ -1,5 +1,13 @@
 # Repository rules
 
+- **Keep website sync banners minimal.** User preference confirmed on 27 November
+  2026: every theme and static collection page shows only `Last synced: D Month
+  YYYY.` in its collection banner. Record the actual sync date as `syncedAt` in
+  `website/archive-years.json`; keep `asOf` as the separate research coverage
+  checkpoint. Do not append coverage, judging, backlog or lifecycle prose to the
+  banner during future updates. Preserve collection status and lifecycle rules
+  in their own metadata and repository documentation.
+
 - **Choose the task-specific workflow.** See [the skill catalogue](docs/skills.md)
   for responsibilities, renamed commands and harness discovery paths. Maintain
   workflows in `.claude/skills/`; regenerate `.agents/skills/` adapters with

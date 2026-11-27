@@ -250,24 +250,22 @@ spaces after the dash. Wrap any URL containing parentheses in angle brackets,
 
 ### 7. Restamp the published banner
 
-The website prints a "PRELIMINARY - SUBJECT TO CHANGE" banner over the
-collection, and the date in it comes from `website/archive-years.json`, not from
-the file you just wrote. A sweep that stops at step 6 leaves the site telling
-readers the leads run through the *previous* sweep's date.
+The website displays only the last sync date from `website/archive-years.json`.
+Research coverage is a separate checkpoint and must stay accurate even when a
+partial sweep produces a new website sync.
 
 So whenever a sweep adds, removes or re-dates a lead, update that year's record:
 
-- `asOf` - the ISO date the coverage now runs through.
-- `notice` - the same date spelled out, e.g. `through 18 August 2026`. State one
-  date only; `refresh_web_apps.py` fails the run if it does not match `asOf`.
+- `asOf` - the ISO date continuous research coverage now runs through. Keep the
+  previous checkpoint when a partial or disjoint sweep leaves coverage gaps.
+- `syncedAt` - the actual website sync date, independently of coverage.
+- `notice` - only `Last synced: D Month YYYY.`, matching `syncedAt`. Keep this
+  banner identical across all themes and static collection pages. Never append
+  coverage, judging, backlog or lifecycle details.
 
-Then run the `webseclist-refresh-website` skill to regenerate
-`website/data/`. It warns when `<YEAR>-ai.md` has been committed more recently
-than `asOf`, which is the symptom of a sweep that skipped this step.
-
-The coverage date is worth keeping honest rather than dropping: on an unranked,
-unvetted collection it is the one thing that tells a reader whether the absence
-of some recent technique means anything.
+Then run the `webseclist-refresh-website` skill to regenerate `website/data/`.
+Keep research coverage explanations in the year list and private sweep notes;
+keep lifecycle rules in the registry and publishing documentation.
 
 ## Handling finds from other years
 

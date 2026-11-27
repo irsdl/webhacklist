@@ -38,7 +38,7 @@ def warn(message: str) -> None:
 
 
 def spell_date(stamp: str) -> str:
-    """Render an ISO asOf stamp the way a notice spells it: 18 August 2026."""
+    """Render an ISO date the way the sync notice spells it: 18 August 2026."""
     day = datetime.date.fromisoformat(stamp)
     return f"{day.day} {MONTHS[day.month - 1]} {day.year}"
 
@@ -122,28 +122,26 @@ def validate_registry() -> tuple[int, int, int]:
                 fail(f"{year} must be status=final and ranked=true")
             continue
 
-        required = ("notice", "asOf", "provenance", "contentStart", "contentEnd")
+        required = ("notice", "asOf", "syncedAt", "provenance", "contentStart", "contentEnd")
         if record.get("status") != "preliminary" or record.get("ranked") is not False:
             fail(f"{year} must be status=preliminary and ranked=false")
         if any(not isinstance(record.get(key), str) or not record[key].strip() for key in required):
             fail(f"{year} is missing preliminary publishing metadata")
-        warning = record["notice"].lower()
-        for phrase in ("unranked", "incomplete", "not community-vetted", "subject to change"):
-            if phrase not in warning:
-                fail(f"{year} notice must say {phrase!r}")
-        try:
-            spelled = spell_date(record["asOf"])
-        except ValueError:
-            fail(f"{year} asOf must be an ISO yyyy-mm-dd date, not {record['asOf']!r}")
-        # The banner is the only place a reader learns how fresh the collection is,
-        # so the date it prints has to be the date the registry records.
-        if spelled not in record["notice"]:
-            fail(f"{year} notice must state its asOf date as {spelled!r}; "
-                 "the banner shows the notice, so a drifting date misdates the collection")
+        for key in ("asOf", "syncedAt"):
+            try:
+                if datetime.date.fromisoformat(record[key]).isoformat() != record[key]:
+                    raise ValueError("non-canonical date")
+            except ValueError:
+                fail(f"{year} {key} must be an ISO yyyy-mm-dd date, not {record[key]!r}")
+        if record["syncedAt"] < record["asOf"]:
+            fail(f"{year} syncedAt cannot precede its research coverage checkpoint")
+        expected_notice = f"Last synced: {spell_date(record['syncedAt'])}."
+        if record["notice"] != expected_notice:
+            fail(f"{year} notice must be exactly {expected_notice!r}")
         swept = last_touched(f"{year}.md")
         if swept and swept > datetime.date.fromisoformat(record["asOf"]):
             warn(f"{year}.md was last changed {swept.isoformat()} but {year} asOf is still "
-                 f"{record['asOf']} - if that change was a sweep, bump asOf and the notice date")
+                 f"{record['asOf']} - advance coverage only after a completed continuous sweep")
         if (record["contentStart"] != "<!-- archived-references:start -->" or
                 record["contentEnd"] != "<!-- archived-references:end -->"):
             fail(f"{year} must use the shared archived-references marker pair")

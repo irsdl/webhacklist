@@ -625,25 +625,7 @@ function isPreliminaryYear(year) {
 function preliminaryNotice(year, now = new Date()) {
   const record = yearRecordFor(year);
   if (record.status !== "preliminary") return "";
-  const lifecycle = record.lifecycle || {};
-  const stage = collectionStage(record, now);
-  const frozen = ["frozen", "results-announced", "official-results"].includes(stage);
-  // Official participation and the local collection freeze are separate facts.
-  const roundStage = lifecycle.stage;
-  const round = roundStage === "nominations-open" ? lifecycle.nomination : roundStage === "voting-open" ? lifecycle.voting : null;
-  const roundUrl = round?.verifiedOpen && round.checked && /^https:\/\/portswigger\.net\//.test(round.url || "") && round.url.includes(record.id.slice(0,4)) ? safeExternalUrl(round.url) : "";
-  const displayDate = value => new Date(value).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-  const freeze = lifecycle.freezeAt ? displayDate(lifecycle.freezeAt) : "1 January 2027";
-  const replacement = "We will import the official results and replace the active 2026-ai collection with 2026 two weeks after PortSwigger announces the winners.";
-  let progress = replacement;
-  const importAt = officialImportNotBefore(record);
-  if (stage === "results-announced" && importAt) {
-    progress = `PortSwigger announced the winners on ${h(displayDate(lifecycle.resultsAnnouncedAt))}. ${replacement} ${now >= new Date(importAt) ? "The two-week waiting period has ended; the results import is pending." : `The import is due no earlier than ${h(displayDate(importAt))}.`}`;
-  } else if (stage === "official-results") {
-    progress = "The official results have been imported into 2026. This preserved AI snapshot remains frozen and unranked.";
-  }
-  const announcement = ["results-announced", "official-results"].includes(stage) ? safeOfficialUrl(lifecycle.resultsAnnouncement) : "";
-  return `<aside class="preliminary-notice" role="note" data-collection-stage="${h(stage)}"><b>${h(record.id.slice(0,4))} preliminary research collection${frozen ? " · frozen snapshot" : ""}</b><span>${h(record.notice || "Incomplete, unranked and not community-vetted.")}</span><span>This independent, AI-assisted collection is incomplete, unranked and not community-vetted. ${frozen ? `This collection is frozen from ${h(freeze)}` : `This collection will be frozen from ${h(freeze)}`} to avoid confusion during PortSwigger's submissions and voting. ${progress}${frozen ? " Factual, attribution and broken-link corrections remain welcome." : ""}</span><span><a href="${h(OFFICIAL_HUB)}" target="_blank" rel="noopener noreferrer">Official project at PortSwigger ↗</a>${roundUrl ? ` · <a class="participation-action" href="${h(roundUrl)}" target="_blank" rel="noopener noreferrer">${roundStage === "nominations-open" ? "Nominate research" : "Vote on research"} ↗</a> (checked ${h(round.checked)})` : ""}${announcement ? ` · <a href="${h(announcement)}" target="_blank" rel="noopener noreferrer">Official winner announcement ↗</a>` : ""}${stage === "official-results" && lifecycle.officialCollection ? ` · <a href="/research/${h(lifecycle.officialCollection)}/">Official ${h(record.id.slice(0,4))} collection</a>` : ""}</span></aside>`;
+  return `<aside class="preliminary-notice" role="note" data-collection-stage="${h(collectionStage(record, now))}">${h(record.notice)}</aside>`;
 }
 
 function safeExternalUrl(value) {

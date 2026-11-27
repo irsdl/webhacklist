@@ -129,10 +129,13 @@ unrelated worktree changes. Validate new links through approved fetch/archive
 routes rather than invoking a direct-network helper that bypasses source policy.
 
 When continuous research coverage advances, update the preliminary collection's
-`asOf` and dated `notice` in `website/archive-years.json` and the list's coverage
-notice consistently. This also applies to a completed catch-up with no additions.
+`asOf` in `website/archive-years.json` and the list's coverage notice consistently.
+This also applies to a completed catch-up with no additions.
 A disjoint explicit-range review does not claim coverage of the intervening
 period. A partial run must retain the previous checkpoint and coverage notices.
+For each website sync, set `syncedAt` to the actual sync date and `notice` to only
+`Last synced: D Month YYYY.`. This is independent of research coverage; never add
+review details, judging, backlog or lifecycle prose to the website banner.
 
 Read `../webseclist-refresh-website/SKILL.md` and perform its local rebuild and
 validation after archive changes. Generated `website/data/` stays ignored.

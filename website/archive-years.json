@@ -29,9 +29,10 @@
       "ranked": false,
       "provenance": "AI-collected",
       "asOf": "2026-11-18",
+      "syncedAt": "2026-11-27",
       "contentStart": "<!-- archived-references:start -->",
       "contentEnd": "<!-- archived-references:end -->",
-      "notice": "AI-collected research leads with broad coverage through 18 November 2026 and targeted Q4 additions reviewed on 27 November 2026. Included only after passing the repository's judging skill. Remaining conference artifacts, disclosure inventories and non-English leads are recorded for follow-up. Unranked, incomplete, not community-vetted, and subject to change.",
+      "notice": "Last synced: 27 November 2026.",
       "lifecycle": {
         "stage": "preliminary",
         "freezeAt": "2027-01-01T00:00:00Z",

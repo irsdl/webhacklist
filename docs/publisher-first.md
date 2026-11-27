@@ -69,7 +69,11 @@ announcements:
 freezes at **00:00 UTC on 1 January 2027** so PortSwigger's submissions and voting
 can proceed without confusion from changes to this independent list. Keep routine
 collection updates frozen through those rounds **and for fourteen days after
-PortSwigger announces the winners**. Keep the existing as-of date and preliminary notice.
+PortSwigger announces the winners**. Keep the existing research coverage checkpoint.
+The website collection banner contains only `Last synced: D Month YYYY.`, using
+the registry's actual `syncedAt` date; keep it identical across all themes and
+static pages. Do not append coverage, judging, backlog or lifecycle prose. A
+correction can advance the sync date without advancing research coverage.
 Factual, attribution, preservation and broken-link corrections remain available.
 Check the freeze before discovery or merging additions, including repeated
 whole-year sweeps; do not silently advance or unfreeze it.
@@ -79,9 +83,10 @@ Supported stages are `preliminary`, `nominations-open`, `voting-open`, `frozen`,
 An open stage requires the corresponding `nomination` or `voting` object with a
 year-specific PortSwigger `url`, `verifiedOpen: true`, `checked` date and `evidence`.
 Verify that stage is still open when maintaining it; clear it on closure. Calendar
-dates and last year's pages cannot establish participation. Until a round is
-verified, show the hub link. Local additions stay frozen while verified official
-nomination or voting links remain available; these are separate states.
+dates and last year's pages cannot establish participation. Keep the official
+hub accessible through the site's existing official-project links. Participation
+metadata and the local collection freeze remain separate states; neither adds
+prose to the sync banner.
 
 When the actual winner announcement is verified, record its primary URL in
 `resultsAnnouncement`, its actual publication timestamp in `resultsAnnouncedAt`
