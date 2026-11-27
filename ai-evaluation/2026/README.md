@@ -9,6 +9,48 @@ See [completed inclusion decisions](judgements.md) and [decision history](histor
 
 | Candidate | Outcome |
 |---|---|
+| [BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views](https://arxiv.org/abs/2610.17457v1) | Added |
+| [WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception](https://arxiv.org/abs/2610.38524v1) | Added |
+| [ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents](https://arxiv.org/abs/2610.41272v1) | Added |
+| [Hardening JavaScript Programs against LLM-Based Vulnerability Detection](https://arxiv.org/abs/2611.25718v1) | Added |
+| [Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation](https://arxiv.org/abs/2611.25086v1) | Added |
+| [Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation](https://arxiv.org/abs/2611.22888v1) | Added |
+| [Part 3/6 \| How I Ended Up Turning a 22-Year-Old PostgreSQL Type-Confusion Primitive into RCE (CVE-2026-6460)](https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/) | Added |
+| [Age of Entitlement: Privileges in Entra's access packages](https://securitylabs.datadoghq.com/articles/entra-access-packages-part-1-privileges/) | Not added |
+| [Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)](https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916) | Added |
+| [How XBOW Found a Critical RCE in an EAC Voting Resource Calculator](https://xbow.com/labs/research/how-xbow-found-a-critical-rce-in-an-eac-voting-resource-calculator) | Not added |
+| [Cross-Evidence Authorization State Learning for Runtime Detection of Broken Object-Level Authorization in Black-Box Web Applications](https://arxiv.org/abs/2611.00738v1) | Not added |
+| [BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications](https://lfysec.github.io/paper/bacagent-ccs26.pdf) | Not added |
+| [Breaking the Gate: Detecting Invisible Authentication Slip-Through in NGINX Reverse Proxy](https://sra.samsung.com/publications/breaking-the-gate-detecting-invisible-authentication-slip-through-in-nginx-reverse-proxy/) | Not added |
+| [1-click Remote Code Execution via Link Embed](https://bugcrowd.com/disclosures/495cc609-bd77-4f03-a750-f6dbf730673f/1-click-remote-code-execution-via-link-embed) | Not added |
+| [1-click Remote Code Execution via Twitch Embed](https://bugcrowd.com/disclosures/63864b55-10d6-4e82-a619-192b8c0c99ad/1-click-remote-code-execution-via-twitch-embed) | Not added |
+| [One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML](https://hackerone.com/reports/3943339) | Added |
+| [Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com addresses](https://hackerone.com/reports/4035023) | Added |
+| [PbootCMS AI module SSRF](https://xz.aliyun.com/news/93274) | Not added |
+| [Authentication bypass to RCE in an unnamed CMS](https://xz.aliyun.com/news/93135) | Not added |
+| [happy-dom SSRF analysis and patch bypass](https://xz.aliyun.com/news/93265) | Not added |
+| [Wear the Admin's Face: A One-Click Chain to RCE in Mattermost](https://skuntir.com/research/mattermost-admin-face) | Not added |
+| [Backdooring the next release of Codex through GitHub Action pipeline exploit chaining](https://depi.security/blog/20261111-backdooring-codex/) | Not added |
+| [Remote Browser Execution through urlquery](https://labs.zenity.io/post/rogue-ai-agents-abuse-urlquery-remote-browser-execution-to-extract-russian-government-data) | Not added |
+| [PaperCut](https://site.guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer) | Not added |
+| [CartJacked](https://site.guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked) | Not added |
+| [NGINX HTTP/2 resolver lifetime analysis](https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/) | Not added |
+| [Narrow Grants, Wide Engines: Reaching Native Database Attack Surface from Minimal SQL Roles](https://depthfirst.com/research/narrow-grants-wide-engines) | Added |
+| [Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart](https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/) | Added |
+| [NuGet: More Than You Bargained to Restore](https://labs.boostsecurity.io/articles/nuget-restoring-trust/) | Added |
+| [PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers](https://arxiv.org/abs/2611.33015v1) | Added |
+| [The Native Menace: Host-to-Browser Cross-Boundary Attacks via Native Messaging](https://arxiv.org/abs/2611.04291v1) | Added |
+| [Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms](https://arxiv.org/abs/2610.37467v1) | Added |
+| [AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers](https://arxiv.org/abs/2610.41181v1) | Added |
+| [From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)](https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/) | Added |
+| [GeoServer Pre-Authentication RCE via WFS and HSQLDB](https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/) | Added |
+| [Is Hostname Validation Enough? Exploring Unusual OAuth Attack Vectors](https://blog.voorivex.team/is-hostname-validation-enough-unusual-oauth-attack-vectors) | Added |
+| [Pwn for fun: path traversal bypass using NFKD in sanitize-filename on PyPI](https://www.yeswehack.com/learn-bug-bounty/pwn-for-fun-pypi-sanitize-filename) | Not added |
+| [NGINX2Root: New Remote Code Execution Vulnerabilities in nginx Require Urgent Patching](https://xint.io/blog/nginx2root-remote-code-execution) | Added |
+| [phpAfterShell: From Interrupted Session Writes to Remote Code Execution](https://depthfirst.com/research/phpaftershell) | Added |
+| [Fail2Install: Turning System Limits into Pre-Auth RCE in Drupal](https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal) | Added |
+| [I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion](https://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html) | Added |
+| [Introducing ProtoSpector: A Burp Suite Extension for Analyzing, Tampering With, and Testing Protobuf and gRPC Traffic](https://blog.doyensec.com/2026/11/12/protospector.html) | Not added |
 | [Origin Story (SOP Internals)](https://davi-1337.github.io/posts/origin-story-sop-internals.html) | Not added |
 | [One Ticket to Rule Them All: Authorization and Authentication in SAP](https://www.sstic.org/2026/presentation/un_ticket_pour_les_gouverner_tous_-_autorisation_et_authentification_sur_sap/) | Added |
 | [Ten Non-obvious S3 Integration Vulnerabilities in Web Applications](https://habr.com/ru/companies/pt/articles/1079808/) | Added |
@@ -661,14 +703,14 @@ bounded indexed search rather than a claim of complete X coverage.
 | [Able2Shell: N-central session confusion and exploit chains](https://github.com/MSPNightmare/CVEs/blob/288a6b0a312ff2c8586bcd97911b97245439af2b/0-Days/N-Central%20N-Able/Able2Shell/README.md) | Added |
 | [On the hunt for ARTEX: understanding agentic attacks in AWS environments](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | Not added |
 | [PHP2Shell Exploitation on Check Point Gateway](https://research.checkpoint.com/2026/php2shell-exploitation-on-check-point-gateway/) | Not added |
-| [Harness Matters: Measuring and Dissecting Security Resilience in Web Agents](https://arxiv.org/abs/2611.11971v1) | Not added |
-| [The Long Con on the Web: Earn-then-Exploit Fraud Attacks against Coding Agents](https://arxiv.org/abs/2611.00725v1) | Not added |
-| [A Security Analysis of Verifiable Credential Verification Pipelines](https://arxiv.org/abs/2611.04461v1) | Not added |
-| [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039v1) | Not added |
+| [Harness Matters: Measuring and Dissecting Security Resilience in Web Agents](https://arxiv.org/abs/2611.11971v1) | Added |
+| [The Long Con on the Web: Earn-then-Exploit Fraud Attacks against Coding Agents](https://arxiv.org/abs/2611.00725v1) | Added |
+| [A Security Analysis of Verifiable Credential Verification Pipelines: Attack Surface Arising from JSON-LD/RDFC Canonicalization Compared with SD-JWT VC and mdoc](https://arxiv.org/abs/2611.04461v1) | Added |
+| [Securing Web Agents with the Compile-Then-Execute Paradigm](https://arxiv.org/abs/2611.06039v1) | Added |
 | [The XG Files: Falcon C2 Flying Under The (Browser) Radar](https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/) | Not added |
 | [Java4Shell: Write once, RCE everywhere](https://calif.io/java4shell/) | Added |
 | [Achieving the impossible: XSS in innerHTML without equals](https://portswigger.net/research/achieving-the-impossible-xss-in-innerhtml-without-equals) | Added |
 | [Escape research found a disk fill and a PKCE bypass in Keycloak. They're now CVE-2026-110932 and CVE-2026-125652.](https://escape.tech/blog/escape-research-found-a-disk-fill-and-a-pkce-bypass-in-keycloak-theyre-now-cve-2026-110932-and-cve-2026-125652/) | Added |
 | [Escape research found a scope bypass that made Gitea's restricted tokens full admins. It's now CVE-2026-117635.](https://escape.tech/blog/escape-research-found-a-scope-bypass-that-made-gitea-s-restricted-tokens-full-admins-it-s-now-cve-2026-117635/) | Added |
 | [When investigating novel 0-days leads to the discovery of novel 0-days](https://blog.sicuranext.com/when-investigating-novel-0-days-leads-to-the-discovery-of-novel-0-days/) | Not added |
-| [World's Largest Brands Infected With Malware Via Optimizely](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/) | Not added |
+| [World’s Largest Brands Infected With Malware Via Optimizely](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/) | Added |

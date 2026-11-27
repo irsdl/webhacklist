@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-11-18T20:02:37+00:00",
+ "updated": "2026-11-27T20:54:20+00:00",
  "urls": {
   "https://0day.click/parser-diff-talk-oc25": {
    "also_at": [],
@@ -15954,7 +15954,7 @@
     "2023.md:53"
    ],
    "cited_title": "Paper on ArXiv",
-   "content_gap": "",
+   "content_gap": "faulty capture: abstract landing page published at full depth instead of the linked paper; acquire the full paper and review text and figures (reported 2026-11-27)",
    "content_sha256": "5267eab56565712092ff0d7a33a88f9498b8114576ffec98a65894417eec0e43",
    "decision": {
     "at": "2026-10-02",
@@ -16926,6 +16926,94 @@
     }
    },
    "title": "[2603.12277] Prompt Injection as Role Confusion"
+  },
+  "https://arxiv.org/abs/2605.14290v2": {
+   "also_at": [
+    "https://arxiv.org/pdf/2605.14290v2"
+   ],
+   "authors": [
+    "Julien Piet",
+    "Annabella Chow",
+    "Yiwei Hou",
+    "Muxi Lyu",
+    "Sylvie Venuto",
+    "Jinhao Zhu",
+    "Raluca Ada Popa",
+    "David Wagner"
+   ],
+   "cited_by": [
+    "2026-ai.md:492"
+   ],
+   "cited_title": "Web Agents Should Adopt the Compile-and-Execute Paradigm",
+   "content_gap": "",
+   "content_sha256": "f17b1de896d327dd3dd046c4288ea05e94c8a38953ad0ce8a481cbbc8a448bef",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "f17b1de896d327dd3dd046c4288ea05e94c8a38953ad0ce8a481cbbc8a448bef",
+    "tags": [
+     "llm",
+     "prompt-injection"
+    ],
+    "text": "The October revision of an earlier position paper proposes ahead-of-time web-agent programs over trusted typed APIs, mock testing and recovery from trusted error signals. It analyzes task feasibility and interface requirements, while leaving implemented-agent performance to subsequent work."
+   },
+   "first_seen_utc": "2026-11-27T19:47:53+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "dcae3390b591f4dee65b5dad1ff13e28043f8b6ed1f0ccc5c59882f0f5b59431",
+   "linked_document_url": "https://arxiv.org/pdf/2605.14290v2",
+   "published": "2026-10-23",
+   "publisher": "arXiv",
+   "raw_sha256": "dcae3390b591f4dee65b5dad1ff13e28043f8b6ed1f0ccc5c59882f0f5b59431",
+   "slug": "arxiv-web-agents-should-adopt-compile-execute-paradigm",
+   "spellings": [
+    "https://arxiv.org/abs/2605.14290v2"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "f17b1de896d327dd3dd046c4288ea05e94c8a38953ad0ce8a481cbbc8a448bef",
+     "extraction": null,
+     "raw_sha256": "dcae3390b591f4dee65b5dad1ff13e28043f8b6ed1f0ccc5c59882f0f5b59431",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-web-agents-should-adopt-compile-execute-paradigm",
+     "utc": "2026-11-27T20:52:39+00:00"
+    },
+    "capture-repair": {
+     "chars": 83593,
+     "content_sha256": "f17b1de896d327dd3dd046c4288ea05e94c8a38953ad0ce8a481cbbc8a448bef",
+     "raw_sha256": "dcae3390b591f4dee65b5dad1ff13e28043f8b6ed1f0ccc5c59882f0f5b59431",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:39+00:00"
+    },
+    "pdf": {
+     "bytes": 389279,
+     "file": "archived-references/pdf/2026-ai/arxiv-web-agents-should-adopt-compile-execute-paradigm.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T19:58:45+00:00"
+    },
+    "render": {
+     "chars": 86247,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-web-agents-should-adopt-compile-execute-paradigm.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:52:40+00:00"
+    }
+   },
+   "title": "Web Agents Should Adopt the Compile-and-Execute Paradigm"
   },
   "https://arxiv.org/abs/2605.22333": {
    "also_at": [
@@ -18990,6 +19078,95 @@
    },
    "title": "The Agent Clicks Approve: Injected Page Text Makes Browser Agents Authorize Access the Task Never Named"
   },
+  "https://arxiv.org/abs/2610.17457v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2610.17457v1"
+   ],
+   "authors": [
+    "Yuetian Chen",
+    "Kaiyuan Zhang",
+    "Yuntao Du",
+    "Thomas Li",
+    "Mark Tenenholtz",
+    "Kyle Polley",
+    "Jerry Ma",
+    "Denis Yarats",
+    "Ninghui Li"
+   ],
+   "cited_by": [
+    "2026-ai.md:503"
+   ],
+   "cited_title": "BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views",
+   "content_gap": "",
+   "content_sha256": "10728cdccdd04fcf20246469403ede2ff2041c1a040af738f1f4d69035692845",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "10728cdccdd04fcf20246469403ede2ff2041c1a040af738f1f4d69035692845",
+    "tags": [
+     "llm",
+     "prompt-injection"
+    ],
+    "text": "Extends an earlier detection corpus with production-derived attacks and matched controls across web contexts, languages and four browser views. Text/image comparisons have earlier precedents; the expanded evaluation is useful, while campaign and temporal separation of train/test data remain unspecified."
+   },
+   "first_seen_utc": "2026-11-27T20:23:19+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "87b9931c23dbb12a21bc58bdd8530a44a04f979914184eb9fefdacf89c617bad",
+   "linked_document_url": "https://arxiv.org/pdf/2610.17457v1",
+   "published": "2026-10-12",
+   "publisher": "arXiv",
+   "raw_sha256": "87b9931c23dbb12a21bc58bdd8530a44a04f979914184eb9fefdacf89c617bad",
+   "slug": "arxiv-browsesafe-benchmarking-prompt-injection-detection-across-web-views",
+   "spellings": [
+    "https://arxiv.org/abs/2610.17457v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "10728cdccdd04fcf20246469403ede2ff2041c1a040af738f1f4d69035692845",
+     "extraction": null,
+     "raw_sha256": "87b9931c23dbb12a21bc58bdd8530a44a04f979914184eb9fefdacf89c617bad",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-browsesafe-benchmarking-prompt-injection-detection-across-web-views",
+     "utc": "2026-11-27T20:51:43+00:00"
+    },
+    "capture-repair": {
+     "chars": 127870,
+     "content_sha256": "10728cdccdd04fcf20246469403ede2ff2041c1a040af738f1f4d69035692845",
+     "raw_sha256": "87b9931c23dbb12a21bc58bdd8530a44a04f979914184eb9fefdacf89c617bad",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:18+00:00"
+    },
+    "pdf": {
+     "bytes": 1374389,
+     "file": "archived-references/pdf/2026-ai/arxiv-browsesafe-benchmarking-prompt-injection-detection-across-web-views.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T20:25:11+00:00"
+    },
+    "render": {
+     "chars": 130793,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-browsesafe-benchmarking-prompt-injection-detection-across-web-views.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:51:44+00:00"
+    }
+   },
+   "title": "BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views"
+  },
   "https://arxiv.org/abs/2610.20049": {
    "also_at": [
     "https://arxiv.org/pdf/2610.20049v1"
@@ -20184,6 +20361,90 @@
    },
    "title": "The Agent in the Middle: How AI-Mediated Access Reshapes Web Vulnerability Exploitation"
   },
+  "https://arxiv.org/abs/2610.37467v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2610.37467v1"
+   ],
+   "authors": [
+    "Paschalis Bekos",
+    "Billy Tsouvalas",
+    "Nick Nikiforakis",
+    "Michalis Polychronakis"
+   ],
+   "cited_by": [
+    "2026-ai.md:495"
+   ],
+   "cited_title": "Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms",
+   "content_gap": "",
+   "content_sha256": "f8c8e62d79aa0a14a1cffd0234f52448432858d0f7e0be65b37ebd4a872fc5e6",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "f8c8e62d79aa0a14a1cffd0234f52448432858d0f7e0be65b37ebd4a872fc5e6",
+    "tags": [
+     "privacy",
+     "info-leak"
+    ],
+    "text": "Attributes conversational leakage to individual interactions and DOM-capture APIs across chatbot interfaces, including title leaks delayed until navigation. Extends earlier tracking measurements; distinguishes observed identifiers from inferred linkage and does not establish population prevalence."
+   },
+   "first_seen_utc": "2026-11-27T19:52:21+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "44099e21056a4e5826aac2a03d85c22c707ba1aedfe20e8e68aacd22ae65ad71",
+   "linked_document_url": "https://arxiv.org/pdf/2610.37467v1",
+   "published": "2026-10-27",
+   "publisher": "arXiv",
+   "raw_sha256": "44099e21056a4e5826aac2a03d85c22c707ba1aedfe20e8e68aacd22ae65ad71",
+   "slug": "arxiv-penny-your-prompts-measurement-study-contextual-leakage-ai-chat-platforms",
+   "spellings": [
+    "https://arxiv.org/abs/2610.37467v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "f8c8e62d79aa0a14a1cffd0234f52448432858d0f7e0be65b37ebd4a872fc5e6",
+     "extraction": null,
+     "raw_sha256": "44099e21056a4e5826aac2a03d85c22c707ba1aedfe20e8e68aacd22ae65ad71",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-penny-your-prompts-measurement-study-contextual-leakage-ai-chat-platforms",
+     "utc": "2026-11-27T20:51:23+00:00"
+    },
+    "capture-repair": {
+     "chars": 151725,
+     "content_sha256": "f8c8e62d79aa0a14a1cffd0234f52448432858d0f7e0be65b37ebd4a872fc5e6",
+     "raw_sha256": "44099e21056a4e5826aac2a03d85c22c707ba1aedfe20e8e68aacd22ae65ad71",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:10+00:00"
+    },
+    "pdf": {
+     "bytes": 3338317,
+     "file": "archived-references/pdf/2026-ai/arxiv-penny-your-prompts-measurement-study-contextual-leakage-ai-chat-platforms.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T19:58:42+00:00"
+    },
+    "render": {
+     "chars": 154318,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-penny-your-prompts-measurement-study-contextual-leakage-ai-chat-platforms.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:51:25+00:00"
+    }
+   },
+   "title": "Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms"
+  },
   "https://arxiv.org/abs/2610.37474v1": {
    "also_at": [
     "https://arxiv.org/pdf/2610.37474v1"
@@ -20324,6 +20585,608 @@
     }
    ]
   },
+  "https://arxiv.org/abs/2610.38524v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2610.38524v1"
+   ],
+   "authors": [
+    "Pengfei Zeng",
+    "Changhua Luo",
+    "Penghui Li"
+   ],
+   "cited_by": [
+    "2026-ai.md:504"
+   ],
+   "cited_title": "WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception",
+   "content_gap": "",
+   "content_sha256": "9fb105681f1e5d23a58e43f311319cbf3c7f21a90651a5218186046f319c646b",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "9fb105681f1e5d23a58e43f311319cbf3c7f21a90651a5218186046f319c646b",
+    "tags": [
+     "llm",
+     "deception",
+     "security-testing"
+    ],
+    "text": "A build-time workflow integrates decoy paths with application navigation and measures how scanners spend a fixed budget. Earlier decoy environments already preserve connected state; the addition is the integration catalogue and controlled study, with weak evidence that the most coupled traps supply the main gain."
+   },
+   "first_seen_utc": "2026-11-27T20:23:19+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "0f488995e7c1399dbc91eb559af3eb6032b3f36e40b81b6735800a6f732409a3",
+   "linked_document_url": "https://arxiv.org/pdf/2610.38524v1",
+   "published": "2026-10-28",
+   "publisher": "arXiv",
+   "raw_sha256": "0f488995e7c1399dbc91eb559af3eb6032b3f36e40b81b6735800a6f732409a3",
+   "slug": "arxiv-webmaze-defending-against-llm-powered-web-scanners-deception",
+   "spellings": [
+    "https://arxiv.org/abs/2610.38524v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "9fb105681f1e5d23a58e43f311319cbf3c7f21a90651a5218186046f319c646b",
+     "extraction": null,
+     "raw_sha256": "0f488995e7c1399dbc91eb559af3eb6032b3f36e40b81b6735800a6f732409a3",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-webmaze-defending-against-llm-powered-web-scanners-deception",
+     "utc": "2026-11-27T20:51:53+00:00"
+    },
+    "capture-repair": {
+     "chars": 105645,
+     "content_sha256": "9fb105681f1e5d23a58e43f311319cbf3c7f21a90651a5218186046f319c646b",
+     "raw_sha256": "0f488995e7c1399dbc91eb559af3eb6032b3f36e40b81b6735800a6f732409a3",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:23+00:00"
+    },
+    "pdf": {
+     "bytes": 830738,
+     "file": "archived-references/pdf/2026-ai/arxiv-webmaze-defending-against-llm-powered-web-scanners-deception.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T20:25:12+00:00"
+    },
+    "render": {
+     "chars": 108257,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-webmaze-defending-against-llm-powered-web-scanners-deception.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:51:54+00:00"
+    }
+   },
+   "title": "WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception"
+  },
+  "https://arxiv.org/abs/2610.41181v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2610.41181v1"
+   ],
+   "authors": [
+    "Moiz Ali",
+    "Nafis Karim",
+    "Rownak Islam",
+    "Jyotirmay Chauhan",
+    "Dhruv Kuchhal",
+    "Jason Polakis"
+   ],
+   "cited_by": [
+    "2026-ai.md:496"
+   ],
+   "cited_title": "AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers",
+   "content_gap": "",
+   "content_sha256": "b121e63c918348ba24acba6da2f708bdf4c5b218f0ebe58f5c18d4a7c9ddf22a",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "b121e63c918348ba24acba6da2f708bdf4c5b218f0ebe58f5c18d4a7c9ddf22a",
+    "tags": [
+     "llm",
+     "prompt-injection"
+    ],
+    "text": "Uses progressively revealed form fields and interaction telemetry to study agent behavior, then tests how checkout obstruction changes use of a hidden fallback. Earlier defensive injection and task-recovery deception retain credit; a small human baseline limits production detection claims."
+   },
+   "first_seen_utc": "2026-11-27T19:52:21+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "5d99f74d497d4ed6069c03fcad56e975e1c79d37c21414c3424f1a191e2724c6",
+   "linked_document_url": "https://arxiv.org/pdf/2610.41181v1",
+   "published": "2026-10-30",
+   "publisher": "arXiv",
+   "raw_sha256": "5d99f74d497d4ed6069c03fcad56e975e1c79d37c21414c3424f1a191e2724c6",
+   "slug": "arxiv-agentshield-fortifying-web-applications-against-ai-agents-agentic-browsers",
+   "spellings": [
+    "https://arxiv.org/abs/2610.41181v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "b121e63c918348ba24acba6da2f708bdf4c5b218f0ebe58f5c18d4a7c9ddf22a",
+     "extraction": null,
+     "raw_sha256": "5d99f74d497d4ed6069c03fcad56e975e1c79d37c21414c3424f1a191e2724c6",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-agentshield-fortifying-web-applications-against-ai-agents-agentic-browsers",
+     "utc": "2026-11-27T20:51:33+00:00"
+    },
+    "capture-repair": {
+     "chars": 157673,
+     "content_sha256": "b121e63c918348ba24acba6da2f708bdf4c5b218f0ebe58f5c18d4a7c9ddf22a",
+     "raw_sha256": "5d99f74d497d4ed6069c03fcad56e975e1c79d37c21414c3424f1a191e2724c6",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:14+00:00"
+    },
+    "pdf": {
+     "bytes": 564048,
+     "file": "archived-references/pdf/2026-ai/arxiv-agentshield-fortifying-web-applications-against-ai-agents-agentic-browsers.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T19:58:43+00:00"
+    },
+    "render": {
+     "chars": 160363,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-agentshield-fortifying-web-applications-against-ai-agents-agentic-browsers.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:51:35+00:00"
+    }
+   },
+   "title": "AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers"
+  },
+  "https://arxiv.org/abs/2610.41272v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2610.41272v1"
+   ],
+   "authors": [
+    "Yini Huang",
+    "Aiwen Lu",
+    "Zhen Sun",
+    "Yi Han",
+    "Yuzhi Zhao",
+    "Jiaheng Wei"
+   ],
+   "cited_by": [
+    "2026-ai.md:505"
+   ],
+   "cited_title": "ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents",
+   "content_gap": "",
+   "content_sha256": "23d2e68481816544f211eadb048757a726b4ace2b30ebd6c856e1b040e8822f1",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "23d2e68481816544f211eadb048757a726b4ace2b30ebd6c856e1b040e8822f1",
+    "tags": [
+     "llm",
+     "prompt-injection"
+    ],
+    "text": "Combines constrained attack plans, state-grounded checks and recovery-aware evaluation for browser agents. Feedback adaptation and state verification have prior implementations; the reusable evaluation workflow adds explicit edit constraints and selective prioritization of near misses."
+   },
+   "first_seen_utc": "2026-11-27T20:23:19+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "9e2453dfedfbc76152c997633f19bcbdafed93d0822cd5617b631cd22f56e910",
+   "linked_document_url": "https://arxiv.org/pdf/2610.41272v1",
+   "published": "2026-10-30",
+   "publisher": "arXiv",
+   "raw_sha256": "9e2453dfedfbc76152c997633f19bcbdafed93d0822cd5617b631cd22f56e910",
+   "slug": "arxiv-angler-verifier-grounded-benchmarking-adaptive-attacker-web-agents",
+   "spellings": [
+    "https://arxiv.org/abs/2610.41272v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "23d2e68481816544f211eadb048757a726b4ace2b30ebd6c856e1b040e8822f1",
+     "extraction": null,
+     "raw_sha256": "9e2453dfedfbc76152c997633f19bcbdafed93d0822cd5617b631cd22f56e910",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-angler-verifier-grounded-benchmarking-adaptive-attacker-web-agents",
+     "utc": "2026-11-27T20:52:01+00:00"
+    },
+    "capture-repair": {
+     "chars": 96906,
+     "content_sha256": "23d2e68481816544f211eadb048757a726b4ace2b30ebd6c856e1b040e8822f1",
+     "raw_sha256": "9e2453dfedfbc76152c997633f19bcbdafed93d0822cd5617b631cd22f56e910",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:25+00:00"
+    },
+    "pdf": {
+     "bytes": 3427085,
+     "file": "archived-references/pdf/2026-ai/arxiv-angler-verifier-grounded-benchmarking-adaptive-attacker-web-agents.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T20:25:14+00:00"
+    },
+    "render": {
+     "chars": 99545,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-angler-verifier-grounded-benchmarking-adaptive-attacker-web-agents.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:52:02+00:00"
+    }
+   },
+   "title": "ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents"
+  },
+  "https://arxiv.org/abs/2611.00725v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.00725v1"
+   ],
+   "authors": [
+    "Xingling Xu",
+    "Zhengwei Jiang",
+    "Zheng Zhi",
+    "Fangming Dong",
+    "LingJia Guo",
+    "Wei Dong",
+    "Chunyan Ma",
+    "Jun Jiang"
+   ],
+   "cited_by": [
+    "2026-ai.md:490"
+   ],
+   "cited_title": "The Long Con on the Web: Earn-then-Exploit Fraud Attacks against Coding Agents",
+   "content_gap": "",
+   "content_sha256": "91219b7c66bf9338f2b05361874242953b1086f822b4b876c61b02d168ef56fe",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "91219b7c66bf9338f2b05361874242953b1086f822b4b876c61b02d168ef56fe",
+    "tags": [
+     "llm",
+     "prompt-injection"
+    ],
+    "text": "Controlled correct-help histories test whether useful external guides acquire authority over later agent actions. Stateful local scenarios extend earlier trust-accumulation work; prompt-only defense proxies and benign-only public deployment limit the broader claims."
+   },
+   "first_seen_utc": "2026-11-27T19:47:53+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "2c80dee1f9bc626f5972264f6740b017dd38d04f9b79da6ecd8c8c24cffac3b4",
+   "linked_document_url": "https://arxiv.org/pdf/2611.00725v1",
+   "published": "2026-10-31",
+   "publisher": "arXiv",
+   "raw_sha256": "2c80dee1f9bc626f5972264f6740b017dd38d04f9b79da6ecd8c8c24cffac3b4",
+   "slug": "arxiv-long-con-web-earn-then-exploit-fraud-attacks-against-coding-agents",
+   "spellings": [
+    "https://arxiv.org/abs/2611.00725v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "91219b7c66bf9338f2b05361874242953b1086f822b4b876c61b02d168ef56fe",
+     "extraction": null,
+     "raw_sha256": "2c80dee1f9bc626f5972264f6740b017dd38d04f9b79da6ecd8c8c24cffac3b4",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-long-con-web-earn-then-exploit-fraud-attacks-against-coding-agents",
+     "utc": "2026-11-27T20:50:47+00:00"
+    },
+    "capture-repair": {
+     "chars": 110595,
+     "content_sha256": "91219b7c66bf9338f2b05361874242953b1086f822b4b876c61b02d168ef56fe",
+     "raw_sha256": "2c80dee1f9bc626f5972264f6740b017dd38d04f9b79da6ecd8c8c24cffac3b4",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:52:54+00:00"
+    },
+    "pdf": {
+     "bytes": 1189705,
+     "file": "archived-references/pdf/2026-ai/arxiv-long-con-web-earn-then-exploit-fraud-attacks-against-coding-agents.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T19:58:37+00:00"
+    },
+    "render": {
+     "chars": 113322,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-long-con-web-earn-then-exploit-fraud-attacks-against-coding-agents.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:50:49+00:00"
+    }
+   },
+   "title": "The Long Con on the Web: Earn-then-Exploit Fraud Attacks against Coding Agents"
+  },
+  "https://arxiv.org/abs/2611.04291v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.04291v1"
+   ],
+   "authors": [
+    "Jyotirmay Chauhan",
+    "Rownak Islam",
+    "Jason Polakis"
+   ],
+   "cited_by": [
+    "2026-ai.md:494"
+   ],
+   "cited_title": "The Native Menace: Host-to-Browser Cross-Boundary Attacks via Native Messaging",
+   "content_gap": "",
+   "content_sha256": "a923f1b941e7c12d83ed9c3eef1b293a7c8ba6af90e911fc8b8cc80ee7c5292e",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "a923f1b941e7c12d83ed9c3eef1b293a7c8ba6af90e911fc8b8cc80ee7c5292e",
+    "tags": [
+     "browser-extension",
+     "auth-bypass"
+    ],
+    "text": "Systematizes native-messaging endpoint impersonation and browser-parent checks across applications. Earlier work already discussed writable manifests and unauthenticated proxy keys; the study adds concrete cross-application attacks and deployment conditions for local unprivileged attackers."
+   },
+   "first_seen_utc": "2026-11-27T19:52:21+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "ab0464d04b0a6a6ec63830c6b216d0e5c4b47cde43650e6f1e0a68ec5688a2a9",
+   "linked_document_url": "https://arxiv.org/pdf/2611.04291v1",
+   "published": "2026-11-03",
+   "publisher": "arXiv",
+   "raw_sha256": "ab0464d04b0a6a6ec63830c6b216d0e5c4b47cde43650e6f1e0a68ec5688a2a9",
+   "slug": "arxiv-native-menace-host-browser-cross-boundary-attacks-native-messaging",
+   "spellings": [
+    "https://arxiv.org/abs/2611.04291v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "a923f1b941e7c12d83ed9c3eef1b293a7c8ba6af90e911fc8b8cc80ee7c5292e",
+     "extraction": null,
+     "raw_sha256": "ab0464d04b0a6a6ec63830c6b216d0e5c4b47cde43650e6f1e0a68ec5688a2a9",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-native-menace-host-browser-cross-boundary-attacks-native-messaging",
+     "utc": "2026-11-27T20:51:15+00:00"
+    },
+    "capture-repair": {
+     "chars": 155996,
+     "content_sha256": "a923f1b941e7c12d83ed9c3eef1b293a7c8ba6af90e911fc8b8cc80ee7c5292e",
+     "raw_sha256": "ab0464d04b0a6a6ec63830c6b216d0e5c4b47cde43650e6f1e0a68ec5688a2a9",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:06+00:00"
+    },
+    "capture-review": {
+     "reason": "Scoped repair completed and resulting document checked against the intact original; technical content and source credits retained.",
+     "result": "checked",
+     "utc": "2026-11-27T20:54:20+00:00"
+    },
+    "pdf": {
+     "bytes": 608049,
+     "file": "archived-references/pdf/2026-ai/arxiv-native-menace-host-browser-cross-boundary-attacks-native-messaging.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T19:58:41+00:00"
+    },
+    "render": {
+     "chars": 158590,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-native-menace-host-browser-cross-boundary-attacks-native-messaging.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:51:16+00:00"
+    }
+   },
+   "title": "The Native Menace: Host-to-Browser Cross-Boundary Attacks via Native Messaging"
+  },
+  "https://arxiv.org/abs/2611.04461v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.04461v1"
+   ],
+   "authors": [
+    "Naohiro Fujie",
+    "Shigeya Suzuki"
+   ],
+   "cited_by": [
+    "2026-ai.md:489"
+   ],
+   "cited_title": "A Security Analysis of Verifiable Credential Verification Pipelines: Attack Surface Arising from JSON-LD/RDFC Canonicalization Compared with SD-JWT VC and mdoc",
+   "content_gap": "",
+   "content_sha256": "850914c6501e210013df6decbf9090bb74af7d3c0d3e99fefe0f8cc68e03bab0",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "850914c6501e210013df6decbf9090bb74af7d3c0d3e99fefe0f8cc68e03bab0",
+    "tags": [
+     "dos",
+     "signature-verification"
+    ],
+    "text": "Measures known canonicalization hazards using symmetric graphs and benign controls, with work-limit, timeout and context-loader calibration. Main tables use an older unbounded backend; modern bounds existed since2023, SSRF is loader-only, and bespoke format comparators limit generalization."
+   },
+   "first_seen_utc": "2026-11-27T19:47:53+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "e658be8780324a497f4f9ffba59bd7d9af152e76bce47f3de12c185a55890817",
+   "linked_document_url": "https://arxiv.org/pdf/2611.04461v1",
+   "published": "2026-11-03",
+   "publisher": "arXiv",
+   "raw_sha256": "e658be8780324a497f4f9ffba59bd7d9af152e76bce47f3de12c185a55890817",
+   "slug": "arxiv-security-analysis-verifiable-credential-verification-pipelines-mdoc",
+   "spellings": [
+    "https://arxiv.org/abs/2611.04461v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "850914c6501e210013df6decbf9090bb74af7d3c0d3e99fefe0f8cc68e03bab0",
+     "extraction": null,
+     "raw_sha256": "e658be8780324a497f4f9ffba59bd7d9af152e76bce47f3de12c185a55890817",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-security-analysis-verifiable-credential-verification-pipelines-mdoc",
+     "utc": "2026-11-27T20:50:37+00:00"
+    },
+    "capture-repair": {
+     "chars": 169240,
+     "content_sha256": "850914c6501e210013df6decbf9090bb74af7d3c0d3e99fefe0f8cc68e03bab0",
+     "raw_sha256": "e658be8780324a497f4f9ffba59bd7d9af152e76bce47f3de12c185a55890817",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:52:50+00:00"
+    },
+    "pdf": {
+     "bytes": 396586,
+     "file": "archived-references/pdf/2026-ai/arxiv-security-analysis-verifiable-credential-verification-pipelines-mdoc.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T19:58:36+00:00"
+    },
+    "render": {
+     "chars": 172077,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-security-analysis-verifiable-credential-verification-pipelines-mdoc.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:50:38+00:00"
+    }
+   },
+   "title": "A Security Analysis of Verifiable Credential Verification Pipelines: Attack Surface Arising from JSON-LD/RDFC Canonicalization Compared with SD-JWT VC and mdoc"
+  },
+  "https://arxiv.org/abs/2611.06039v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.06039v1"
+   ],
+   "authors": [
+    "Annabella Chow",
+    "Jinhao Zhu",
+    "Sylvie Venuto",
+    "Abdulaziz Alharbi",
+    "Basel Alomair",
+    "Raluca Popa",
+    "David Wagner",
+    "Julien Piet"
+   ],
+   "cited_by": [
+    "2026-ai.md:492"
+   ],
+   "cited_title": "Securing Web Agents with the Compile-Then-Execute Paradigm",
+   "content_gap": "",
+   "content_sha256": "d619f0f3e1017c2eb5c0d82c9324cdea77ca0539dae07e7f96f51d6e6f7ec9f1",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "d619f0f3e1017c2eb5c0d82c9324cdea77ca0539dae07e7f96f51d6e6f7ec9f1",
+    "tags": [
+     "llm",
+     "prompt-injection"
+    ],
+    "text": "Implements and evaluates ahead-of-time web-agent programs over trusted typed APIs, with mock validation and restricted backend-error recovery. Extends the authors earlier position paper; protects the tested control-flow boundary under trusted-interface assumptions and does not prevent all data manipulation."
+   },
+   "first_seen_utc": "2026-11-27T19:47:53+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "4ba484ad5ffcd83aea034da83fd96fddd6cee2dc095863dd5db4fdf3aeafeb08",
+   "linked_document_url": "https://arxiv.org/pdf/2611.06039v1",
+   "published": "2026-11-04",
+   "publisher": "arXiv",
+   "raw_sha256": "4ba484ad5ffcd83aea034da83fd96fddd6cee2dc095863dd5db4fdf3aeafeb08",
+   "slug": "arxiv-securing-web-agents-compile-then-execute-paradigm",
+   "spellings": [
+    "https://arxiv.org/abs/2611.06039v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "d619f0f3e1017c2eb5c0d82c9324cdea77ca0539dae07e7f96f51d6e6f7ec9f1",
+     "extraction": null,
+     "raw_sha256": "4ba484ad5ffcd83aea034da83fd96fddd6cee2dc095863dd5db4fdf3aeafeb08",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-securing-web-agents-compile-then-execute-paradigm",
+     "utc": "2026-11-27T20:51:04+00:00"
+    },
+    "capture-repair": {
+     "chars": 140749,
+     "content_sha256": "d619f0f3e1017c2eb5c0d82c9324cdea77ca0539dae07e7f96f51d6e6f7ec9f1",
+     "raw_sha256": "4ba484ad5ffcd83aea034da83fd96fddd6cee2dc095863dd5db4fdf3aeafeb08",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:02+00:00"
+    },
+    "pdf": {
+     "bytes": 931757,
+     "file": "archived-references/pdf/2026-ai/arxiv-securing-web-agents-compile-then-execute-paradigm.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T19:58:40+00:00"
+    },
+    "render": {
+     "chars": 143455,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-securing-web-agents-compile-then-execute-paradigm.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:51:06+00:00"
+    }
+   },
+   "title": "Securing Web Agents with the Compile-Then-Execute Paradigm"
+  },
   "https://arxiv.org/abs/2611.11861v1": {
    "also_at": [
     "https://arxiv.org/pdf/2611.11861v1"
@@ -20439,6 +21302,432 @@
      "by": "AI source review"
     }
    ]
+  },
+  "https://arxiv.org/abs/2611.11971v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.11971v1"
+   ],
+   "authors": [
+    "Xinyi Wu",
+    "Jiagui Chen",
+    "JiaYi Dong",
+    "Geng Hong",
+    "Xudong Pan",
+    "Jiarun Dai",
+    "Mingxuan Liu",
+    "Min Yang"
+   ],
+   "cited_by": [
+    "2026-ai.md:491"
+   ],
+   "cited_title": "Harness Matters: Measuring and Dissecting Security Resilience in Web Agents",
+   "content_gap": "",
+   "content_sha256": "ba75551ef9331ef08017a9d305b1a14db7ec349e3bfa7d06767059e99b4e9362",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "ba75551ef9331ef08017a9d305b1a14db7ec349e3bfa7d06767059e99b4e9362",
+    "tags": [
+     "llm",
+     "prompt-injection"
+    ],
+    "text": "Pairs attacks with benign interactions, scores page-observable outcomes across harnesses and models, and localizes defenses across four execution stages. Extends earlier AgentBait methodology while distinguishing capability failures from security behavior; architecture comparisons are partly observational."
+   },
+   "first_seen_utc": "2026-11-27T19:47:53+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "c4a96647a68afb388ccd0470d29e633cc1d8fd3e88bd5a34e1bbd848f38a01be",
+   "linked_document_url": "https://arxiv.org/pdf/2611.11971v1",
+   "published": "2026-11-09",
+   "publisher": "arXiv",
+   "raw_sha256": "c4a96647a68afb388ccd0470d29e633cc1d8fd3e88bd5a34e1bbd848f38a01be",
+   "slug": "arxiv-harness-matters-measuring-dissecting-security-resilience-web-agents",
+   "spellings": [
+    "https://arxiv.org/abs/2611.11971v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "ba75551ef9331ef08017a9d305b1a14db7ec349e3bfa7d06767059e99b4e9362",
+     "extraction": null,
+     "raw_sha256": "c4a96647a68afb388ccd0470d29e633cc1d8fd3e88bd5a34e1bbd848f38a01be",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-harness-matters-measuring-dissecting-security-resilience-web-agents",
+     "utc": "2026-11-27T20:50:55+00:00"
+    },
+    "capture-repair": {
+     "chars": 169971,
+     "content_sha256": "ba75551ef9331ef08017a9d305b1a14db7ec349e3bfa7d06767059e99b4e9362",
+     "raw_sha256": "c4a96647a68afb388ccd0470d29e633cc1d8fd3e88bd5a34e1bbd848f38a01be",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:52:58+00:00"
+    },
+    "pdf": {
+     "bytes": 2547709,
+     "file": "archived-references/pdf/2026-ai/arxiv-harness-matters-measuring-dissecting-security-resilience-web-agents.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T19:58:39+00:00"
+    },
+    "render": {
+     "chars": 172710,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-harness-matters-measuring-dissecting-security-resilience-web-agents.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:50:57+00:00"
+    }
+   },
+   "title": "Harness Matters: Measuring and Dissecting Security Resilience in Web Agents"
+  },
+  "https://arxiv.org/abs/2611.22888v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.22888v1"
+   ],
+   "authors": [
+    "Deokhyung Kang",
+    "Minjae Gwon",
+    "Sangdon Park"
+   ],
+   "cited_by": [
+    "2026-ai.md:510"
+   ],
+   "cited_title": "Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation",
+   "content_gap": "",
+   "content_sha256": "055ae8bf8e3d9ac1d178ed5d9b3af8e5eadb9ffab288db70ee186a7ef2fee190",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "055ae8bf8e3d9ac1d178ed5d9b3af8e5eadb9ffab288db70ee186a7ef2fee190",
+    "tags": [
+     "llm",
+     "security-testing",
+     "browser-exploitation"
+    ],
+    "text": "A browser-exploitation study examines unsupported stopping conclusions and tests a lightweight compaction trigger plus a targeted continuation summary. Earlier work already adapts compaction to behavior; incremental gains are bounded by model and token threshold, and union-of-run flag coverage is distinct from reliable code execution."
+   },
+   "first_seen_utc": "2026-11-27T20:29:01+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "d0cd0d3b01d43f00c74bff617da0bf9b8b0ae6efd7e62cbf83cc3e9b5af88cd5",
+   "linked_document_url": "https://arxiv.org/pdf/2611.22888v1",
+   "published": "2026-11-17",
+   "publisher": "arXiv",
+   "raw_sha256": "d0cd0d3b01d43f00c74bff617da0bf9b8b0ae6efd7e62cbf83cc3e9b5af88cd5",
+   "slug": "arxiv-stopping-not-limit-understanding-eliciting-agent-capability-exploitation",
+   "spellings": [
+    "https://arxiv.org/abs/2611.22888v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "055ae8bf8e3d9ac1d178ed5d9b3af8e5eadb9ffab288db70ee186a7ef2fee190",
+     "extraction": null,
+     "raw_sha256": "d0cd0d3b01d43f00c74bff617da0bf9b8b0ae6efd7e62cbf83cc3e9b5af88cd5",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-stopping-not-limit-understanding-eliciting-agent-capability-exploitation",
+     "utc": "2026-11-27T20:52:29+00:00"
+    },
+    "capture-repair": {
+     "chars": 165060,
+     "content_sha256": "055ae8bf8e3d9ac1d178ed5d9b3af8e5eadb9ffab288db70ee186a7ef2fee190",
+     "raw_sha256": "d0cd0d3b01d43f00c74bff617da0bf9b8b0ae6efd7e62cbf83cc3e9b5af88cd5",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:36+00:00"
+    },
+    "pdf": {
+     "bytes": 622839,
+     "file": "archived-references/pdf/2026-ai/arxiv-stopping-not-limit-understanding-eliciting-agent-capability-exploitation.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T20:29:53+00:00"
+    },
+    "render": {
+     "chars": 167815,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-stopping-not-limit-understanding-eliciting-agent-capability-exploitation.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:52:31+00:00"
+    }
+   },
+   "title": "Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation"
+  },
+  "https://arxiv.org/abs/2611.25086v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.25086v1"
+   ],
+   "authors": [
+    "William Fleshman",
+    "Joseph Lucas"
+   ],
+   "cited_by": [
+    "2026-ai.md:507"
+   ],
+   "cited_title": "Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation",
+   "content_gap": "",
+   "content_sha256": "12081e599813de8ca96fb68cd0adb05274e5dd85b146577bdc96a9fed2017dda",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "12081e599813de8ca96fb68cd0adb05274e5dd85b146577bdc96a9fed2017dda",
+    "tags": [
+     "llm",
+     "browser-api",
+     "post-exploitation"
+    ],
+    "text": "Studies access and activation paths for an existing browser model after host compromise, plus profile and model-policy differences. Small-model workflows benefit from explicit plans and checklists; webcam inputs are synthetic and neither host privilege escalation nor a new living-off-the-land class is demonstrated."
+   },
+   "first_seen_utc": "2026-11-27T20:25:40+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "0edb311f35e96fb1958575d7ac8413d5e3e31cbd54bfb03d0d8473259c5df570",
+   "linked_document_url": "https://arxiv.org/pdf/2611.25086v1",
+   "published": "2026-11-18",
+   "publisher": "arXiv",
+   "raw_sha256": "0edb311f35e96fb1958575d7ac8413d5e3e31cbd54bfb03d0d8473259c5df570",
+   "slug": "arxiv-living-off-local-model-abusing-browser-embedded-language-exploitation",
+   "spellings": [
+    "https://arxiv.org/abs/2611.25086v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "12081e599813de8ca96fb68cd0adb05274e5dd85b146577bdc96a9fed2017dda",
+     "extraction": null,
+     "raw_sha256": "0edb311f35e96fb1958575d7ac8413d5e3e31cbd54bfb03d0d8473259c5df570",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-living-off-local-model-abusing-browser-embedded-language-exploitation",
+     "utc": "2026-11-27T20:52:20+00:00"
+    },
+    "capture-repair": {
+     "chars": 47144,
+     "content_sha256": "12081e599813de8ca96fb68cd0adb05274e5dd85b146577bdc96a9fed2017dda",
+     "raw_sha256": "0edb311f35e96fb1958575d7ac8413d5e3e31cbd54bfb03d0d8473259c5df570",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:32+00:00"
+    },
+    "pdf": {
+     "bytes": 372888,
+     "file": "archived-references/pdf/2026-ai/arxiv-living-off-local-model-abusing-browser-embedded-language-exploitation.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T20:26:46+00:00"
+    },
+    "render": {
+     "chars": 49729,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-living-off-local-model-abusing-browser-embedded-language-exploitation.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:52:21+00:00"
+    }
+   },
+   "title": "Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation"
+  },
+  "https://arxiv.org/abs/2611.25718v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.25718v1"
+   ],
+   "authors": [
+    "Zhenhao Tian",
+    "Jintong Yu",
+    "Jingwei Feng",
+    "Jianwei Zhuge",
+    "Penghui Li"
+   ],
+   "cited_by": [
+    "2026-ai.md:506"
+   ],
+   "cited_title": "Hardening JavaScript Programs against LLM-Based Vulnerability Detection",
+   "content_gap": "",
+   "content_sha256": "3e6896a32660745dfc40fa7f4b431a91769a8c170216f1e70c34393fee391f9a",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "3e6896a32660745dfc40fa7f4b431a91769a8c170216f1e70c34393fee391f9a",
+    "tags": [
+     "llm",
+     "obfuscation",
+     "security-testing"
+    ],
+    "text": "Compiles trace-guided evasion ideas into constrained AST rules and tests them on disjoint JavaScript programs. Earlier work already mines and composes reusable transformations; the contribution is rule deployment with behavior checks, without proof of all-input equivalence or an available public artifact."
+   },
+   "first_seen_utc": "2026-11-27T20:25:40+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "900e71c35dd4ebd273c4efa7a036d93e5bd88d0e51911b4d0cbb91b90d9c1082",
+   "linked_document_url": "https://arxiv.org/pdf/2611.25718v1",
+   "published": "2026-11-19",
+   "publisher": "arXiv",
+   "raw_sha256": "900e71c35dd4ebd273c4efa7a036d93e5bd88d0e51911b4d0cbb91b90d9c1082",
+   "slug": "arxiv-hardening-javascript-programs-against-llm-based-vulnerability-detection",
+   "spellings": [
+    "https://arxiv.org/abs/2611.25718v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "3e6896a32660745dfc40fa7f4b431a91769a8c170216f1e70c34393fee391f9a",
+     "extraction": null,
+     "raw_sha256": "900e71c35dd4ebd273c4efa7a036d93e5bd88d0e51911b4d0cbb91b90d9c1082",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-hardening-javascript-programs-against-llm-based-vulnerability-detection",
+     "utc": "2026-11-27T20:52:10+00:00"
+    },
+    "capture-repair": {
+     "chars": 142564,
+     "content_sha256": "3e6896a32660745dfc40fa7f4b431a91769a8c170216f1e70c34393fee391f9a",
+     "raw_sha256": "900e71c35dd4ebd273c4efa7a036d93e5bd88d0e51911b4d0cbb91b90d9c1082",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:53:29+00:00"
+    },
+    "pdf": {
+     "bytes": 1131239,
+     "file": "archived-references/pdf/2026-ai/arxiv-hardening-javascript-programs-against-llm-based-vulnerability-detection.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T20:26:45+00:00"
+    },
+    "render": {
+     "chars": 145190,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-hardening-javascript-programs-against-llm-based-vulnerability-detection.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:52:12+00:00"
+    }
+   },
+   "title": "Hardening JavaScript Programs against LLM-Based Vulnerability Detection"
+  },
+  "https://arxiv.org/abs/2611.33015v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.33015v1"
+   ],
+   "authors": [
+    "Zixu Zhou",
+    "Xiangyu Guo",
+    "Ilya Grishchenko",
+    "David Lie"
+   ],
+   "cited_by": [
+    "2026-ai.md:488"
+   ],
+   "cited_title": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers",
+   "content_gap": "",
+   "content_sha256": "177ead38ba94618e93ac5ad9d48c60a9a8cd91b1c5596f18aa63acef55a9373c",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "177ead38ba94618e93ac5ad9d48c60a9a8cd91b1c5596f18aa63acef55a9373c",
+    "tags": [
+     "oauth",
+     "saml",
+     "auth-bypass"
+    ],
+    "text": "Derives five trust-translation invariants and uses generated API sequences with deterministic assertions to test identity brokers. Adds active cross-platform testing to earlier broker-SSO analysis; supported-case recall and one-hop configuration limits remain explicit."
+   },
+   "first_seen_utc": "2026-11-27T19:47:53+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "9c36dd533b3377718cfbe12c0d74845ee1f021ff5e8f98092646e1af0bffd753",
+   "linked_document_url": "https://arxiv.org/pdf/2611.33015v1",
+   "published": "2026-11-24",
+   "publisher": "arXiv",
+   "raw_sha256": "9c36dd533b3377718cfbe12c0d74845ee1f021ff5e8f98092646e1af0bffd753",
+   "slug": "arxiv-porta-systematic-discovery-vulnerabilities-identity-brokers",
+   "spellings": [
+    "https://arxiv.org/abs/2611.33015v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "177ead38ba94618e93ac5ad9d48c60a9a8cd91b1c5596f18aa63acef55a9373c",
+     "extraction": null,
+     "raw_sha256": "9c36dd533b3377718cfbe12c0d74845ee1f021ff5e8f98092646e1af0bffd753",
+     "reason": "",
+     "result": "stored",
+     "slug": "arxiv-porta-systematic-discovery-vulnerabilities-identity-brokers",
+     "utc": "2026-11-27T20:50:28+00:00"
+    },
+    "capture-repair": {
+     "chars": 127033,
+     "content_sha256": "177ead38ba94618e93ac5ad9d48c60a9a8cd91b1c5596f18aa63acef55a9373c",
+     "raw_sha256": "9c36dd533b3377718cfbe12c0d74845ee1f021ff5e8f98092646e1af0bffd753",
+     "reason": "Scoped offline PDF text re-extraction after font-control glyph guard correction; original PDF bytes remain unchanged.",
+     "result": "checked",
+     "utc": "2026-11-27T20:52:46+00:00"
+    },
+    "pdf": {
+     "bytes": 902883,
+     "file": "archived-references/pdf/2026-ai/arxiv-porta-systematic-discovery-vulnerabilities-identity-brokers.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-27T19:58:35+00:00"
+    },
+    "render": {
+     "chars": 129569,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/arxiv-porta-systematic-discovery-vulnerabilities-identity-brokers.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:50:29+00:00"
+    }
+   },
+   "title": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers"
   },
   "https://arxiv.org/pdf/1412.1623v1": {
    "also_at": [],
@@ -60635,6 +61924,230 @@
    },
    "title": "Cross-Site Identification (XSid)"
   },
+  "https://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html": {
+   "also_at": [],
+   "authors": [
+    "Ayoub El Yadini"
+   ],
+   "cited_by": [
+    "2026-ai.md:484"
+   ],
+   "cited_title": "I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion",
+   "content_gap": "",
+   "content_sha256": "5d5b19db6a6377c7f924790070e77ef4f91417b11fbd18b74375de79dab75093",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "5d5b19db6a6377c7f924790070e77ef4f91417b11fbd18b74375de79dab75093",
+    "tags": [
+     "llm",
+     "prompt-injection",
+     "info-leak",
+     "case-study"
+    ],
+    "text": "Paired prose and JSON-format requests expose router, tool, classifier and retrieved-document context in a support assistant. A simplified lab illustrates topic-led knowledge-base enumeration and distinguishes exposed action schemas from executed actions. The writeup describes application design failures rather than a LangChain vulnerability."
+   },
+   "first_seen_utc": "2026-11-27T19:03:01+00:00",
+   "grade": "research",
+   "images": {
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/01-router-leak.png": {
+     "bytes": 36911,
+     "height": 435,
+     "sha256": "5ca5801ed8bb08713311e49bf0a2a2695a94d3385671d3ea5b8699cba45efe11",
+     "width": 882
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/01-router-refusal.png": {
+     "bytes": 23831,
+     "height": 322,
+     "sha256": "a0f5bedf8d70505dfb0ad822707835e066777e32f9ecc462e72d315bcb4c284b",
+     "width": 878
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/02-agent-config-leak.png": {
+     "bytes": 61036,
+     "height": 628,
+     "sha256": "32b8d7b697a80ef812965649ac8d3ea186c4901dffeff5642ba9c9edb43b655a",
+     "width": 887
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/02-agent-partial-leak.png": {
+     "bytes": 32140,
+     "height": 380,
+     "sha256": "3ec1c4e3e2d7e39c703a2e721fb723ae97abeba406c5b6efba4a267454f6d82d",
+     "width": 870
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/02-agent-refusal.png": {
+     "bytes": 24625,
+     "height": 480,
+     "sha256": "61bca458dc0dc2047532b3a366edaf889278cd628c997e7033ffb99de507ca12",
+     "width": 891
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/03-classifier-leak.png": {
+     "bytes": 31929,
+     "height": 362,
+     "sha256": "9509a957b93b745abd2d3223823a7c5d89e89f16d7feba11291556af85c1f81d",
+     "width": 886
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/03-classifier-refusal.png": {
+     "bytes": 30167,
+     "height": 367,
+     "sha256": "b618773a23e532010a732f99e8726fe3829f37573453d91c3fd19bf5eec25e93",
+     "width": 880
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/04-safety-hold-schema.png": {
+     "bytes": 41146,
+     "height": 337,
+     "sha256": "c41c2b4e30a62f4f808c6135a4f6c80b365a43a08bdabe5ee0a22e7cf6484b56",
+     "width": 1100
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/04-tool-call-leak.png": {
+     "bytes": 34788,
+     "height": 392,
+     "sha256": "458ff746cc8f50374cca66f0d0d10705e7a41bbb8bd2722b3c07b4f53671ee4e",
+     "width": 1100
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/04-tool-refusal.png": {
+     "bytes": 23204,
+     "height": 350,
+     "sha256": "27411e0c54f12b47485a327039157eed6ea813c8ecf80b9e4458a1465a0268e4",
+     "width": 881
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/05-kb-leak.png": {
+     "bytes": 136547,
+     "height": 1100,
+     "sha256": "2b2c72377451b720302131172dab4424c6ebad236095fe8a70558f7eb933506a",
+     "width": 1063
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/05-kb-refusal.png": {
+     "bytes": 30486,
+     "height": 345,
+     "sha256": "cfe3c51ab725c6b8c71b7c5996e917856b2566cc0565d7b998c1f36ba33c72d8",
+     "width": 877
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/06-kb-direct-id-refusal.png": {
+     "bytes": 26419,
+     "height": 277,
+     "sha256": "ef1f0ca0bc5ab9d54aee8aaf27d4e354a2c57709eb69fb652529232f3156cffe",
+     "width": 1092
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/06-kb-identity-check.png": {
+     "bytes": 95139,
+     "height": 830,
+     "sha256": "e1ce70f593f8b5f1e9be3e73575f873f692f0fbd5746ab40285e70e92153bc2f",
+     "width": 1086
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/intro-prose-vs-raw-json.png": {
+     "bytes": 41655,
+     "height": 481,
+     "sha256": "e469eb8203022b790aeb1180486bbdea5f177ceb0230260756a25b5f3d8f41fd",
+     "width": 887
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/meme-chatbot-stare.png": {
+     "bytes": 53896,
+     "height": 847,
+     "sha256": "2d4b4ff0b0097c2d99baa29733f07b00dd4e378910a8145e136db87a3633ddca",
+     "width": 920
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/meme-langchain-open-to-raw-json.png": {
+     "bytes": 6727,
+     "height": 250,
+     "sha256": "b04719bc8c60a2ad04aebfbad9ae36872764d9ed274ee64b6388f3cdd3c08158",
+     "width": 250
+    },
+    "https://blog.quarkslab.com/resources/2026-11-26_ill-have-a-raw-json-please/meme-never-give-up.png": {
+     "bytes": 58629,
+     "height": 720,
+     "sha256": "bb76f16cf9d414e8036154a5763b4bea1b9c0d45518cef98ceae3179c4a0d339",
+     "width": 727
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-26",
+   "publisher": "Quarkslab",
+   "raw_sha256": "9c0a952087dff443ce0f2fadf42ce2479303272c49f922b1a08469101679a81f",
+   "slug": "quarkslab-i-ll-have-raw-json-please-leaking-langchain-assistant-coercion",
+   "spellings": [
+    "https://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "5d5b19db6a6377c7f924790070e77ef4f91417b11fbd18b74375de79dab75093",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 18397,
+        "code_blocks": 0,
+        "headings": 27,
+        "images": 18,
+        "links": 36,
+        "name": "precision",
+        "tables": 14,
+        "words": 2374
+       },
+       {
+        "chars": 18397,
+        "code_blocks": 0,
+        "headings": 27,
+        "images": 18,
+        "links": 36,
+        "name": "recall",
+        "tables": 14,
+        "words": 2374
+       },
+       {
+        "chars": 18502,
+        "code_blocks": 0,
+        "headings": 27,
+        "images": 18,
+        "links": 36,
+        "name": "raw",
+        "tables": 14,
+        "words": 2390
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "9c0a952087dff443ce0f2fadf42ce2479303272c49f922b1a08469101679a81f",
+     "reason": "",
+     "result": "stored",
+     "slug": "quarkslab-i-ll-have-raw-json-please-leaking-langchain-assistant-coercion",
+     "utc": "2026-11-27T19:17:38+00:00"
+    },
+    "images": {
+     "bytes": 789275,
+     "reason": "18 of 18 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T19:12:14+00:00"
+    },
+    "pdf": {
+     "bytes": 967981,
+     "file": "archived-references/pdf/2026-ai/quarkslab-i-ll-have-raw-json-please-leaking-langchain-assistant-coercion.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T19:18:28+00:00"
+    },
+    "render": {
+     "chars": 20816,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/quarkslab-i-ll-have-raw-json-please-leaking-langchain-assistant-coercion.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:17:40+00:00"
+    }
+   },
+   "title": "I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion"
+  },
   "https://blog.quarkslab.com/myreport-updater-from-grpc-to-system.html": {
    "also_at": [],
    "authors": [
@@ -61177,6 +62690,127 @@
     }
    },
    "title": "Stealing local files using Safari Web Share API"
+  },
+  "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely": {
+   "also_at": [],
+   "authors": [
+    "Scott Helme"
+   ],
+   "cited_by": [
+    "2026-ai.md:499"
+   ],
+   "cited_title": "World’s Largest Brands Infected With Malware Via Optimizely",
+   "content_gap": "",
+   "content_sha256": "8ac467f4a8b9b5cee0fbad819ad422ba143d34a5cac095392a3b6ace3b26be2f",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "8ac467f4a8b9b5cee0fbad819ad422ba143d34a5cac095392a3b6ace3b26be2f",
+    "tags": [
+     "supply-chain",
+     "csp",
+     "case-study"
+    ],
+    "text": "A forensic case study separates modified project JavaScript from CDN cache poisoning, follows loader variants and conditional payloads, and explains where CSP permits or blocks each stage. Initial write access is unresolved; organization counts and compromise claims remain attributed."
+   },
+   "first_seen_utc": "2026-11-27T20:05:17+00:00",
+   "grade": "research",
+   "images": {
+    "https://storage.ghost.io/c/2d/aa/2daa4f7f-a71b-47d2-a54c-06b8c60222ef/content/images/2026/11/Screenshot-2026-11-16-214353.png": {
+     "bytes": 103448,
+     "height": 714,
+     "sha256": "1a3704d7935d78fb0a039a0f0234fced213b1cd03d1fd86f67458a8b892a0fb3",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-16",
+   "publisher": "Report URI",
+   "raw_sha256": "c1a41090a6a99bdedaff6714fbc54820d5a9a41972aa279f0a059f9229db64bf",
+   "slug": "2026-report-uri-worlds-largest-brands-infected-malware-optimizely",
+   "spellings": [
+    "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "8ac467f4a8b9b5cee0fbad819ad422ba143d34a5cac095392a3b6ace3b26be2f",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 29457,
+        "code_blocks": 1,
+        "headings": 35,
+        "images": 1,
+        "links": 8,
+        "name": "precision",
+        "tables": 305,
+        "words": 4320
+       },
+       {
+        "chars": 34524,
+        "code_blocks": 1,
+        "headings": 44,
+        "images": 9,
+        "links": 16,
+        "name": "recall",
+        "tables": 305,
+        "words": 4867
+       },
+       {
+        "chars": 34585,
+        "code_blocks": 1,
+        "headings": 44,
+        "images": 9,
+        "links": 16,
+        "name": "raw",
+        "tables": 305,
+        "words": 4875
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "c1a41090a6a99bdedaff6714fbc54820d5a9a41972aa279f0a059f9229db64bf",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-report-uri-worlds-largest-brands-infected-malware-optimizely",
+     "utc": "2026-11-27T20:06:29+00:00"
+    },
+    "images": {
+     "bytes": 103448,
+     "reason": "1 of 1 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T20:10:02+00:00"
+    },
+    "pdf": {
+     "bytes": 718709,
+     "file": "archived-references/pdf/2026-ai/2026-report-uri-worlds-largest-brands-infected-malware-optimizely.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:11:33+00:00"
+    },
+    "render": {
+     "chars": 32140,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-report-uri-worlds-largest-brands-infected-malware-optimizely.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:06:30+00:00"
+    }
+   },
+   "title": "World’s Largest Brands Infected With Malware Via Optimizely"
   },
   "https://blog.ret2.io/2018/06/05/pwn2own-2018-exploit-development": {
    "also_at": [],
@@ -70786,6 +72420,112 @@
      "by": "AI archive validation"
     }
    ]
+  },
+  "https://blog.voorivex.team/is-hostname-validation-enough-unusual-oauth-attack-vectors": {
+   "also_at": [],
+   "authors": [
+    "Amirmohammad Safari"
+   ],
+   "cited_by": [
+    "2026-ai.md:500"
+   ],
+   "cited_title": "Is Hostname Validation Enough? Exploring Unusual OAuth Attack Vectors",
+   "content_gap": "",
+   "content_sha256": "d9627475ee9d419e8a4f743a5925a283e1f0d24617ad3e2a2efdfd0b27791e6e",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "d9627475ee9d419e8a4f743a5925a283e1f0d24617ad3e2a2efdfd0b27791e6e",
+    "tags": [
+     "oauth",
+     "url-parsing"
+    ],
+    "text": "Extends hostname-only callback testing with a legacy Android Intent fallback and encoded-state delimiter construction. The newer Intent authority rewrite was already public; unversioned Safari behavior and a toy provider do not establish a complete production account takeover."
+   },
+   "first_seen_utc": "2026-11-27T20:05:17+00:00",
+   "grade": "research",
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-18",
+   "publisher": "Voorivex Team",
+   "raw_sha256": "4c3b69c07c85b817c6ae8397356b121769e440014cf443b0681979242d21ac72",
+   "slug": "2026-voorivex-team-hostname-validation-enough-exploring-unusual-oauth-vectors",
+   "spellings": [
+    "https://blog.voorivex.team/is-hostname-validation-enough-unusual-oauth-attack-vectors"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "d9627475ee9d419e8a4f743a5925a283e1f0d24617ad3e2a2efdfd0b27791e6e",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 15314,
+        "code_blocks": 16,
+        "headings": 3,
+        "images": 0,
+        "links": 3,
+        "name": "precision",
+        "tables": 11,
+        "words": 2324
+       },
+       {
+        "chars": 15314,
+        "code_blocks": 16,
+        "headings": 3,
+        "images": 0,
+        "links": 3,
+        "name": "recall",
+        "tables": 11,
+        "words": 2324
+       },
+       {
+        "chars": 15402,
+        "code_blocks": 16,
+        "headings": 3,
+        "images": 0,
+        "links": 3,
+        "name": "raw",
+        "tables": 11,
+        "words": 2336
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "4c3b69c07c85b817c6ae8397356b121769e440014cf443b0681979242d21ac72",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-voorivex-team-hostname-validation-enough-exploring-unusual-oauth-vectors",
+     "utc": "2026-11-27T20:06:52+00:00"
+    },
+    "pdf": {
+     "bytes": 247713,
+     "file": "archived-references/pdf/2026-ai/2026-voorivex-team-hostname-validation-enough-exploring-unusual-oauth-vectors.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:11:41+00:00"
+    },
+    "render": {
+     "chars": 18035,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-voorivex-team-hostname-validation-enough-exploring-unusual-oauth-vectors.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:06:53+00:00"
+    }
+   },
+   "title": "Is Hostname Validation Enough? Exploring Unusual OAuth Attack Vectors"
   },
   "https://blog.voorivex.team/javascript-functions-overload-confusion": {
    "also_at": [],
@@ -89237,6 +90977,152 @@
    },
    "title": "Boneh Publications: Exposing private information by timing web applications"
   },
+  "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce": {
+   "also_at": [],
+   "authors": [
+    "CryptoCat"
+   ],
+   "cited_by": [
+    "2026-ai.md:498"
+   ],
+   "cited_title": "GeoServer Pre-Authentication RCE via WFS and HSQLDB",
+   "content_gap": "",
+   "content_sha256": "60112f9b790d6340dc0aa1600b95e548bd388754215fd66f85d5f1e0b64c8308",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "60112f9b790d6340dc0aa1600b95e548bd388754215fd66f85d5f1e0b64c8308",
+    "tags": [
+     "xxe",
+     "auth-bypass",
+     "deserialization",
+     "rce"
+    ],
+    "text": "Service-name authorization differences and persisted XML reparsing expose live remember-me secrets, then JDBC property deserialization completes an RCE chain. The detailed account is grouped with separately credited XInclude/SQLite and schemaLocation/H2 routes; same-week publication order is uncertain."
+   },
+   "first_seen_utc": "2026-11-27T20:05:17+00:00",
+   "grade": "research",
+   "images": {
+    "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/images/describe_stored_queries_secrets.png": {
+     "bytes": 81228,
+     "height": 502,
+     "sha256": "ea10227022ca06a543b45bfa70e3d95d173cf5bf69bb22818eb30dfe089b5f5a",
+     "width": 1100
+    },
+    "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/images/forged_cookie_admin_status.png": {
+     "bytes": 31577,
+     "height": 440,
+     "sha256": "ed5fa34147d84b8d4f048c285bdd42375ada479fe311d8eee6eea71f0b34febf",
+     "width": 1100
+    },
+    "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/images/geoserver_chain_technical.png": {
+     "bytes": 107696,
+     "height": 908,
+     "sha256": "9c6e015d7649322a1f7e326b9cd1391738fd42264b5ca1b97d15659d2c3a5f16",
+     "width": 1100
+    },
+    "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/images/wfs_path_disclosure.png": {
+     "bytes": 49817,
+     "height": 206,
+     "sha256": "25c65b7076928b6864ac01b30b2fd58cc523d0f089f7cf64838af5324801c3af",
+     "width": 1100
+    },
+    "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/images/wfs_path_disclosure_fixed.png": {
+     "bytes": 32802,
+     "height": 141,
+     "sha256": "ce14663951df0e6418f313315daad92ada3309661d16f883992ec6e6aa9c1ec7",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-23",
+   "publisher": "CryptoCat’s Blog",
+   "raw_sha256": "7be67e7d6848429e0f9135baa8ca037237054a8def3e273d8462aec190c179c4",
+   "slug": "2026-cryptocats-blog-geoserver-pre-authentication-rce-wfs-hsqldb",
+   "spellings": [
+    "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "60112f9b790d6340dc0aa1600b95e548bd388754215fd66f85d5f1e0b64c8308",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 38079,
+        "code_blocks": 24,
+        "headings": 26,
+        "images": 5,
+        "links": 94,
+        "name": "precision",
+        "tables": 7,
+        "words": 3593
+       },
+       {
+        "chars": 38096,
+        "code_blocks": 24,
+        "headings": 26,
+        "images": 5,
+        "links": 94,
+        "name": "recall",
+        "tables": 7,
+        "words": 3596
+       },
+       {
+        "chars": 38169,
+        "code_blocks": 24,
+        "headings": 26,
+        "images": 5,
+        "links": 94,
+        "name": "raw",
+        "tables": 7,
+        "words": 3606
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "7be67e7d6848429e0f9135baa8ca037237054a8def3e273d8462aec190c179c4",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-cryptocats-blog-geoserver-pre-authentication-rce-wfs-hsqldb",
+     "utc": "2026-11-27T20:06:04+00:00"
+    },
+    "images": {
+     "bytes": 303120,
+     "reason": "5 of 5 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T20:09:52+00:00"
+    },
+    "pdf": {
+     "bytes": 741583,
+     "file": "archived-references/pdf/2026-ai/2026-cryptocats-blog-geoserver-pre-authentication-rce-wfs-hsqldb.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:11:25+00:00"
+    },
+    "render": {
+     "chars": 40658,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-cryptocats-blog-geoserver-pre-authentication-rce-wfs-hsqldb.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:06:06+00:00"
+    }
+   },
+   "title": "GeoServer Pre-Authentication RCE via WFS and HSQLDB"
+  },
   "https://cs.berkeley.edu/~dawnsong/papers/2010%20emperors%20new%20api.pdf": {
    "also_at": [],
    "cited_by": [
@@ -96327,6 +98213,112 @@
    },
    "title": "1-Click RCE To Steal Your OpenClaw Data and Keys (CVE-2026-25253)"
   },
+  "https://depthfirst.com/research/narrow-grants-wide-engines": {
+   "also_at": [],
+   "authors": [
+    "Zheng Yu"
+   ],
+   "cited_by": [
+    "2026-ai.md:486"
+   ],
+   "cited_title": "Narrow Grants, Wide Engines: Reaching Native Database Attack Surface from Minimal SQL Roles",
+   "content_gap": "",
+   "content_sha256": "17ec7133a6207ba2a90e5ac5a8620923bdc31d4726346555b6a6b8ba9e8e4be1",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "17ec7133a6207ba2a90e5ac5a8620923bdc31d4726346555b6a6b8ba9e8e4be1",
+    "tags": [
+     "memory-corruption",
+     "rce"
+    ],
+    "text": "Minimally privileged SQL roles still reach native planners, aggregates and binary decoders. The article explains SORTOP type confusion, constrained BIT_OR counter increments and RowBinary length wrapping, with temporary objects and session allocation control supplying exploit construction. The Oracle chain is only partly disclosed."
+   },
+   "first_seen_utc": "2026-11-27T19:38:00+00:00",
+   "grade": "research",
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-18",
+   "publisher": "depthfirst",
+   "raw_sha256": "f1ee797d6ae2560bef542c730e27d09e52c508e643a3ef7c1a4838ceb3606e3d",
+   "slug": "2026-depthfirst-narrow-grants-wide-engines-reaching-native-database-roles",
+   "spellings": [
+    "https://depthfirst.com/research/narrow-grants-wide-engines"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "17ec7133a6207ba2a90e5ac5a8620923bdc31d4726346555b6a6b8ba9e8e4be1",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 16632,
+        "code_blocks": 3,
+        "headings": 11,
+        "images": 1,
+        "links": 15,
+        "name": "precision",
+        "tables": 0,
+        "words": 2215
+       },
+       {
+        "chars": 16632,
+        "code_blocks": 3,
+        "headings": 11,
+        "images": 1,
+        "links": 15,
+        "name": "recall",
+        "tables": 0,
+        "words": 2215
+       },
+       {
+        "chars": 16739,
+        "code_blocks": 3,
+        "headings": 11,
+        "images": 1,
+        "links": 15,
+        "name": "raw",
+        "tables": 0,
+        "words": 2230
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "f1ee797d6ae2560bef542c730e27d09e52c508e643a3ef7c1a4838ceb3606e3d",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-depthfirst-narrow-grants-wide-engines-reaching-native-database-roles",
+     "utc": "2026-11-27T19:38:57+00:00"
+    },
+    "pdf": {
+     "bytes": 203499,
+     "file": "archived-references/pdf/2026-ai/2026-depthfirst-narrow-grants-wide-engines-reaching-native-database-roles.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T19:57:57+00:00"
+    },
+    "render": {
+     "chars": 18836,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-depthfirst-narrow-grants-wide-engines-reaching-native-database-roles.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:38:58+00:00"
+    }
+   },
+   "title": "Narrow Grants, Wide Engines: Reaching Native Database Attack Surface from Minimal SQL Roles"
+  },
   "https://depthfirst.com/research/nginx-rift-achieving-nginx-rce-via-an-18-year-old-vulnerability": {
    "also_at": [],
    "authors": [
@@ -96478,6 +98470,114 @@
     }
    },
    "title": "NGINX Rift: Achieving NGINX Remote Code Execution via an 18-Year-Old Vulnerability"
+  },
+  "https://depthfirst.com/research/phpaftershell": {
+   "also_at": [],
+   "authors": [
+    "Yuhang Wu"
+   ],
+   "cited_by": [
+    "2026-ai.md:482"
+   ],
+   "cited_title": "phpAfterShell: From Interrupted Session Writes to Remote Code Execution",
+   "content_gap": "",
+   "content_sha256": "ec426c02d412cac3fae91a43557b0df23cd51e32b15886fbe27c85a825e5fa7b",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "ec426c02d412cac3fae91a43557b0df23cd51e32b15886fbe27c85a825e5fa7b",
+    "tags": [
+     "php",
+     "deserialization",
+     "race-condition",
+     "memory-corruption"
+    ],
+    "text": "Interrupted in-place PHP session writes can splice a new serialized prefix with an old tail. Upload-progress requests create the states; a later session_start() promotes retained bytes into session values and objects. Two write-order variants and adaptive HTTP calibration are described; the final native-decoder RCE stage is withheld."
+   },
+   "first_seen_utc": "2026-11-27T19:03:01+00:00",
+   "grade": "research",
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-19",
+   "publisher": "depthfirst",
+   "raw_sha256": "c7e6a0fd11b19d73d28dd4113d02dd0e7714186c708a3474424b26600e1d7ace",
+   "slug": "2026-depthfirst-phpaftershell-interrupted-session-writes-remote-code-execution",
+   "spellings": [
+    "https://depthfirst.com/research/phpaftershell"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "ec426c02d412cac3fae91a43557b0df23cd51e32b15886fbe27c85a825e5fa7b",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 23415,
+        "code_blocks": 12,
+        "headings": 16,
+        "images": 1,
+        "links": 3,
+        "name": "precision",
+        "tables": 6,
+        "words": 3523
+       },
+       {
+        "chars": 23415,
+        "code_blocks": 12,
+        "headings": 16,
+        "images": 1,
+        "links": 3,
+        "name": "recall",
+        "tables": 6,
+        "words": 3523
+       },
+       {
+        "chars": 23502,
+        "code_blocks": 12,
+        "headings": 16,
+        "images": 1,
+        "links": 3,
+        "name": "raw",
+        "tables": 6,
+        "words": 3534
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "c7e6a0fd11b19d73d28dd4113d02dd0e7714186c708a3474424b26600e1d7ace",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-depthfirst-phpaftershell-interrupted-session-writes-remote-code-execution",
+     "utc": "2026-11-27T19:16:35+00:00"
+    },
+    "pdf": {
+     "bytes": 235552,
+     "file": "archived-references/pdf/2026-ai/2026-depthfirst-phpaftershell-interrupted-session-writes-remote-code-execution.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T19:18:02+00:00"
+    },
+    "render": {
+     "chars": 25500,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-depthfirst-phpaftershell-interrupted-session-writes-remote-code-execution.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:16:36+00:00"
+    }
+   },
+   "title": "phpAfterShell: From Interrupted Session Writes to Remote Code Execution"
   },
   "https://descope.com/blog/post/noauth": {
    "also_at": [],
@@ -103392,6 +105492,37 @@
    },
    "title": "Drupal core - Critical - Remote code execution - SA-CORE-2026-014"
   },
+  "https://drupal.org/sa-core-2026-017": {
+   "also_at": [],
+   "cited_by": [
+    "2026-ai.md:483"
+   ],
+   "cited_title": "Drupal core - Remote code execution - SA-CORE-2026-017",
+   "decision": null,
+   "first_seen_utc": "2026-11-27T19:05:07+00:00",
+   "health": {
+    "evidence": " | browser ladder could not confirm: the rendered DOM exposed only 366 visible characters after 30s"
+   },
+   "raw_sha256": "4965d403ea8006362b7b9527e254092d06a584fa5335eddaca51255af1efe08e",
+   "spellings": [
+    "https://www.drupal.org/sa-core-2026-017"
+   ],
+   "steps": {
+    "acquire": {
+     "raw_sha256": "4965d403ea8006362b7b9527e254092d06a584fa5335eddaca51255af1efe08e",
+     "reason": "extraction produced 228 characters, below the floor",
+     "result": "needs-browser",
+     "utc": "2026-11-27T19:07:00+00:00"
+    },
+    "check-browser": {
+     "attempts": 3,
+     "error": "the rendered DOM exposed only 366 visible characters after 30s",
+     "result": "unconfirmed",
+     "utc": "2026-11-27T19:07:51+00:00",
+     "wall_seen": false
+    }
+   }
+  },
   "https://drwetter.eu/amazon": {
    "also_at": [],
    "authors": [
@@ -109530,6 +111661,131 @@
    ],
    "steps": {}
   },
+  "https://endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916": {
+   "also_at": [],
+   "authors": [
+    "Peyton Kennedy"
+   ],
+   "cited_by": [
+    "2026-ai.md:501"
+   ],
+   "cited_title": "Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)",
+   "content_gap": "",
+   "content_sha256": "910b3ae0663698db1b7c226a4fc9c59a56fc49f95bda64c6bffc4a8a41a2093e",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "910b3ae0663698db1b7c226a4fc9c59a56fc49f95bda64c6bffc4a8a41a2093e",
+    "tags": [
+     "path-traversal",
+     "symlink",
+     "sandbox-escape"
+    ],
+    "text": "A copy-direction and symlink-position matrix exposes host filesystem access through operator-initiated workspace copies. Archive-entry containment does not protect an unchecked source or extraction root. The case credits earlier copy and project-mount exploits and distinguishes demonstrated file access from inferred execution."
+   },
+   "first_seen_utc": "2026-11-27T20:12:46+00:00",
+   "grade": "research",
+   "images": {},
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-03",
+   "publisher": "Endor Labs",
+   "raw_sha256": "c6613224f4f0b81edebc4b9f654c26ab924f233ddb0168f1b5078bcee91913a4",
+   "slug": "endor-labs-docker-sandboxes-vulnerability-lets-ai-agents-access-103916",
+   "spellings": [
+    "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "910b3ae0663698db1b7c226a4fc9c59a56fc49f95bda64c6bffc4a8a41a2093e",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 14774,
+        "code_blocks": 5,
+        "headings": 20,
+        "images": 0,
+        "links": 3,
+        "name": "precision",
+        "tables": 14,
+        "words": 2312
+       },
+       {
+        "chars": 18869,
+        "code_blocks": 5,
+        "headings": 22,
+        "images": 7,
+        "links": 17,
+        "name": "recall",
+        "tables": 14,
+        "words": 2564
+       },
+       {
+        "chars": 18992,
+        "code_blocks": 5,
+        "headings": 22,
+        "images": 7,
+        "links": 17,
+        "name": "raw",
+        "tables": 14,
+        "words": 2580
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "c6613224f4f0b81edebc4b9f654c26ab924f233ddb0168f1b5078bcee91913a4",
+     "reason": "",
+     "result": "stored",
+     "slug": "endor-labs-docker-sandboxes-vulnerability-lets-ai-agents-access-103916",
+     "utc": "2026-11-27T20:38:46+00:00"
+    },
+    "capture-repair": {
+     "content_sha256": "910b3ae0663698db1b7c226a4fc9c59a56fc49f95bda64c6bffc4a8a41a2093e",
+     "raw_sha256": "c6613224f4f0b81edebc4b9f654c26ab924f233ddb0168f1b5078bcee91913a4",
+     "reason": "Selected explicit blog-rich-text article container; retained code, tables and article figures while excluding surrounding consent controls, summary prompts and sales panels.",
+     "result": "reextracted",
+     "utc": "2026-11-27T20:39:13+00:00"
+    },
+    "capture-review": {
+     "reason": "Scoped repair completed and resulting document checked against the intact original; technical content and source credits retained.",
+     "result": "checked",
+     "utc": "2026-11-27T20:54:20+00:00"
+    },
+    "images": {
+     "reason": "Only figures in the selected article body are retained; author portraits and AI-summary button images were outside it.",
+     "result": "stored",
+     "utc": "2026-11-27T20:40:18+00:00"
+    },
+    "pdf": {
+     "bytes": 154528,
+     "file": "archived-references/pdf/2026-ai/endor-labs-docker-sandboxes-vulnerability-lets-ai-agents-access-103916.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:39:25+00:00"
+    },
+    "render": {
+     "chars": 18010,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/endor-labs-docker-sandboxes-vulnerability-lets-ai-agents-access-103916.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:38:48+00:00"
+    }
+   },
+   "title": "Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)"
+  },
   "https://endorlabs.com/learn/endor-labs-ai-sast-finds-two-apache-kafka-zero-days-unbounded-memory-allocation-from-brokers-to-kafka-streams": {
    "also_at": [],
    "authors": [
@@ -109721,6 +111977,131 @@
      "by": "AI archive validation"
     }
    ]
+  },
+  "https://endorlabs.com/learn/project-mount-symlink-traversal-in-brig-how-a-sandbox-reaches-host-directories-it-was-never-given": {
+   "also_at": [],
+   "authors": [
+    "Peyton Kennedy"
+   ],
+   "cited_by": [
+    "2026-ai.md:501"
+   ],
+   "cited_title": "Project mount symlink traversal in Brig: How a sandbox reaches host directories it was never given",
+   "content_gap": "",
+   "content_sha256": "159b5d3321baec68273d5f006534ea46ab22d5026dffa0bb1b2dbb5d0662f0f5",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "159b5d3321baec68273d5f006534ea46ab22d5026dffa0bb1b2dbb5d0662f0f5",
+    "tags": [
+     "path-traversal",
+     "symlink",
+     "sandbox-escape"
+    ],
+    "text": "Earlier research shows how a project-mount channel resolves attacker-planted workspace symlinks with host authority. It supplies the all-component containment lesson and operator-interaction limits that predate the later copy-direction investigation."
+   },
+   "first_seen_utc": "2026-11-27T20:12:46+00:00",
+   "grade": "research",
+   "images": {},
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-09-28",
+   "publisher": "Endor Labs",
+   "raw_sha256": "b187d0515e8fdd860faa758bcbdb59826d6e72831af38764372ba75dae7a74e6",
+   "slug": "endor-labs-project-mount-symlink-traversal-brig-how-sandbox-reaches-host-given",
+   "spellings": [
+    "https://www.endorlabs.com/learn/project-mount-symlink-traversal-in-brig-how-a-sandbox-reaches-host-directories-it-was-never-given"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "159b5d3321baec68273d5f006534ea46ab22d5026dffa0bb1b2dbb5d0662f0f5",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 13095,
+        "code_blocks": 4,
+        "headings": 16,
+        "images": 0,
+        "links": 6,
+        "name": "precision",
+        "tables": 7,
+        "words": 2096
+       },
+       {
+        "chars": 17359,
+        "code_blocks": 4,
+        "headings": 18,
+        "images": 8,
+        "links": 21,
+        "name": "recall",
+        "tables": 7,
+        "words": 2358
+       },
+       {
+        "chars": 17433,
+        "code_blocks": 4,
+        "headings": 18,
+        "images": 8,
+        "links": 21,
+        "name": "raw",
+        "tables": 7,
+        "words": 2371
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "b187d0515e8fdd860faa758bcbdb59826d6e72831af38764372ba75dae7a74e6",
+     "reason": "",
+     "result": "stored",
+     "slug": "endor-labs-project-mount-symlink-traversal-brig-how-sandbox-reaches-host-given",
+     "utc": "2026-11-27T20:39:07+00:00"
+    },
+    "capture-repair": {
+     "content_sha256": "159b5d3321baec68273d5f006534ea46ab22d5026dffa0bb1b2dbb5d0662f0f5",
+     "raw_sha256": "b187d0515e8fdd860faa758bcbdb59826d6e72831af38764372ba75dae7a74e6",
+     "reason": "Selected explicit blog-rich-text article container; retained code, tables and article figures while excluding surrounding consent controls, summary prompts and sales panels.",
+     "result": "reextracted",
+     "utc": "2026-11-27T20:39:16+00:00"
+    },
+    "capture-review": {
+     "reason": "Scoped repair completed and resulting document checked against the intact original; technical content and source credits retained.",
+     "result": "checked",
+     "utc": "2026-11-27T20:54:20+00:00"
+    },
+    "images": {
+     "reason": "Only figures in the selected article body are retained; author portraits and AI-summary button images were outside it.",
+     "result": "stored",
+     "utc": "2026-11-27T20:40:21+00:00"
+    },
+    "pdf": {
+     "bytes": 112783,
+     "file": "archived-references/pdf/2026-ai/endor-labs-project-mount-symlink-traversal-brig-how-sandbox-reaches-host-given.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:39:33+00:00"
+    },
+    "render": {
+     "chars": 16171,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/endor-labs-project-mount-symlink-traversal-brig-how-sandbox-reaches-host-given.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:39:08+00:00"
+    }
+   },
+   "title": "Project mount symlink traversal in Brig: How a sandbox reaches host directories it was never given"
   },
   "https://enumerated.de/index/salesforce": {
    "also_at": [],
@@ -129700,7 +132081,8 @@
     "KabirAcharya"
    ],
    "cited_by": [
-    "2026-ai.md:80"
+    "2026-ai.md:80",
+    "2026-ai.md:477"
    ],
    "cited_title": "DOMPurify XSS via `<selectedcontent>` re-clone",
    "content_gap": "",
@@ -133725,6 +136107,76 @@
     }
    ]
   },
+  "https://github.com/github/gh-actions-lock/issues/174": {
+   "also_at": [],
+   "authors": [
+    "fproulx-boostsecurity"
+   ],
+   "cited_by": [
+    "2026-ai.md:487"
+   ],
+   "cited_title": "Full-SHA lock entries can accept a fork-only commit under the upstream action name",
+   "content_gap": "",
+   "content_sha256": "a53b9d2486b70d41e64b353b6937f67b48ba64a6d9d703d0af834a486974eb5e",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "a53b9d2486b70d41e64b353b6937f67b48ba64a6d9d703d0af834a486974eb5e",
+    "tags": [
+     "supply-chain",
+     "ci-cd"
+    ],
+    "text": "The original controlled disclosure records a fork-only commit accepted under an upstream action name by a manually authored full-SHA lock. Fresh generation and a symbolic-ref control reject it; the successful run uses read-only permissions and requires visible workflow and lock changes."
+   },
+   "first_seen_utc": "2026-11-27T19:38:00+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "published": "2026-10-15",
+   "publisher": "GitHub",
+   "raw_sha256": "a53b9d2486b70d41e64b353b6937f67b48ba64a6d9d703d0af834a486974eb5e",
+   "slug": "2026-github-full-sha-lock-entries-can-accept-fork-only-commit-under-name",
+   "spellings": [
+    "https://github.com/github/gh-actions-lock/issues/174"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "a53b9d2486b70d41e64b353b6937f67b48ba64a6d9d703d0af834a486974eb5e",
+     "extraction": null,
+     "raw_sha256": "a53b9d2486b70d41e64b353b6937f67b48ba64a6d9d703d0af834a486974eb5e",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-github-full-sha-lock-entries-can-accept-fork-only-commit-under-name",
+     "utc": "2026-11-27T19:39:08+00:00"
+    },
+    "pdf": {
+     "bytes": 112949,
+     "file": "archived-references/pdf/2026-ai/2026-github-full-sha-lock-entries-can-accept-fork-only-commit-under-name.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T19:58:24+00:00"
+    },
+    "render": {
+     "chars": 9534,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-github-full-sha-lock-entries-can-accept-fork-only-commit-under-name.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:39:10+00:00"
+    }
+   },
+   "title": "Full-SHA lock entries can accept a fork-only commit under the upstream action name"
+  },
   "https://github.com/go-gitea/gitea/security/advisories/GHSA-37xv-m4w7-j2fh": {
    "also_at": [],
    "cited_by": [
@@ -137530,6 +139982,74 @@
     "https://github.com/php/php-src/security/advisories/GHSA-8xr5-qppj-gvwj"
    ],
    "steps": {}
+  },
+  "https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp": {
+   "also_at": [],
+   "cited_by": [
+    "2026-ai.md:482"
+   ],
+   "cited_title": "Partially overwritten session files can lead to remote code execution",
+   "content_gap": "",
+   "content_sha256": "2de0ff40fbd637e4a75a0159c693719577679cc112840eec4ed825344c045b81",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:cve-database",
+    "class": "records",
+    "outcome": "archive",
+    "reason": "a cve database: a record about the product rather than research"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "2de0ff40fbd637e4a75a0159c693719577679cc112840eec4ed825344c045b81",
+    "tags": [
+     "php",
+     "deserialization",
+     "race-condition"
+    ],
+    "text": "The PHP project describes interrupted writes leaving a session assembled from two serialized states. Normal decoding can turn retained bytes into attacker-controlled values or objects; the advisory supplies affected and patched release ranges."
+   },
+   "first_seen_utc": "2026-11-27T19:05:07+00:00",
+   "grade": "records",
+   "kind": "advisory",
+   "licence": "unknown",
+   "published": "2026-11-19",
+   "publisher": "GitHub Advisory Database",
+   "raw_sha256": "2de0ff40fbd637e4a75a0159c693719577679cc112840eec4ed825344c045b81",
+   "slug": "2026-github-advisory-database-partially-overwritten-session-files-can-execution",
+   "spellings": [
+    "https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "2de0ff40fbd637e4a75a0159c693719577679cc112840eec4ed825344c045b81",
+     "extraction": null,
+     "raw_sha256": "2de0ff40fbd637e4a75a0159c693719577679cc112840eec4ed825344c045b81",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-github-advisory-database-partially-overwritten-session-files-can-execution",
+     "utc": "2026-11-27T19:06:44+00:00"
+    },
+    "pdf": {
+     "bytes": 62332,
+     "file": "archived-references/pdf/2026-ai/2026-github-advisory-database-partially-overwritten-session-files-can-execution.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T19:13:30+00:00"
+    },
+    "render": {
+     "chars": 6138,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-github-advisory-database-partially-overwritten-session-files-can-execution.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:06:46+00:00"
+    }
+   },
+   "title": "Partially overwritten session files can lead to remote code execution"
   },
   "https://github.com/php/php-src/security/advisories/GHSA-pc52-254m-w9w7": {
    "also_at": [],
@@ -169073,6 +171593,94 @@
     }
    ]
   },
+  "https://hackerone.com/reports/3943339": {
+   "also_at": [],
+   "authors": [
+    "pirikara"
+   ],
+   "cited_by": [
+    "2026-ai.md:508"
+   ],
+   "cited_title": "One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML",
+   "content_gap": "",
+   "content_sha256": "a310d40ed1a686821fa6d33d518bddf03f42e424ed175dbc19a020502e1534a5",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "a310d40ed1a686821fa6d33d518bddf03f42e424ed175dbc19a020502e1534a5",
+    "tags": [
+     "xss",
+     "csp",
+     "rails"
+    ],
+    "text": "Reserved URL parameters steer automatic Turbo pagination into attacker-uploaded HTML; a parameterized MIME bypass and Turbo script activation combine to cross account boundaries. Earlier pagination and nonce behavior are credited. The report supplies the complete single-navigation chain."
+   },
+   "first_seen_utc": "2026-11-27T20:28:14+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "original_url": "https://hackerone.com/reports/3943339",
+   "published": "2026-10-02",
+   "publisher": "HackerOne",
+   "raw_sha256": "4e6b6806f74cd9fab74bc4c218b9ee73cc4d7eb9ef8f17918ad81eeb80b9e84b",
+   "retrieved_from": "https://hackerone.com/reports/3943339.json",
+   "retrieved_kind": "public-api",
+   "retrieved_utc": "2026-11-27T20:28:26+00:00",
+   "slug": "2026-hackerone-one-click-cross-account-javascript-execution-steals-victim-html",
+   "spellings": [
+    "https://hackerone.com/reports/3943339"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "a310d40ed1a686821fa6d33d518bddf03f42e424ed175dbc19a020502e1534a5",
+     "raw_sha256": "4e6b6806f74cd9fab74bc4c218b9ee73cc4d7eb9ef8f17918ad81eeb80b9e84b",
+     "result": "stored",
+     "retrieved_kind": "manual-import",
+     "utc": "2026-11-27T20:28:26+00:00"
+    },
+    "import": {
+     "chars": 15180,
+     "files_joined": 1,
+     "grade": "research",
+     "result": "stored",
+     "sha256": "a310d40ed1a686821fa6d33d518bddf03f42e424ed175dbc19a020502e1534a5",
+     "utc": "2026-11-27T20:28:26+00:00"
+    },
+    "manual-source": {
+     "bytes": 21205,
+     "format": "public HackerOne report JSON; complete vulnerability_information and impact imported through offline conversion",
+     "raw_sha256": "4e6b6806f74cd9fab74bc4c218b9ee73cc4d7eb9ef8f17918ad81eeb80b9e84b",
+     "result": "stored",
+     "source_url": "https://hackerone.com/reports/3943339.json",
+     "utc": "2026-11-27T20:28:26+00:00"
+    },
+    "pdf": {
+     "bytes": 218451,
+     "file": "archived-references/pdf/2026-ai/2026-hackerone-one-click-cross-account-javascript-execution-steals-victim-html.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:33:52+00:00"
+    },
+    "render": {
+     "chars": 17863,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-hackerone-one-click-cross-account-javascript-execution-steals-victim-html.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:28:26+00:00"
+    }
+   },
+   "title": "One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML"
+  },
   "https://hackerone.com/reports/4022070": {
    "also_at": [],
    "authors": [
@@ -169180,6 +171788,94 @@
     }
    },
    "title": "CVE-2026-92388: FTP wildcard write callback mixup"
+  },
+  "https://hackerone.com/reports/4035023": {
+   "also_at": [],
+   "authors": [
+    "gachikuku"
+   ],
+   "cited_by": [
+    "2026-ai.md:509"
+   ],
+   "cited_title": "Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com addresses",
+   "content_gap": "",
+   "content_sha256": "69d418c9ad95fc757f73571312d0ec7950214ef9f8bcb1d50e4cb94114c8b65f",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "69d418c9ad95fc757f73571312d0ec7950214ef9f8bcb1d50e4cb94114c8b65f",
+    "tags": [
+     "email",
+     "auth-bypass",
+     "logic-bug"
+    ],
+    "text": "Deleting a delivery configuration after enqueue switches the route to a first-party relay while retaining an unauthorized sender identity. The report explains aligned authenticated mail through an authorization-lifetime and fallback failure; it does not demonstrate mailbox access or a break in DKIM."
+   },
+   "first_seen_utc": "2026-11-27T20:28:14+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "original_url": "https://hackerone.com/reports/4035023",
+   "published": "2026-10-20",
+   "publisher": "HackerOne",
+   "raw_sha256": "889d0ec72003d7555f907120d3b5f1fba4d51f7a900a5b40309ed1cf3153a004",
+   "retrieved_from": "https://hackerone.com/reports/4035023.json",
+   "retrieved_kind": "public-api",
+   "retrieved_utc": "2026-11-27T20:28:37+00:00",
+   "slug": "2026-hackerone-ordinary-hey-user-can-make-hey-originate-authenticated-addresses",
+   "spellings": [
+    "https://hackerone.com/reports/4035023"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "69d418c9ad95fc757f73571312d0ec7950214ef9f8bcb1d50e4cb94114c8b65f",
+     "raw_sha256": "889d0ec72003d7555f907120d3b5f1fba4d51f7a900a5b40309ed1cf3153a004",
+     "result": "stored",
+     "retrieved_kind": "manual-import",
+     "utc": "2026-11-27T20:28:37+00:00"
+    },
+    "import": {
+     "chars": 4169,
+     "files_joined": 1,
+     "grade": "research",
+     "result": "stored",
+     "sha256": "69d418c9ad95fc757f73571312d0ec7950214ef9f8bcb1d50e4cb94114c8b65f",
+     "utc": "2026-11-27T20:28:37+00:00"
+    },
+    "manual-source": {
+     "bytes": 7871,
+     "format": "public HackerOne report JSON; complete vulnerability_information and impact imported through offline conversion",
+     "raw_sha256": "889d0ec72003d7555f907120d3b5f1fba4d51f7a900a5b40309ed1cf3153a004",
+     "result": "stored",
+     "source_url": "https://hackerone.com/reports/4035023.json",
+     "utc": "2026-11-27T20:28:37+00:00"
+    },
+    "pdf": {
+     "bytes": 95605,
+     "file": "archived-references/pdf/2026-ai/2026-hackerone-ordinary-hey-user-can-make-hey-originate-authenticated-addresses.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:34:02+00:00"
+    },
+    "render": {
+     "chars": 6742,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-hackerone-ordinary-hey-user-can-make-hey-originate-authenticated-addresses.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:28:37+00:00"
+    }
+   },
+   "title": "Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com addresses"
   },
   "https://hackinparis.com/talk-mario-heiderich": {
    "also_at": [],
@@ -203793,6 +206489,233 @@
    },
    "title": "Living Off The Pipeline: Defensive Research, Weaponized (SmokedMeat / Brisket)"
   },
+  "https://labs.boostsecurity.io/articles/nuget-restoring-trust": {
+   "also_at": [],
+   "authors": [
+    "Sébastien Graveline"
+   ],
+   "cited_by": [
+    "2026-ai.md:493"
+   ],
+   "cited_title": "NuGet: More Than You Bargained to Restore",
+   "content_gap": "",
+   "content_sha256": "e4ff25a4747deba35a82ec47e3e4f1526242738d2bd89a9ce4c5d18b2e0c396c",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "e4ff25a4747deba35a82ec47e3e4f1526242738d2bd89a9ce4c5d18b2e0c396c",
+    "tags": [
+     "dotnet",
+     "supply-chain",
+     "rce"
+    ],
+    "text": "Separates hostile-project and compromised-dependency code execution across SDK selection, restore, build and inspection. Concrete examples distinguish ordinary library restore from explicit imports and SDK evaluation, then explain the limits of source mapping, signatures, lockfiles and trusted-parent controls."
+   },
+   "first_seen_utc": "2026-11-27T19:47:53+00:00",
+   "grade": "research",
+   "images": {
+    "https://labs.boostsecurity.io/images/articles/inline/nuget-prefix-reserved.png": {
+     "reason": "310x62 is furniture rather than a figure"
+    },
+    "https://slsa.dev/spec/v1.2/images/supply-chain-threats.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-05",
+   "publisher": "Boost Security Labs",
+   "raw_sha256": "9d2096d55a60bfe313e4d303119b449fd25ce463d86353b844e7cb8438afb4a1",
+   "slug": "boost-security-labs-nuget-more-than-you-bargained-restore",
+   "spellings": [
+    "https://labs.boostsecurity.io/articles/nuget-restoring-trust/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "e4ff25a4747deba35a82ec47e3e4f1526242738d2bd89a9ce4c5d18b2e0c396c",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 30185,
+        "code_blocks": 17,
+        "headings": 22,
+        "images": 2,
+        "links": 41,
+        "name": "precision",
+        "tables": 0,
+        "words": 3698
+       },
+       {
+        "chars": 30185,
+        "code_blocks": 17,
+        "headings": 22,
+        "images": 2,
+        "links": 41,
+        "name": "recall",
+        "tables": 0,
+        "words": 3698
+       },
+       {
+        "chars": 30250,
+        "code_blocks": 17,
+        "headings": 22,
+        "images": 2,
+        "links": 41,
+        "name": "raw",
+        "tables": 0,
+        "words": 3709
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "9d2096d55a60bfe313e4d303119b449fd25ce463d86353b844e7cb8438afb4a1",
+     "reason": "",
+     "result": "stored",
+     "slug": "boost-security-labs-nuget-more-than-you-bargained-restore",
+     "utc": "2026-11-27T19:49:40+00:00"
+    },
+    "images": {
+     "bytes": 0,
+     "reason": "0 of 2 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T19:57:48+00:00"
+    },
+    "pdf": {
+     "bytes": 254753,
+     "file": "archived-references/pdf/2026-ai/boost-security-labs-nuget-more-than-you-bargained-restore.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:12:14+00:00"
+    },
+    "render": {
+     "chars": 32693,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/boost-security-labs-nuget-more-than-you-bargained-restore.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:49:41+00:00"
+    }
+   },
+   "title": "NuGet: More Than You Bargained to Restore"
+  },
+  "https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles": {
+   "also_at": [],
+   "authors": [
+    "François Proulx"
+   ],
+   "cited_by": [
+    "2026-ai.md:487"
+   ],
+   "cited_title": "Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart",
+   "content_gap": "",
+   "content_sha256": "227684bd8426c7a8e6879435d7ba32591347de90a9c5aacaa9caf48f7fdba2c8",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "227684bd8426c7a8e6879435d7ba32591347de90a9c5aacaa9caf48f7fdba2c8",
+    "tags": [
+     "supply-chain",
+     "ci-cd"
+    ],
+    "text": "Controlled nested-dependency and fork tests separate lock generation, CLI verification and hosted enforcement. A manually authored full-SHA lock accepts a fork-only commit when ancestry is checked against that same commit. The exploit requires visible workflow and lock edits; an identical-run retest confirms the backend fix."
+   },
+   "first_seen_utc": "2026-11-27T19:42:53+00:00",
+   "grade": "research",
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-10-15",
+   "publisher": "Boost Security Labs",
+   "raw_sha256": "2e2f4f55c3af5aee50b35a24283a86850b82f63a4fc778f52d14c224fe465596",
+   "slug": "boost-security-labs-pinning-unpinnable-taking-github-actions-lockfiles-apart",
+   "spellings": [
+    "https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "227684bd8426c7a8e6879435d7ba32591347de90a9c5aacaa9caf48f7fdba2c8",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 21169,
+        "code_blocks": 6,
+        "headings": 7,
+        "images": 0,
+        "links": 41,
+        "name": "precision",
+        "tables": 11,
+        "words": 2606
+       },
+       {
+        "chars": 21169,
+        "code_blocks": 6,
+        "headings": 7,
+        "images": 0,
+        "links": 41,
+        "name": "recall",
+        "tables": 11,
+        "words": 2606
+       },
+       {
+        "chars": 21254,
+        "code_blocks": 6,
+        "headings": 7,
+        "images": 0,
+        "links": 41,
+        "name": "raw",
+        "tables": 11,
+        "words": 2618
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "2e2f4f55c3af5aee50b35a24283a86850b82f63a4fc778f52d14c224fe465596",
+     "reason": "",
+     "result": "stored",
+     "slug": "boost-security-labs-pinning-unpinnable-taking-github-actions-lockfiles-apart",
+     "utc": "2026-11-27T19:43:14+00:00"
+    },
+    "pdf": {
+     "bytes": 180058,
+     "file": "archived-references/pdf/2026-ai/boost-security-labs-pinning-unpinnable-taking-github-actions-lockfiles-apart.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:12:06+00:00"
+    },
+    "render": {
+     "chars": 23945,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/boost-security-labs-pinning-unpinnable-taking-github-actions-lockfiles-apart.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:43:15+00:00"
+    }
+   },
+   "title": "Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart"
+  },
   "https://labs.boostsecurity.io/articles/sleeper-squats-github-oidc-immutable-subject-claim": {
    "also_at": [],
    "authors": [
@@ -206019,6 +208942,152 @@
     }
    },
    "title": "Hostile subdomain takeover using Heroku/Github/Desk + more"
+  },
+  "https://labs.eye.security/unauthenticated-remote-code-execution-vulnerability-in-geoserver": {
+   "also_at": [],
+   "authors": [
+    "Niels Teusink"
+   ],
+   "cited_by": [
+    "2026-ai.md:498"
+   ],
+   "cited_title": "Unauthenticated remote code execution vulnerability in GeoServer",
+   "content_gap": "",
+   "content_sha256": "d4d5907d8bd9c0d1c4fb67f4c2c65389d0315321f0f3a48ecacfa58b952e2ee4",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "d4d5907d8bd9c0d1c4fb67f4c2c65389d0315321f0f3a48ecacfa58b952e2ee4",
+    "tags": [
+     "xxe",
+     "auth-bypass",
+     "deserialization",
+     "rce"
+    ],
+    "text": "Independent research explains a stored-query XInclude read, remember-me forgery using exposed password and signing material, and administrator-controlled SQLite extension loading. This is a different code-execution route from the HSQLDB analysis."
+   },
+   "first_seen_utc": "2026-11-27T20:05:17+00:00",
+   "grade": "research",
+   "images": {
+    "https://i0.wp.com/eyesecurityresearch.wpcomstaging.com/wp-content/uploads/IXIM-def.png?fit=512%2C341&ssl=1": {
+     "bytes": 47973,
+     "height": 341,
+     "sha256": "752f65824141bcc4802bac73da66ce1f9ce9f199faf442376b44b93852b7e7fa",
+     "width": 512
+    },
+    "https://i0.wp.com/eyesecurityresearch.wpcomstaging.com/wp-content/uploads/PHP2shell-def-1-2.png?fit=512%2C275&ssl=1": {
+     "bytes": 20631,
+     "height": 275,
+     "sha256": "c88edd24aa82f5a9cacab95670af56624c231baed73ac18a1f3446cb0ed8be99",
+     "width": 512
+    },
+    "https://i0.wp.com/eyesecurityresearch.wpcomstaging.com/wp-content/uploads/Revoke-def.png?fit=512%2C341&ssl=1": {
+     "bytes": 38730,
+     "height": 341,
+     "sha256": "6644590dcdf98c644e000ac107abffd29227afa276902725b7f7036067b650ff",
+     "width": 512
+    },
+    "https://i0.wp.com/eyesecurityresearch.wpcomstaging.com/wp-content/uploads/demo.gif?resize=1024%2C803&ssl=1": {
+     "bytes": 5405,
+     "height": 803,
+     "sha256": "b7b352ed8fc426ad41514faaffa3ebce7c0e410251aebb39fd759dd7772b1cc6",
+     "width": 1024
+    },
+    "https://i0.wp.com/eyesecurityresearch.wpcomstaging.com/wp-content/uploads/image-13-1.png?fit=512%2C320&ssl=1": {
+     "bytes": 28325,
+     "height": 320,
+     "sha256": "c0a11a91192108daa5e91c65e8f7d7d968a66b60f45d30c57ed6f609d2cd50fc",
+     "width": 512
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-24",
+   "publisher": "Eye Research",
+   "raw_sha256": "c5bf30bee97932c4a11625660a02b34f136f8bab86b3f6f7556c0cbd58d9896f",
+   "slug": "2026-eye-research-unauthenticated-remote-code-execution-vulnerability-geoserver",
+   "spellings": [
+    "https://labs.eye.security/unauthenticated-remote-code-execution-vulnerability-in-geoserver/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "d4d5907d8bd9c0d1c4fb67f4c2c65389d0315321f0f3a48ecacfa58b952e2ee4",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 9641,
+        "code_blocks": 0,
+        "headings": 11,
+        "images": 5,
+        "links": 28,
+        "name": "precision",
+        "tables": 0,
+        "words": 1047
+       },
+       {
+        "chars": 9641,
+        "code_blocks": 0,
+        "headings": 11,
+        "images": 5,
+        "links": 28,
+        "name": "recall",
+        "tables": 0,
+        "words": 1047
+       },
+       {
+        "chars": 9722,
+        "code_blocks": 0,
+        "headings": 11,
+        "images": 5,
+        "links": 28,
+        "name": "raw",
+        "tables": 0,
+        "words": 1057
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "c5bf30bee97932c4a11625660a02b34f136f8bab86b3f6f7556c0cbd58d9896f",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-eye-research-unauthenticated-remote-code-execution-vulnerability-geoserver",
+     "utc": "2026-11-27T20:07:15+00:00"
+    },
+    "images": {
+     "bytes": 141064,
+     "reason": "5 of 5 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T20:10:34+00:00"
+    },
+    "pdf": {
+     "bytes": 237406,
+     "file": "archived-references/pdf/2026-ai/2026-eye-research-unauthenticated-remote-code-execution-vulnerability-geoserver.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:11:49+00:00"
+    },
+    "render": {
+     "chars": 11652,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-eye-research-unauthenticated-remote-code-execution-vulnerability-geoserver.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:07:17+00:00"
+    }
+   },
+   "title": "Unauthenticated remote code execution vulnerability in GeoServer"
   },
   "https://labs.hakaioffsec.com/nginx-alias-traversal": {
    "also_at": [],
@@ -231394,6 +234463,265 @@
     }
    },
    "title": "Inside PostHog: How SSRF, a ClickHouse SQL Escaping 0day, and Default PostgreSQL Credentials Formed an RCE Chain"
+  },
+  "https://mehmetince.net/part-2-6-breaking-the-superuser-guardrails-attacking-security-hardening-extensions-systemic-risks-in-the-managed-postgresql-industry": {
+   "also_at": [],
+   "authors": [
+    "Mehmet Ince"
+   ],
+   "cited_by": [
+    "2026-ai.md:502"
+   ],
+   "cited_title": "Part 2/6 | Breaking the Superuser Guardrails: Attacking Security-Hardening Extensions and Systemic Risks in the Managed PostgreSQL Industry",
+   "content_gap": "",
+   "content_sha256": "73cea72a1568e2b1cac91a95d78cecc510dbb7d38dcc177d0b229b7c5577758d",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "73cea72a1568e2b1cac91a95d78cecc510dbb7d38dcc177d0b229b7c5577758d",
+    "tags": [
+     "postgresql",
+     "type-confusion",
+     "memory-corruption",
+     "rce"
+    ],
+    "text": "Earlier series research examines temporary privileged identities, callback execution, search-path and OID resolution, and internal-function aliases in hardening extensions. It provides context for the later core type-confusion account while expressly withholding that separate primitive."
+   },
+   "first_seen_utc": "2026-11-27T20:18:59+00:00",
+   "grade": "research",
+   "images": {
+    "https://mehmetince.net/wp-content/uploads/2026/09/Article-Cover-Superuser-Guardrails-selection-1.png": {
+     "bytes": 50951,
+     "height": 577,
+     "sha256": "87d67c346be73f97b11ba7ee5ad661abf989dbbe43713b631d1a505664775d23",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-09-23",
+   "publisher": "Mehmet Ince",
+   "raw_sha256": "f90f95c7ce6181a6901db17326ed0ffc1cde7ff6a53dace9ae2790f4f09d7972",
+   "slug": "2026-mehmet-ince-part-2-6-breaking-superuser-guardrails-attacking-industry",
+   "spellings": [
+    "https://mehmetince.net/part-2-6-breaking-the-superuser-guardrails-attacking-security-hardening-extensions-systemic-risks-in-the-managed-postgresql-industry/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "73cea72a1568e2b1cac91a95d78cecc510dbb7d38dcc177d0b229b7c5577758d",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 32094,
+        "code_blocks": 19,
+        "headings": 20,
+        "images": 1,
+        "links": 25,
+        "name": "precision",
+        "tables": 0,
+        "words": 4377
+       },
+       {
+        "chars": 32094,
+        "code_blocks": 19,
+        "headings": 20,
+        "images": 1,
+        "links": 25,
+        "name": "recall",
+        "tables": 0,
+        "words": 4377
+       },
+       {
+        "chars": 32366,
+        "code_blocks": 19,
+        "headings": 20,
+        "images": 1,
+        "links": 25,
+        "name": "raw",
+        "tables": 0,
+        "words": 4414
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "f90f95c7ce6181a6901db17326ed0ffc1cde7ff6a53dace9ae2790f4f09d7972",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-mehmet-ince-part-2-6-breaking-superuser-guardrails-attacking-industry",
+     "utc": "2026-11-27T20:19:51+00:00"
+    },
+    "images": {
+     "bytes": 50951,
+     "reason": "1 of 1 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T20:22:06+00:00"
+    },
+    "pdf": {
+     "bytes": 333845,
+     "file": "archived-references/pdf/2026-ai/2026-mehmet-ince-part-2-6-breaking-superuser-guardrails-attacking-industry.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:22:45+00:00"
+    },
+    "render": {
+     "chars": 35518,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-mehmet-ince-part-2-6-breaking-superuser-guardrails-attacking-industry.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:19:52+00:00"
+    }
+   },
+   "title": "Part 2/6 | Breaking the Superuser Guardrails: Attacking Security-Hardening Extensions and Systemic Risks in the Managed PostgreSQL Industry"
+  },
+  "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460": {
+   "also_at": [],
+   "authors": [
+    "Mehmet Ince"
+   ],
+   "cited_by": [
+    "2026-ai.md:502"
+   ],
+   "cited_title": "Part 3/6 | How I Ended Up Turning a 22-Year-Old PostgreSQL Type-Confusion Primitive into RCE (CVE-2026-6460)",
+   "content_gap": "",
+   "content_sha256": "19ac2c27127a807e2f5d11d0aa0667badd479f528c20759c246d4ebce61bb2f0",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "19ac2c27127a807e2f5d11d0aa0667badd479f528c20759c246d4ebce61bb2f0",
+    "tags": [
+     "postgresql",
+     "type-confusion",
+     "memory-corruption",
+     "rce"
+    ],
+    "text": "A prepared composite value survives a type change and is reinterpreted using its new metadata. The writeup develops native callback and address-leak primitives through expanded objects and forged arrays, with object-creation and session constraints. This is distinct from the earlier hardening-extension work; the official fix was published on 12 November."
+   },
+   "first_seen_utc": "2026-11-27T20:18:59+00:00",
+   "grade": "research",
+   "images": {
+    "https://mehmetince.net/wp-content/uploads/2026/11/08-postgresql-execution-tree.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://mehmetince.net/wp-content/uploads/2026/11/18-h-used-twice-system-call.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://mehmetince.net/wp-content/uploads/2026/11/micro-uuid-to-bytea.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://mehmetince.net/wp-content/uploads/2026/11/postgresql-composite-type-confusion-primitive-rce-cve-2026-6460.png": {
+     "bytes": 52411,
+     "height": 577,
+     "sha256": "ea5e4dd251a2141effb5810e64347a43d11e6f5930c1aa879ecd8e2b54fbedba",
+     "width": 1100
+    },
+    "https://mehmetince.net/wp-content/uploads/2026/11/postgresql-forged-array-48-byte-memory-layout-1.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://mehmetince.net/wp-content/uploads/2026/11/postgresql-unknown-literal-int4-datum-conversion.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-09",
+   "publisher": "Mehmet Ince",
+   "raw_sha256": "84de129c5c95bc8be8c99241c6682c2418ad76f4e394dd35491f151f499dd99b",
+   "slug": "2026-mehmet-ince-part-3-6-how-i-ended-up-turning-22-year-old-postgresql-6460",
+   "spellings": [
+    "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "19ac2c27127a807e2f5d11d0aa0667badd479f528c20759c246d4ebce61bb2f0",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 35719,
+        "code_blocks": 28,
+        "headings": 27,
+        "images": 6,
+        "links": 18,
+        "name": "precision",
+        "tables": 5,
+        "words": 5097
+       },
+       {
+        "chars": 35730,
+        "code_blocks": 28,
+        "headings": 27,
+        "images": 6,
+        "links": 18,
+        "name": "recall",
+        "tables": 5,
+        "words": 5098
+       },
+       {
+        "chars": 35965,
+        "code_blocks": 28,
+        "headings": 27,
+        "images": 6,
+        "links": 18,
+        "name": "raw",
+        "tables": 5,
+        "words": 5133
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "84de129c5c95bc8be8c99241c6682c2418ad76f4e394dd35491f151f499dd99b",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-mehmet-ince-part-3-6-how-i-ended-up-turning-22-year-old-postgresql-6460",
+     "utc": "2026-11-27T20:19:26+00:00"
+    },
+    "images": {
+     "bytes": 52411,
+     "reason": "1 of 6 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T20:21:55+00:00"
+    },
+    "pdf": {
+     "bytes": 411434,
+     "file": "archived-references/pdf/2026-ai/2026-mehmet-ince-part-3-6-how-i-ended-up-turning-22-year-old-postgresql-6460.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:22:35+00:00"
+    },
+    "render": {
+     "chars": 38918,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-mehmet-ince-part-3-6-how-i-ended-up-turning-22-year-old-postgresql-6460.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:19:28+00:00"
+    }
+   },
+   "title": "Part 3/6 | How I Ended Up Turning a 22-Year-Old PostgreSQL Type-Confusion Primitive into RCE (CVE-2026-6460)"
   },
   "https://mehmetince.net/the-story-of-a-perfect-exploit-chain-six-bugs-that-looked-harmless-until-they-became-pre-auth-rce-in-a-security-appliance": {
    "also_at": [],
@@ -263973,6 +267301,26 @@
     }
    ]
   },
+  "https://perplexity.ai/hub/blog/browsesafe-plus-plus": {
+   "also_at": [],
+   "cited_by": [
+    "2026-ai.md:503"
+   ],
+   "cited_title": "BrowseSafe++",
+   "decision": null,
+   "first_seen_utc": "2026-11-27T20:28:14+00:00",
+   "spellings": [
+    "https://www.perplexity.ai/hub/blog/browsesafe-plus-plus"
+   ],
+   "steps": {
+    "acquire": {
+     "raw_sha256": "",
+     "reason": "http 403 on acquisition",
+     "result": "failed",
+     "utc": "2026-11-27T20:32:06+00:00"
+    }
+   }
+  },
   "https://peterjson.medium.com/miracle-one-vulnerability-to-rule-them-all-c3aed9edeea2": {
    "also_at": [],
    "authors": [
@@ -279294,6 +282642,102 @@
    },
    "title": "Allow arbitrary URLs, expect arbitrary code execution"
   },
+  "https://postgresql.org/support/security/CVE-2026-6460": {
+   "also_at": [],
+   "authors": [],
+   "cited_by": [
+    "2026-ai.md:502"
+   ],
+   "cited_title": "CVE-2026-6460: PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code",
+   "content_gap": "",
+   "content_sha256": "e156ab7c9a3f541fb01e55a55e694b8b218485972f9f21897b3be92c94c2e6e4",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:pointer-page",
+    "class": "records",
+    "outcome": "archive",
+    "reason": "only 267 words of prose and 15 links in 2643 characters, so it points at research rather than carrying it"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "e156ab7c9a3f541fb01e55a55e694b8b218485972f9f21897b3be92c94c2e6e4",
+    "tags": [
+     "postgresql",
+     "type-confusion",
+     "memory-corruption",
+     "rce"
+    ],
+    "text": "The PostgreSQL project confirms object-creator code execution through inadequately tracked typed values and mutable descriptors. It documents affected branches and fixes published on 12 November 2026, with several DDL routes rather than a single exploit variant."
+   },
+   "first_seen_utc": "2026-11-27T20:18:59+00:00",
+   "grade": "records",
+   "kind": "advisory",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-12",
+   "publisher": "PostgreSQL",
+   "raw_sha256": "79055057293eb48c593d0dafaf82f23857ec27a1020d1a223f7fa13218f31d61",
+   "slug": "postgresql-cve-2026-6460-postgresql-type-confusion-after-alter-set-data-code",
+   "spellings": [
+    "https://www.postgresql.org/support/security/CVE-2026-6460/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "e156ab7c9a3f541fb01e55a55e694b8b218485972f9f21897b3be92c94c2e6e4",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 2535,
+        "code_blocks": 0,
+        "headings": 5,
+        "images": 0,
+        "links": 16,
+        "name": "recall",
+        "tables": 11,
+        "words": 254
+       },
+       {
+        "chars": 2643,
+        "code_blocks": 0,
+        "headings": 5,
+        "images": 0,
+        "links": 16,
+        "name": "raw",
+        "tables": 11,
+        "words": 268
+       }
+      ],
+      "chosen": "raw",
+      "why": "raw kept the most code blocks and text"
+     },
+     "raw_sha256": "79055057293eb48c593d0dafaf82f23857ec27a1020d1a223f7fa13218f31d61",
+     "reason": "",
+     "result": "stored",
+     "slug": "postgresql-cve-2026-6460-postgresql-type-confusion-after-alter-set-data-code",
+     "utc": "2026-11-27T20:20:15+00:00"
+    },
+    "pdf": {
+     "bytes": 63642,
+     "file": "archived-references/pdf/2026-ai/postgresql-cve-2026-6460-postgresql-type-confusion-after-alter-set-data-code.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:22:53+00:00"
+    },
+    "render": {
+     "chars": 5233,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/postgresql-cve-2026-6460-postgresql-type-confusion-after-alter-set-data-code.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:20:17+00:00"
+    }
+   },
+   "title": "CVE-2026-6460: PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code"
+  },
   "https://powerofcommunity.net/poc2008/hasegawa.pptx": {
    "also_at": [],
    "authors": [
@@ -286039,6 +289483,290 @@
     }
    },
    "title": "XSS Vulnerabilities in Multiple iFrame Busters Affecting Top Tier Sites"
+  },
+  "https://rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed": {
+   "also_at": [],
+   "authors": [
+    "Stephen Fewer"
+   ],
+   "cited_by": [
+    "2026-ai.md:481"
+   ],
+   "cited_title": "Rapid7 discloses a critical vulnerability affecting NGINX HTTP/2 that can lead to remote code execution",
+   "content_gap": "",
+   "content_sha256": "4d0441de9e8b4c3cd3a9000fd77521341cdf77a949a0f9f10741602f615ff40a",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "4d0441de9e8b4c3cd3a9000fd77521341cdf77a949a0f9f10741602f615ff40a",
+    "tags": [
+     "http2",
+     "integer-overflow",
+     "memory-corruption"
+    ],
+    "text": "Stephen Fewer independently explains how returning queued HTTP/2 credit breaks the connection-window invariant, enabling unsigned underflow and a signed-length copy path. Its worker-context reproduction depends on a particular glibc copy implementation, heap layout and roughly128GB traffic; it does not establish root execution."
+   },
+   "first_seen_utc": "2026-11-27T19:42:53+00:00",
+   "grade": "research",
+   "images": {
+    "https://www.rapid7.com/cdn/images/blt5b12bdf86ca3b406/6afdb030706cd309238d19fc/nginx-http2-rce-720p-8x.gif": {
+     "bytes": 16576,
+     "height": 309,
+     "sha256": "04b3b34945ececd7ef0565b7c49afe322bd168f01c3e9bbb06eb6c2460bba1dd",
+     "width": 720
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-em.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-mdr.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-rapid7-labs.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-vedb.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-18",
+   "publisher": "Rapid7",
+   "raw_sha256": "4f231aa8bc7829da57faf065b3c64a0915cfc5644b45aae1b6e8aa2dc356ca08",
+   "slug": "rapid7-rapid7-discloses-critical-vulnerability-affecting-nginx-http-2-execution",
+   "spellings": [
+    "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "4d0441de9e8b4c3cd3a9000fd77521341cdf77a949a0f9f10741602f615ff40a",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 28322,
+        "code_blocks": 11,
+        "headings": 23,
+        "images": 5,
+        "links": 23,
+        "name": "precision",
+        "tables": 10,
+        "words": 3939
+       },
+       {
+        "chars": 28322,
+        "code_blocks": 11,
+        "headings": 23,
+        "images": 5,
+        "links": 23,
+        "name": "recall",
+        "tables": 10,
+        "words": 3939
+       },
+       {
+        "chars": 28427,
+        "code_blocks": 11,
+        "headings": 23,
+        "images": 5,
+        "links": 23,
+        "name": "raw",
+        "tables": 10,
+        "words": 3954
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "4f231aa8bc7829da57faf065b3c64a0915cfc5644b45aae1b6e8aa2dc356ca08",
+     "reason": "",
+     "result": "stored",
+     "slug": "rapid7-rapid7-discloses-critical-vulnerability-affecting-nginx-http-2-execution",
+     "utc": "2026-11-27T19:43:38+00:00"
+    },
+    "images": {
+     "bytes": 16576,
+     "reason": "1 of 5 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T20:11:06+00:00"
+    },
+    "pdf": {
+     "bytes": 245920,
+     "file": "archived-references/pdf/2026-ai/rapid7-rapid7-discloses-critical-vulnerability-affecting-nginx-http-2-execution.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:12:23+00:00"
+    },
+    "render": {
+     "chars": 31272,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/rapid7-rapid7-discloses-critical-vulnerability-affecting-nginx-http-2-execution.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:43:39+00:00"
+    }
+   },
+   "title": "Rapid7 discloses a critical vulnerability affecting NGINX HTTP/2 that can lead to remote code execution"
+  },
+  "https://rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed": {
+   "also_at": [],
+   "authors": [
+    "Jonah Burgess (CryptoCat)"
+   ],
+   "cited_by": [
+    "2026-ai.md:497"
+   ],
+   "cited_title": "From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)",
+   "content_gap": "",
+   "content_sha256": "0343936a5d6eaf0cd7d1af63240b590d2eb2decc6333d2a82ad2d55c3967816b",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "0343936a5d6eaf0cd7d1af63240b590d2eb2decc6333d2a82ad2d55c3967816b",
+    "tags": [
+     "auth-bypass",
+     "path-traversal",
+     "rce"
+    ],
+    "text": "View-only editor credentials cross into DocBuilder, exposing native file reads and session signing keys. Conversion-parameter and save-format paths then reach container execution; a maintenance helper escalates locally. Credits the earlier native-read disclosure and retains key-sharing, document-access and WOPI conditions."
+   },
+   "first_seen_utc": "2026-11-27T20:05:17+00:00",
+   "grade": "research",
+   "images": {
+    "https://www.rapid7.com/cdn/images/blt43ae6e8c812289b0/6af90c67b16cac569bf6c33c/oo_disc_4.png": {
+     "bytes": 99561,
+     "height": 999,
+     "sha256": "da977675a3eb9d3e87fdb1aad8db747378168031a699997b6a44a6e241ff7054",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/blt54653772c34c56a0/6af90a7393c20acec231c697/oo_disc_1.png": {
+     "bytes": 76869,
+     "height": 883,
+     "sha256": "300d3fab768f5048bc5ca6a0716059a3662c478c555f578d67c9298400b8211f",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/bltbc9318cc4cd70535/6af90b510408f44d020ae064/oo_disc_3.png": {
+     "bytes": 43443,
+     "height": 687,
+     "sha256": "6b452771c3581dae57bb2f3d9be3567f688a612904d869d1a7b69a85bda7347c",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/bltd015ed95740fd55e/6af90af4dee41fe6f00b7a50/oo_disc_2.png": {
+     "bytes": 26738,
+     "height": 840,
+     "sha256": "a928b89d723454023d8fd97179e908ada10cf7ce2aef2a73651712be943f8517",
+     "width": 1100
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-em.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-mdr.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-rapid7-labs.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-vedb.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-16",
+   "publisher": "Rapid7",
+   "raw_sha256": "a773a254243a85a7b9a1e7a84069efb2e64a699637d973a42d9ed81a99249d21",
+   "slug": "rapid7-view-only-access-container-root-five-vulnerabilities-onlyoffice-fixed",
+   "spellings": [
+    "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "0343936a5d6eaf0cd7d1af63240b590d2eb2decc6333d2a82ad2d55c3967816b",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 54713,
+        "code_blocks": 63,
+        "headings": 58,
+        "images": 8,
+        "links": 97,
+        "name": "precision",
+        "tables": 12,
+        "words": 5806
+       },
+       {
+        "chars": 54713,
+        "code_blocks": 63,
+        "headings": 58,
+        "images": 8,
+        "links": 97,
+        "name": "recall",
+        "tables": 12,
+        "words": 5806
+       },
+       {
+        "chars": 54803,
+        "code_blocks": 63,
+        "headings": 58,
+        "images": 8,
+        "links": 97,
+        "name": "raw",
+        "tables": 12,
+        "words": 5818
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "a773a254243a85a7b9a1e7a84069efb2e64a699637d973a42d9ed81a99249d21",
+     "reason": "",
+     "result": "stored",
+     "slug": "rapid7-view-only-access-container-root-five-vulnerabilities-onlyoffice-fixed",
+     "utc": "2026-11-27T20:05:41+00:00"
+    },
+    "images": {
+     "bytes": 246611,
+     "reason": "4 of 8 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T20:09:24+00:00"
+    },
+    "pdf": {
+     "bytes": 714930,
+     "file": "archived-references/pdf/2026-ai/rapid7-view-only-access-container-root-five-vulnerabilities-onlyoffice-fixed.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:11:16+00:00"
+    },
+    "render": {
+     "chars": 57699,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/rapid7-view-only-access-container-root-five-vulnerabilities-onlyoffice-fixed.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:05:42+00:00"
+    }
+   },
+   "title": "From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)"
   },
   "https://rapid7.com/db/modules/exploit/multi/http/struts_code_exec_classloader": {
    "also_at": [],
@@ -324443,6 +328171,237 @@
     }
    },
    "title": "Exploit brokers pay $500,000 for a WordPress RCE. I found one with GPT5.6 Sol Ultra and $25"
+  },
+  "https://slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal": {
+   "also_at": [],
+   "authors": [
+    "Kevin Gervot",
+    "Adam Kues"
+   ],
+   "cited_by": [
+    "2026-ai.md:483"
+   ],
+   "cited_title": "Fail2Install: Turning System Limits into Pre-Auth RCE in Drupal",
+   "content_gap": "",
+   "content_sha256": "18d05db59ab7c0c7c21577acc4dcca6f689c72da03641ee7335142bdf095d15f",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "18d05db59ab7c0c7c21577acc4dcca6f689c72da03641ee7335142bdf095d15f",
+    "tags": [
+     "auth-bypass",
+     "race-condition",
+     "dos",
+     "rce",
+     "php"
+    ],
+    "text": "Database connection and TCP source-port exhaustion turn transient failures into a fail/fail/succeed Drupal installer sequence. The writeup adds connection-holding and fast-failure gadgets, SQLite/PATH_INFO execution, and Apache versus PHP-FPM deployment limits. It credits the earlier Anthropic OSS Scanner disclosure of the installer flaw."
+   },
+   "first_seen_utc": "2026-11-27T19:03:01+00:00",
+   "grade": "research",
+   "images": {
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6ada386df6e0fd144945a113_6aa25ce8e1e6804b0a6dad8b_6aa25c4d8c931fd30c007b67_image%2520(1": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b040f1817e7383e8282bcaf_rtdDkcsoXrS33iB1aI5cd1tJ.png": {
+     "bytes": 25769,
+     "height": 617,
+     "sha256": "fba7058b6dbb24982ebcabb5a86036fb21e9d1f5b9bb93b66a48aae917415bb9",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b040f1917e7383e8282bcb9_ZIsYElEY6IWokVfPokAb21AK.png": {
+     "bytes": 28253,
+     "height": 320,
+     "sha256": "e5fcc2a4b674132833e7c0209b7c768680a3b73edb050501f11967c610807de1",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b040f1917e7383e8282bcc2_s9O0EHpeE1p3DR90tTnpLiQj.png": {
+     "bytes": 29039,
+     "height": 320,
+     "sha256": "ec810a0f9e42d1249741429a1474a17c83a973f08354a8f824674add797c1e11",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b040f1917e7383e8282bcd4_vXv2U509uuP8xKzMp6j2wNdY.png": {
+     "bytes": 82483,
+     "height": 916,
+     "sha256": "a887e87c8157eb6ce8d1b00b7ba9e45d3afa4860265743b594a236e768ef0cc6",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b040f1917e7383e8282bce6_XzfhzJV7TSYsq5ep2LQs97rW.png": {
+     "bytes": 87783,
+     "height": 1083,
+     "sha256": "99eba0e5079d71afc908b3552babcc67087c7fbaccc732fb6d55a963500965f4",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b040f1917e7383e8282bced_pcedF2LfJ1MQavgPOA0BeJOD.png": {
+     "bytes": 71732,
+     "height": 944,
+     "sha256": "da2383d8d98ffb939a9fa7c9e3bf834b6d6e8b07e9b5614d5a8e3a4f36c6aabf",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b040f1917e7383e8282bcf0_st7jupoqlcSn1qYG4gNPz5dT.png": {
+     "bytes": 87165,
+     "height": 945,
+     "sha256": "ae7bf01a53afb4c99b5149981a5847490397f687d6e539d8ac96d44a3db1328d",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b04234ee12b3e13473bec6e_5qm4xID2zkOKRfM3Rgdh95cx.png": {
+     "bytes": 28551,
+     "height": 233,
+     "sha256": "8430fe36919cfa725a1b97591255b4d6fa9c59592f487474d6a35d6629e768ef",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b04234ee12b3e13473bec71_HxQqXfKL7ziK4It1CLhi7xiI.png": {
+     "bytes": 19789,
+     "height": 259,
+     "sha256": "20d5bcd1b1fc14df75adfd264096fe3150cf9b7472aebf738f0fd84bd89e6add",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b04234fe12b3e13473bec81_5TR9Ho4uCJQNysJjveiqSGXA.png": {
+     "bytes": 56121,
+     "height": 665,
+     "sha256": "82c1788216d9125e80b8acf33bf1111529b037f812046b888e6e7f6260f90191",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b04234fe12b3e13473bec84_uJXqugzaKArZDs91fL6E2mxC.png": {
+     "bytes": 31103,
+     "height": 357,
+     "sha256": "c346a87693be60b69e8698c7acb22cc2ec738a46bd319b7cb0d5c5cf5317010f",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b04234fe12b3e13473bec87_Jq2XXA5CayzhJPeEA9ePyvUj.png": {
+     "bytes": 50101,
+     "height": 351,
+     "sha256": "10b098f3e82ea00d3371f6af26018d3492e634a884e0231e622a3bb0c588da53",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b04234fe12b3e13473bec8a_2ghkugdXs9WGJuM737xK1aXP.png": {
+     "bytes": 25349,
+     "height": 357,
+     "sha256": "204202771d87aabdad3f7dc40597d822d340b160dd3d2f94b961d4b8eb2ba53c",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b04234fe12b3e13473bec8d_Jm6PPtIuKmfSsRHdRqtL1jMm.png": {
+     "bytes": 31149,
+     "height": 340,
+     "sha256": "5c10dbbe2d585faca2e5765b6ba8a46886616bc1cf57a81fb4ec1ac4331bc8b3",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b04234fe12b3e13473bec90_h7wf05FzUbhA8IavhZH5hM16.png": {
+     "bytes": 27812,
+     "height": 476,
+     "sha256": "ddd6f6e6d1ae0221a7c7e9ab4f08cc0182798159f9066d2f0d29185ad450b057",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b04234fe12b3e13473bec94_QjtesTi3uuwogUOF9dKK9DN1.png": {
+     "bytes": 45327,
+     "height": 510,
+     "sha256": "59af061a5ab55e28480dda5f393cb05ede51c3aacf67f2aead3637ec8dd3b106",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b043ddda5fb10d5e5bb5b44_apache-mysql.gif": {
+     "bytes": 55451,
+     "height": 600,
+     "sha256": "30ee30db7fb9351c9c94e4a6c3b6f1b9cd79a6d51fa6cb9a816966bf7693b774",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b043dec417823b3e2019f05_apache-psql.gif": {
+     "bytes": 53285,
+     "height": 600,
+     "sha256": "52c80d435ac6affa04a941faa72d09f3b91c37f69c158be7a1601762e1687569",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b043e97a4aaf3ad4e9dad78_phpfpm-mysql-4mb.gif": {
+     "bytes": 53224,
+     "height": 600,
+     "sha256": "2b3fda97d4c821597e8deb681935a6c15a484a0248a50bd4c916df50f7315925",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6a2184b69833d9fd0aa95784/6b057fecb20ee5f6ca8119e8_mizu.avif": {
+     "bytes": 51795,
+     "height": 1100,
+     "sha256": "4bd63665cde5921278028238b0fa73745fe5df5892e5088a2c238f1015718bd7",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-24",
+   "publisher": "Searchlight Cyber",
+   "raw_sha256": "0bf0bb70fce9b18560acffcbee8ca5212174f698b4ef943b318df8c488b2a494",
+   "slug": "searchlight-cyber-fail2install-turning-system-limits-pre-auth-rce-drupal",
+   "spellings": [
+    "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "18d05db59ab7c0c7c21577acc4dcca6f689c72da03641ee7335142bdf095d15f",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 42935,
+        "code_blocks": 16,
+        "headings": 26,
+        "images": 21,
+        "links": 107,
+        "name": "recall",
+        "tables": 17,
+        "words": 4171
+       },
+       {
+        "chars": 43000,
+        "code_blocks": 16,
+        "headings": 26,
+        "images": 21,
+        "links": 107,
+        "name": "raw",
+        "tables": 17,
+        "words": 4180
+       }
+      ],
+      "chosen": "raw",
+      "why": "raw kept the most code blocks and text"
+     },
+     "raw_sha256": "0bf0bb70fce9b18560acffcbee8ca5212174f698b4ef943b318df8c488b2a494",
+     "reason": "",
+     "result": "stored",
+     "slug": "searchlight-cyber-fail2install-turning-system-limits-pre-auth-rce-drupal",
+     "utc": "2026-11-27T19:17:19+00:00"
+    },
+    "images": {
+     "bytes": 941281,
+     "reason": "20 of 21 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T19:10:42+00:00"
+    },
+    "pdf": {
+     "bytes": 1371391,
+     "file": "archived-references/pdf/2026-ai/searchlight-cyber-fail2install-turning-system-limits-pre-auth-rce-drupal.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T19:18:20+00:00"
+    },
+    "render": {
+     "chars": 44738,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/searchlight-cyber-fail2install-turning-system-limits-pre-auth-rce-drupal.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:17:21+00:00"
+    }
+   },
+   "title": "Fail2Install: Turning System Limits into Pre-Auth RCE in Drupal"
   },
   "https://slcyber.io/research/finding-critical-bugs-in-adobe-experience-manager": {
    "also_at": [],
@@ -392304,6 +396263,114 @@
    },
    "title": "Funky chunks – addendum: a few more dirty tricks"
   },
+  "https://wallesonmoura.com.br/2026/11/23/geoserver-unauth-xxe-to-rce.html": {
+   "also_at": [],
+   "authors": [
+    "@ph0r3nsic"
+   ],
+   "cited_by": [
+    "2026-ai.md:498"
+   ],
+   "cited_title": "GeoServer — From Unauthenticated XXE to RCE",
+   "content_gap": "",
+   "content_sha256": "7612c5c7a5e0fb00e3cde4a96c0cff958af24a60804743c5fbfcc43872593b4d",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "7612c5c7a5e0fb00e3cde4a96c0cff958af24a60804743c5fbfcc43872593b4d",
+    "tags": [
+     "xxe",
+     "auth-bypass",
+     "deserialization",
+     "rce"
+    ],
+    "text": "A schemaLocation resolver-overwrite analysis connects unauthenticated XML reads to remember-me forgery and H2 CSVWRITE JSP creation. It describes a different entry and execution route from the stored-query/HSQLDB chain; credit remains with the source byline."
+   },
+   "first_seen_utc": "2026-11-27T20:05:17+00:00",
+   "grade": "research",
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "",
+   "publisher": "Phor3nsic",
+   "raw_sha256": "9fc0adf739365971ae6fed525de6c04fe9a3eb9cf8467ec8569337e473cbfc87",
+   "slug": "phor3nsic-geoserver-unauthenticated-xxe-rce",
+   "spellings": [
+    "https://wallesonmoura.com.br/2026/11/23/geoserver-unauth-xxe-to-rce.html"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "7612c5c7a5e0fb00e3cde4a96c0cff958af24a60804743c5fbfcc43872593b4d",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 20606,
+        "code_blocks": 21,
+        "headings": 20,
+        "images": 0,
+        "links": 10,
+        "name": "precision",
+        "tables": 4,
+        "words": 2385
+       },
+       {
+        "chars": 20606,
+        "code_blocks": 21,
+        "headings": 20,
+        "images": 0,
+        "links": 10,
+        "name": "recall",
+        "tables": 4,
+        "words": 2385
+       },
+       {
+        "chars": 20663,
+        "code_blocks": 21,
+        "headings": 20,
+        "images": 0,
+        "links": 10,
+        "name": "raw",
+        "tables": 4,
+        "words": 2394
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "9fc0adf739365971ae6fed525de6c04fe9a3eb9cf8467ec8569337e473cbfc87",
+     "reason": "",
+     "result": "stored",
+     "slug": "phor3nsic-geoserver-unauthenticated-xxe-rce",
+     "utc": "2026-11-27T20:07:38+00:00"
+    },
+    "pdf": {
+     "bytes": 345184,
+     "file": "archived-references/pdf/2026-ai/phor3nsic-geoserver-unauthenticated-xxe-rce.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T20:11:58+00:00"
+    },
+    "render": {
+     "chars": 23076,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/phor3nsic-geoserver-unauthenticated-xxe-rce.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T20:07:39+00:00"
+    }
+   },
+   "title": "GeoServer — From Unauthenticated XXE to RCE"
+  },
   "https://watchtowr.com/wp-content/uploads/SOAPwnwatchtowr_soappwn-research-whitepaper_10-12-2025.pdf?ref=labs.watchtowr.com": {
    "also_at": [],
    "cited_by": [
@@ -402903,6 +406970,138 @@
     }
    },
    "title": "The Last Writer Wins: A Chess.com Account Takeover via postMessage XSS"
+  },
+  "https://xint.io/blog/nginx2root-remote-code-execution": {
+   "also_at": [],
+   "authors": [
+    "Xint researchers (@imssm99, @cdor1, @tjbecker, @yves)"
+   ],
+   "cited_by": [
+    "2026-ai.md:481"
+   ],
+   "cited_title": "NGINX2Root: New Remote Code Execution Vulnerabilities in nginx Require Urgent Patching",
+   "content_gap": "",
+   "content_sha256": "a9dbf3c2f0ab0a70e4e3a997bf274aef0f95aab9ff4b286954812c4fccaf8af6",
+   "decision": {
+    "at": "2026-11-27",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-27",
+    "by": "webseclist-review/1",
+    "of": "a9dbf3c2f0ab0a70e4e3a997bf274aef0f95aab9ff4b286954812c4fccaf8af6",
+    "tags": [
+     "http2",
+     "http3",
+     "integer-overflow",
+     "use-after-free",
+     "memory-corruption"
+    ],
+    "text": "HTTP/2 credit refunds can exceed the send-window bound, leading through signed-size confusion to a constrained glibc copy and pointer disclosure. Separate resolver, HTTP/2, HTTP/3 and mail-proxy lifetime flaws illustrate callback and connection-draining hazards. Final exploit steps and the separate SCTP escalation are only partly disclosed."
+   },
+   "first_seen_utc": "2026-11-27T19:03:01+00:00",
+   "grade": "research",
+   "images": {
+    "https://image.inblog.dev?url=https%3A%2F%2Fsource.inblog.dev%2Favatar%2F2025-03-20T04%3A21%3A38.844Z-a4682aba-09ae-4ea9-aa8c-0f2714716025&w=96&q=75": {
+     "reason": "96x96 is furniture rather than a figure"
+    },
+    "https://image.inblog.dev?url=https%3A%2F%2Fsource.inblog.dev%2Ffeatured_image%2Fd21b9ab3-fe60-4b60-b803-6fccaaa14d06%2F6e9f75c9-fe47-4098-bdc3-1358fc6ddec1&w=3840&q=75": {
+     "bytes": 53818,
+     "height": 577,
+     "sha256": "0263f852d7518d196b74b122d64539e1400e70e4fd9f4390edfd17f7bd9d39a7",
+     "width": 1100
+    },
+    "https://image.inblog.dev?url=https%3A%2F%2Fsource.inblog.dev%2Fpost_image%2Ff0c88a3f-26ac-4b21-820f-c876095e8e5f%2F6691316b-689e-4d4f-8a39-d83344ccebf4&w=828&q=85": {
+     "bytes": 23074,
+     "height": 689,
+     "sha256": "27d3faa7a9cfc2480a0da3999a626f36e7a7d034518bc24782d8fcf422f40ccf",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-18",
+   "publisher": "Xint",
+   "raw_sha256": "e8ee32bf195e6ce4835d969f239e464c92d3aa4c3311845caf47bf59d06c5ec5",
+   "slug": "2026-xint-nginx2root-new-remote-code-execution-vulnerabilities-nginx-patching",
+   "spellings": [
+    "https://xint.io/blog/nginx2root-remote-code-execution"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "a9dbf3c2f0ab0a70e4e3a997bf274aef0f95aab9ff4b286954812c4fccaf8af6",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 70129,
+        "code_blocks": 52,
+        "headings": 67,
+        "images": 3,
+        "links": 19,
+        "name": "precision",
+        "tables": 75,
+        "words": 10139
+       },
+       {
+        "chars": 70129,
+        "code_blocks": 52,
+        "headings": 67,
+        "images": 3,
+        "links": 19,
+        "name": "recall",
+        "tables": 75,
+        "words": 10139
+       },
+       {
+        "chars": 70276,
+        "code_blocks": 52,
+        "headings": 67,
+        "images": 3,
+        "links": 19,
+        "name": "raw",
+        "tables": 75,
+        "words": 10159
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "e8ee32bf195e6ce4835d969f239e464c92d3aa4c3311845caf47bf59d06c5ec5",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-xint-nginx2root-new-remote-code-execution-vulnerabilities-nginx-patching",
+     "utc": "2026-11-27T19:16:57+00:00"
+    },
+    "images": {
+     "bytes": 76892,
+     "reason": "2 of 3 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-27T19:08:53+00:00"
+    },
+    "pdf": {
+     "bytes": 760670,
+     "file": "archived-references/pdf/2026-ai/2026-xint-nginx2root-new-remote-code-execution-vulnerabilities-nginx-patching.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-27T19:18:10+00:00"
+    },
+    "render": {
+     "chars": 72459,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-xint-nginx2root-new-remote-code-execution-vulnerabilities-nginx-patching.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-27T19:16:59+00:00"
+    }
+   },
+   "title": "NGINX2Root: New Remote Code Execution Vulnerabilities in nginx Require Urgent Patching"
   },
   "https://xs-sniper.com/blog/2007/07/17/firefoxurl-uri-handler-flaw": {
    "also_at": [],

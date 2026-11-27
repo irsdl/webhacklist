@@ -10314,6 +10314,357 @@
         "Masato Kinugawa"
       ],
       "publisher": "PortSwigger Research"
+    },
+    "https://depthfirst.com/research/phpaftershell": {
+      "title": "phpAfterShell: From Interrupted Session Writes to Remote Code Execution",
+      "authors": [
+        "Yuhang Wu"
+      ],
+      "publisher": "depthfirst",
+      "published": "2026-11-19"
+    },
+    "https://xint.io/blog/nginx2root-remote-code-execution": {
+      "title": "NGINX2Root: New Remote Code Execution Vulnerabilities in nginx Require Urgent Patching",
+      "authors": [
+        "Xint researchers (@imssm99, @cdor1, @tjbecker, @yves)"
+      ],
+      "publisher": "Xint",
+      "published": "2026-11-18"
+    },
+    "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal": {
+      "title": "Fail2Install: Turning System Limits into Pre-Auth RCE in Drupal",
+      "authors": [
+        "Kevin Gervot",
+        "Adam Kues"
+      ],
+      "publisher": "Searchlight Cyber",
+      "published": "2026-11-24"
+    },
+    "https://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html": {
+      "title": "I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion",
+      "authors": [
+        "Ayoub El Yadini"
+      ],
+      "publisher": "Quarkslab",
+      "published": "2026-11-26"
+    },
+    "https://depthfirst.com/research/narrow-grants-wide-engines": {
+      "title": "Narrow Grants, Wide Engines: Reaching Native Database Attack Surface from Minimal SQL Roles",
+      "authors": [
+        "Zheng Yu"
+      ],
+      "publisher": "depthfirst",
+      "published": "2026-11-18"
+    },
+    "https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/": {
+      "title": "Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart",
+      "authors": [
+        "François Proulx"
+      ],
+      "publisher": "Boost Security Labs",
+      "published": "2026-10-15"
+    },
+    "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed/": {
+      "title": "Rapid7 discloses a critical vulnerability affecting NGINX HTTP/2 that can lead to remote code execution",
+      "authors": [
+        "Stephen Fewer"
+      ],
+      "publisher": "Rapid7",
+      "published": "2026-11-18"
+    },
+    "https://arxiv.org/abs/2611.33015v1": {
+      "title": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers",
+      "authors": [
+        "Zixu Zhou",
+        "Xiangyu Guo",
+        "Ilya Grishchenko",
+        "David Lie"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-11-24"
+    },
+    "https://arxiv.org/abs/2611.04461v1": {
+      "title": "A Security Analysis of Verifiable Credential Verification Pipelines: Attack Surface Arising from JSON-LD/RDFC Canonicalization Compared with SD-JWT VC and mdoc",
+      "authors": [
+        "Naohiro Fujie",
+        "Shigeya Suzuki"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-11-03"
+    },
+    "https://arxiv.org/abs/2611.00725v1": {
+      "title": "The Long Con on the Web: Earn-then-Exploit Fraud Attacks against Coding Agents",
+      "authors": [
+        "Xingling Xu",
+        "Zhengwei Jiang",
+        "Zheng Zhi",
+        "Fangming Dong",
+        "LingJia Guo",
+        "Wei Dong",
+        "Chunyan Ma",
+        "Jun Jiang"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-10-31"
+    },
+    "https://arxiv.org/abs/2611.11971v1": {
+      "title": "Harness Matters: Measuring and Dissecting Security Resilience in Web Agents",
+      "authors": [
+        "Xinyi Wu",
+        "Jiagui Chen",
+        "JiaYi Dong",
+        "Geng Hong",
+        "Xudong Pan",
+        "Jiarun Dai",
+        "Mingxuan Liu",
+        "Min Yang"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-11-09"
+    },
+    "https://arxiv.org/abs/2611.06039v1": {
+      "title": "Securing Web Agents with the Compile-Then-Execute Paradigm",
+      "authors": [
+        "Annabella Chow",
+        "Jinhao Zhu",
+        "Sylvie Venuto",
+        "Abdulaziz Alharbi",
+        "Basel Alomair",
+        "Raluca Popa",
+        "David Wagner",
+        "Julien Piet"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-11-04"
+    },
+    "https://labs.boostsecurity.io/articles/nuget-restoring-trust/": {
+      "title": "NuGet: More Than You Bargained to Restore",
+      "authors": [
+        "Sébastien Graveline"
+      ],
+      "publisher": "Boost Security Labs",
+      "published": "2026-11-05"
+    },
+    "https://arxiv.org/abs/2605.14290v2": {
+      "title": "Web Agents Should Adopt the Compile-and-Execute Paradigm",
+      "authors": [
+        "Julien Piet",
+        "Annabella Chow",
+        "Yiwei Hou",
+        "Muxi Lyu",
+        "Sylvie Venuto",
+        "Jinhao Zhu",
+        "Raluca Ada Popa",
+        "David Wagner"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-10-23"
+    },
+    "https://arxiv.org/abs/2611.04291v1": {
+      "title": "The Native Menace: Host-to-Browser Cross-Boundary Attacks via Native Messaging",
+      "authors": [
+        "Jyotirmay Chauhan",
+        "Rownak Islam",
+        "Jason Polakis"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-11-03"
+    },
+    "https://arxiv.org/abs/2610.37467v1": {
+      "title": "Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms",
+      "authors": [
+        "Paschalis Bekos",
+        "Billy Tsouvalas",
+        "Nick Nikiforakis",
+        "Michalis Polychronakis"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-10-27"
+    },
+    "https://arxiv.org/abs/2610.41181v1": {
+      "title": "AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers",
+      "authors": [
+        "Moiz Ali",
+        "Nafis Karim",
+        "Rownak Islam",
+        "Jyotirmay Chauhan",
+        "Dhruv Kuchhal",
+        "Jason Polakis"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-10-30"
+    },
+    "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/": {
+      "title": "From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)",
+      "authors": [
+        "Jonah Burgess (CryptoCat)"
+      ],
+      "publisher": "Rapid7",
+      "published": "2026-11-16"
+    },
+    "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/": {
+      "title": "GeoServer Pre-Authentication RCE via WFS and HSQLDB",
+      "authors": [
+        "CryptoCat"
+      ],
+      "publisher": "CryptoCat’s Blog",
+      "published": "2026-11-23"
+    },
+    "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/": {
+      "title": "World’s Largest Brands Infected With Malware Via Optimizely",
+      "authors": [
+        "Scott Helme"
+      ],
+      "publisher": "Report URI",
+      "published": "2026-11-16"
+    },
+    "https://blog.voorivex.team/is-hostname-validation-enough-unusual-oauth-attack-vectors": {
+      "title": "Is Hostname Validation Enough? Exploring Unusual OAuth Attack Vectors",
+      "authors": [
+        "Amirmohammad Safari"
+      ],
+      "publisher": "Voorivex Team",
+      "published": "2026-11-18"
+    },
+    "https://labs.eye.security/unauthenticated-remote-code-execution-vulnerability-in-geoserver/": {
+      "title": "Unauthenticated remote code execution vulnerability in GeoServer",
+      "authors": [
+        "Niels Teusink"
+      ],
+      "publisher": "Eye Research",
+      "published": "2026-11-24"
+    },
+    "https://wallesonmoura.com.br/2026/11/23/geoserver-unauth-xxe-to-rce.html": {
+      "title": "GeoServer — From Unauthenticated XXE to RCE",
+      "authors": [
+        "@ph0r3nsic"
+      ],
+      "publisher": "Phor3nsic",
+      "published": ""
+    },
+    "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916": {
+      "title": "Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)",
+      "authors": [
+        "Peyton Kennedy"
+      ],
+      "publisher": "Endor Labs",
+      "published": "2026-11-03"
+    },
+    "https://www.endorlabs.com/learn/project-mount-symlink-traversal-in-brig-how-a-sandbox-reaches-host-directories-it-was-never-given": {
+      "title": "Project mount symlink traversal in Brig: How a sandbox reaches host directories it was never given",
+      "authors": [
+        "Peyton Kennedy"
+      ],
+      "publisher": "Endor Labs",
+      "published": "2026-09-28"
+    },
+    "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/": {
+      "title": "Part 3/6 | How I Ended Up Turning a 22-Year-Old PostgreSQL Type-Confusion Primitive into RCE (CVE-2026-6460)",
+      "authors": [
+        "Mehmet Ince"
+      ],
+      "publisher": "Mehmet Ince",
+      "published": "2026-11-09"
+    },
+    "https://mehmetince.net/part-2-6-breaking-the-superuser-guardrails-attacking-security-hardening-extensions-systemic-risks-in-the-managed-postgresql-industry/": {
+      "title": "Part 2/6 | Breaking the Superuser Guardrails: Attacking Security-Hardening Extensions and Systemic Risks in the Managed PostgreSQL Industry",
+      "authors": [
+        "Mehmet Ince"
+      ],
+      "publisher": "Mehmet Ince",
+      "published": "2026-09-23"
+    },
+    "https://www.postgresql.org/support/security/CVE-2026-6460/": {
+      "title": "CVE-2026-6460: PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code",
+      "authors": [],
+      "publisher": "PostgreSQL",
+      "published": "2026-11-12"
+    },
+    "https://arxiv.org/abs/2610.17457v1": {
+      "title": "BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views",
+      "authors": [
+        "Yuetian Chen",
+        "Kaiyuan Zhang",
+        "Yuntao Du",
+        "Thomas Li",
+        "Mark Tenenholtz",
+        "Kyle Polley",
+        "Jerry Ma",
+        "Denis Yarats",
+        "Ninghui Li"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-10-12"
+    },
+    "https://arxiv.org/abs/2610.38524v1": {
+      "title": "WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception",
+      "authors": [
+        "Pengfei Zeng",
+        "Changhua Luo",
+        "Penghui Li"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-10-28"
+    },
+    "https://arxiv.org/abs/2610.41272v1": {
+      "title": "ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents",
+      "authors": [
+        "Yini Huang",
+        "Aiwen Lu",
+        "Zhen Sun",
+        "Yi Han",
+        "Yuzhi Zhao",
+        "Jiaheng Wei"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-10-30"
+    },
+    "https://arxiv.org/abs/2611.25718v1": {
+      "title": "Hardening JavaScript Programs against LLM-Based Vulnerability Detection",
+      "authors": [
+        "Zhenhao Tian",
+        "Jintong Yu",
+        "Jingwei Feng",
+        "Jianwei Zhuge",
+        "Penghui Li"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-11-19"
+    },
+    "https://arxiv.org/abs/2611.25086v1": {
+      "title": "Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation",
+      "authors": [
+        "William Fleshman",
+        "Joseph Lucas"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-11-18"
+    },
+    "https://hackerone.com/reports/3943339": {
+      "title": "One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML",
+      "authors": [
+        "pirikara"
+      ],
+      "publisher": "HackerOne",
+      "published": "2026-10-02"
+    },
+    "https://hackerone.com/reports/4035023": {
+      "title": "Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com addresses",
+      "authors": [
+        "gachikuku"
+      ],
+      "publisher": "HackerOne",
+      "published": "2026-10-20"
+    },
+    "https://arxiv.org/abs/2611.22888v1": {
+      "title": "Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation",
+      "authors": [
+        "Deokhyung Kang",
+        "Minjae Gwon",
+        "Sangdon Park"
+      ],
+      "publisher": "arXiv",
+      "published": "2026-11-17"
     }
   },
   "mirror_sources": [],

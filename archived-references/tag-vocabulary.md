@@ -63,7 +63,7 @@ JSON.
 
 ## The vocabulary
 
-369 tags, across 2501 documents that carry a digest.
+378 tags, across 2539 documents that carry a digest.
 
 | Tag | Documents | OWASP |
 |---|---|---|
@@ -88,7 +88,7 @@ JSON.
 | `aslr` | 1 | — |
 | `aspnet` | 57 | — |
 | `attack-chain` | 321 | — |
-| `auth-bypass` | 438 | A01:2021 |
+| `auth-bypass` | 446 | A01:2021 |
 | `authentication` | 6 | — |
 | `authorization-bypass` | 2 | — |
 | `autofill` | 5 | — |
@@ -101,9 +101,10 @@ JSON.
 | `blind-xss` | 1 | A03:2021 |
 | `blockchain` | 8 | — |
 | `browser` | 54 | — |
+| `browser-api` | 1 | — |
 | `browser-automation` | 9 | — |
-| `browser-exploitation` | 0 | — |
-| `browser-extension` | 100 | — |
+| `browser-exploitation` | 1 | — |
+| `browser-extension` | 101 | — |
 | `browser-fingerprinting` | 36 | — |
 | `browser-history` | 3 | — |
 | `bug-bounty` | 170 | — |
@@ -114,12 +115,12 @@ JSON.
 | `cache-poisoning` | 116 | — |
 | `callback-injection` | 1 | — |
 | `captcha-bypass` | 5 | A04:2021 |
-| `case-study` | 348 | — |
+| `case-study` | 350 | — |
 | `cdn` | 63 | — |
 | `certificate-transparency` | 2 | — |
 | `certificate-validation` | 2 | — |
 | `charset` | 41 | A02:2021 |
-| `ci-cd` | 45 | A08:2021 |
+| `ci-cd` | 47 | A08:2021 |
 | `cicd` | 2 | — |
 | `class-pollution` | 5 | A08:2021 |
 | `clickjacking` | 60 | A04:2021 |
@@ -145,7 +146,7 @@ JSON.
 | `credential-theft` | 24 | — |
 | `cross-tenant` | 7 | — |
 | `crypto` | 31 | A02:2021 |
-| `csp` | 86 | A05:2021 |
+| `csp` | 88 | A05:2021 |
 | `csp-bypass` | 2 | — |
 | `csrf` | 175 | A01:2021 |
 | `css` | 80 | — |
@@ -156,12 +157,13 @@ JSON.
 | `data-exfiltration` | 24 | — |
 | `database` | 80 | — |
 | `deanonymization` | 29 | — |
+| `deception` | 1 | — |
 | `deep-link` | 2 | — |
 | `default-credentials` | 3 | — |
 | `defence` | 67 | — |
 | `deobfuscation` | 1 | — |
 | `dependency-confusion` | 3 | A06:2021 |
-| `deserialization` | 114 | A08:2021 |
+| `deserialization` | 119 | A08:2021 |
 | `desktop-app` | 14 | — |
 | `desync` | 44 | — |
 | `detection` | 153 | A09:2021 |
@@ -174,15 +176,15 @@ JSON.
 | `dom-clobbering` | 16 | A08:2021 |
 | `domain-takeover` | 6 | — |
 | `dompurify` | 3 | — |
-| `dos` | 141 | — |
-| `dotnet` | 81 | — |
+| `dos` | 143 | — |
+| `dotnet` | 82 | — |
 | `drupal` | 15 | — |
 | `dynamic-analysis` | 101 | — |
 | `e2ee` | 1 | — |
 | `egress` | 2 | — |
 | `elasticsearch` | 3 | — |
 | `electron` | 20 | — |
-| `email` | 65 | — |
+| `email` | 66 | — |
 | `embedded-device` | 12 | — |
 | `encoding` | 94 | — |
 | `entra` | 4 | — |
@@ -226,8 +228,8 @@ JSON.
 | `html-injection` | 8 | — |
 | `html5` | 2 | — |
 | `http` | 264 | — |
-| `http2` | 35 | — |
-| `http3` | 14 | — |
+| `http2` | 37 | — |
+| `http3` | 15 | — |
 | `https` | 108 | A02:2021 |
 | `iam` | 8 | — |
 | `identity` | 41 | A07:2021 |
@@ -236,12 +238,13 @@ JSON.
 | `image-processing` | 1 | — |
 | `imagemagick` | 4 | — |
 | `incident-response` | 1 | — |
-| `info-leak` | 709 | — |
+| `info-leak` | 711 | — |
 | `information-flow` | 1 | — |
 | `injection` | 146 | A03:2021 |
 | `input-validation` | 3 | — |
 | `insecure-default` | 2 | — |
 | `insecure-defaults` | 1 | — |
+| `integer-overflow` | 2 | — |
 | `integer-underflow` | 3 | — |
 | `ios` | 19 | — |
 | `ipc` | 1 | — |
@@ -264,17 +267,18 @@ JSON.
 | `lfi` | 39 | A01:2021, A03:2021 |
 | `libfuzzer` | 2 | — |
 | `linux` | 2 | — |
-| `llm` | 71 | — |
+| `llm` | 83 | — |
 | `llvm` | 2 | — |
 | `load-balancer` | 19 | — |
 | `localhost` | 15 | — |
+| `logic-bug` | 1 | — |
 | `magento` | 1 | — |
 | `malware` | 4 | — |
 | `malware-analysis` | 1 | — |
 | `mass-assignment` | 12 | A01:2021 |
 | `mcp` | 17 | — |
 | `measurement-study` | 268 | — |
-| `memory-corruption` | 44 | — |
+| `memory-corruption` | 51 | — |
 | `memory-poisoning` | 2 | — |
 | `mercurial` | 1 | — |
 | `message-protocol` | 3 | — |
@@ -295,7 +299,8 @@ JSON.
 | `npm` | 1 | — |
 | `ntlm` | 5 | — |
 | `null-byte` | 1 | — |
-| `oauth` | 101 | A07:2021 |
+| `oauth` | 103 | A07:2021 |
+| `obfuscation` | 1 | — |
 | `object-injection` | 4 | — |
 | `oidc` | 1 | — |
 | `open-redirect` | 72 | A04:2021 |
@@ -307,33 +312,35 @@ JSON.
 | `password-manager` | 5 | — |
 | `patch-bypass` | 6 | — |
 | `patch-diffing` | 6 | — |
-| `path-traversal` | 106 | A01:2021 |
+| `path-traversal` | 109 | A01:2021 |
 | `pdf` | 36 | — |
 | `perl` | 4 | — |
 | `persistence` | 5 | — |
 | `phishing` | 60 | A04:2021 |
-| `php` | 165 | — |
+| `php` | 168 | — |
 | `pki` | 2 | — |
 | `policy-bypass` | 6 | — |
+| `post-exploitation` | 1 | — |
 | `postgres` | 11 | — |
+| `postgresql` | 3 | — |
 | `postmessage` | 47 | — |
 | `postscript` | 1 | — |
 | `powershell` | 1 | — |
 | `predictable-token` | 10 | A02:2021 |
 | `prior-art-extension` | 61 | — |
-| `privacy` | 18 | — |
+| `privacy` | 19 | — |
 | `privilege-escalation` | 153 | A01:2021 |
 | `prng` | 3 | — |
-| `prompt-injection` | 92 | A03:2021 |
+| `prompt-injection` | 100 | A03:2021 |
 | `prototype-pollution` | 36 | A08:2021 |
 | `provenance` | 1 | — |
 | `proxy` | 104 | — |
 | `python` | 51 | — |
-| `race-condition` | 46 | A04:2021 |
+| `race-condition` | 49 | A04:2021 |
 | `rag` | 5 | — |
-| `rails` | 18 | — |
+| `rails` | 19 | — |
 | `rbac` | 1 | — |
-| `rce` | 466 | — |
+| `rce` | 476 | — |
 | `react` | 9 | — |
 | `redirect` | 6 | — |
 | `redis` | 6 | — |
@@ -349,14 +356,15 @@ JSON.
 | `ruby` | 43 | — |
 | `rust` | 4 | — |
 | `same-origin-policy` | 202 | A01:2021 |
-| `saml` | 25 | A07:2021 |
+| `saml` | 26 | A07:2021 |
 | `sandbox` | 2 | — |
-| `sandbox-escape` | 112 | — |
+| `sandbox-escape` | 114 | — |
 | `sanitizer-bypass` | 100 | A05:2021 |
 | `scanner` | 7 | — |
 | `scanner-bypass` | 2 | — |
 | `secret-scanning` | 1 | — |
 | `security-misconfiguration` | 2 | — |
+| `security-testing` | 3 | — |
 | `service-worker` | 18 | — |
 | `session` | 3 | — |
 | `session-cookie` | 8 | — |
@@ -366,7 +374,7 @@ JSON.
 | `sharepoint` | 1 | — |
 | `side-channel` | 238 | — |
 | `signature-replay` | 2 | — |
-| `signature-verification` | 3 | — |
+| `signature-verification` | 4 | — |
 | `skills` | 2 | — |
 | `smb` | 2 | — |
 | `smtp` | 20 | — |
@@ -386,10 +394,11 @@ JSON.
 | `struts` | 4 | — |
 | `subdomain-takeover` | 3 | — |
 | `supabase` | 2 | — |
-| `supply-chain` | 100 | A06:2021 |
+| `supply-chain` | 104 | A06:2021 |
 | `survey` | 20 | — |
 | `svg` | 3 | — |
 | `symfony` | 3 | — |
+| `symlink` | 2 | — |
 | `test-runner` | 1 | — |
 | `timing-attack` | 103 | — |
 | `tls` | 129 | A02:2021 |
@@ -399,16 +408,16 @@ JSON.
 | `tooling` | 415 | — |
 | `trust-boundary` | 15 | — |
 | `twig` | 1 | — |
-| `type-confusion` | 7 | — |
+| `type-confusion` | 10 | — |
 | `typosquatting` | 13 | A06:2021 |
 | `ui-redress` | 80 | A04:2021 |
 | `ui-redressing` | 2 | — |
 | `unicode` | 51 | — |
 | `uninitialized-memory` | 1 | — |
 | `uri-scheme` | 14 | — |
-| `url-parsing` | 137 | — |
+| `url-parsing` | 138 | — |
 | `url-spoofing` | 12 | — |
-| `use-after-free` | 8 | — |
+| `use-after-free` | 9 | — |
 | `user-enumeration` | 10 | A04:2021 |
 | `v8` | 2 | — |
 | `vendor-advisory` | 66 | — |
@@ -432,9 +441,9 @@ JSON.
 | `xml` | 12 | — |
 | `xsleak` | 81 | — |
 | `xslt` | 1 | — |
-| `xss` | 467 | A03:2021 |
+| `xss` | 468 | A03:2021 |
 | `xssi` | 1 | — |
-| `xxe` | 46 | A03:2021 |
+| `xxe` | 49 | A03:2021 |
 | `yaml` | 3 | — |
 
 ### Never published
@@ -444,6 +453,7 @@ These spellings fold into another tag before anything is written:
 | Written | Published as |
 |---|---|
 | `arbitrary-file-write` | `file-write` |
+| `authentication-bypass` | `auth-bypass` |
 | `authorization` | `access-control` |
 | `code-execution` | `rce` |
 | `cryptography` | `crypto` |
@@ -481,8 +491,8 @@ A document earns these from the techniques it is already tagged with; nobody tag
 
 ### Used exactly once
 
-Review these before reusing them: `active-directory`, `adversarial-image`, `ambient-light-sensor`, `aslr`, `backup`, `blind-xss`, `build-system`, `c`, `callback-injection`, `cloud-storage`, `code-coverage`, `coercion`, `corb`, `deobfuscation`, `differential-fuzzing`, `e2ee`, `exploit-validation`, `filesystem`, `forensics`, `fullscreen`, `gadget-discovery`, `git`, `htaccess`, `image-processing`, `incident-response`, `information-flow`, `insecure-defaults`, `ipc`, `key-management`, `key-reuse`, `keyboard-lock`, `magento`, `malware-analysis`, `mercurial`, `native-messaging`, `npm`, `null-byte`, `oidc`, `padding-oracle`, `postscript`, `powershell`, `provenance`, `rbac`, `reproduction`, `secret-scanning`, `session-forgery`, `session-hijacking`, `sharepoint`, `smtp-smuggling`, `state-machine`, `test-runner`, `twig`, `uninitialized-memory`, `visual-grounding`, `web-cache`, `xslt`, `xssi`
+Review these before reusing them: `active-directory`, `adversarial-image`, `ambient-light-sensor`, `aslr`, `backup`, `blind-xss`, `browser-api`, `browser-exploitation`, `build-system`, `c`, `callback-injection`, `cloud-storage`, `code-coverage`, `coercion`, `corb`, `deception`, `deobfuscation`, `differential-fuzzing`, `e2ee`, `exploit-validation`, `filesystem`, `forensics`, `fullscreen`, `gadget-discovery`, `git`, `htaccess`, `image-processing`, `incident-response`, `information-flow`, `insecure-defaults`, `ipc`, `key-management`, `key-reuse`, `keyboard-lock`, `logic-bug`, `magento`, `malware-analysis`, `mercurial`, `native-messaging`, `npm`, `null-byte`, `obfuscation`, `oidc`, `padding-oracle`, `post-exploitation`, `postscript`, `powershell`, `provenance`, `rbac`, `reproduction`, `secret-scanning`, `session-forgery`, `session-hijacking`, `sharepoint`, `smtp-smuggling`, `state-machine`, `test-runner`, `twig`, `uninitialized-memory`, `visual-grounding`, `web-cache`, `xslt`, `xssi`
 
 ### Carried, but on no document
 
-Agreed once and kept so the same word is not re-argued: `ai-agents`, `arbitrary-file-read`, `browser-exploitation`, `cloud-security`, `workflow-abuse`
+Agreed once and kept so the same word is not re-argued: `ai-agents`, `arbitrary-file-read`, `cloud-security`, `workflow-abuse`

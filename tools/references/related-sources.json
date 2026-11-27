@@ -17930,6 +17930,429 @@
         "checked": "2026-11-18",
         "scope": "Selected original article, linked technical predecessors, original disclosures and patch references; bounded live search, not exhaustive recording discovery."
       }
+    },
+    "https://depthfirst.com/research/phpaftershell": {
+      "main": "https://depthfirst.com/research/phpaftershell",
+      "sources": [
+        {
+          "url": "https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp",
+          "title": "Partially overwritten session files can lead to remote code execution",
+          "label": "Vendor advisory",
+          "relation": "same-work",
+          "kind": "advisory",
+          "preservation": "archive",
+          "reason": "PHP project advisory corroborates the session-file corruption mechanism and supplies vendor patch information.",
+          "evidence": [
+            "https://depthfirst.com/research/phpaftershell",
+            "https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp"
+          ]
+        }
+      ]
+    },
+    "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal": {
+      "main": "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal",
+      "sources": [
+        {
+          "url": "https://www.drupal.org/sa-core-2026-017",
+          "title": "Drupal core - Remote code execution - SA-CORE-2026-017",
+          "label": "Vendor advisory",
+          "relation": "background",
+          "kind": "advisory",
+          "preservation": "archive",
+          "reason": "Earlier vendor disclosure credits Anthropic OSS Scanner; the November 24 article explicitly acknowledges this earlier installer flaw.",
+          "evidence": [
+            "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal",
+            "https://www.drupal.org/sa-core-2026-017"
+          ]
+        }
+      ]
+    },
+    "https://xint.io/blog/nginx2root-remote-code-execution": {
+      "main": "https://xint.io/blog/nginx2root-remote-code-execution",
+      "sources": [
+        {
+          "url": "https://nginx2root.com/",
+          "title": "NGINX2Root demonstrations",
+          "label": "Demonstrations",
+          "relation": "same-work",
+          "kind": "project",
+          "preservation": "link-only",
+          "reason": "Researcher campaign page hosts cloud and bare-metal demonstrations; the complete technical article remains the main reading source.",
+          "evidence": [
+            "https://xint.io/blog/nginx2root-remote-code-execution",
+            "https://nginx2root.com/"
+          ]
+        },
+        {
+          "url": "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed/",
+          "title": "Rapid7 discloses a critical vulnerability affecting NGINX HTTP/2 that can lead to remote code execution",
+          "label": "Independent HTTP/2 analysis",
+          "relation": "analysis",
+          "kind": "article",
+          "preservation": "archive",
+          "reason": "Stephen Fewer independently reported the flow-control vulnerability; this account adds a complete credit-arithmetic explanation, CPU/copy-routine constraints and the large traffic requirement of its worker-context exploit.",
+          "evidence": [
+            "https://xint.io/blog/nginx2root-remote-code-execution",
+            "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed/"
+          ]
+        }
+      ]
+    },
+    "https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/": {
+      "main": "https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/",
+      "sources": [
+        {
+          "url": "https://github.com/github/gh-actions-lock/issues/174",
+          "title": "Full-SHA lock entries can accept a fork-only commit under the upstream action name",
+          "label": "Disclosure report",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "reason": "The contemporaneous report documents controlled fork tests, pinned versions, expected provenance guarantees and visible-edit limitations.",
+          "evidence": [
+            "https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/",
+            "https://github.com/github/gh-actions-lock/issues/174"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2611.33015v1": {
+      "main": "https://arxiv.org/abs/2611.33015v1",
+      "sources": [
+        {
+          "url": "https://github.com/dlgroupuoft/PORTA",
+          "title": "PORTA identity-broker testing artifact",
+          "label": "Research artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The paper and repository identify this as the seven-broker invariant-testing artifact; no source examples were executed.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.33015v1",
+            "https://github.com/dlgroupuoft/PORTA"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2611.04461v1": {
+      "main": "https://arxiv.org/abs/2611.04461v1",
+      "sources": [
+        {
+          "url": "https://github.com/fujie/vcbench",
+          "title": "vcbench Verifiable Credential Format Benchmark",
+          "label": "Benchmark artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The paper and repository identify this as the measurement kit; executable artifacts remain outbound links.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.04461v1",
+            "https://github.com/fujie/vcbench"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2611.06039v1": {
+      "main": "https://arxiv.org/abs/2611.06039v1",
+      "sources": [
+        {
+          "url": "https://github.com/apechow/Baya",
+          "title": "Baya implementation and evaluation artifact",
+          "label": "Research artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The authors identify this repository as the implemented system and evaluation artifact.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.06039v1",
+            "https://github.com/apechow/Baya"
+          ]
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.14290v2",
+          "title": "Web Agents Should Adopt the Compile-and-Execute Paradigm",
+          "label": "Earlier position paper (October revision)",
+          "relation": "background",
+          "kind": "paper",
+          "preservation": "archive",
+          "reason": "The May position paper and its October revision already propose the architecture, typed SDKs, mock testing and trusted-signal recovery; the November paper adds implemented-system evaluation.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.06039v1",
+            "https://arxiv.org/abs/2605.14290v2"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2611.04291v1": {
+      "main": "https://arxiv.org/abs/2611.04291v1",
+      "sources": [
+        {
+          "url": "https://github.com/rownakulislam/NM_artifacts",
+          "title": "The Native Menace: Host-to-Browser Cross-Boundary Attacks via Native Messaging artifact",
+          "label": "Research artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The paper identifies this as its research artifact; executable packages and datasets remain outbound. Repository identity corroborated; no examples were executed.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.04291v1",
+            "https://github.com/rownakulislam/NM_artifacts"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2610.37467v1": {
+      "main": "https://arxiv.org/abs/2610.37467v1",
+      "sources": [
+        {
+          "url": "https://zenodo.org/records/22831655",
+          "title": "Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms artifact",
+          "label": "Research artifact",
+          "relation": "same-work",
+          "kind": "dataset",
+          "preservation": "link-only",
+          "reason": "The paper identifies this as its research artifact; executable packages and datasets remain outbound. The artifact landing page was unavailable during this review.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.37467v1",
+            "https://zenodo.org/records/22831655"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2610.41181v1": {
+      "main": "https://arxiv.org/abs/2610.41181v1",
+      "sources": [
+        {
+          "url": "https://github.com/moizali01/AgentShield-SP27",
+          "title": "AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers artifact",
+          "label": "Research artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The paper identifies this as its research artifact; executable packages and datasets remain outbound. Repository identity corroborated; no examples were executed.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.41181v1",
+            "https://github.com/moizali01/AgentShield-SP27"
+          ]
+        }
+      ]
+    },
+    "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/": {
+      "main": "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/",
+      "sources": [
+        {
+          "url": "https://labs.eye.security/unauthenticated-remote-code-execution-vulnerability-in-geoserver/",
+          "title": "Unauthenticated remote code execution vulnerability in GeoServer",
+          "label": "Independent XInclude and SQLite chain",
+          "relation": "analysis",
+          "kind": "article",
+          "preservation": "archive",
+          "reason": "Niels Teusink describes independent research using a different administrator-to-code-execution route; retain individual credit and tested versions.",
+          "evidence": [
+            "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/",
+            "https://labs.eye.security/unauthenticated-remote-code-execution-vulnerability-in-geoserver/"
+          ]
+        },
+        {
+          "url": "https://wallesonmoura.com.br/2026/11/23/geoserver-unauth-xxe-to-rce.html",
+          "title": "GeoServer — From Unauthenticated XXE to RCE",
+          "label": "Schema-location and H2 chain",
+          "relation": "analysis",
+          "kind": "article",
+          "preservation": "archive",
+          "reason": "The @ph0r3nsic account explains a different XXE entry, resolver overwrite and H2/JSP execution path. Shared product and remember-me stage do not make these documents identical.",
+          "evidence": [
+            "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/",
+            "https://wallesonmoura.com.br/2026/11/23/geoserver-unauth-xxe-to-rce.html"
+          ]
+        },
+        {
+          "url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
+          "title": "GeoServer stored-query and HSQLDB chain PoC",
+          "label": "Research artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The article and repository identify the accompanying research artifact; executable examples remain outbound and were not run.",
+          "evidence": [
+            "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/",
+            "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc"
+          ]
+        }
+      ]
+    },
+    "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/": {
+      "main": "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/",
+      "sources": [
+        {
+          "url": "https://github.com/jburgess-r7/onlyoffice-2026-pocs",
+          "title": "ONLYOFFICE Docs research PoCs",
+          "label": "Research artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The article and repository identify the accompanying research artifact; executable examples remain outbound and were not run.",
+          "evidence": [
+            "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/",
+            "https://github.com/jburgess-r7/onlyoffice-2026-pocs"
+          ]
+        }
+      ]
+    },
+    "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916": {
+      "main": "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916",
+      "sources": [
+        {
+          "url": "https://www.endorlabs.com/learn/project-mount-symlink-traversal-in-brig-how-a-sandbox-reaches-host-directories-it-was-never-given",
+          "title": "Project mount symlink traversal in Brig: How a sandbox reaches host directories it was never given",
+          "label": "Earlier project-mount research",
+          "relation": "background",
+          "kind": "article",
+          "preservation": "archive",
+          "reason": "The same author disclosed the symlink and secondary host-channel mechanism earlier. The later article contributes a copy-direction and path-position diagnostic matrix rather than a new symlink class.",
+          "evidence": [
+            "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916",
+            "https://www.endorlabs.com/learn/project-mount-symlink-traversal-in-brig-how-a-sandbox-reaches-host-directories-it-was-never-given"
+          ]
+        }
+      ]
+    },
+    "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/": {
+      "main": "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
+      "sources": [
+        {
+          "url": "https://mehmetince.net/part-2-6-breaking-the-superuser-guardrails-attacking-security-hardening-extensions-systemic-risks-in-the-managed-postgresql-industry/",
+          "title": "Part 2/6 | Breaking the Superuser Guardrails: Attacking Security-Hardening Extensions and Systemic Risks in the Managed PostgreSQL Industry",
+          "label": "Earlier hardening-extension research",
+          "relation": "background",
+          "kind": "article",
+          "preservation": "archive",
+          "reason": "Explicitly linked series context or primary vendor confirmation; preserve its separate scope, date and credits.",
+          "evidence": [
+            "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
+            "https://mehmetince.net/part-2-6-breaking-the-superuser-guardrails-attacking-security-hardening-extensions-systemic-risks-in-the-managed-postgresql-industry/"
+          ]
+        },
+        {
+          "url": "https://www.postgresql.org/support/security/CVE-2026-6460/",
+          "title": "CVE-2026-6460: PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code",
+          "label": "Vendor advisory",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "reason": "Explicitly linked series context or primary vendor confirmation; preserve its separate scope, date and credits.",
+          "evidence": [
+            "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
+            "https://www.postgresql.org/support/security/CVE-2026-6460/"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2610.17457v1": {
+      "main": "https://arxiv.org/abs/2610.17457v1",
+      "sources": [
+        {
+          "url": "https://browsesafe.perplexity.ai/",
+          "title": "BrowseSafe++ project",
+          "label": "Project",
+          "relation": "same-work",
+          "kind": "project",
+          "preservation": "link-only",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ]
+        },
+        {
+          "url": "https://github.com/perplexityai/browsesafe-plus-plus",
+          "title": "BrowseSafe++ code",
+          "label": "Code",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ]
+        },
+        {
+          "url": "https://huggingface.co/datasets/perplexity-ai/browsesafe-plus-plus",
+          "title": "BrowseSafe++ dataset",
+          "label": "Dataset",
+          "relation": "same-work",
+          "kind": "dataset",
+          "preservation": "link-only",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ]
+        },
+        {
+          "url": "https://huggingface.co/spaces/perplexity-ai/browsesafe-plus-plus-leaderboard",
+          "title": "BrowseSafe++ leaderboard",
+          "label": "Leaderboard",
+          "relation": "same-work",
+          "kind": "project",
+          "preservation": "link-only",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ]
+        },
+        {
+          "url": "https://www.perplexity.ai/hub/blog/browsesafe-plus-plus",
+          "title": "BrowseSafe++",
+          "label": "Written companion",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2611.22888v1": {
+      "main": "https://arxiv.org/abs/2611.22888v1",
+      "sources": [
+        {
+          "url": "https://github.com/trustml-lab/stopping-is-not-the-limit",
+          "title": "Stopping Is Not the Limit artifact placeholder",
+          "label": "Artifact project",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The paper identifies this project. At review it contains a placeholder README and license with code promised later; no released implementation or reproduction is claimed.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.22888v1",
+            "https://github.com/trustml-lab/stopping-is-not-the-limit"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2611.11971v1": {
+      "main": "https://arxiv.org/abs/2611.11971v1",
+      "sources": [
+        {
+          "url": "https://github.com/Agrfeblve/WebTrapFarm",
+          "title": "WebTrapFarm code artifact",
+          "label": "Code artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "link-only",
+          "reason": "The paper footnote identifies this repository. Its primary README describes the benchmark and evaluation code, while explicitly excluding collected trajectories, result databases and fitted model artifacts. Code was not downloaded or run.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.11971v1",
+            "https://github.com/Agrfeblve/WebTrapFarm"
+          ]
+        }
+      ]
     }
   }
 }

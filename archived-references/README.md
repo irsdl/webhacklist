@@ -18,11 +18,11 @@ Curating the year lists themselves is a separate job. This folder is generated
 by `tools/references/refs.py` from those lists and never edits them.
 
 
-2607 reference(s) archived across 20 year list(s). 2447 carry technique and 160 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
+2645 reference(s) archived across 20 year list(s). 2483 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
 
 Three more lists complete the picture: [document-gaps.md](document-gaps.md) is everything we WANT and do not have, [excluded.md](excluded.md) is everything the archive deliberately keeps no document for, with the reason, and [store-gaps.md](store-gaps.md) is the archived references whose stored bytes have since gone missing.
 
-## 2026-ai (614)
+## 2026-ai (652)
 
 | Reference | Kind | Publisher | Year | Grade | Cited |
 |---|---|---|---|---|---|
@@ -43,9 +43,10 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [CVE-2026-21589 - Arbitrary File Access Vulnerability impacts Multiple Products \| Atlassian Support](md/2026-ai/confluence-atlassian-com-cve-2026-21589-arbitrary-file-access-support.md) | advisory | Atlassian |  | research | 1 |
 | [CVE-2026-32740: RCE in a PIE Next.js sharp/libheif Stack](md/2026-ai/2026-fortbridge-cve-2026-32740-rce-pie-next-js-sharp-libheif-stack.md) | advisory | Fortbridge | 2026 | research | 1 |
 | [CVE-2026-34197 ActiveMQ RCE via Jolokia API](md/2026-ai/2026-horizon3-cve-2026-34197-activemq-rce-jolokia-api.md) | advisory | Horizon3 | 2026 | research | 1 |
+| [CVE-2026-6460: PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code](md/2026-ai/postgresql-cve-2026-6460-postgresql-type-confusion-after-alter-set-data-code.md) | advisory | PostgreSQL | 2026 | records | 1 |
 | [CVE-2026-85267: CloudShell WSSnatch](md/2026-ai/cymulate-cve-2026-85267-cloudshell-wssnatch.md) | advisory | Cymulate | 2026 | research | 1 |
 | [CVE-2026-87902: Critical WordPress file inclusion and conditional RCE — Robert Ressl](md/2026-ai/2026-ressl-ch-cve-2026-87902-critical-wordpress-file-inclusion-ressl.md) | advisory | Robert Ressl | 2026 | research | 1 |
-| [DOMPurify XSS via `<selectedcontent>` re-clone](md/2026-ai/2026-cure53-dompurify-xss-selectedcontent-re-clone.md) | advisory | Cure53 | 2026 | research | 1 |
+| [DOMPurify XSS via `<selectedcontent>` re-clone](md/2026-ai/2026-cure53-dompurify-xss-selectedcontent-re-clone.md) | advisory | Cure53 | 2026 | research | 2 |
 | [DOMPurify: Prototype Pollution to XSS Bypass via CUSTOM_ELEMENT_HANDLING Fallback](md/2026-ai/2026-dompurify-github-security-advisories-dompurify-prototype-fallback.md) | advisory | DOMPurify / GitHub Security Advisories | 2026 | records | 1 |
 | [Facebook React has a Denial of Service Vulnerability in React Server Components](md/2026-ai/2026-github-advisory-database-facebook-react-has-denial-service-components.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [FTP wildcard write callback mixup](md/2026-ai/curl-project-ftp-wildcard-write-callback-mixup.md) | advisory | curl project | 2026 | research | 1 |
@@ -56,6 +57,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [LiteLLM Proxy has server-side request forgery via the `user_config` request parameter](md/2026-ai/2026-github-advisory-database-litellm-proxy-has-server-side-request-parameter.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [MCP App escapes its CSP by navigating its own frame](md/2026-ai/2026-model-context-protocol-project-mcp-app-escapes-its-csp-navigating-frame.md) | advisory | Model Context Protocol project | 2026 | research | 1 |
 | [OpenJDK Vulnerability Advisory: 2026/11/17](md/2026-ai/openjdk-org-openjdk-vulnerability-advisory-2026-11-17.md) | advisory | openjdk.org | 2026 | records | 1 |
+| [Partially overwritten session files can lead to remote code execution](md/2026-ai/2026-github-advisory-database-partially-overwritten-session-files-can-execution.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Public-only tokens bypass private-resource restrictions on the admin API](md/2026-ai/2026-github-advisory-database-public-only-tokens-bypass-private-resource-api.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [RAXE-2026-040: Claude Code Workspace Trust Dialog Bypass via Repository Settings (CVE-2026-33068)](md/2026-ai/2026-raxe-raxe-2026-040-claude-code-workspace-trust-dialog-bypass-33068.md) | advisory | RAXE | 2026 | research | 1 |
 | [RCE via OOM corruption](md/2026-ai/2026-github-advisory-database-rce-oom-corruption.md) | advisory | PHP Project | 2026 | records | 1 |
@@ -79,6 +81,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [[CVE-2026-125652] Client-level mandatory PKCE is not applied to authorization codes from the login-actions entry point](md/2026-ai/2026-github-cve-2026-125652-client-level-mandatory-pkce-not-applied-point.md) | article | GitHub | 2026 | research | 1 |
 | [A JPEG, a Race, and a Ghost: Breaking Discourse's Image Pipeline](md/2026-ai/slcyber-io-jpeg-race-ghost-breaking-discourse-s-image-pipeline.md) | article | slcyber.io |  | research | 1 |
 | [A Realistic Code Execution Exploit Chain in OpenBao and Vault](md/2026-ai/2026-control-plane-io-realistic-code-execution-exploit-chain-openbao-vault.md) | article | ControlPlane | 2026 | research | 1 |
+| [A Security Analysis of Verifiable Credential Verification Pipelines: Attack Surface Arising from JSON-LD/RDFC Canonicalization Compared with SD-JWT VC and mdoc](md/2026-ai/arxiv-security-analysis-verifiable-credential-verification-pipelines-mdoc.md) | article | arXiv | 2026 | research | 1 |
 | [A tale of two PHP remote vulnerabilities](md/2026-ai/calif-tale-two-php-remote-vulnerabilities.md) | article | Calif | 2026 | research | 1 |
 | [Abliterated Models in Appsec Pentesting](md/2026-ai/2026-include-security-abliterated-models-appsec-pentesting.md) | article | Include Security | 2026 | research | 1 |
 | [ABSENTIA: Detecting Broken Access Control Vulnerabilities in Web Applications](md/2026-ai/absentia-detecting-broken-access-control-vulnerabilities-web-applications.md) | article | arXiv | 2026 | research | 1 |
@@ -94,12 +97,14 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [AgentForger: ChatGPT Cross-Site Agent Forgery](md/2026-ai/2026-zenity-labs-agentforger-chatgpt-cross-site-agent-forgery.md) | article | Zenity Labs | 2026 | research | 1 |
 | [AgentForger: ChatGPT Cross-Site Agent Forgery (Part 2)](md/2026-ai/2026-zenity-labs-agentforger-chatgpt-cross-site-agent-forgery-part-2.md) | article | Zenity Labs | 2026 | research | 1 |
 | [Agentic Browsers and the Same-Origin Policy](md/2026-ai/agent-security-cs-washington-edu-agentic-browsers-same-origin-policy.md) | article | agent-security.cs.washington.edu |  | research | 1 |
+| [AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers](md/2026-ai/arxiv-agentshield-fortifying-web-applications-against-ai-agents-agentic-browsers.md) | article | arXiv | 2026 | research | 1 |
 | [AI Agents Targeted U.S. and Canadian Government Websites](md/2026-ai/2026-transluce-ai-agents-targeted-u-s-canadian-government-websites.md) | article | Transluce | 2026 | research | 1 |
 | [Alias Equals Zone? Large-Scale and Stealthy Takeover of Domain Hosting Service via CNAME-Following Cross-Domain Verification](md/2026-ai/usenix-org-alias-equals-zone-large-scale-stealthy-takeover-domain-verification.md) | article | usenix.org |  | research | 1 |
 | [Alipay SecurityGuard SDK: 36 CVEs, 146K Hot-Patch Hooks, Weak Crypto](md/2026-ai/2026-innora-ai-security-research-alipay-securityguard-sdk-36-cves-146k-crypto.md) | article | Innora AI Security Research | 2026 | research | 1 |
 | [Almost Impossible: Java Deserialization Through Broken Crypto in OpenText Directory Services](md/2026-ai/searchlight-cyber-almost-impossible-java-deserialization-through-services.md) | article | Searchlight Cyber |  | research | 1 |
 | [Analysis and Vulnerabilities in zkLogin](md/2026-ai/2026-iacr-cryptology-eprint-archive-analysis-vulnerabilities-zklogin.md) | article | IACR Cryptology ePrint Archive | 2026 | research | 1 |
 | [Analyzing the WebRTC Ecosystem and Breaking Authentication in DTLS-SRTP](md/2026-ai/analyzing-webrtc-ecosystem-breaking-authentication-dtls-srtp.md) | article |  |  | research | 1 |
+| [ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents](md/2026-ai/arxiv-angler-verifier-grounded-benchmarking-adaptive-attacker-web-agents.md) | article | arXiv | 2026 | research | 1 |
 | [Announcing certgrep](md/2026-ai/2025-have-i-been-squatted-announcing-certgrep.md) | article | Have I Been Squatted | 2025 | research | 1 |
 | [Anthropic Mythos Finds Rejetto HFS RCE](md/2026-ai/2026-horizon3-anthropic-mythos-finds-rejetto-hfs-rce.md) | article | Horizon3 | 2026 | research | 1 |
 | [API Keys Leaking in PNG Metadata of AI Images](md/2026-ai/truffle-security-api-keys-leaking-png-metadata-ai-images.md) | article | Truffle Security |  | research | 1 |
@@ -136,6 +141,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker](md/2026-ai/usenix-security-2026-breaking-boundaries-analyzing-quic-frame-packet-attacker.md) | article | USENIX Security 2026 |  | research | 1 |
 | [Breaking the Paperclip: When Agent Configuration Becomes a Vulnerability](md/2026-ai/2026-oasis-security-breaking-paperclip-when-agent-configuration-vulnerability.md) | article | Oasis Security | 2026 | research | 1 |
 | [Brotli2Shell: Beyond Node(2Shell) and HTTP(2Shell)](md/2026-ai/2026-jfrog-brotli2shell-beyond-node-2shell-http-2shell.md) | article | JFrog | 2026 | research | 1 |
+| [BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views](md/2026-ai/arxiv-browsesafe-benchmarking-prompt-injection-detection-across-web-views.md) | article | arXiv | 2026 | research | 1 |
 | [Building certgrep.sh: a free certificate transparency search engine](md/2026-ai/2026-have-i-been-squatted-building-certgrep-sh-free-certificate-engine.md) | article | Have I Been Squatted | 2026 | research | 1 |
 | [BUIzz: Finding Policy Enforcement Bugs via Interaction Simulation on the Browser User Interface](md/2026-ai/buizz-finding-policy-enforcement-bugs-interaction-simulation-browser-interface.md) | article |  |  | research | 1 |
 | [Burp Suite Professional / Community 2026.4.3](md/2026-ai/2026-portswigger-burp-suite-professional-community-2026-4-3.md) | article | PortSwigger | 2026 | records | 1 |
@@ -206,6 +212,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [DNS Cache Poisoning Like it's 2006](md/2026-ai/dns-cache-poisoning-like-it-s-2006.md) | article |  |  | research | 1 |
 | [Do Smart People Ever Say They’re Smart? (SmarterTools SmarterMail Pre-Auth RCE CVE-2025-52691)](md/2026-ai/2026-watchtowr-labs-do-smart-people-ever-say-theyre-smart-smartertools-52691.md) | article | watchTowr Labs | 2026 | research | 1 |
 | [Do the Math: How We Took Over ChatGPT Accounts](md/2026-ai/2026-parameter-do-math-how-we-took-over-chatgpt-accounts.md) | article | Parameter | 2026 | research | 1 |
+| [Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)](md/2026-ai/endor-labs-docker-sandboxes-vulnerability-lets-ai-agents-access-103916.md) | article | Endor Labs | 2026 | research | 1 |
 | [DOMPurify ≤3.2.6 bypass via SMIL animateTransform on Safari. Tags:Article - Article - Web](md/2026-ai/mizu-re-dompurify-3-2-6-bypass-smil-animatetransform-safari-tags-article-web.md) | article | mizu.re |  | research | 1 |
 | [Drive-By Agent Hijacking: One Website Visit, Persistent Model Poisoning](md/2026-ai/2026-cyera-research-drive-agent-hijacking-one-website-visit-poisoning.md) | article | Cyera Research | 2026 | research | 1 |
 | [Drupal core - Critical - Remote code execution - SA-CORE-2026-014](md/2026-ai/drupal-sa-core-2026-014.md) | article | Drupal.org | 2026 | research | 1 |
@@ -228,6 +235,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Exploiting AQL Injection Vulnerabilities in ArangoDB](md/2026-ai/2026-anvil-secure-exploiting-aql-injection-vulnerabilities-arangodb.md) | article | Anvil Secure | 2026 | research | 1 |
 | [Exploiting Auth0 Defaults in XSS Attacks](md/2026-ai/elttam-exploiting-auth0-defaults-xss-attacks.md) | article | elttam |  | research | 1 |
 | [EXPMON detected sophisticated zero-day fingerprinting attack targeting Adobe Reader users](md/2026-ai/justhaifei1-blogspot-com-expmon-detected-sophisticated-zero-day-users.md) | article | justhaifei1.blogspot.com |  | research | 1 |
+| [Fail2Install: Turning System Limits into Pre-Auth RCE in Drupal](md/2026-ai/searchlight-cyber-fail2install-turning-system-limits-pre-auth-rce-drupal.md) | article | Searchlight Cyber | 2026 | research | 1 |
 | [FCSC 2026 Writeups. Tags:Writeup - Writeup - FCSC2026](md/2026-ai/mizu-re-fcsc-2026-writeups.md) | article | mizu.re |  | research | 1 |
 | [FCSC 2026: Aquarium](md/2026-ai/worty-fcsc-2026-aquarium.md) | article | _Worty |  | research | 1 |
 | [Finding Gadgets Like it’s 2026](md/2026-ai/atredis-partners-finding-gadgets-like-its-2026.md) | article | Atredis Partners |  | research | 1 |
@@ -239,11 +247,15 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [From Arbitrary File Read to Shell: Yet Another RCE in Telerik](md/2026-ai/2026-tanto-security-arbitrary-file-read-shell-yet-another-rce-telerik.md) | article | Tanto Security | 2026 | research | 1 |
 | [From Padding Oracle to Shell: Unauthenticated RCE in Telerik UI for ASP.NET AJAX](md/2026-ai/2026-tanto-security-padding-oracle-shell-unauthenticated-rce-telerik-ui-ajax.md) | article | Tanto Security | 2026 | research | 2 |
 | [From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)](md/2026-ai/2026-embrace-the-red-select-sysadmin-sql-copilot-cve-2026-65669.md) | article | Embrace The Red | 2026 | research | 1 |
+| [From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)](md/2026-ai/rapid7-view-only-access-container-root-five-vulnerabilities-onlyoffice-fixed.md) | article | Rapid7 | 2026 | research | 1 |
 | [From: anyone@icloud.com - Spoofing Arbitrary Apple iCloud Identities](md/2026-ai/sec-consult-anyone-icloud-com-spoofing-arbitrary-apple-icloud-identities.md) | article | SEC Consult | 2026 | research | 1 |
+| [Full-SHA lock entries can accept a fork-only commit under the upstream action name](md/2026-ai/2026-github-full-sha-lock-entries-can-accept-fork-only-commit-under-name.md) | article | GitHub | 2026 | research | 1 |
 | [full_poc.php](md/2026-ai/github-gist-full-poc-php.md) | article | GitHub Gist |  | research | 1 |
 | [Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines](md/2026-ai/google-project-zero-fuzzers-vs-ai-comparing-fuzzilli-bigsleep-javascript-engines.md) | article | Google Project Zero | 2026 | research | 1 |
 | [GatewayToHeaven: Finding a Critical Cross-Tenant Exploit in GCP's Apigee](md/2026-ai/2026-omeramiad-com-gatewaytoheaven-finding-critical-cross-tenant-exploit-apigee.md) | article | omeramiad.com | 2026 | research | 1 |
 | [GCP Apigee Space and Environment Isolation Bypass Using Internal Services](md/2026-ai/2026-tenable-gcp-apigee-space-environment-isolation-bypass-using-services.md) | article | Tenable Research | 2026 | research | 1 |
+| [GeoServer Pre-Authentication RCE via WFS and HSQLDB](md/2026-ai/2026-cryptocats-blog-geoserver-pre-authentication-rce-wfs-hsqldb.md) | article | CryptoCat’s Blog | 2026 | research | 1 |
+| [GeoServer — From Unauthenticated XXE to RCE](md/2026-ai/phor3nsic-geoserver-unauthenticated-xxe-rce.md) | article | Phor3nsic |  | research | 1 |
 | [Ghosts of Encryption Past: Salesforce Marketing Cloud / ExactTarget](md/2026-ai/searchlight-cyber-ghosts-encryption-past-salesforce-marketing-cloud-exacttarget.md) | article | Searchlight Cyber |  | research | 1 |
 | [GitHub RCE Vulnerability: CVE-2026-3854](md/2026-ai/2026-wiz-research-github-rce-vulnerability-cve-2026-3854.md) | article | Wiz Research | 2026 | research | 1 |
 | [GitSpawn: A Single Flaw Lets Untrusted Repos Run Code in Claude Code, Codex, Cursor, and Grok](md/2026-ai/2026-manifold-gitspawn-single-flaw-lets-untrusted-repos-run-code-claude-grok.md) | article | Manifold | 2026 | research | 1 |
@@ -256,6 +268,8 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Hack the Elephant One Bite at a Time: NUL Byte SQL Injection in pdo_firebird and Null Pointer Dereference in pdo_pgsql](md/2026-ai/pt-swarm-hack-elephant-one-bite-time-nul-byte-sql-injection-pdo-firebird-pgsql.md) | article | PT SWARM |  | research | 1 |
 | [Hacking AI customer service agents](md/2026-ai/2026-intigriti-hacking-ai-customer-service-agents.md) | article | Intigriti | 2026 | research | 1 |
 | [Hardening Firefox with Anthropic’s Red Team](md/2026-ai/blog-mozilla-org-hardening-firefox-anthropics-red-team.md) | article | blog.mozilla.org |  | research | 1 |
+| [Hardening JavaScript Programs against LLM-Based Vulnerability Detection](md/2026-ai/arxiv-hardening-javascript-programs-against-llm-based-vulnerability-detection.md) | article | arXiv | 2026 | research | 1 |
+| [Harness Matters: Measuring and Dissecting Security Resilience in Web Agents](md/2026-ai/arxiv-harness-matters-measuring-dissecting-security-resilience-web-agents.md) | article | arXiv | 2026 | research | 1 |
 | [HermeticReader: turning Adobe's 300M-install extension into a WhatsApp takeover](md/2026-ai/guardio-labs-hermeticreader-turning-adobe-s-300m-install-extension-takeover.md) | article | Guardio Labs |  | research | 1 |
 | [Hidden security risks in Jupyter notebooks](md/2026-ai/2026-sonar-hidden-security-risks-jupyter-notebooks.md) | article | Sonar | 2026 | research | 1 |
 | [High Fidelity Detection Mechanism for php2shell (CVE-2026-109618 and CVE-2026-109619)](md/2026-ai/searchlight-cyber-high-fidelity-detection-mechanism-php2shell-cve-2026-109619.md) | article | Searchlight Cyber | 2026 | research | 1 |
@@ -269,6 +283,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [How We Got Admin Access to Every Copilot Studio Agent Sandbox on Earth](md/2026-ai/beyondtrust-how-we-got-admin-access-every-copilot-studio-agent-sandbox-earth.md) | article | BeyondTrust |  | research | 1 |
 | [HTTP/3 in Burp Suite - it’s time to find a bigger wordlist](md/2026-ai/2026-portswigger-research-http-3-burp-suite-its-time-find-bigger-wordlist.md) | article | PortSwigger | 2026 | research | 2 |
 | [I rendered 1,418 Unicode confusable pairs across 230 fonts. Most aren’t confusable to the eye.](md/2026-ai/paultendo-github-io-i-rendered-1-418-unicode-confusable-pairs-across-230-eye.md) | article | paultendo.github.io |  | research | 2 |
+| [I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion](md/2026-ai/quarkslab-i-ll-have-raw-json-please-leaking-langchain-assistant-coercion.md) | article | Quarkslab | 2026 | research | 1 |
 | [iframe sandbox bypass, cross-origin drag-and-drop, unvalidated postMessage origin, cookie bomb to account takeover](md/2026-ai/medium-iframe-sandbox-bypass-cross-origin-drag-drop-unvalidated-takeover.md) | article | Medium |  | research | 1 |
 | [ImageMagick: From Arbitrary File Read to RCE In Every Policy](md/2026-ai/2026-pwn-ai-imagemagick-arbitrary-file-read-rce-every-policy.md) | article | PWN.AI | 2026 | research | 1 |
 | [improve option sanitising revision/url](md/2026-ai/2026-github-improve-option-sanitising-revision-url.md) | article | GitHub | 2026 | records | 1 |
@@ -277,6 +292,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Internxt Responsible Disclosure](md/2026-ai/pascal-scharli-internxt-responsible-disclosure.md) | article | Pascal Schärli |  | research | 1 |
 | [Introducing pathrunner: An AWS privilege escalation framework](md/2026-ai/2026-datadog-security-labs-introducing-pathrunner-aws-privilege-framework.md) | article | Datadog Security Labs | 2026 | research | 1 |
 | [ipv4: reject partial checksums covering the IP header](md/2026-ai/netdev-ipv4-reject-partial-checksums-covering-ip-header.md) | article | netdev |  | research | 1 |
+| [Is Hostname Validation Enough? Exploring Unusual OAuth Attack Vectors](md/2026-ai/2026-voorivex-team-hostname-validation-enough-exploring-unusual-oauth-vectors.md) | article | Voorivex Team | 2026 | research | 1 |
 | [Is This A Joke? In The Auth Header? (F5 BIG-IP UnAuth Heap-Overflow to RCE CVE-2026-94127)](md/2026-ai/2026-watchtowr-labs-this-joke-auth-header-f5-big-ip-unauth-heap-overflow-94127.md) | article | watchTowr Labs | 2026 | research | 1 |
 | [JANUS: Synthesizing Cross-Layer Defenses Against Web Deserialization Attacks](md/2026-ai/arxiv-janus-synthesizing-cross-layer-defenses-against-web-attacks.md) | article | arXiv | 2026 | research | 1 |
 | [Java4Shell: Write once, RCE everywhere](md/2026-ai/calif-java4shell-write-once-rce-everywhere.md) | article | Calif | 2026 | research | 1 |
@@ -291,6 +307,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Leaking Meta FXAuth Token leading to 2 click Account Takeover](md/2026-ai/2026-youssef-sammouda-sam0-personal-blog-leaking-meta-fxauth-token-takeover.md) | article | Youssef Sammouda (sam0) personal blog | 2026 | research | 1 |
 | [Leaky Avatar](md/2026-ai/2026-bl0rph-leaky-avatar.md) | article | bl0rph | 2026 | research | 1 |
 | [LG webOS sync-demo Preauth RCE](md/2026-ai/lg-webos-sync-demo-preauth-rce.md) | article | SSD Secure Disclosure | 2026 | research | 1 |
+| [Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation](md/2026-ai/arxiv-living-off-local-model-abusing-browser-embedded-language-exploitation.md) | article | arXiv | 2026 | research | 1 |
 | [Living Off The Pipeline: Defensive Research, Weaponized (SmokedMeat / Brisket)](md/2026-ai/boost-security-labs-living-off-pipeline-defensive-research-weaponized-brisket.md) | article | Boost Security Labs |  | research | 1 |
 | [LLM Heist: Hijacking LiteLLM for Traffic Interception, Key Theft, and Tool-Call Injection](md/2026-ai/2026-embrace-the-red-llm-heist-hijacking-litellm-traffic-interception-injection.md) | article | Embrace The Red | 2026 | research | 1 |
 | [LLVM Adventures: Fuzzing Apache Modules](md/2026-ai/llvm-adventures-fuzzing-apache-modules.md) | article | ( ͡◕ _ ͡◕)👌 |  | research | 1 |
@@ -306,12 +323,14 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [My Credentials, Please: Detecting Filesystem Capability Laundering in MCP Servers at Scale](md/2026-ai/my-credentials-please-detecting-filesystem-capability-laundering-mcp-scale.md) | article | arXiv | 2026 | research | 1 |
 | [My First RCE by Reverse Engineering an EXE File With the Help of AI](md/2026-ai/2026-voorivex-my-first-rce-reverse-engineering-exe-file-help-ai.md) | article | Voorivex | 2026 | research | 1 |
 | [MyReport Updater: From gRPC to SYSTEM](md/2026-ai/quarkslab-myreport-updater-grpc-system.md) | article | Quarkslab | 2026 | research | 1 |
+| [Narrow Grants, Wide Engines: Reaching Native Database Attack Surface from Minimal SQL Roles](md/2026-ai/2026-depthfirst-narrow-grants-wide-engines-reaching-native-database-roles.md) | article | depthfirst | 2026 | research | 1 |
 | [Navigating Lax Load Balancers: When an Intersection Gets You Inside](md/2026-ai/doyensec-navigating-lax-load-balancers-when-intersection-gets-you-inside.md) | article | Doyensec |  | research | 1 |
 | [Nested APP Authentication — Undocumented Risk and Conditional Access Bypass (Talk-page copy)](md/2026-ai/troopers-nested-app-authentication-undocumented-risk-conditional-access-copy.md) | article | TROOPERS |  | research | 1 |
 | [Never Trust the Output: Data Pollution in AI Agents and MCP](md/2026-ai/2026-slonser-never-trust-output-data-pollution-ai-agents-mcp.md) | article | Slonser | 2026 | research | 1 |
 | [New Age of Collisions: Reading Arbitrary Files Pre-Auth as Root in cPanel (CVE-2026-29205)](md/2026-ai/searchlight-cyber-new-age-collisions-reading-arbitrary-files-pre-auth-as-29205.md) | article | Searchlight Cyber |  | research | 1 |
 | [New Architecture, New Risks: One-Click to Pwn IDIS IP Cameras](md/2026-ai/2026-claroty-new-architecture-new-risks-one-click-pwn-idis-ip-cameras.md) | article | Claroty | 2026 | research | 1 |
 | [NGINX Rift: Achieving NGINX Remote Code Execution via an 18-Year-Old Vulnerability](md/2026-ai/2026-depthfirst-nginx-rift-achieving-nginx-remote-code-execution-vulnerability.md) | article | depthfirst | 2026 | research | 1 |
+| [NGINX2Root: New Remote Code Execution Vulnerabilities in nginx Require Urgent Patching](md/2026-ai/2026-xint-nginx2root-new-remote-code-execution-vulnerabilities-nginx-patching.md) | article | Xint | 2026 | research | 1 |
 | [Ni8mare - Unauthenticated Remote Code Execution in n8n (CVE-2026-21858)](md/2026-ai/2026-cyera-ni8mare-unauthenticated-remote-code-execution-n8n-cve-2026-21858.md) | article | Cyera Research Labs | 2026 | research | 1 |
 | [Nix and Lix: multiple vulnerabilities leading to local root privilege escalation — October 2026](md/2026-ai/nix-and-lix-projects-oss-security-nix-lix-multiple-vulnerabilities-leading-2026.md) | article | Nix and Lix projects / oss-security |  | research | 1 |
 | [No Extensions? You Forgot One: Writing Shared Objects to RCE via SQLite's dbpage](md/2026-ai/2026-gabdevele-no-extensions-you-forgot-one-writing-shared-objects-rce-dbpage.md) | article | gabdevele | 2026 | research | 1 |
@@ -320,6 +339,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Node.js — Developing a minimally HashDoS resistant, yet quickly reversible integer hash for V8](md/2026-ai/nodejs-org-node-js-developing-minimally-hashdos-resistant-yet-quickly-v8.md) | article | nodejs.org |  | research | 1 |
 | [Node2Shell: From Brotli Data to Remote Code Execution](md/2026-ai/2026-imperva-node2shell-brotli-data-remote-code-execution.md) | article | Imperva | 2026 | research | 1 |
 | [NTLM-Relaying in 2026](md/2026-ai/2026-seccore-gmbh-ntlm-relaying-2026.md) | article | SecCore GmbH | 2026 | research | 1 |
+| [NuGet: More Than You Bargained to Restore](md/2026-ai/boost-security-labs-nuget-more-than-you-bargained-restore.md) | article | Boost Security Labs | 2026 | research | 1 |
 | [OAuth Client ID Spoofing: Why Fake Client IDs Are Gaining Traction for Stealthy Enumeration](md/2026-ai/2026-proofpoint-oauth-client-id-spoofing-why-fake-client-ids-enumeration.md) | article | Proofpoint | 2026 | research | 1 |
 | [Oh Look, The Foot Gun Went Off Again - Citrix NetScaler PreAuth Command Injection (CVE-2026-88771)](md/2026-ai/2026-watchtowr-labs-oh-look-foot-gun-went-off-again-citrix-netscaler-88771.md) | article | watchTowr Labs | 2026 | research | 1 |
 | [OID-See: Giving Your OAuth Apps the Side-Eye](md/2026-ai/cirriustech-serious-about-tech-oid-see-giving-your-oauth-apps-side-eye.md) | article | CirriusTech \| Serious About Tech |  | research | 1 |
@@ -327,9 +347,11 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [One Tap Too Far: Using Shortcuts to Bypass Chrome for iOS Call Prompts](md/2026-ai/blog-doyensec-com-one-tap-too-far-using-shortcuts-bypass-chrome-ios-call-prompts.md) | article | Doyensec | 2026 | research | 1 |
 | [One trigram at a time: XSLeak via Universal CSS Injection and DoS in Opera (GX)](md/2026-ai/2026-zhero-web-security-one-trigram-time-xsleak-universal-css-injection-dos-gx.md) | article | zhero_web_security | 2026 | research | 1 |
 | [One-Click Attack on VS Code Exposes Developer Machines](md/2026-ai/2026-oasis-security-one-click-attack-vs-code-exposes-developer-machines.md) | article | Oasis Security | 2026 | research | 1 |
+| [One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML](md/2026-ai/2026-hackerone-one-click-cross-account-javascript-execution-steals-victim-html.md) | article | HackerOne | 2026 | research | 1 |
 | [Open and Shut: Remote Code Execution in opencode via MCP OAuth](md/2026-ai/2026-pillar-security-open-shut-remote-code-execution-opencode-mcp-oauth.md) | article | Pillar Security | 2026 | research | 1 |
 | [Open Build Service, one year later: command execution through Mercurial argument injection](md/2026-ai/2026-fenrisk-open-build-service-one-year-later-command-execution-injection.md) | article | Fenrisk | 2026 | research | 1 |
 | [OpenAI Codex Command Injection Vulnerability](md/2026-ai/beyondtrust-openai-codex-command-injection-vulnerability.md) | article | BeyondTrust |  | research | 1 |
+| [Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com addresses](md/2026-ai/2026-hackerone-ordinary-hey-user-can-make-hey-originate-authenticated-addresses.md) | article | HackerOne | 2026 | research | 1 |
 | [Our response to four SAML vulnerabilities, from report to remediation](md/2026-ai/workos-com-saml-vulnerability-report-remediation.md) | article | WorkOS | 2026 | research | 1 |
 | [Out of Bounds, Out of Sandbox: RCE in Go JavaScript Engine](md/2026-ai/slcyber-io-out-bounds-out-sandbox-rce-go-javascript-engine.md) | article | Searchlight Cyber | 2026 | research | 1 |
 | [Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems](md/2026-ai/arxiv-org-overcoming-retrieval-barrier-indirect-prompt-injection-wild-systems.md) | article | arXiv.org |  | research | 1 |
@@ -340,22 +362,30 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Paperlock: Findings and fixes](md/2026-ai/1seal-paperlock-findings-fixes.md) | article | 1seal |  | research | 1 |
 | [Paperlock: Method and evidence](md/2026-ai/1seal-paperlock-method-evidence.md) | article | 1seal |  | research | 1 |
 | [Parse and Parse: MIME Validation Bypass to XSS via Parser Differential](md/2026-ai/2026-critical-thinking-bug-bounty-podcast-parse-parse-mime-differential.md) | article | Critical Thinking - Bug Bounty Podcast | 2026 | research | 1 |
+| [Part 2/6 \| Breaking the Superuser Guardrails: Attacking Security-Hardening Extensions and Systemic Risks in the Managed PostgreSQL Industry](md/2026-ai/2026-mehmet-ince-part-2-6-breaking-superuser-guardrails-attacking-industry.md) | article | Mehmet Ince | 2026 | research | 1 |
+| [Part 3/6 \| How I Ended Up Turning a 22-Year-Old PostgreSQL Type-Confusion Primitive into RCE (CVE-2026-6460)](md/2026-ai/2026-mehmet-ince-part-3-6-how-i-ended-up-turning-22-year-old-postgresql-6460.md) | article | Mehmet Ince | 2026 | research | 1 |
 | [Pass the Passkey: A Novel Attack Surface in Passwordless Authentication](md/2026-ai/2026-palo-alto-networks-unit-42-pass-passkey-novel-attack-authentication.md) | article | Palo Alto Networks Unit 42 | 2026 | research | 1 |
 | [Passkeys.Tools](md/2026-ai/passkeys-tools-passkeys-tools.md) | article | Ruhr University Bochum (RUB-NDS) |  | research | 1 |
+| [Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms](md/2026-ai/arxiv-penny-your-prompts-measurement-study-contextual-leakage-ai-chat-platforms.md) | article | arXiv | 2026 | research | 1 |
 | [Perfex CRM <=3.4.0 allows unauthenticated RCE via insecure deserialization](md/2026-ai/2026-null-cathedral-perfex-crm-3-4-0-allows-unauthenticated-rce-deserialization.md) | article | NULL CATHEDRAL | 2026 | research | 1 |
 | [PHP memory_limit remote vulnerability](md/2026-ai/e-matters-gmbh-php-memory-limit-remote-vulnerability.md) | article | e-matters GmbH | 2004 | research | 1 |
 | [PHP2Shell CMS Exploits: WordPress, Joomla and Drupal](md/2026-ai/2026-fortbridge-php2shell-cms-exploits-wordpress-joomla-drupal.md) | article | FORTBRIDGE | 2026 | research | 1 |
 | [PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet](md/2026-ai/2026-wiz-io-php2shell-ai-uncovers-critical-rce-vulnerabilities-internet.md) | article | Wiz Research | 2026 | research | 1 |
+| [phpAfterShell: From Interrupted Session Writes to Remote Code Execution](md/2026-ai/2026-depthfirst-phpaftershell-interrupted-session-writes-remote-code-execution.md) | article | depthfirst | 2026 | research | 1 |
+| [Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart](md/2026-ai/boost-security-labs-pinning-unpinnable-taking-github-actions-lockfiles-apart.md) | article | Boost Security Labs | 2026 | research | 1 |
 | [Please use hasOwnProperty: short story of a hack](md/2026-ai/codelord-net-please-use-hasownproperty-short-story-hack.md) | article | codelord.net | 2014 | research | 1 |
 | [Poisoning Claude Code: One GitHub Issue to Break the Supply Chain](md/2026-ai/2026-gmo-flatt-security-research-poisoning-claude-code-one-github-issue-chain.md) | article | GMO Flatt Security Research | 2026 | research | 1 |
+| [PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers](md/2026-ai/arxiv-porta-systematic-discovery-vulnerabilities-identity-brokers.md) | article | arXiv | 2026 | research | 1 |
 | [Post-Quantum Crypto Won't Fix Your Architecture](md/2026-ai/2026-pascal-scharli-post-quantum-crypto-won-t-fix-your-architecture.md) | article | Pascal Schärli | 2026 | research | 1 |
 | [Privacy risks of agentic oversharing on the Web](md/2026-ai/2026-brave-privacy-risks-agentic-oversharing-web.md) | article | Brave | 2026 | research | 1 |
+| [Project mount symlink traversal in Brig: How a sandbox reaches host directories it was never given](md/2026-ai/endor-labs-project-mount-symlink-traversal-brig-how-sandbox-reaches-host-given.md) | article | Endor Labs | 2026 | research | 1 |
 | [Prompt Injection as Role Confusion](md/2026-ai/role-confusion-github-io-prompt-injection-as-role-confusion.md) | article | role-confusion.github.io |  | research | 1 |
 | [Prompt Injection Through Forensic Evidence: A Taxonomy and Proof of Concept of Anti-Forensic Attacks on LLM-Assisted Digital Investigations](md/2026-ai/arxiv-prompt-injection-through-forensic-evidence-taxonomy-proof-investigations.md) | article | arXiv | 2026 | research | 1 |
 | [Proto6: The Schema Was Not Supposed to Run](md/2026-ai/2026-cyera-research-proto6-schema-not-supposed-run.md) | article | Cyera Research | 2026 | research | 1 |
 | [PwnEscape: Guest-to-Host KVM Escape (CVE-2026-99999)](md/2026-ai/pwn-ai-pwnescape-guest-host-kvm-escape-cve-2026-99999.md) | article | pwn.ai |  | research | 1 |
 | [Pwning Claude Code in 8 Different Ways](md/2026-ai/2026-gmo-flatt-security-research-pwning-claude-code-8-different-ways.md) | article | GMO Flatt Security Research | 2026 | research | 1 |
 | [Race Against The Patch: Four Exploit Chains in LiteLLM](md/2026-ai/star-labs-race-against-patch-four-exploit-chains-litellm.md) | article | STAR Labs |  | research | 1 |
+| [Rapid7 discloses a critical vulnerability affecting NGINX HTTP/2 that can lead to remote code execution](md/2026-ai/rapid7-rapid7-discloses-critical-vulnerability-affecting-nginx-http-2-execution.md) | article | Rapid7 | 2026 | research | 1 |
 | [RCE and arbitrary file write in Vitess vtbackup via untrusted MANIFEST fields](md/2026-ai/2026-neurowinter-rce-arbitrary-file-write-vitess-vtbackup-untrusted-fields.md) | article | neurowinter | 2026 | research | 1 |
 | [RCE in Google's AI code editor Antigravity](md/2026-ai/2026-hacktron-ai-rce-google-s-ai-code-editor-antigravity.md) | article | Hacktron AI | 2026 | research | 1 |
 | [RCE in Strix Agent: A practical guide to prompt injections with impact](md/2026-ai/2026-baldur-security-rce-strix-agent-practical-guide-prompt-injections-impact.md) | article | Baldur Security | 2026 | research | 1 |
@@ -385,6 +415,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [SearchLeak: Parameter-to-Prompt injection in Microsoft Copilot](md/2026-ai/2026-varonis-threat-labs-searchleak-parameter-prompt-injection-microsoft-copilot.md) | article | Varonis Threat Labs | 2026 | research | 1 |
 | [SECCON CTF 14 Finals: Author Writeups](md/2026-ai/2026-arkark-seccon-ctf-14-finals-author-writeups.md) · [English](md/2026-ai/2026-arkark-seccon-ctf-14-finals-author-writeups_translate.md) | article | arkark | 2026 | research | 1 |
 | [Securing the Supply Chain: Cache Vulnerability in RubyGems](md/2026-ai/truffle-security-securing-supply-chain-cache-vulnerability-rubygems.md) | article | Truffle Security |  | research | 1 |
+| [Securing Web Agents with the Compile-Then-Execute Paradigm](md/2026-ai/arxiv-securing-web-agents-compile-then-execute-paradigm.md) | article | arXiv | 2026 | research | 1 |
 | [Security Considerations on Istio’s CRDs with Namespace-based Multi-Tenancy](md/2026-ai/ernw-istio-security-considerations-istios-crds-namespace-based-multi-tenancy.md) | article | ERNW / Istio |  | research | 1 |
 | [Security Research \| AgentCorruption: Initial IMDS Access](md/2026-ai/2026-zenity-labs-security-research-agentcorruption-initial-imds-access.md) | article | Zenity Labs | 2026 | research | 1 |
 | [Security Research \| AgentCorruption: One Role to Rule Them All](md/2026-ai/2026-zenity-labs-security-research-agentcorruption-one-role-rule-them-all.md) | article | Zenity Labs | 2026 | research | 1 |
@@ -406,6 +437,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Squidbleed (CVE-2026-47729)](md/2026-ai/2026-calif-newsletter-squidbleed-cve-2026-47729.md) | article | Calif Newsletter | 2026 | research | 1 |
 | [Stealing Passwords via HTML Injection Under a Strict CSP](md/2026-ai/2026-afine-stealing-passwords-html-injection-under-strict-csp.md) | article | AFINE | 2026 | research | 1 |
 | [Stealing Reasoning Traces from Proprietary LLM APIs](md/2026-ai/arxiv-org-stealing-reasoning-traces-proprietary-llm-apis.md) | article | arXiv.org |  | research | 1 |
+| [Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation](md/2026-ai/arxiv-stopping-not-limit-understanding-eliciting-agent-capability-exploitation.md) | article | arXiv | 2026 | research | 1 |
 | [Sub:jugation - Hijacking Cloud Identities by Recycling Namespaces in Global OIDC Issuers](md/2026-ai/astrix-security-sub-jugation-hijacking-cloud-identities-recycling-issuers.md) | article | Astrix Security |  | research | 1 |
 | [SubQuery Ecosystem Compromise: Hidden Credential Theft and Backdoors](md/2026-ai/stepsecurity-io-subquery-ecosystem-compromise-hidden-credential-theft-backdoors.md) | article | StepSecurity |  | research | 1 |
 | [SvelteSpill: A Cache Deception Bug in SvelteKit + Vercel](md/2026-ai/aikido-security-sveltespill-cache-deception-bug-sveltekit-vercel.md) | article | Aikido Security |  | research | 1 |
@@ -424,9 +456,11 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [The Internet Is Falling Down, Falling Down, Falling Down (cPanel & WHM Authentication Bypass CVE-2026-41940)](md/2026-ai/2026-watchtowr-labs-internet-falling-down-falling-down-falling-down-41940.md) | article | watchTowr Labs | 2026 | research | 1 |
 | [The Last Proof of Human Craft: Forging a Microsoft Edge Full Chain with Logic Bugs Only!](md/2026-ai/2026-orange-tsai-last-proof-human-craft-forging-microsoft-edge-full-chain-only.md) | article | Orange Tsai | 2026 | research | 1 |
 | [The Last Writer Wins: A Chess.com Account Takeover via postMessage XSS](md/2026-ai/2026-xenops-last-writer-wins-chess-com-account-takeover-postmessage-xss.md) | article | XENOPS | 2026 | research | 1 |
+| [The Long Con on the Web: Earn-then-Exploit Fraud Attacks against Coding Agents](md/2026-ai/arxiv-long-con-web-earn-then-exploit-fraud-attacks-against-coding-agents.md) | article | arXiv | 2026 | research | 1 |
 | [The Masks We (Think We) Wear: Privacy Threats of Browser-Extension Wallets in the Web3 Ecosystem (Preprint)](md/2026-ai/masks-we-think-we-wear-privacy-threats-browser-extension-wallets-web3-preprint.md) | article | arXiv.org |  | research | 1 |
 | [The Memory Heist](md/2026-ai/2026-ayush-paul-memory-heist.md) | article | Ayush Paul | 2026 | research | 1 |
 | [The Most Organized Threat Actors Use Your ITSM (BMC FootPrints Pre-Auth Remote Code Execution Chains)](md/2026-ai/2026-watchtowr-labs-most-organized-threat-actors-use-your-itsm-bmc-chains.md) | article | watchTowr Labs | 2026 | research | 1 |
+| [The Native Menace: Host-to-Browser Cross-Boundary Attacks via Native Messaging](md/2026-ai/arxiv-native-menace-host-browser-cross-boundary-attacks-native-messaging.md) | article | arXiv | 2026 | research | 1 |
 | [The Pwn Request Reckoning: What Still Works Against GitHub Actions](md/2026-ai/2026-wiz-pwn-request-reckoning-what-still-works-against-github-actions.md) | article | Wiz | 2026 | research | 1 |
 | [The Race to Ship AI Tools Left Security Behind. Part 1: Sandbox Escape](md/2026-ai/cymulate-race-ship-ai-tools-left-security-behind-part-1-sandbox-escape.md) | article | Cymulate |  | research | 1 |
 | [The Shared Clipboard Inside the Sandbox: Cross-Account Data Leakage in ChatGPT](md/2026-ai/2026-check-point-research-shared-clipboard-inside-sandbox-cross-account-chatgpt.md) | article | Check Point Research | 2026 | research | 1 |
@@ -450,6 +484,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Un ticket pour les gouverner tous - Autorisation et authentification sur SAP](md/2026-ai/sstic-synacktiv-un-ticket-pour-les-gouverner-tous-autorisation-et-sap.md) · [English](md/2026-ai/sstic-synacktiv-un-ticket-pour-les-gouverner-tous-autorisation-et-sap_translate.md) | article | SSTIC / Synacktiv | 2026 | research | 1 |
 | [Unauthenticated Arbitrary Code Execution in ServiceNow](md/2026-ai/2026-palk-sh-unauthenticated-arbitrary-code-execution-servicenow.md) | article | palk.sh | 2026 | research | 1 |
 | [Unauthenticated RCE in Taskcluster web-server via GraphQL filter argument (sift $where)](md/2026-ai/hackerone-unauthenticated-rce-taskcluster-web-server-graphql-filter-where.md) | article | HackerOne |  | research | 1 |
+| [Unauthenticated remote code execution vulnerability in GeoServer](md/2026-ai/2026-eye-research-unauthenticated-remote-code-execution-vulnerability-geoserver.md) | article | Eye Research | 2026 | research | 1 |
 | [Unauthenticated SQL injection in GLPI](md/2026-ai/2026-mobeta-unauthenticated-sql-injection-glpi.md) | article | Mobeta | 2026 | research | 1 |
 | [Upcoming Talk: Pass-the-Passkey Family of Attacks at Black Hat USA 26](md/2026-ai/2026-dsinternals-upcoming-talk-pass-passkey-family-attacks-black-hat-usa-26.md) | article | DSInternals | 2026 | research | 1 |
 | [URLQuery: When a web address becomes a program](md/2026-ai/2026-fide-ai-urlquery-when-web-address-becomes-program.md) | article | Fide AI | 2026 | research | 1 |
@@ -457,7 +492,9 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Vaultjacking: One Captured PIN, the Entire Google Password Manager Vault](md/2026-ai/2026-phishu-vaultjacking-one-captured-pin-entire-google-password-manager-vault.md) | article | PhishU | 2026 | research | 1 |
 | [Visual Studio Copilot and SSMS Remote Code Execution CVE-2026-103572](md/2026-ai/2026-embrace-the-red-visual-studio-copilot-ssms-remote-code-execution-103572.md) | article | Embrace The Red | 2026 | research | 1 |
 | [We Need to Talk About CSRF Again](md/2026-ai/2026-voorivex-team-we-need-talk-about-csrf-again.md) | article | Voorivex Team | 2026 | research | 1 |
+| [Web Agents Should Adopt the Compile-and-Execute Paradigm](md/2026-ai/arxiv-web-agents-should-adopt-compile-execute-paradigm.md) | article | arXiv | 2026 | research | 1 |
 | [Web Cache Overflow: Exploiting Imprecise Keys for Cache Degradation and Beyond](md/2026-ai/arxiv-web-cache-overflow-exploiting-imprecise-keys-cache-degradation-beyond.md) | article | arXiv |  | research | 1 |
+| [WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception](md/2026-ai/arxiv-webmaze-defending-against-llm-powered-web-scanners-deception.md) | article | arXiv | 2026 | research | 1 |
 | [Wednesday, October 21, 2026 Security Releases](md/2026-ai/node-js-wednesday-october-21-2026-security-releases.md) | article | Node.js | 2026 | research | 1 |
 | [What's in a tag name? JavaScript, apparently](md/2026-ai/2026-portswigger-what-s-tag-name-javascript-apparently.md) | article | PortSwigger | 2026 | research | 1 |
 | [When Agentic Glue Melts: Exploiting Cloudflare Code Mode and Workers](md/2026-ai/2026-check-point-research-when-agentic-glue-melts-exploiting-cloudflare-workers.md) | article | Check Point Research | 2026 | research | 1 |
@@ -475,6 +512,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Why Use App-Level Auth When Every Database Has Auth? (Splunk Enterprise CVE-2026-20253 Pre-Auth RCE)](md/2026-ai/2026-watchtowr-labs-why-use-app-level-auth-when-every-database-has-auth-rce.md) | article | watchTowr Labs | 2026 | research | 1 |
 | [WordPress 7.1.1 Maintenance and Security Release](md/2026-ai/2026-patchstack-wordpress-7-1-1-maintenance-security-release.md) | article | Patchstack | 2026 | research | 1 |
 | [WordPress libheif RCE](md/2026-ai/wordpress-libheif-rce.md) | article | Fortbridge | 2026 | research | 1 |
+| [World’s Largest Brands Infected With Malware Via Optimizely](md/2026-ai/2026-report-uri-worlds-largest-brands-infected-malware-optimizely.md) | article | Report URI | 2026 | research | 1 |
 | [wp2shell: Pre Authentication RCE in WordPress Core](md/2026-ai/slcyber-io-wp2shell-pre-authentication-rce-wordpress-core.md) | article | slcyber.io | 2026 | research | 1 |
 | [wp2shell: Pre Authentication RCE in WordPress Core](md/2026-ai/searchlight-cyber-wp2shell-pre-authentication-rce-wordpress-core.md) | article | Searchlight Cyber |  | records | 1 |
 | [Write Once, Shell Everywhere: Turning Arbitrary File Writes into RCE](md/2026-ai/ethiack-write-once-shell-everywhere-turning-arbitrary-file-writes-rce.md) | article | Ethiack |  | research | 1 |
@@ -2982,12 +3020,14 @@ each one is re-runnable.
 | <https://www.doyensec.com/resources/BSides-Luxembourg-2026-CFITSIO-EFS.pdf> | not yet acquired |
 | <https://www.doyensec.com/resources/Doyensec_CSPT2CSRF_OWASP_Appsec_Lisbon.pdf> | not yet acquired |
 | <https://www.doyensec.com/resources/Global_AppSec_Lisbon_A_Race_To_The_Bottom.pdf> | not yet acquired |
+| <https://www.drupal.org/sa-core-2026-017> | extraction produced 228 characters, below the floor |
 | <https://www.elttam.com/blog/golang-codereview> | not yet acquired |
 | <https://www.jianjunchen.com/publication/composition-kills-a-case-study-of-email-sender-authentication/> | not yet acquired |
 | <https://www.leavesongs.com/PENETRATION/docker-php-include-getshell.html> | not yet acquired |
 | <https://www.nds.rub.de/research/publications/PrivateCloudCCSW15/> | http 0 on acquisition |
 | <https://www.oasis.security/resources/reports/cline-kanban-websocket-hijack-technical-report> | not yet acquired |
 | <https://www.owasp.org/images/6/6a/OWASPLondon20161124_JSON_Hijacking_Gareth_Heyes.pdf> | http 404 fetching the whitepaper |
+| <https://www.perplexity.ai/hub/blog/browsesafe-plus-plus> | http 403 on acquisition |
 | <https://www.playframework.com/security/vulnerability/CVE-2015-2156-HttpOnlyBypass> | not yet acquired |
 | <https://www.rolandczerny.com/papers/asiaccs_24.pdf> | not yet acquired |
 | <https://www.sensepost.com/blog/html> | This malformed generic SensePost URL is retained as a footnote beside the complete ActiveX Repurposing disclosure, which is archived from the author-linked Carnal0wnage article. |

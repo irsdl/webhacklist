@@ -425,7 +425,7 @@ def _first_main(root):
         if str(node.attrs.get("role", "")).lower() == "main":
             return node
         marker = (str(node.attrs.get("class", "")) + " " + str(node.attrs.get("id", ""))).lower()
-        if re.search(r"\b(post-content|entry-content|article-body|articlebody|content-body|itemtext)\b", marker):
+        if re.search(r"\b(post-content|entry-content|article-body|articlebody|content-body|itemtext|blog-rich-text)\b", marker):
             return node
     return None
 
@@ -639,6 +639,34 @@ def _render(node, out, base_url, stack):
 
     if tag == "hr":
         out.append("\n\n---\n\n")
+        return
+
+    if tag == "table":
+        # Cells often contain block elements. Rendering them through the normal
+        # row path introduced blank lines and omitted the Markdown delimiter,
+        # so the PDF showed a paragraph of pipes instead of a table.
+        rows = []
+        for row in node.walk():
+            if row.tag != "tr":
+                continue
+            cells = []
+            for cell in row.children:
+                if cell.tag not in ("td", "th"):
+                    continue
+                inner = []
+                _children(cell, inner, base_url, stack)
+                value = re.sub(r"\s+", " ", "".join(inner)).strip()
+                cells.append(re.sub(r"(?<!\\)\|", r"\\|", value))
+            if cells:
+                rows.append(cells)
+        if rows:
+            width = max(len(row) for row in rows)
+            lines = []
+            for index, row in enumerate(rows):
+                lines.append("| " + " | ".join(row + [""] * (width - len(row))) + " |")
+                if index == 0:
+                    lines.append("| " + " | ".join(["---"] * width) + " |")
+            out.append("\n\n" + "\n".join(lines) + "\n\n")
         return
 
     if tag == "tr":

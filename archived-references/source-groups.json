@@ -20,10 +20,10 @@
     "2023.md": "83f82614ce8d467954a51bf578c224ab1f0aed1de9d880a712aba78ab03ae8b9",
     "2024.md": "c39db0c58c1debd0cd23c0209b0d464351e281bf436045a978b61803914b2c67",
     "2025.md": "7a1475dee12f9695e24d3abc648e38b92e954c23f5c3cb4c9d052b6576500973",
-    "2026-ai.md": "c9e37b9b810b8e6d0a058bda6b9534be94df899e9e13306481a67e93156ddcae",
-    "archived-references/manifest.json": "1348f8c8faba296164a081d8d72818e6b477c93cfe171bc83ff56d109a6d394e",
-    "tools/references/related-sources.json": "b857d408f4b726537fd20aca3f88678048cedc12a5b1042451ea89daaad9295f",
-    "website/archive-years.json": "a9a7ea02c254ac03b7a1cb1a8d1f0a189c0b288d11eaab01ab65f955823645bf"
+    "2026-ai.md": "56a640111494d3deed597686d81dfebd06cbdf920cc298d478903cc6d11685b1",
+    "archived-references/manifest.json": "b6c61915da89354294ec1a3231a52c57c27754253db64a9e2b283b43efd2583e",
+    "tools/references/related-sources.json": "3e894895f1d75e03c9f8eb8e574c4580c6066763454621e2e2d05f60f0b4201b",
+    "website/archive-years.json": "3a348d41df714789ad2083aabfbe24b6210a806d18d0140a6e94d8f2f86f158b"
   },
   "groups": {
     "research-2c0873796e82a32b0e57": {
@@ -76428,6 +76428,1035 @@
         "checked": "2026-11-18",
         "scope": "Selected original article, linked technical predecessors, original disclosures and patch references; bounded live search, not exhaustive recording discovery."
       }
+    },
+    "research-4ee12343897caf555b5c": {
+      "id": "research-4ee12343897caf555b5c",
+      "identity": "https://xint.io/blog/nginx2root-remote-code-execution",
+      "main": "source-4ee12343897caf555b5c",
+      "citations": [
+        "2026-ai.md:481"
+      ],
+      "sources": [
+        {
+          "id": "source-4ee12343897caf555b5c",
+          "label": "NGINX2Root: New Remote Code Execution Vulnerabilities in nginx Require Urgent Patching",
+          "url": "https://xint.io/blog/nginx2root-remote-code-execution",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:481"
+          ]
+        },
+        {
+          "id": "source-c893cce644d6d68136a9",
+          "label": "Demonstrations",
+          "preservation": "link-only",
+          "url": "https://nginx2root.com/",
+          "title": "NGINX2Root demonstrations",
+          "relation": "same-work",
+          "kind": "project",
+          "reason": "Researcher campaign page hosts cloud and bare-metal demonstrations; the complete technical article remains the main reading source.",
+          "evidence": [
+            "https://xint.io/blog/nginx2root-remote-code-execution",
+            "https://nginx2root.com/"
+          ],
+          "basis": "reviewed-relationship"
+        },
+        {
+          "id": "source-cb63574edb8ef461d95f",
+          "label": "Independent HTTP/2 analysis",
+          "preservation": "archive",
+          "url": "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed/",
+          "title": "Rapid7 discloses a critical vulnerability affecting NGINX HTTP/2 that can lead to remote code execution",
+          "relation": "analysis",
+          "kind": "article",
+          "reason": "Stephen Fewer independently reported the flow-control vulnerability; this account adds a complete credit-arithmetic explanation, CPU/copy-routine constraints and the large traffic requirement of its worker-context exploit.",
+          "evidence": [
+            "https://xint.io/blog/nginx2root-remote-code-execution",
+            "https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed/"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-804cbc5c960ae5e27aa9": {
+      "id": "research-804cbc5c960ae5e27aa9",
+      "identity": "https://depthfirst.com/research/phpaftershell",
+      "main": "source-804cbc5c960ae5e27aa9",
+      "citations": [
+        "2026-ai.md:482"
+      ],
+      "sources": [
+        {
+          "id": "source-804cbc5c960ae5e27aa9",
+          "label": "phpAfterShell: From Interrupted Session Writes to Remote Code Execution",
+          "url": "https://depthfirst.com/research/phpaftershell",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:482"
+          ]
+        },
+        {
+          "id": "source-d7c17daf7be45f555df1",
+          "label": "Vendor advisory",
+          "preservation": "archive",
+          "url": "https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp",
+          "title": "Partially overwritten session files can lead to remote code execution",
+          "relation": "same-work",
+          "kind": "advisory",
+          "reason": "PHP project advisory corroborates the session-file corruption mechanism and supplies vendor patch information.",
+          "evidence": [
+            "https://depthfirst.com/research/phpaftershell",
+            "https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-a1f02a97335c7f5d5fe7": {
+      "id": "research-a1f02a97335c7f5d5fe7",
+      "identity": "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal",
+      "main": "source-a1f02a97335c7f5d5fe7",
+      "citations": [
+        "2026-ai.md:483"
+      ],
+      "sources": [
+        {
+          "id": "source-a1f02a97335c7f5d5fe7",
+          "label": "Fail2Install: Turning System Limits into Pre-Auth RCE in Drupal",
+          "url": "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:483"
+          ]
+        },
+        {
+          "id": "source-23eaade7296799840847",
+          "label": "Vendor advisory",
+          "preservation": "archive",
+          "url": "https://www.drupal.org/sa-core-2026-017",
+          "title": "Drupal core - Remote code execution - SA-CORE-2026-017",
+          "relation": "background",
+          "kind": "advisory",
+          "reason": "Earlier vendor disclosure credits Anthropic OSS Scanner; the November 24 article explicitly acknowledges this earlier installer flaw.",
+          "evidence": [
+            "https://www.slcyber.io/research/fail2install-system-limits-pre-auth-rce-drupal",
+            "https://www.drupal.org/sa-core-2026-017"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-b40c84ad5192cf8f5389": {
+      "id": "research-b40c84ad5192cf8f5389",
+      "identity": "https://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html",
+      "main": "source-b40c84ad5192cf8f5389",
+      "citations": [
+        "2026-ai.md:484"
+      ],
+      "sources": [
+        {
+          "id": "source-b40c84ad5192cf8f5389",
+          "label": "I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion",
+          "url": "https://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:484"
+          ]
+        }
+      ]
+    },
+    "research-0f2474b1b21ffcc48f7d": {
+      "id": "research-0f2474b1b21ffcc48f7d",
+      "identity": "https://depthfirst.com/research/narrow-grants-wide-engines",
+      "main": "source-0f2474b1b21ffcc48f7d",
+      "citations": [
+        "2026-ai.md:486"
+      ],
+      "sources": [
+        {
+          "id": "source-0f2474b1b21ffcc48f7d",
+          "label": "Narrow Grants, Wide Engines: Reaching Native Database Attack Surface from Minimal SQL Roles",
+          "url": "https://depthfirst.com/research/narrow-grants-wide-engines",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:486"
+          ]
+        }
+      ]
+    },
+    "research-6dfdbdc12596077bc61d": {
+      "id": "research-6dfdbdc12596077bc61d",
+      "identity": "https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/",
+      "main": "source-6dfdbdc12596077bc61d",
+      "citations": [
+        "2026-ai.md:487"
+      ],
+      "sources": [
+        {
+          "id": "source-6dfdbdc12596077bc61d",
+          "label": "Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart",
+          "url": "https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:487"
+          ]
+        },
+        {
+          "id": "source-828f2fb74893db8fd61c",
+          "label": "Disclosure report",
+          "preservation": "archive",
+          "url": "https://github.com/github/gh-actions-lock/issues/174",
+          "title": "Full-SHA lock entries can accept a fork-only commit under the upstream action name",
+          "relation": "same-work",
+          "kind": "article",
+          "reason": "The contemporaneous report documents controlled fork tests, pinned versions, expected provenance guarantees and visible-edit limitations.",
+          "evidence": [
+            "https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/",
+            "https://github.com/github/gh-actions-lock/issues/174"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-c8c51ebe6ad937d3ffb9": {
+      "id": "research-c8c51ebe6ad937d3ffb9",
+      "identity": "https://arxiv.org/abs/2611.33015v1",
+      "main": "source-c8c51ebe6ad937d3ffb9",
+      "citations": [
+        "2026-ai.md:488"
+      ],
+      "sources": [
+        {
+          "id": "source-c8c51ebe6ad937d3ffb9",
+          "label": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers",
+          "url": "https://arxiv.org/abs/2611.33015v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:488"
+          ]
+        },
+        {
+          "id": "source-adf8765f64499916959d",
+          "label": "Research artifact",
+          "preservation": "link-only",
+          "url": "https://github.com/dlgroupuoft/PORTA",
+          "title": "PORTA identity-broker testing artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The paper and repository identify this as the seven-broker invariant-testing artifact; no source examples were executed.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.33015v1",
+            "https://github.com/dlgroupuoft/PORTA"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-b61f23def2d0f32cea3b": {
+      "id": "research-b61f23def2d0f32cea3b",
+      "identity": "https://arxiv.org/abs/2611.04461v1",
+      "main": "source-b61f23def2d0f32cea3b",
+      "citations": [
+        "2026-ai.md:489"
+      ],
+      "sources": [
+        {
+          "id": "source-b61f23def2d0f32cea3b",
+          "label": "A Security Analysis of Verifiable Credential Verification Pipelines: Attack Surface Arising from JSON-LD/RDFC Canonicalization Compared with SD-JWT VC and mdoc",
+          "url": "https://arxiv.org/abs/2611.04461v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:489"
+          ]
+        },
+        {
+          "id": "source-93d3319e4a6f700e5d02",
+          "label": "Benchmark artifact",
+          "preservation": "link-only",
+          "url": "https://github.com/fujie/vcbench",
+          "title": "vcbench Verifiable Credential Format Benchmark",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The paper and repository identify this as the measurement kit; executable artifacts remain outbound links.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.04461v1",
+            "https://github.com/fujie/vcbench"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-957c899884d24ad1bdb7": {
+      "id": "research-957c899884d24ad1bdb7",
+      "identity": "https://arxiv.org/abs/2611.00725v1",
+      "main": "source-957c899884d24ad1bdb7",
+      "citations": [
+        "2026-ai.md:490"
+      ],
+      "sources": [
+        {
+          "id": "source-957c899884d24ad1bdb7",
+          "label": "The Long Con on the Web: Earn-then-Exploit Fraud Attacks against Coding Agents",
+          "url": "https://arxiv.org/abs/2611.00725v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:490"
+          ]
+        }
+      ]
+    },
+    "research-ebf78e8e93d0507192ae": {
+      "id": "research-ebf78e8e93d0507192ae",
+      "identity": "https://arxiv.org/abs/2611.11971v1",
+      "main": "source-ebf78e8e93d0507192ae",
+      "citations": [
+        "2026-ai.md:491"
+      ],
+      "sources": [
+        {
+          "id": "source-ebf78e8e93d0507192ae",
+          "label": "Harness Matters: Measuring and Dissecting Security Resilience in Web Agents",
+          "url": "https://arxiv.org/abs/2611.11971v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:491"
+          ]
+        },
+        {
+          "id": "source-644a5157a82250179045",
+          "label": "Code artifact",
+          "preservation": "link-only",
+          "url": "https://github.com/Agrfeblve/WebTrapFarm",
+          "title": "WebTrapFarm code artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The paper footnote identifies this repository. Its primary README describes the benchmark and evaluation code, while explicitly excluding collected trajectories, result databases and fitted model artifacts. Code was not downloaded or run.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.11971v1",
+            "https://github.com/Agrfeblve/WebTrapFarm"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-b7f047a21339ad2b7621": {
+      "id": "research-b7f047a21339ad2b7621",
+      "identity": "https://arxiv.org/abs/2611.06039v1",
+      "main": "source-b7f047a21339ad2b7621",
+      "citations": [
+        "2026-ai.md:492"
+      ],
+      "sources": [
+        {
+          "id": "source-b7f047a21339ad2b7621",
+          "label": "Securing Web Agents with the Compile-Then-Execute Paradigm",
+          "url": "https://arxiv.org/abs/2611.06039v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:492"
+          ]
+        },
+        {
+          "id": "source-1ec02bd68561dd61fed5",
+          "label": "Research artifact",
+          "preservation": "link-only",
+          "url": "https://github.com/apechow/Baya",
+          "title": "Baya implementation and evaluation artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The authors identify this repository as the implemented system and evaluation artifact.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.06039v1",
+            "https://github.com/apechow/Baya"
+          ],
+          "basis": "reviewed-relationship"
+        },
+        {
+          "id": "source-d8de3d068873ec2e759e",
+          "label": "Earlier position paper (October revision)",
+          "preservation": "archive",
+          "url": "https://arxiv.org/abs/2605.14290v2",
+          "title": "Web Agents Should Adopt the Compile-and-Execute Paradigm",
+          "relation": "background",
+          "kind": "paper",
+          "reason": "The May position paper and its October revision already propose the architecture, typed SDKs, mock testing and trusted-signal recovery; the November paper adds implemented-system evaluation.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.06039v1",
+            "https://arxiv.org/abs/2605.14290v2"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-e7614d0cfb215caeda4c": {
+      "id": "research-e7614d0cfb215caeda4c",
+      "identity": "https://labs.boostsecurity.io/articles/nuget-restoring-trust/",
+      "main": "source-e7614d0cfb215caeda4c",
+      "citations": [
+        "2026-ai.md:493"
+      ],
+      "sources": [
+        {
+          "id": "source-e7614d0cfb215caeda4c",
+          "label": "NuGet: More Than You Bargained to Restore",
+          "url": "https://labs.boostsecurity.io/articles/nuget-restoring-trust/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:493"
+          ]
+        }
+      ]
+    },
+    "research-94d29e548c043927b70a": {
+      "id": "research-94d29e548c043927b70a",
+      "identity": "https://arxiv.org/abs/2611.04291v1",
+      "main": "source-94d29e548c043927b70a",
+      "citations": [
+        "2026-ai.md:494"
+      ],
+      "sources": [
+        {
+          "id": "source-94d29e548c043927b70a",
+          "label": "The Native Menace: Host-to-Browser Cross-Boundary Attacks via Native Messaging",
+          "url": "https://arxiv.org/abs/2611.04291v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:494"
+          ]
+        },
+        {
+          "id": "source-9d40af37a25a67753b05",
+          "label": "Research artifact",
+          "preservation": "link-only",
+          "url": "https://github.com/rownakulislam/NM_artifacts",
+          "title": "The Native Menace: Host-to-Browser Cross-Boundary Attacks via Native Messaging artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The paper identifies this as its research artifact; executable packages and datasets remain outbound. Repository identity corroborated; no examples were executed.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.04291v1",
+            "https://github.com/rownakulislam/NM_artifacts"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-0ae4cd3e91a6af5a4b8e": {
+      "id": "research-0ae4cd3e91a6af5a4b8e",
+      "identity": "https://arxiv.org/abs/2610.37467v1",
+      "main": "source-0ae4cd3e91a6af5a4b8e",
+      "citations": [
+        "2026-ai.md:495"
+      ],
+      "sources": [
+        {
+          "id": "source-0ae4cd3e91a6af5a4b8e",
+          "label": "Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms",
+          "url": "https://arxiv.org/abs/2610.37467v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:495"
+          ]
+        },
+        {
+          "id": "source-71ec0fea33ed10cc9590",
+          "label": "Research artifact",
+          "preservation": "link-only",
+          "url": "https://zenodo.org/records/22831655",
+          "title": "Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms artifact",
+          "relation": "same-work",
+          "kind": "dataset",
+          "reason": "The paper identifies this as its research artifact; executable packages and datasets remain outbound. The artifact landing page was unavailable during this review.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.37467v1",
+            "https://zenodo.org/records/22831655"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-4f9ea933a629450b4979": {
+      "id": "research-4f9ea933a629450b4979",
+      "identity": "https://arxiv.org/abs/2610.41181v1",
+      "main": "source-4f9ea933a629450b4979",
+      "citations": [
+        "2026-ai.md:496"
+      ],
+      "sources": [
+        {
+          "id": "source-4f9ea933a629450b4979",
+          "label": "AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers",
+          "url": "https://arxiv.org/abs/2610.41181v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:496"
+          ]
+        },
+        {
+          "id": "source-08262181a044924eac7a",
+          "label": "Research artifact",
+          "preservation": "link-only",
+          "url": "https://github.com/moizali01/AgentShield-SP27",
+          "title": "AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers artifact",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The paper identifies this as its research artifact; executable packages and datasets remain outbound. Repository identity corroborated; no examples were executed.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.41181v1",
+            "https://github.com/moizali01/AgentShield-SP27"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-5eae94c9cd8c9c508a7c": {
+      "id": "research-5eae94c9cd8c9c508a7c",
+      "identity": "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/",
+      "main": "source-5eae94c9cd8c9c508a7c",
+      "citations": [
+        "2026-ai.md:497"
+      ],
+      "sources": [
+        {
+          "id": "source-5eae94c9cd8c9c508a7c",
+          "label": "From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)",
+          "url": "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:497"
+          ]
+        },
+        {
+          "id": "source-7da568c5048f46b63ed2",
+          "label": "Research artifact",
+          "preservation": "link-only",
+          "url": "https://github.com/jburgess-r7/onlyoffice-2026-pocs",
+          "title": "ONLYOFFICE Docs research PoCs",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The article and repository identify the accompanying research artifact; executable examples remain outbound and were not run.",
+          "evidence": [
+            "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/",
+            "https://github.com/jburgess-r7/onlyoffice-2026-pocs"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-55fdb8dcc25e644c02fc": {
+      "id": "research-55fdb8dcc25e644c02fc",
+      "identity": "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/",
+      "main": "source-55fdb8dcc25e644c02fc",
+      "citations": [
+        "2026-ai.md:498"
+      ],
+      "sources": [
+        {
+          "id": "source-55fdb8dcc25e644c02fc",
+          "label": "GeoServer Pre-Authentication RCE via WFS and HSQLDB",
+          "url": "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:498"
+          ]
+        },
+        {
+          "id": "source-de9333fa5b79d68fab27",
+          "label": "Independent XInclude and SQLite chain",
+          "preservation": "archive",
+          "url": "https://labs.eye.security/unauthenticated-remote-code-execution-vulnerability-in-geoserver/",
+          "title": "Unauthenticated remote code execution vulnerability in GeoServer",
+          "relation": "analysis",
+          "kind": "article",
+          "reason": "Niels Teusink describes independent research using a different administrator-to-code-execution route; retain individual credit and tested versions.",
+          "evidence": [
+            "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/",
+            "https://labs.eye.security/unauthenticated-remote-code-execution-vulnerability-in-geoserver/"
+          ],
+          "basis": "reviewed-relationship"
+        },
+        {
+          "id": "source-159c5a0077347b408df1",
+          "label": "Schema-location and H2 chain",
+          "preservation": "archive",
+          "url": "https://wallesonmoura.com.br/2026/11/23/geoserver-unauth-xxe-to-rce.html",
+          "title": "GeoServer — From Unauthenticated XXE to RCE",
+          "relation": "analysis",
+          "kind": "article",
+          "reason": "The @ph0r3nsic account explains a different XXE entry, resolver overwrite and H2/JSP execution path. Shared product and remember-me stage do not make these documents identical.",
+          "evidence": [
+            "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/",
+            "https://wallesonmoura.com.br/2026/11/23/geoserver-unauth-xxe-to-rce.html"
+          ],
+          "basis": "reviewed-relationship"
+        },
+        {
+          "id": "source-9c217db02abcf1781e89",
+          "label": "Research artifact",
+          "preservation": "link-only",
+          "url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
+          "title": "GeoServer stored-query and HSQLDB chain PoC",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The article and repository identify the accompanying research artifact; executable examples remain outbound and were not run.",
+          "evidence": [
+            "https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/",
+            "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-543ba38e838b32e4822b": {
+      "id": "research-543ba38e838b32e4822b",
+      "identity": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
+      "main": "source-543ba38e838b32e4822b",
+      "citations": [
+        "2026-ai.md:499"
+      ],
+      "sources": [
+        {
+          "id": "source-543ba38e838b32e4822b",
+          "label": "World’s Largest Brands Infected With Malware Via Optimizely",
+          "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:499"
+          ]
+        }
+      ]
+    },
+    "research-b2c163cd3169fa76bdb5": {
+      "id": "research-b2c163cd3169fa76bdb5",
+      "identity": "https://blog.voorivex.team/is-hostname-validation-enough-unusual-oauth-attack-vectors",
+      "main": "source-b2c163cd3169fa76bdb5",
+      "citations": [
+        "2026-ai.md:500"
+      ],
+      "sources": [
+        {
+          "id": "source-b2c163cd3169fa76bdb5",
+          "label": "Is Hostname Validation Enough? Exploring Unusual OAuth Attack Vectors",
+          "url": "https://blog.voorivex.team/is-hostname-validation-enough-unusual-oauth-attack-vectors",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:500"
+          ]
+        }
+      ]
+    },
+    "research-acaf34ed93dee344d2a6": {
+      "id": "research-acaf34ed93dee344d2a6",
+      "identity": "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916",
+      "main": "source-acaf34ed93dee344d2a6",
+      "citations": [
+        "2026-ai.md:501"
+      ],
+      "sources": [
+        {
+          "id": "source-acaf34ed93dee344d2a6",
+          "label": "Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)",
+          "url": "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:501"
+          ]
+        },
+        {
+          "id": "source-2ac39f159cc0db25c722",
+          "label": "Earlier project-mount research",
+          "preservation": "archive",
+          "url": "https://www.endorlabs.com/learn/project-mount-symlink-traversal-in-brig-how-a-sandbox-reaches-host-directories-it-was-never-given",
+          "title": "Project mount symlink traversal in Brig: How a sandbox reaches host directories it was never given",
+          "relation": "background",
+          "kind": "article",
+          "reason": "The same author disclosed the symlink and secondary host-channel mechanism earlier. The later article contributes a copy-direction and path-position diagnostic matrix rather than a new symlink class.",
+          "evidence": [
+            "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916",
+            "https://www.endorlabs.com/learn/project-mount-symlink-traversal-in-brig-how-a-sandbox-reaches-host-directories-it-was-never-given"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-60460c51ffcbaa7143f0": {
+      "id": "research-60460c51ffcbaa7143f0",
+      "identity": "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
+      "main": "source-60460c51ffcbaa7143f0",
+      "citations": [
+        "2026-ai.md:502"
+      ],
+      "sources": [
+        {
+          "id": "source-60460c51ffcbaa7143f0",
+          "label": "Part 3/6 | How I Ended Up Turning a 22-Year-Old PostgreSQL Type-Confusion Primitive into RCE (CVE-2026-6460)",
+          "url": "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:502"
+          ],
+          "sequence": 3
+        },
+        {
+          "id": "source-cbbb85b0438a0d0ae041",
+          "label": "Earlier hardening-extension research",
+          "preservation": "archive",
+          "url": "https://mehmetince.net/part-2-6-breaking-the-superuser-guardrails-attacking-security-hardening-extensions-systemic-risks-in-the-managed-postgresql-industry/",
+          "title": "Part 2/6 | Breaking the Superuser Guardrails: Attacking Security-Hardening Extensions and Systemic Risks in the Managed PostgreSQL Industry",
+          "relation": "background",
+          "kind": "article",
+          "reason": "Explicitly linked series context or primary vendor confirmation; preserve its separate scope, date and credits.",
+          "evidence": [
+            "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
+            "https://mehmetince.net/part-2-6-breaking-the-superuser-guardrails-attacking-security-hardening-extensions-systemic-risks-in-the-managed-postgresql-industry/"
+          ],
+          "basis": "reviewed-relationship"
+        },
+        {
+          "id": "source-16e5b0dbd67fb0545dab",
+          "label": "Vendor advisory",
+          "preservation": "archive",
+          "url": "https://www.postgresql.org/support/security/CVE-2026-6460/",
+          "title": "CVE-2026-6460: PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code",
+          "relation": "same-work",
+          "kind": "article",
+          "reason": "Explicitly linked series context or primary vendor confirmation; preserve its separate scope, date and credits.",
+          "evidence": [
+            "https://mehmetince.net/part-3-6-how-i-ended-up-turning-a-22-year-old-postgresql-type-confusion-primitive-into-rce-cve-2026-6460/",
+            "https://www.postgresql.org/support/security/CVE-2026-6460/"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-12d335267f15d15b79fd": {
+      "id": "research-12d335267f15d15b79fd",
+      "identity": "https://arxiv.org/abs/2610.17457v1",
+      "main": "source-12d335267f15d15b79fd",
+      "citations": [
+        "2026-ai.md:503"
+      ],
+      "sources": [
+        {
+          "id": "source-12d335267f15d15b79fd",
+          "label": "BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views",
+          "url": "https://arxiv.org/abs/2610.17457v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:503"
+          ]
+        },
+        {
+          "id": "source-09cd5898aca0a88600a1",
+          "label": "Project",
+          "preservation": "link-only",
+          "url": "https://browsesafe.perplexity.ai/",
+          "title": "BrowseSafe++ project",
+          "relation": "same-work",
+          "kind": "project",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ],
+          "basis": "reviewed-relationship"
+        },
+        {
+          "id": "source-c9852f32185f1d3a010c",
+          "label": "Code",
+          "preservation": "link-only",
+          "url": "https://github.com/perplexityai/browsesafe-plus-plus",
+          "title": "BrowseSafe++ code",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ],
+          "basis": "reviewed-relationship"
+        },
+        {
+          "id": "source-f34a9f07767696f56375",
+          "label": "Dataset",
+          "preservation": "link-only",
+          "url": "https://huggingface.co/datasets/perplexity-ai/browsesafe-plus-plus",
+          "title": "BrowseSafe++ dataset",
+          "relation": "same-work",
+          "kind": "dataset",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ],
+          "basis": "reviewed-relationship"
+        },
+        {
+          "id": "source-c36d7567f643b8d86c15",
+          "label": "Leaderboard",
+          "preservation": "link-only",
+          "url": "https://huggingface.co/spaces/perplexity-ai/browsesafe-plus-plus-leaderboard",
+          "title": "BrowseSafe++ leaderboard",
+          "relation": "same-work",
+          "kind": "project",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ],
+          "basis": "reviewed-relationship"
+        },
+        {
+          "id": "source-825853089f6167f61288",
+          "label": "Written companion",
+          "preservation": "archive",
+          "url": "https://www.perplexity.ai/hub/blog/browsesafe-plus-plus",
+          "title": "BrowseSafe++",
+          "relation": "same-work",
+          "kind": "article",
+          "reason": "The paper and official project identify this companion. Code, data and interactive artifacts remain outbound; the English written article is kept distinct from its Malayalam localization.",
+          "evidence": [
+            "https://arxiv.org/abs/2610.17457v1",
+            "https://browsesafe.perplexity.ai/"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
+    },
+    "research-737643be1d843d2aba4c": {
+      "id": "research-737643be1d843d2aba4c",
+      "identity": "https://arxiv.org/abs/2610.38524v1",
+      "main": "source-737643be1d843d2aba4c",
+      "citations": [
+        "2026-ai.md:504"
+      ],
+      "sources": [
+        {
+          "id": "source-737643be1d843d2aba4c",
+          "label": "WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception",
+          "url": "https://arxiv.org/abs/2610.38524v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:504"
+          ]
+        }
+      ]
+    },
+    "research-5a63a04088ea25c02a14": {
+      "id": "research-5a63a04088ea25c02a14",
+      "identity": "https://arxiv.org/abs/2610.41272v1",
+      "main": "source-5a63a04088ea25c02a14",
+      "citations": [
+        "2026-ai.md:505"
+      ],
+      "sources": [
+        {
+          "id": "source-5a63a04088ea25c02a14",
+          "label": "ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents",
+          "url": "https://arxiv.org/abs/2610.41272v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:505"
+          ]
+        }
+      ]
+    },
+    "research-6a3310fd4ea40f603d1b": {
+      "id": "research-6a3310fd4ea40f603d1b",
+      "identity": "https://arxiv.org/abs/2611.25718v1",
+      "main": "source-6a3310fd4ea40f603d1b",
+      "citations": [
+        "2026-ai.md:506"
+      ],
+      "sources": [
+        {
+          "id": "source-6a3310fd4ea40f603d1b",
+          "label": "Hardening JavaScript Programs against LLM-Based Vulnerability Detection",
+          "url": "https://arxiv.org/abs/2611.25718v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:506"
+          ]
+        }
+      ]
+    },
+    "research-6a60f79345a6032bf3a8": {
+      "id": "research-6a60f79345a6032bf3a8",
+      "identity": "https://arxiv.org/abs/2611.25086v1",
+      "main": "source-6a60f79345a6032bf3a8",
+      "citations": [
+        "2026-ai.md:507"
+      ],
+      "sources": [
+        {
+          "id": "source-6a60f79345a6032bf3a8",
+          "label": "Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation",
+          "url": "https://arxiv.org/abs/2611.25086v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:507"
+          ]
+        }
+      ]
+    },
+    "research-ea0aa4395d6a75cf1aee": {
+      "id": "research-ea0aa4395d6a75cf1aee",
+      "identity": "https://hackerone.com/reports/3943339",
+      "main": "source-ea0aa4395d6a75cf1aee",
+      "citations": [
+        "2026-ai.md:508"
+      ],
+      "sources": [
+        {
+          "id": "source-ea0aa4395d6a75cf1aee",
+          "label": "One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML",
+          "url": "https://hackerone.com/reports/3943339",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:508"
+          ]
+        }
+      ]
+    },
+    "research-663940731505b9bfe612": {
+      "id": "research-663940731505b9bfe612",
+      "identity": "https://hackerone.com/reports/4035023",
+      "main": "source-663940731505b9bfe612",
+      "citations": [
+        "2026-ai.md:509"
+      ],
+      "sources": [
+        {
+          "id": "source-663940731505b9bfe612",
+          "label": "Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com addresses",
+          "url": "https://hackerone.com/reports/4035023",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:509"
+          ]
+        }
+      ]
+    },
+    "research-d8168458af962f3cc660": {
+      "id": "research-d8168458af962f3cc660",
+      "identity": "https://arxiv.org/abs/2611.22888v1",
+      "main": "source-d8168458af962f3cc660",
+      "citations": [
+        "2026-ai.md:510"
+      ],
+      "sources": [
+        {
+          "id": "source-d8168458af962f3cc660",
+          "label": "Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation",
+          "url": "https://arxiv.org/abs/2611.22888v1",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:510"
+          ]
+        },
+        {
+          "id": "source-3880db509485cb6d2e9e",
+          "label": "Artifact project",
+          "preservation": "link-only",
+          "url": "https://github.com/trustml-lab/stopping-is-not-the-limit",
+          "title": "Stopping Is Not the Limit artifact placeholder",
+          "relation": "same-work",
+          "kind": "code",
+          "reason": "The paper identifies this project. At review it contains a placeholder README and license with code promised later; no released implementation or reproduction is claimed.",
+          "evidence": [
+            "https://arxiv.org/abs/2611.22888v1",
+            "https://github.com/trustml-lab/stopping-is-not-the-limit"
+          ],
+          "basis": "reviewed-relationship"
+        }
+      ]
     }
   }
 }

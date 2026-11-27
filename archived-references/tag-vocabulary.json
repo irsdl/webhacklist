@@ -1,6 +1,7 @@
 {
  "aliases": {
   "arbitrary-file-write": "file-write",
+  "authentication-bypass": "auth-bypass",
   "authorization": "access-control",
   "code-execution": "rce",
   "cryptography": "crypto",
@@ -225,7 +226,7 @@
    "documents": 321
   },
   "auth-bypass": {
-   "documents": 438
+   "documents": 446
   },
   "authentication": {
    "documents": 6
@@ -263,14 +264,17 @@
   "browser": {
    "documents": 54
   },
+  "browser-api": {
+   "documents": 1
+  },
   "browser-automation": {
    "documents": 9
   },
   "browser-exploitation": {
-   "documents": 0
+   "documents": 1
   },
   "browser-extension": {
-   "documents": 100
+   "documents": 101
   },
   "browser-fingerprinting": {
    "documents": 36
@@ -303,7 +307,7 @@
    "documents": 5
   },
   "case-study": {
-   "documents": 348
+   "documents": 350
   },
   "cdn": {
    "documents": 63
@@ -318,7 +322,7 @@
    "documents": 41
   },
   "ci-cd": {
-   "documents": 45
+   "documents": 47
   },
   "cicd": {
    "documents": 2
@@ -396,7 +400,7 @@
    "documents": 31
   },
   "csp": {
-   "documents": 86
+   "documents": 88
   },
   "csp-bypass": {
    "documents": 2
@@ -428,6 +432,9 @@
   "deanonymization": {
    "documents": 29
   },
+  "deception": {
+   "documents": 1
+  },
   "deep-link": {
    "documents": 2
   },
@@ -444,7 +451,7 @@
    "documents": 3
   },
   "deserialization": {
-   "documents": 114
+   "documents": 119
   },
   "desktop-app": {
    "documents": 14
@@ -483,10 +490,10 @@
    "documents": 3
   },
   "dos": {
-   "documents": 141
+   "documents": 143
   },
   "dotnet": {
-   "documents": 81
+   "documents": 82
   },
   "drupal": {
    "documents": 15
@@ -507,7 +514,7 @@
    "documents": 20
   },
   "email": {
-   "documents": 65
+   "documents": 66
   },
   "embedded-device": {
    "documents": 12
@@ -639,10 +646,10 @@
    "documents": 264
   },
   "http2": {
-   "documents": 35
+   "documents": 37
   },
   "http3": {
-   "documents": 14
+   "documents": 15
   },
   "https": {
    "documents": 108
@@ -669,7 +676,7 @@
    "documents": 1
   },
   "info-leak": {
-   "documents": 709
+   "documents": 711
   },
   "information-flow": {
    "documents": 1
@@ -685,6 +692,9 @@
   },
   "insecure-defaults": {
    "documents": 1
+  },
+  "integer-overflow": {
+   "documents": 2
   },
   "integer-underflow": {
    "documents": 3
@@ -753,7 +763,7 @@
    "documents": 2
   },
   "llm": {
-   "documents": 71
+   "documents": 83
   },
   "llvm": {
    "documents": 2
@@ -763,6 +773,9 @@
   },
   "localhost": {
    "documents": 15
+  },
+  "logic-bug": {
+   "documents": 1
   },
   "magento": {
    "documents": 1
@@ -783,7 +796,7 @@
    "documents": 268
   },
   "memory-corruption": {
-   "documents": 44
+   "documents": 51
   },
   "memory-poisoning": {
    "documents": 2
@@ -846,7 +859,10 @@
    "documents": 1
   },
   "oauth": {
-   "documents": 101
+   "documents": 103
+  },
+  "obfuscation": {
+   "documents": 1
   },
   "object-injection": {
    "documents": 4
@@ -882,7 +898,7 @@
    "documents": 6
   },
   "path-traversal": {
-   "documents": 106
+   "documents": 109
   },
   "pdf": {
    "documents": 36
@@ -897,7 +913,7 @@
    "documents": 60
   },
   "php": {
-   "documents": 165
+   "documents": 168
   },
   "pki": {
    "documents": 2
@@ -905,8 +921,14 @@
   "policy-bypass": {
    "documents": 6
   },
+  "post-exploitation": {
+   "documents": 1
+  },
   "postgres": {
    "documents": 11
+  },
+  "postgresql": {
+   "documents": 3
   },
   "postmessage": {
    "documents": 47
@@ -924,7 +946,7 @@
    "documents": 61
   },
   "privacy": {
-   "documents": 18
+   "documents": 19
   },
   "privilege-escalation": {
    "documents": 153
@@ -933,7 +955,7 @@
    "documents": 3
   },
   "prompt-injection": {
-   "documents": 92
+   "documents": 100
   },
   "prototype-pollution": {
    "documents": 36
@@ -948,19 +970,19 @@
    "documents": 51
   },
   "race-condition": {
-   "documents": 46
+   "documents": 49
   },
   "rag": {
    "documents": 5
   },
   "rails": {
-   "documents": 18
+   "documents": 19
   },
   "rbac": {
    "documents": 1
   },
   "rce": {
-   "documents": 466
+   "documents": 476
   },
   "react": {
    "documents": 9
@@ -1008,13 +1030,13 @@
    "documents": 202
   },
   "saml": {
-   "documents": 25
+   "documents": 26
   },
   "sandbox": {
    "documents": 2
   },
   "sandbox-escape": {
-   "documents": 112
+   "documents": 114
   },
   "sanitizer-bypass": {
    "documents": 100
@@ -1030,6 +1052,9 @@
   },
   "security-misconfiguration": {
    "documents": 2
+  },
+  "security-testing": {
+   "documents": 3
   },
   "service-worker": {
    "documents": 18
@@ -1059,7 +1084,7 @@
    "documents": 2
   },
   "signature-verification": {
-   "documents": 3
+   "documents": 4
   },
   "skills": {
    "documents": 2
@@ -1119,7 +1144,7 @@
    "documents": 2
   },
   "supply-chain": {
-   "documents": 100
+   "documents": 104
   },
   "survey": {
    "documents": 20
@@ -1129,6 +1154,9 @@
   },
   "symfony": {
    "documents": 3
+  },
+  "symlink": {
+   "documents": 2
   },
   "test-runner": {
    "documents": 1
@@ -1158,7 +1186,7 @@
    "documents": 1
   },
   "type-confusion": {
-   "documents": 7
+   "documents": 10
   },
   "typosquatting": {
    "documents": 13
@@ -1179,13 +1207,13 @@
    "documents": 14
   },
   "url-parsing": {
-   "documents": 137
+   "documents": 138
   },
   "url-spoofing": {
    "documents": 12
   },
   "use-after-free": {
-   "documents": 8
+   "documents": 9
   },
   "user-enumeration": {
    "documents": 10
@@ -1257,17 +1285,17 @@
    "documents": 1
   },
   "xss": {
-   "documents": 467
+   "documents": 468
   },
   "xssi": {
    "documents": 1
   },
   "xxe": {
-   "documents": 46
+   "documents": 49
   },
   "yaml": {
    "documents": 3
   }
  },
- "updated": "2026-11-18T20:02:39+00:00"
+ "updated": "2026-11-27T20:52:42+00:00"
 }

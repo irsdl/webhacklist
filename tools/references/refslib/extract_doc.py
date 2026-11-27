@@ -384,7 +384,11 @@ FONT_DAMAGE_FLOOR = 3
 
 def font_damage(text):
     """How many glyphs this parser demonstrably failed to read."""
-    return len(LOST_GLYPH.findall(text)) + len(QUOTE_IN_WORD.findall(text))
+    # Subset fonts also encode ligatures as low control bytes. Sanitization
+    # later removes these, silently turning work\x03ows into workows and
+    # \x02rst into rst. Prefer the font-aware reader before that evidence is lost.
+    controls = re.findall(r"[\x00-\x08\x0b\x0c\x0e-\x1f](?=[A-Za-z])", text)
+    return len(LOST_GLYPH.findall(text)) + len(QUOTE_IN_WORD.findall(text)) + len(controls)
 
 
 # --- a ligature that left NO mark at all ------------------------------------
@@ -542,6 +546,16 @@ def pdf_to_markdown(data, title=""):
         if remapped:
             ok, reason = text_quality(remapped)
             if ok:
+                # A merged ToUnicode map can recover enough ordinary prose to
+                # pass the quality sample while still dropping fi/ff/fl across
+                # other fonts. A readable prose sample is not enough: apply
+                # the same whole-document glyph checks on this retry path.
+                lost, distinct = dropped_ligatures(remapped)
+                if (font_damage(remapped) >= FONT_DAMAGE_FLOOR
+                        or (lost >= DROPPED_LIGATURE_FLOOR and distinct >= 2)):
+                    raise ExternalPdfToolRequired(
+                        "the ToUnicode retry still contains damaged glyphs or "
+                        "dropped ligatures; use the font-aware PDF reader")
                 return _assemble(remapped.split("\f"), title)
         raise Unconvertible(
             "the extracted text is not readable prose: %s. The document's own "

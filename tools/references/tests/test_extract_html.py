@@ -65,6 +65,21 @@ PAGE = """
 """
 
 
+class TestTablePreservation(unittest.TestCase):
+    def test_block_cells_keep_columns_and_markdown_delimiter(self):
+        markup = ('<main><table><tr><th><p>Runtime</p></th><th>Limit</th></tr>'
+                  '<tr><td><p>PHP <code>8.5</code></p></td>'
+                  '<td><a href="/limit">1,024</a></td></tr></table></main>')
+        body = extract_html.candidates(markup, base_url='https://example.org/')[0].markdown
+        self.assertIn('| Runtime | Limit |\n| --- | --- |', body)
+        self.assertIn('| PHP `8.5` | [1,024](https://example.org/limit) |', body)
+
+    def test_payload_pipe_does_not_create_an_extra_column(self):
+        markup = '<main><table><tr><td>Pattern</td><td>Meaning</td></tr><tr><td><code>a|b</code></td><td>choice</td></tr></table></main>'
+        body = extract_html.candidates(markup)[0].markdown
+        self.assertIn('| `a\\|b` | choice |', body)
+
+
 class TestCandidates(unittest.TestCase):
     def setUp(self):
         self.candidates = extract_html.candidates(PAGE, base_url="https://example.org/post/")
@@ -427,6 +442,34 @@ class BlockquoteTests(unittest.TestCase):
 
     def test_an_empty_quote_emits_nothing(self):
         self.assertEqual("", self.quote("<blockquote>  </blockquote>"))
+
+
+class WebflowArticleTests(unittest.TestCase):
+    def test_article_excludes_consent_controls_and_surrounding_prompts(self):
+        page = ('<div>Essential cookies. Save and submit.</div>'
+                '<div>Summarize with AI</div>'
+                '<div class="blog-rich-text w-richtext"><h2>Root cause</h2>'
+                '<p>The second path fails containment.</p>'
+                '<pre>first();\nsecond();</pre>'
+                '<img src="/figure.png" alt="Boundary diagram"></div>'
+                '<div>Book a demo</div>')
+        found = extract_html.candidates(page, 'https://example.test/post')
+        article = next(c for c in found if c.name == 'precision')
+        self.assertIn('Root cause', article.markdown)
+        self.assertIn('first();\nsecond();', article.markdown)
+        self.assertIn('https://example.test/figure.png', article.markdown)
+        self.assertNotIn('cookies', article.markdown)
+        self.assertNotIn('Summarize', article.markdown)
+        self.assertNotIn('Book a demo', article.markdown)
+
+    def test_short_intro_does_not_replace_the_full_article(self):
+        page = ('<div class="text-rich-text is-resources-intro w-richtext">'
+                'A short introduction.</div>'
+                '<div class="blog-rich-text w-richtext">'
+                '<h2>Reproduction</h2><pre>controlled_input()</pre></div>')
+        article = next(c for c in extract_html.candidates(page) if c.name == 'precision')
+        self.assertIn('Reproduction', article.markdown)
+        self.assertIn('controlled_input()', article.markdown)
 
 
 class NearlyValidUtf8Tests(unittest.TestCase):

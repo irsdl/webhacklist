@@ -3,6 +3,7 @@
 from . import support  # noqa: F401
 
 import unittest
+from unittest import mock
 import zlib
 
 from refslib import extract_doc
@@ -18,6 +19,27 @@ def pdf_with(stream_text):
 REAL = (b"BT (Request smuggling past the front end lets an attacker reach the back.) Tj ET "
         b"BT (The front end forwards the smuggled prefix to the back end here-oh.) Tj ET "
         b"BT (This paragraph exists so the sample clears the word count floor easily.) Tj ET")
+
+
+class TestFontRepairRetry(unittest.TestCase):
+    def test_control_encoded_ligatures_are_not_silently_removed(self):
+        text = REAL.replace(b'smuggling', b'smu\x02ggling') * 20
+        with self.assertRaises(extract_doc.ExternalPdfToolRequired):
+            extract_doc.pdf_to_markdown(pdf_with(text))
+
+    def test_readable_retry_with_dropped_ligatures_requires_font_aware_reader(self):
+        retry = ('This specic method checks a conguration and reports a '
+                 'signicant difference in the browser behavior. ' * 12)
+        with mock.patch.object(extract_doc, '_retry_with_tounicode', return_value=retry):
+            with self.assertRaises(extract_doc.ExternalPdfToolRequired):
+                extract_doc.pdf_to_markdown(pdf_with(GIBBERISH))
+
+    def test_clean_remapped_prose_remains_usable(self):
+        retry = ('The browser sends a request and receives a response. '
+                 'The server checks the allowed origin before sharing data. ' * 12)
+        with mock.patch.object(extract_doc, '_retry_with_tounicode', return_value=retry):
+            text = extract_doc.pdf_to_markdown(pdf_with(GIBBERISH))
+        self.assertIn('checks the allowed origin', text)
 
 # What a custom /Differences or CID font produces when the encoding map is
 # ignored: the right shape, the right length, and not a word of it real.

@@ -42,7 +42,7 @@ Hand a file to the tool with `refs.py acquire --only <url>` after dropping it in
 or fix the route and re-run.
 
 
-684 reference(s) unresolved. 440 of them already have their raw bytes stored.
+687 reference(s) unresolved. 442 of them already have their raw bytes stored.
 
 ## http://0me.me/demo/IIS/IIS5.1_Authentication_Bypass.pdf
 
@@ -3356,6 +3356,14 @@ or fix the route and re-run.
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
 - Cited at: `2013.md:52`
 
+## https://arxiv.org/abs/2302.12173
+
+- Outcome: `broken-capture`
+- Kind: article
+- Reason: faulty capture: abstract landing page published at full depth instead of the linked paper; acquire the full paper and review text and figures (reported 2026-11-27)
+- What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
+- Cited at: `2023.md:53`
+
 ## https://arxiv.org/pdf/2201.01649v1.pdf
 
 - Outcome: `broken-capture`
@@ -5364,6 +5372,14 @@ or fix the route and re-run.
 - What would fix it: The fetch was refused. Try the browser ladder, or a capture.
 - Cited at: `2016-17.md:116`
 
+## https://www.perplexity.ai/hub/blog/browsesafe-plus-plus
+
+- Outcome: `failed` (no bytes stored)
+- Kind: unknown
+- Reason: http 403 on acquisition
+- What would fix it: The fetch was refused. Try the browser ladder, or a capture.
+- Cited at: `2026-ai.md:503`
+
 ## https://zenodo.org/records/20280317
 
 - Outcome: `failed` (no bytes stored)
@@ -5435,6 +5451,14 @@ or fix the route and re-run.
 - Reason: extraction produced 62 characters, below the floor
 - What would fix it: The page is built by JavaScript and the browser ladder could not settle it. Try saving the page by hand and importing it.
 - Cited at: `2023.md:59`
+
+## https://www.drupal.org/sa-core-2026-017
+
+- Outcome: `needs-browser`
+- Kind: unknown
+- Reason: extraction produced 228 characters, below the floor
+- What would fix it: The page is built by JavaScript and the browser ladder could not settle it. Try saving the page by hand and importing it.
+- Cited at: `2026-ai.md:483`
 
 ## https://zenodo.org/records/20762298
 
