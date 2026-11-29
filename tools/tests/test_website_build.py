@@ -11,6 +11,12 @@ SPEC.loader.exec_module(website_build)
 
 
 class WebsiteBuildTests(unittest.TestCase):
+    def test_cold_build_uses_the_provisioned_toolbox_image(self):
+        dockerfile = (ROOT / "website/Dockerfile.tests").read_text()
+        base_image = next(line.split()[1] for line in dockerfile.splitlines()
+                          if line.startswith("FROM "))
+        self.assertEqual(base_image, website_build.toolbox.IMAGE)
+
     def test_registry_line_endings_match_git_publication(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools/references"))
 from refslib import toolbox
 
-IMAGE = "webseclist-browser-tests:source-workers-4"
+IMAGE = "webseclist-browser-tests:source-workers-5"
 CROSS_IMAGE = "webseclist-browser-tests:cross-browser-1.55.0"
 BROWSERS = ("chromium", "chrome", "msedge", "firefox", "webkit")
 SUITES = ("smoke-test.mjs", "theme-test.mjs", "halloween-test.mjs", "halloween-immersion-test.mjs", "discovery-test.mjs", "shareable-discovery-test.mjs", "entrance-test.mjs", "saved-portability-test.mjs", "shortlist-browser-test.mjs", "installation-test.mjs", "review-browser-test.mjs", "pdf-state-test.mjs", "interface-test.mjs",

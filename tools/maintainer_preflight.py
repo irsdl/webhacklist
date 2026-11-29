@@ -15,9 +15,9 @@ from refslib import toolbox
 
 PLAYWRIGHT_VERSION = "1.55.0"
 AXE_VERSION = "4.13.0"
-CHROMIUM_IMAGE = "webseclist-browser-tests:source-workers-4"
+CHROMIUM_IMAGE = "webseclist-browser-tests:source-workers-5"
 CROSS_IMAGE = "webseclist-browser-tests:cross-browser-1.55.0"
-REFERENCE_IMAGE = "webseclist-reference-tests:source-workers-4"
+REFERENCE_IMAGE = "webseclist-reference-tests:source-workers-5"
 PACKAGE_FILES = {"playwright": ("index.mjs", "index.js"),
                  "playwright-core": ("index.mjs", "index.js"),
                  "axe-core": ("axe.min.js",)}

@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools/references"))
 from refslib import toolbox
 
-IMAGE = "webseclist-browser-tests:source-workers-4"
+IMAGE = "webseclist-browser-tests:source-workers-5"
 WORKER = r'''
 import base64, gzip, json, pathlib, shutil, subprocess, sys
 root = pathlib.Path('/tmp/work')
