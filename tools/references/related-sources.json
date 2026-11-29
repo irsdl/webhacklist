@@ -15,6 +15,169 @@
     }
   ],
   "groups": {
+    "https://cispa.de/en/research/publications/213253-trust-on-reload-securing-browser-based-end-to-end-encryption": {
+      "sources": [
+        {
+          "url": "https://syssec.cispa.de/papers/trust-on-reload-www2026.pdf",
+          "kind": "paper",
+          "relation": "same-work",
+          "label": "Full paper",
+          "preservation": "archive",
+          "reason": "The complete author-hosted conference paper provides the method, evaluation and limitations summarized by the institutional publication record.",
+          "evidence": [
+            "https://cispa.de/en/research/publications/213253-trust-on-reload-securing-browser-based-end-to-end-encryption",
+            "https://syssec.cispa.de/papers/trust-on-reload-www2026.pdf"
+          ]
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.18314630",
+          "kind": "code",
+          "relation": "same-work",
+          "label": "CodeSeal software record",
+          "preservation": "link-only",
+          "reason": "The authors identify this public software deposit in the paper.",
+          "evidence": [
+            "https://doi.org/10.1145/3774904.3792624"
+          ]
+        }
+      ],
+      "review": {
+        "checked": "2026-11-29",
+        "scope": "The complete 12-page author paper, institutional publication record and authors dated software deposit."
+      },
+      "main": "https://syssec.cispa.de/papers/trust-on-reload-www2026.pdf"
+    },
+    "https://research.mozilla.org/files/2026/11/large-Scale_measurement_and_real-world_mitigation_of_web_browser_fingerprinting_in_the_wild_extended_version.pdf": {
+      "sources": [
+        {
+          "url": "https://fingerprinting.study/appendix.html",
+          "kind": "dataset",
+          "relation": "same-work",
+          "label": "Web appendix",
+          "preservation": "link-only",
+          "reason": "The interactive appendix exposes additional breakdowns by platform and fingerprinter.",
+          "evidence": [
+            "https://fingerprinting.study/"
+          ]
+        },
+        {
+          "url": "https://fingerprinting.study/download.html",
+          "kind": "dataset",
+          "relation": "same-work",
+          "label": "Aggregate data",
+          "preservation": "link-only",
+          "reason": "The dataset page lists privacy-preserving downloads and explains suppression of rare values.",
+          "evidence": [
+            "https://fingerprinting.study/"
+          ]
+        },
+        {
+          "url": "https://docs.google.com/document/d/1m_j0BQEprQleRHZ7tVT7mG-krc8UA171GD5Vl6gZbL0/edit",
+          "kind": "article",
+          "relation": "background",
+          "label": "Data collection decision brief",
+          "preservation": "archive",
+          "reason": "The project links this 2023 decision brief to explain the collection design and privacy safeguards.",
+          "evidence": [
+            "https://fingerprinting.study/"
+          ]
+        },
+        {
+          "url": "https://blog.mozilla.org/security/2026/11/10/open-research-stronger-privacy-making-firefox-users-harder-to-fingerprint/",
+          "kind": "article",
+          "relation": "same-work",
+          "label": "Authors’ overview",
+          "preservation": "archive",
+          "reason": "Three paper authors explain the measured privacy changes and distinguish the published findings from Firefox’s earlier rollout.",
+          "evidence": [
+            "https://blog.mozilla.org/security/2026/11/10/open-research-stronger-privacy-making-firefox-users-harder-to-fingerprint/"
+          ]
+        },
+        {
+          "url": "https://fingerprinting.study/",
+          "kind": "project",
+          "relation": "same-work",
+          "label": "Project and data",
+          "preservation": "archive",
+          "reason": "The paper’s authors provide a guide to the measurements, extended appendix, aggregate data and an interactive browser comparison.",
+          "evidence": [
+            "https://fingerprinting.study/",
+            "https://blog.mozilla.org/security/2026/11/10/open-research-stronger-privacy-making-firefox-users-harder-to-fingerprint/"
+          ]
+        }
+      ]
+    },
+    "https://arxiv.org/abs/2604.06367v1": {
+      "sources": [
+        {
+          "url": "https://petsymposium.org/popets/2026/popets-2026-0140.pdf",
+          "kind": "paper",
+          "relation": "alternate",
+          "label": "Proceedings version",
+          "preservation": "archive",
+          "reason": "The project links this expanded proceedings edition, which reports additional experiments after the original preprint.",
+          "evidence": [
+            "https://wiscprivacy.com/webspeval/"
+          ]
+        },
+        {
+          "url": "https://drive.google.com/file/d/1RmeJtUv3LBITJ5YQL6fRz8i-GAxsyMiM/view",
+          "kind": "slides",
+          "relation": "same-work",
+          "label": "Presentation slides",
+          "preservation": "archive",
+          "reason": "The authors link these PETS slides, whose title page names the paper and the four authors.",
+          "evidence": [
+            "https://wiscprivacy.com/webspeval/"
+          ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1TP0GQwCtWg",
+          "kind": "video",
+          "relation": "same-work",
+          "label": "Conference talk",
+          "preservation": "link-only",
+          "reason": "The authors identify this PETS recording as their talk, and the conference channel confirms the title.",
+          "evidence": [
+            "https://wiscprivacy.com/webspeval/"
+          ]
+        },
+        {
+          "url": "https://zenodo.org/records/21292894",
+          "kind": "dataset",
+          "relation": "same-work",
+          "label": "Versioned dataset and code",
+          "preservation": "link-only",
+          "reason": "The deposited conference artifact provides an independently versioned copy of the benchmark materials.",
+          "evidence": [
+            "https://wiscprivacy.com/webspeval/"
+          ]
+        },
+        {
+          "url": "https://wiscprivacy.com/webspeval/",
+          "kind": "project",
+          "relation": "same-work",
+          "label": "Project and later results",
+          "preservation": "archive",
+          "reason": "The authors’ project page describes the benchmark and reports results from a later revision of the study.",
+          "evidence": [
+            "https://wiscprivacy.com/webspeval/"
+          ]
+        },
+        {
+          "url": "https://github.com/wi-pi/webspeval_code",
+          "kind": "code",
+          "relation": "same-work",
+          "label": "Code and dataset",
+          "preservation": "link-only",
+          "reason": "The project identifies this repository as its benchmark implementation and task dataset.",
+          "evidence": [
+            "https://wiscprivacy.com/webspeval/",
+            "https://github.com/wi-pi/webspeval_code"
+          ]
+        }
+      ]
+    },
     "https://portswigger.net/research/smashing-the-token-limit": {
       "sources": [
         {
@@ -18353,6 +18516,78 @@
           ]
         }
       ]
+    },
+    "https://depi.security/blog/20261111-backdooring-codex/": {
+      "main": "https://depi.security/blog/20261111-backdooring-codex/",
+      "sources": [
+        {
+          "url": "https://bugcrowd.com/disclosures/3c0e5972-74ad-46a3-ab56-169db3d4c66f/backdooring-the-next-release-of-codex-through-github-action-pipeline-exploit-chaining",
+          "kind": "article",
+          "relation": "same-work",
+          "label": "Earlier public disclosure",
+          "preservation": "archive",
+          "reason": "Earlier same-work public disclosure dated 29 September 2026, individually credited to W0rty; the November article provides the fuller technical account.",
+          "evidence": [
+            "https://bugcrowd.com/disclosures/3c0e5972-74ad-46a3-ab56-169db3d4c66f/backdooring-the-next-release-of-codex-through-github-action-pipeline-exploit-chaining",
+            "https://depi.security/blog/20261111-backdooring-codex/"
+          ]
+        }
+      ],
+      "review": {
+        "checked": "2026-11-29",
+        "scope": "Full November article and earlier dated Bugcrowd public disclosure."
+      }
+    },
+    "https://lfysec.github.io/paper/bacagent-ccs26.pdf": {
+      "main": "https://lfysec.github.io/paper/bacagent-ccs26.pdf",
+      "sources": [
+        {
+          "url": "https://github.com/LFYSec/BACAgent",
+          "kind": "code",
+          "relation": "same-work",
+          "label": "Project repository",
+          "preservation": "link-only",
+          "reason": "Repository explicitly referenced by the paper; no executable artifacts were downloaded or run.",
+          "evidence": [
+            "https://lfysec.github.io/paper/bacagent-ccs26.pdf"
+          ]
+        }
+      ],
+      "review": {
+        "checked": "2026-11-29",
+        "scope": "Complete paper and dated author-side repository/site provenance."
+      }
+    },
+    "https://xz.aliyun.com/news/93265": {
+      "sources": [
+        {
+          "url": "https://github.com/capricorn86/happy-dom/security/advisories/GHSA-c8p4-j97h-3vg8",
+          "kind": "advisory",
+          "relation": "background",
+          "label": "Original advisory",
+          "preservation": "link-only",
+          "reason": "Earlier disclosure of the default resource-loading SSRF addressed by the fix analyzed in this article.",
+          "evidence": [
+            "https://xz.aliyun.com/news/93265"
+          ]
+        },
+        {
+          "url": "https://github.com/0417jinze-glitch/xianzhi_article/tree/main/CVE-2026-118660/attachments",
+          "kind": "code",
+          "relation": "same-work",
+          "label": "Article attachments",
+          "preservation": "link-only",
+          "reason": "Source-linked supporting examples; retained as a link without downloading or executing programs.",
+          "evidence": [
+            "https://xz.aliyun.com/news/93265"
+          ]
+        }
+      ],
+      "main": "https://xz.aliyun.com/news/93265",
+      "review": {
+        "checked": "2026-11-29",
+        "scope": "Complete original article, earlier advisory, preserved article figures and separately validated English translation."
+      }
     }
   }
 }

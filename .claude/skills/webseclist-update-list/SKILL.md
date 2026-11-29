@@ -134,8 +134,9 @@ This also applies to a completed catch-up with no additions.
 A disjoint explicit-range review does not claim coverage of the intervening
 period. A partial run must retain the previous checkpoint and coverage notices.
 For each website sync, set `syncedAt` to the actual sync date and `notice` to only
-`Last synced: D Month YYYY.`. This is independent of research coverage; never add
-review details, judging, backlog or lifecycle prose to the website banner.
+`Last synced: D Month YYYY.`. This first paragraph is independent of research coverage; never add review,
+judging or backlog details to it. Preserve the separate second paragraph explaining
+the independent AI collection, its unofficial status and its lifecycle.
 
 Read `../webseclist-refresh-website/SKILL.md` and perform its local rebuild and
 validation after archive changes. Generated `website/data/` stays ignored.

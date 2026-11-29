@@ -74,9 +74,14 @@ test("annual participation and freeze states use explicit metadata and an inject
     run("YEAR_RECORDS = [record]");
     const notice = run("preliminaryNotice('2026-ai', new Date('2026-12-21T00:00:00Z'))");
     assert.match(notice,new RegExp(`data-collection-stage="${stage}"`));
-    assert.equal(notice.replace(/<[^>]*>/g,""),year.notice,"The banner contains only the last sync date in every lifecycle stage");
+    assert.ok(notice.includes(`<span class="collection-sync">${year.notice}</span>`),"Keep the first paragraph sync-only");
+    assert.match(notice,/class="collection-context">This is an independent, AI-assisted research collection, not the official final list/);
+    assert.match(notice,/incomplete, unranked and not community-vetted/);
+    assert.match(notice,/1 January 2027/);
+    assert.match(notice,/two weeks after PortSwigger announces the winners/);
     const frozen = run("preliminaryNotice('2026-ai', new Date('2027-01-01T00:00:00Z'))");
-    assert.equal(frozen.replace(/<[^>]*>/g,""),year.notice);
+    assert.ok(frozen.includes(`<span class="collection-sync">${year.notice}</span>`));
+    assert.match(frozen,/This collection is frozen from 1 January 2027/);
   }
   context.record = structuredClone(year);
   run("YEAR_RECORDS = [record]");
@@ -92,8 +97,9 @@ test("annual participation and freeze states use explicit metadata and an inject
   assert.equal(run("officialImportNotBefore(record)"),"2027-01-29T10:00:00.000Z");
   const waiting = run("preliminaryNotice('2026-ai', new Date('2027-01-29T09:59:59Z'))");
   assert.match(waiting,/data-collection-stage="results-announced"/);
-  assert.equal(waiting.replace(/<[^>]*>/g,""),year.notice);
-  assert.equal(run("preliminaryNotice('2026-ai', new Date('2027-01-29T10:00:00Z'))").replace(/<[^>]*>/g,""),year.notice);
+  assert.ok(waiting.includes(`<span class="collection-sync">${year.notice}</span>`));
+  assert.match(waiting,/no earlier than 29 January 2027/);
+  assert.match(run("preliminaryNotice('2026-ai', new Date('2027-01-29T10:00:00Z'))"),/waiting period has ended; the results import is pending/);
   const final = {...structuredClone(context.record),id:"2026",status:"final",ranked:true};
   assert.throws(()=>validateLifecycle({id:"2026",status:"final",ranked:true},{years:[],delayedOfficialImports:["2026"]}),/delayed-import lifecycle evidence/);
   final.lifecycle.stage = "official-results";

@@ -43,6 +43,89 @@
   "author_copies": [],
   "canonical_sources": [],
   "decisions": {
+    "https://cispa.de/en/research/publications/213253-trust-on-reload-securing-browser-based-end-to-end-encryption": {
+      "authors": [
+        "Simon Schwarz",
+        "Florian Bauckholt",
+        "Leon Trampert"
+      ],
+      "title": "Trust on Reload: Securing Browser-Based End-to-End Encryption (institutional publication record)",
+      "publisher": "CISPA Helmholtz Center for Information Security",
+      "published": "2026-04-12"
+    },
+    "https://arxiv.org/abs/2604.06367v1": {
+      "authors": [
+        "Guruprasad Viswanathan Ramesh",
+        "Asmit Nayak",
+        "Basieem Siddique",
+        "Kassem Fawaz"
+      ],
+      "publisher": "arXiv"
+    },
+    "https://petsymposium.org/popets/2026/popets-2026-0140.pdf": {
+      "title": "WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks (Proceedings paper)",
+      "authors": [
+        "Guruprasad Viswanathan Ramesh",
+        "Asmit Nayak",
+        "Basieem Siddique",
+        "Kassem Fawaz"
+      ],
+      "publisher": "Proceedings on Privacy Enhancing Technologies"
+    },
+    "https://drive.google.com/file/d/1RmeJtUv3LBITJ5YQL6fRz8i-GAxsyMiM/view": {
+      "title": "WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks (Slides)",
+      "authors": [
+        "Guruprasad Viswanathan Ramesh",
+        "Asmit Nayak",
+        "Basieem Siddique",
+        "Kassem Fawaz"
+      ],
+      "publisher": "Privacy Enhancing Technologies Symposium"
+    },
+    "https://wiscprivacy.com/webspeval": {
+      "authors": [
+        "Guruprasad Viswanathan Ramesh",
+        "Asmit Nayak",
+        "Basieem Siddique",
+        "Kassem Fawaz"
+      ],
+      "publisher": "WI-PI Lab"
+    },
+    "https://research.mozilla.org/files/2026/11/large-Scale_measurement_and_real-world_mitigation_of_web_browser_fingerprinting_in_the_wild_extended_version.pdf": {
+      "authors": [
+        "Tom Ritter",
+        "Fatih Kilic",
+        "Frederik Braun",
+        "Elisa Luo",
+        "Geoffrey M. Voelker",
+        "Stefan Savage",
+        "Christoph Kerschbaumer"
+      ],
+      "publisher": "Mozilla Research"
+    },
+    "https://blog.mozilla.org/security/2026/11/10/open-research-stronger-privacy-making-firefox-users-harder-to-fingerprint": {
+      "authors": [
+        "Tom Ritter",
+        "Frederik Braun",
+        "Christoph Kerschbaumer"
+      ],
+      "publisher": "Mozilla Security Blog"
+    },
+    "https://fingerprinting.study/": {
+      "authors": [
+        "Tom Ritter",
+        "Fatih Kilic",
+        "Frederik Braun",
+        "Elisa Luo",
+        "Geoffrey M. Voelker",
+        "Stefan Savage",
+        "Christoph Kerschbaumer"
+      ]
+    },
+    "https://docs.google.com/document/d/1m_j0BQEprQleRHZ7tVT7mG-krc8UA171GD5Vl6gZbL0/edit": {
+      "title": "Decision Brief - Collect User Hardware Characteristics",
+      "publisher": "Mozilla"
+    },
     "https://www.armadin.com/blog-posts/compromising-cleo-harmony-a-saml-bypass-chain-to-arbitrary-code-execution": {
       "title": "Compromising Cleo Harmony: A SAML Bypass Chain to Arbitrary Code Execution",
       "authors": [
@@ -10665,6 +10748,100 @@
       ],
       "publisher": "arXiv",
       "published": "2026-11-17"
+    },
+    "https://lfysec.github.io/paper/bacagent-ccs26.pdf": {
+      "outcome": "archive",
+      "class": "research",
+      "title": "BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications",
+      "authors": [
+        "Fengyu Liu",
+        "Yuan Zhang",
+        "Zheng Lou",
+        "Tian Chen",
+        "Youkun Shi",
+        "Jiarun Dai",
+        "Enhao Li",
+        "Guangyu Zhou",
+        "Zhongfu Su",
+        "Zequn Fang"
+      ],
+      "publisher": "ACM CCS",
+      "reason": "Full author paper; printed title and complete byline verified under the source-review workflow."
+    },
+    "https://syssec.cispa.de/papers/trust-on-reload-www2026.pdf": {
+      "outcome": "archive",
+      "class": "research",
+      "title": "Trust on Reload: Securing Browser-Based End-to-End Encryption (Paper)",
+      "authors": [
+        "Simon Schwarz",
+        "Florian Bauckholt",
+        "Leon Trampert"
+      ],
+      "publisher": "ACM Web Conference",
+      "reason": "Full author paper; printed title and complete byline verified under the source-review workflow."
+    },
+    "https://site.guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked": {
+      "outcome": "archive",
+      "class": "research",
+      "reason": "Complete primary source assessed under the private research-review workflow.",
+      "title": "CartJacked — One in 195 Online Shops We Scanned Was Hijacked. A Month Later, Most Still Were.",
+      "authors": [
+        "Yuval Barkan"
+      ],
+      "publisher": "Guardio Labs",
+      "published": "2026-11-09",
+      "language": "en"
+    },
+    "https://doi.org/10.3390/electronics15143049": {
+      "outcome": "archive",
+      "class": "research",
+      "reason": "Complete primary source assessed under the private research-review workflow.",
+      "title": "The Blind Spot of Extension Security: WebAssembly–JavaScript Collaborative Attacks on Chrome",
+      "authors": [
+        "Yeongmin Moon",
+        "Minhyuk Hong",
+        "Jeman Park"
+      ],
+      "publisher": "MDPI Electronics",
+      "published": "2026-07-11",
+      "language": "en"
+    },
+    "https://xz.aliyun.com/news/93265": {
+      "outcome": "archive",
+      "class": "research",
+      "reason": "Complete primary source assessed under the private research-review workflow.",
+      "title": "CVE-2026-118660：happy-dom 服务端 SSRF 全链路分析",
+      "authors": [
+        "北斗"
+      ],
+      "publisher": "先知社区",
+      "published": "2026-11-12",
+      "language": "zh"
+    },
+    "https://depi.security/blog/20261111-backdooring-codex/": {
+      "outcome": "archive",
+      "class": "research",
+      "title": "Backdooring the next release of Codex through GitHub Action pipeline exploit chaining",
+      "authors": [
+        "Pierre Martin (Worty)",
+        "Garance de la Brosse (Madder)"
+      ],
+      "publisher": "DePi",
+      "published": "2026-11-11",
+      "language": "en",
+      "reason": "Complete original article assessed under the private research-review workflow; preserve all source evidence inertly."
+    },
+    "https://bugcrowd.com/disclosures/3c0e5972-74ad-46a3-ab56-169db3d4c66f/backdooring-the-next-release-of-codex-through-github-action-pipeline-exploit-chaining": {
+      "outcome": "archive",
+      "class": "research",
+      "title": "Backdooring the next release of Codex through GitHub Action pipeline exploit chaining (Earlier public disclosure)",
+      "authors": [
+        "W0rty"
+      ],
+      "publisher": "Bugcrowd",
+      "published": "2026-09-29",
+      "language": "en",
+      "reason": "Earlier same-work written disclosure; separately credited from the later full article."
     }
   },
   "mirror_sources": [],

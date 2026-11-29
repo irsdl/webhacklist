@@ -1,12 +1,13 @@
 # Repository rules
 
-- **Keep website sync banners minimal.** User preference confirmed on 27 November
-  2026: every theme and static collection page shows only `Last synced: D Month
-  YYYY.` in its collection banner. Record the actual sync date as `syncedAt` in
+- **Keep sync dates concise and preserve the collection explanation.** User
+  preference clarified on 29 November 2026: the first paragraph of every theme's
+  preliminary banner and static collection page contains only `Last synced:
+  D Month YYYY.`. Keep the second paragraph explaining that this is an independent
+  AI-assisted collection, not the official final list, with its freeze and official
+  results transition. Record the actual sync date as `syncedAt` in
   `website/archive-years.json`; keep `asOf` as the separate research coverage
-  checkpoint. Do not append coverage, judging, backlog or lifecycle prose to the
-  banner during future updates. Preserve collection status and lifecycle rules
-  in their own metadata and repository documentation.
+  checkpoint. Do not add coverage, judging or backlog details to the sync message.
 
 - **Choose the task-specific workflow.** See [the skill catalogue](docs/skills.md)
   for responsibilities, renamed commands and harness discovery paths. Maintain

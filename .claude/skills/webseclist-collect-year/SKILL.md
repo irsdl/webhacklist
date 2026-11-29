@@ -250,7 +250,8 @@ spaces after the dash. Wrap any URL containing parentheses in angle brackets,
 
 ### 7. Restamp the published banner
 
-The website displays only the last sync date from `website/archive-years.json`.
+The website displays the last sync date from `website/archive-years.json` in its
+first paragraph, followed by a separate explanation of the independent AI collection.
 Research coverage is a separate checkpoint and must stay accurate even when a
 partial sweep produces a new website sync.
 
@@ -260,8 +261,10 @@ So whenever a sweep adds, removes or re-dates a lead, update that year's record:
   previous checkpoint when a partial or disjoint sweep leaves coverage gaps.
 - `syncedAt` - the actual website sync date, independently of coverage.
 - `notice` - only `Last synced: D Month YYYY.`, matching `syncedAt`. Keep this
-  banner identical across all themes and static collection pages. Never append
-  coverage, judging, backlog or lifecycle details.
+  sync paragraph identical across all themes and static collection pages. Never
+  append coverage, judging or backlog details to it. Keep the separate second
+  paragraph explaining that this independent AI collection is not the official
+  final list, with its freeze and official-results transition.
 
 Then run the `webseclist-refresh-website` skill to regenerate `website/data/`.
 Keep research coverage explanations in the year list and private sweep notes;

@@ -18,11 +18,11 @@ Curating the year lists themselves is a separate job. This folder is generated
 by `tools/references/refs.py` from those lists and never edits them.
 
 
-2645 reference(s) archived across 20 year list(s). 2483 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
+2661 reference(s) archived across 20 year list(s). 2499 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
 
 Three more lists complete the picture: [document-gaps.md](document-gaps.md) is everything we WANT and do not have, [excluded.md](excluded.md) is everything the archive deliberately keeps no document for, with the reason, and [store-gaps.md](store-gaps.md) is the archived references whose stored bytes have since gone missing.
 
-## 2026-ai (652)
+## 2026-ai (668)
 
 | Reference | Kind | Publisher | Year | Grade | Cited |
 |---|---|---|---|---|---|
@@ -122,6 +122,8 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [AWS公式SDKにも存在した、署名付きURLにおけるパストラバーサル](md/2026-ai/2026-gmo-flatt-security-blog-awssdkurl.md) · [English](md/2026-ai/2026-gmo-flatt-security-blog-awssdkurl_translate.md) | article | GMO Flatt Security Blog | 2026 | research | 1 |
 | [Azure’s Weakest Link - Five Full Cross-Tenant Compromises](md/2026-ai/2026-binary-security-as-azures-weakest-link-five-full-cross-tenant-compromises.md) | article | Binary Security AS | 2026 | research | 1 |
 | [Azure’s Weakest Link - Full Cross-Tenant Compromise](md/2026-ai/2025-binary-security-as-azures-weakest-link-full-cross-tenant-compromise.md) | article | Binary Security AS | 2025 | research | 1 |
+| [Backdooring the next release of Codex through GitHub Action pipeline exploit chaining](md/2026-ai/2026-depi-backdooring-next-release-codex-through-github-action-chaining.md) | article | DePi | 2026 | research | 1 |
+| [Backdooring the next release of Codex through GitHub Action pipeline exploit chaining (Earlier public disclosure)](md/2026-ai/bugcrowd-backdooring-next-release-codex-through-github-action-disclosure.md) | article | Bugcrowd | 2026 | research | 1 |
 | [Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)](md/2026-ai/2026-watchtowr-labs-barracuda-networks-your-new-best-friend-barracuda-111560.md) | article | watchTowr Labs | 2026 | research | 1 |
 | [Before the first prompt: Code execution paths in trusted coding-agent projects](md/2026-ai/2026-datadog-security-labs-before-first-prompt-code-execution-paths-projects.md) | article | Datadog Security Labs | 2026 | research | 1 |
 | [Beltdown2: Escaping the Cursor CLI sandbox — Accomplish Blog](md/2026-ai/2026-accomplish-beltdown2-escaping-cursor-cli-sandbox-accomplish-blog.md) | article | Accomplish | 2026 | research | 1 |
@@ -154,6 +156,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Cache Me, Catch You: Cache Related Security Threats in LLM Serving Frameworks](md/2026-ai/ndss-symposium-cache-me-catch-you-cache-related-security-threats-llm-frameworks.md) | article | NDSS Symposium |  | research | 1 |
 | [Can AI do novel security research? Meet the HTTP Terminator](md/2026-ai/2026-portswigger-research-can-ai-do-novel-security-research-meet-http-terminator.md) | article | PortSwigger Research | 2026 | research | 1 |
 | [CargoWise WebTracker — The Keys Were in the Cargo](md/2026-ai/searchlight-cyber-cargowise-webtracker-keys-cargo.md) | article | Searchlight Cyber |  | research | 1 |
+| [CartJacked — One in 195 Online Shops We Scanned Was Hijacked. A Month Later, Most Still Were.](md/2026-ai/2026-guardio-labs-cartjacked-one-195-online-shops-we-scanned-hijacked-still.md) | article | Guardio Labs | 2026 | research | 1 |
 | [Casse-Spip - From an Unauthenticated SQL Injection to Remote Command Execution](md/2026-ai/blog-lexfo-fr-casse-spip-unauthenticated-sql-injection-remote-command-execution.md) | article | blog.lexfo.fr |  | research | 1 |
 | [Caught in the Octopus Trap: Unauthenticated RCE in Argo CD](md/2026-ai/synacktiv-caught-octopus-trap-unauthenticated-rce-argo-cd.md) | article | Synacktiv |  | research | 1 |
 | [CDN Tsunami: Exploiting HTTP/3-HTTP/1.1 Conversion for DoS Attacks](md/2026-ai/arxiv-cdn-tsunami-exploiting-http-3-http-1-1-conversion-dos-attacks.md) | article | arXiv |  | research | 1 |
@@ -194,6 +197,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [CRLF-Powered Desync Attacks: Beheading HTTP Streams](md/2026-ai/2026-t0xodiles-blog-crlf-powered-desync-attacks-beheading-http-streams.md) | article | t0xodile’s blog | 2026 | research | 1 |
 | [Cruising for Shells in Flowise](md/2026-ai/elttam-cruising-shells-flowise.md) | article | elttam |  | research | 1 |
 | [CSS: the bomb inside your inbox](md/2026-ai/2026-portswigger-research-css-bomb-inside-your-inbox.md) | article | PortSwigger Research | 2026 | research | 2 |
+| [CVE-2026-118660：happy-dom 服务端 SSRF 全链路分析](md/2026-ai/cve-2026-118660-happy-dom-ssrf.md) · [English](md/2026-ai/cve-2026-118660-happy-dom-ssrf_translate.md) | article | 先知社区 | 2026 | research | 1 |
 | [CVE-2026-21876: Multipart Charset Validation Bypass in OWASP CRS](md/2026-ai/2026-habr-cve-2026-21876-multipart-charset-validation-bypass-owasp-crs.md) · [English](md/2026-ai/2026-habr-cve-2026-21876-multipart-charset-validation-bypass-owasp-crs_translate.md) | article | Habr | 2026 | research | 1 |
 | [CVE-2026-22200: Ticket to Shell in osTicket](md/2026-ai/2026-horizon3-cve-2026-22200-ticket-shell-osticket.md) | article | Horizon3.ai | 2026 | research | 1 |
 | [CVE-2026-23870: A Single POST Freezes Any Next.js Server](md/2026-ai/2026-simon-koeck-cve-2026-23870-single-post-freezes-any-next-js-server.md) | article | Simon Koeck | 2026 | research | 1 |
@@ -304,6 +308,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Kubernetes Remote Code Execution Via Nodes/Proxy GET Permission](md/2026-ai/graham-helton-kubernetes-remote-code-execution-nodes-proxy-get-permission.md) | article | Graham Helton |  | research | 1 |
 | [KYC: Bypass age verification using generative video models](md/2026-ai/synacktiv-kyc-bypass-age-verification-using-generative-video-models.md) | article | Synacktiv |  | research | 1 |
 | [L3akCTF 2026: Squid](md/2026-ai/jorian-woltjer-l3akctf-2026-squid.md) | article | Jorian Woltjer |  | research | 1 |
+| [Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild](md/2026-ai/fingerprinting-study-large-scale-measurement-real-world-mitigation-web-wild.md) | article | fingerprinting.study |  | research | 1 |
 | [Leaking Meta FXAuth Token leading to 2 click Account Takeover](md/2026-ai/2026-youssef-sammouda-sam0-personal-blog-leaking-meta-fxauth-token-takeover.md) | article | Youssef Sammouda (sam0) personal blog | 2026 | research | 1 |
 | [Leaky Avatar](md/2026-ai/2026-bl0rph-leaky-avatar.md) | article | bl0rph | 2026 | research | 1 |
 | [LG webOS sync-demo Preauth RCE](md/2026-ai/lg-webos-sync-demo-preauth-rce.md) | article | SSD Secure Disclosure | 2026 | research | 1 |
@@ -350,6 +355,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML](md/2026-ai/2026-hackerone-one-click-cross-account-javascript-execution-steals-victim-html.md) | article | HackerOne | 2026 | research | 1 |
 | [Open and Shut: Remote Code Execution in opencode via MCP OAuth](md/2026-ai/2026-pillar-security-open-shut-remote-code-execution-opencode-mcp-oauth.md) | article | Pillar Security | 2026 | research | 1 |
 | [Open Build Service, one year later: command execution through Mercurial argument injection](md/2026-ai/2026-fenrisk-open-build-service-one-year-later-command-execution-injection.md) | article | Fenrisk | 2026 | research | 1 |
+| [Open research, stronger privacy: Making Firefox users harder to fingerprint](md/2026-ai/mozilla-security-blog-open-research-stronger-privacy-making-firefox-fingerprint.md) | article | Mozilla Security Blog |  | research | 1 |
 | [OpenAI Codex Command Injection Vulnerability](md/2026-ai/beyondtrust-openai-codex-command-injection-vulnerability.md) | article | BeyondTrust |  | research | 1 |
 | [Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com addresses](md/2026-ai/2026-hackerone-ordinary-hey-user-can-make-hey-originate-authenticated-addresses.md) | article | HackerOne | 2026 | research | 1 |
 | [Our response to four SAML vulnerabilities, from report to remediation](md/2026-ai/workos-com-saml-vulnerability-report-remediation.md) | article | WorkOS | 2026 | research | 1 |
@@ -474,6 +480,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Three 0-Day Vulnerabilities in Adminer](md/2026-ai/2026-voorivex-three-0-day-vulnerabilities-adminer.md) | article | Voorivex | 2026 | research | 1 |
 | [Three Bugs Walk Into a PDF: Prototype Pollution, Served Cold](md/2026-ai/star-labs-three-bugs-walk-pdf-prototype-pollution-served-cold.md) | article | STAR Labs |  | research | 1 |
 | [ToFu: Exploiting and Fuzzing the LLM-Orchestrator-Tool Trust Boundary](md/2026-ai/tofu-exploiting-fuzzing-llm-orchestrator-tool-trust-boundary.md) | article | arXiv | 2026 | research | 1 |
+| [Trust on Reload: Securing Browser-Based End-to-End Encryption (institutional publication record)](md/2026-ai/cispa-helmholtz-center-for-information-security-trust-reload-securing-record.md) | article | CISPA Helmholtz Center for Information Security | 2026 | research | 1 |
 | [Trust Transitions in Email: When Sanitizers and CSS Engines Disagree](md/2026-ai/2026-trace37-trust-transitions-email-when-sanitizers-css-engines-disagree.md) | article | trace37 | 2026 | research | 1 |
 | [Trusted by NVIDIA, Amazon and Banks, This Extension Let Any Website Run Code on Your PC](md/2026-ai/2026-am-i-being-pwned-trusted-nvidia-amazon-banks-this-extension-let-any-pc.md) | article | Am I Being Pwned? | 2026 | research | 1 |
 | [Trusted Publishing, Untrusted Branch: Inside the Red Hat npm Compromise](md/2026-ai/boost-security-labs-trusted-publishing-untrusted-branch-inside-red-compromise.md) | article | Boost Security Labs |  | research | 1 |
@@ -495,6 +502,9 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Web Agents Should Adopt the Compile-and-Execute Paradigm](md/2026-ai/arxiv-web-agents-should-adopt-compile-execute-paradigm.md) | article | arXiv | 2026 | research | 1 |
 | [Web Cache Overflow: Exploiting Imprecise Keys for Cache Degradation and Beyond](md/2026-ai/arxiv-web-cache-overflow-exploiting-imprecise-keys-cache-degradation-beyond.md) | article | arXiv |  | research | 1 |
 | [WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception](md/2026-ai/arxiv-webmaze-defending-against-llm-powered-web-scanners-deception.md) | article | arXiv | 2026 | research | 1 |
+| [WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks](md/2026-ai/websp-eval-evaluating-web-agents-website-security-privacy-tasks.md) | article | arXiv |  | research | 1 |
+| [WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks](md/2026-ai/wiscprivacy-com-websp-eval-evaluating-web-agents-website-security-privacy-tasks.md) | article | WI-PI Lab |  | research | 1 |
+| [WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks (Slides)](md/2026-ai/privacy-enhancing-technologies-symposium-websp-eval-evaluating-web-slides.md) | article | Privacy Enhancing Technologies Symposium |  | research | 1 |
 | [Wednesday, October 21, 2026 Security Releases](md/2026-ai/node-js-wednesday-october-21-2026-security-releases.md) | article | Node.js | 2026 | research | 1 |
 | [What's in a tag name? JavaScript, apparently](md/2026-ai/2026-portswigger-what-s-tag-name-javascript-apparently.md) | article | PortSwigger | 2026 | research | 1 |
 | [When Agentic Glue Melts: Exploiting Cloudflare Code Mode and Workers](md/2026-ai/2026-check-point-research-when-agentic-glue-melts-exploiting-cloudflare-workers.md) | article | Check Point Research | 2026 | research | 1 |
@@ -621,6 +631,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Are your Sites Truly Isolated? Automatically Detecting Logic Bugs in Site Isolation Implementations](md/2026-ai/your-sites-truly-isolated-automatically-detecting-logic-bugs-implementations.md) | whitepaper |  |  | research | 1 |
 | [Are your Sites Truly Isolated? Automatically Detecting Logic Bugs in Site Isolation Implementations (Slides)](md/2026-ai/your-sites-truly-isolated-automatically-detecting-logic-bugs-site-slides.md) | whitepaper |  |  | research | 1 |
 | [AutoFail: Breaking Web Boundaries using Android’s Autofill Framework](md/2026-ai/autofail-breaking-web-boundaries-using-androids-autofill-framework.md) | whitepaper | USENIX Association |  | research | 1 |
+| [BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications](md/2026-ai/acm-ccs-bacagent-llm-powered-detection-broken-access-control-applications.md) | whitepaper | ACM CCS | 2026 | research | 1 |
 | [BadTemplate: A Training-Free Backdoor Attack via Chat Template Against Large Language Models](md/2026-ai/arxiv-badtemplate-training-free-backdoor-attack-chat-template-against-models.md) | whitepaper | arXiv | 2026 | research | 1 |
 | [Beyond Normalization: The Expanding Unicode Attack Surface](md/2026-ai/black-hat-usa-beyond-normalization-expanding-unicode-attack-surface.md) | whitepaper | Black Hat USA |  | research | 1 |
 | [Beyond the Ceremony: The 2026 Passkey Attack Surface](md/2026-ai/anvil-secure-beyond-ceremony-2026-passkey-attack-surface.md) | whitepaper | Anvil Secure |  | research | 1 |
@@ -633,6 +644,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [CRLF-Powered Desync Attacks: Beheading HTTP Streams (Slides)](md/2026-ai/crlf-powered-desync-attacks-beheading-http-streams-slides.md) | whitepaper |  |  | research | 1 |
 | [CSS: the bomb inside your inbox (Slides)](md/2026-ai/css-bomb-inside-your-inbox-slides.md) | whitepaper |  |  | research | 1 |
 | [CSS: the bomb inside your inbox (Whitepaper)](md/2026-ai/css-bomb-inside-your-inbox-whitepaper.md) | whitepaper |  |  | research | 1 |
+| [Decision Brief - Collect User Hardware Characteristics](md/2026-ai/mozilla-decision-brief-collect-user-hardware-characteristics.md) | whitepaper | Mozilla |  | research | 1 |
 | [Demystifying the (In)Security of OAuth-based Account Linking in Connector Ecosystems](md/2026-ai/ieee-symposium-on-security-and-privacy-demystifying-security-oauth-ecosystems.md) | whitepaper | IEEE Symposium on Security and Privacy |  | research | 1 |
 | [DNS Cache Poisoning Like it's 2006 (Paper)](md/2026-ai/dns-cache-poisoning-like-it-s-2006-paper.md) | whitepaper |  |  | research | 1 |
 | [Envade: A Hidden env Becomes a One-Click Remote Code Execution in VS Code (Technical Report)](md/2026-ai/envade-hidden-env-becomes-one-click-remote-code-execution-vs-code-report.md) | whitepaper |  |  | research | 1 |
@@ -644,6 +656,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Hacking Your Life with AI Can Get You Hacked: How AI Orchestration Platforms Ship RCE by Design](md/2026-ai/hacking-your-life-ai-can-get-you-hacked-how-ai-orchestration-platforms-design.md) | whitepaper |  |  | research | 1 |
 | [HijackKV: New Threat in Position-Independent KV Cache Reuse (Paper)](md/2026-ai/hijackkv-new-threat-position-independent-kv-cache-reuse-paper.md) | whitepaper |  |  | research | 1 |
 | [Inference-Time Backdoors via Chat Templates: From LLM Supply Chains to Agentic System Compromise](md/2026-ai/arxiv-inference-time-backdoors-chat-templates-llm-supply-chains-compromise.md) | whitepaper | arXiv | 2026 | research | 1 |
+| [Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild](md/2026-ai/large-scale-measurement-real-world-mitigation-web-browser-fingerprinting-wild.md) | whitepaper | Mozilla Research |  | research | 1 |
 | [LeakyLinks: Measuring the Security and Privacy Risks of URL Scanning Services](md/2026-ai/leakylinks-measuring-security-privacy-risks-url-scanning-services.md) | whitepaper |  |  | research | 1 |
 | [LGTM: Bypassing an LLM Build Gate When Prompt Injection Fails](md/2026-ai/lgtm-bypassing-llm-build-gate-when-prompt-injection-fails.md) | whitepaper |  |  | research | 1 |
 | [Melting the Flesh of PHP's Memory Hardening (Paper)](md/2026-ai/melting-flesh-php-s-memory-hardening-paper.md) | whitepaper |  |  | research | 1 |
@@ -664,6 +677,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Scanning the Scanners: Turning Security Vendors into Supply-Chain Weapons](md/2026-ai/black-hat-usa-2026-scanning-scanners-turning-security-vendors-supply-weapons.md) | whitepaper | Black Hat USA 2026 |  | research | 1 |
 | [Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions](md/2026-ai/site-isolation-dead-how-site-isolation-broken-agentic-browsers-extensions.md) | whitepaper |  |  | research | 1 |
 | [The Agent in the Middle: How AI-Mediated Access Reshapes Web Vulnerability Exploitation (Paper)](md/2026-ai/arxiv-agent-middle-how-ai-mediated-access-reshapes-web-vulnerability-paper.md) | whitepaper | arXiv | 2026 | research | 1 |
+| [The Blind Spot of Extension Security: WebAssembly–JavaScript Collaborative Attacks on Chrome](md/2026-ai/mdpi-electronics-blind-spot-extension-security-webassemblyjavascript-chrome.md) | whitepaper | MDPI Electronics | 2026 | research | 1 |
 | [The CoreBreak Attack: Turning AI Agents into Credentials Exfiltration Vectors](md/2026-ai/corebreak-attack-turning-ai-agents-credentials-exfiltration-vectors.md) | whitepaper |  |  | research | 1 |
 | [The Last Proof of Human Craft (Slides)](md/2026-ai/orange-tsai-last-proof-human-craft-slides.md) | whitepaper | Orange Tsai |  | research | 1 |
 | [The Masks We (Think We) Wear: Privacy Threats of Browser-Extension Wallets in the Web3 Ecosystem](md/2026-ai/masks-we-think-we-wear-privacy-threats-browser-extension-wallets-web3-ecosystem.md) | whitepaper | Proceedings on Privacy Enhancing Technologies |  | research | 1 |
@@ -674,6 +688,8 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Token Time Bomb: Evaluating JWT Implementations for Vulnerability Discovery (Slides)](md/2026-ai/token-time-bomb-evaluating-jwt-implementations-vulnerability-discovery-slides.md) | whitepaper |  |  | research | 1 |
 | [Transformers: Dark Side of the Type — Weaponizing the Conversion Layer](md/2026-ai/transformers-dark-side-type-weaponizing-conversion-layer.md) | whitepaper |  |  | research | 2 |
 | [Transformers: Dark Side of the Type — Weaponizing the Conversion Layer (Slides)](md/2026-ai/transformers-dark-side-type-weaponizing-conversion-layer-slides.md) | whitepaper |  |  | research | 1 |
+| [Trust on Reload: Securing Browser-Based End-to-End Encryption (Paper)](md/2026-ai/acm-web-conference-trust-reload-securing-browser-based-end-end-encryption-paper.md) | whitepaper | ACM Web Conference | 2026 | research | 1 |
+| [WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks (Proceedings paper)](md/2026-ai/proceedings-on-privacy-enhancing-technologies-websp-eval-evaluating-web-paper.md) | whitepaper | Proceedings on Privacy Enhancing Technologies |  | research | 1 |
 | [What's in Your Agent's Context? Context Privilege Escalation Attacks against AI Agent Harness](md/2026-ai/arxiv-what-s-your-agent-s-context-context-privilege-escalation-attacks-harness.md) | whitepaper | arXiv | 2026 | research | 1 |
 | [When Agentic Glue Melts: Exploiting Cloudflare Code Mode & Workers (Slides)](md/2026-ai/check-point-research-when-agentic-glue-melts-exploiting-cloudflare-code-slides.md) | whitepaper | Check Point Research |  | research | 1 |
 | [When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning and Its Countermeasures (Paper)](md/2026-ai/when-cache-poisoning-meets-llm-systems-semantic-cache-poisoning-its-paper.md) | whitepaper |  |  | research | 1 |

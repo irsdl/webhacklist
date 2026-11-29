@@ -63,18 +63,18 @@ JSON.
 
 ## The vocabulary
 
-378 tags, across 2539 documents that carry a digest.
+380 tags, across 2555 documents that carry a digest.
 
 | Tag | Documents | OWASP |
 |---|---|---|
 | `abuse-of-functionality` | 85 | A04:2021 |
-| `access-control` | 19 | — |
+| `access-control` | 21 | — |
 | `account-takeover` | 14 | — |
 | `active-directory` | 1 | — |
 | `activex` | 13 | — |
 | `adversarial-image` | 1 | — |
 | `ai` | 14 | — |
-| `ai-agent` | 141 | — |
+| `ai-agent` | 145 | — |
 | `ai-agents` | 0 | — |
 | `ai-assisted-research` | 3 | — |
 | `algorithmic-complexity` | 39 | A04:2021 |
@@ -96,23 +96,23 @@ JSON.
 | `azure` | 21 | — |
 | `backup` | 1 | — |
 | `bash` | 2 | — |
-| `benchmark` | 4 | — |
+| `benchmark` | 8 | — |
 | `binary-planting` | 3 | — |
 | `blind-xss` | 1 | A03:2021 |
 | `blockchain` | 8 | — |
 | `browser` | 54 | — |
-| `browser-api` | 1 | — |
-| `browser-automation` | 9 | — |
+| `browser-api` | 2 | — |
+| `browser-automation` | 13 | — |
 | `browser-exploitation` | 1 | — |
-| `browser-extension` | 101 | — |
-| `browser-fingerprinting` | 36 | — |
+| `browser-extension` | 104 | — |
+| `browser-fingerprinting` | 40 | — |
 | `browser-history` | 3 | — |
 | `bug-bounty` | 170 | — |
 | `build-system` | 1 | — |
 | `c` | 1 | — |
 | `cache` | 82 | — |
 | `cache-deception` | 12 | — |
-| `cache-poisoning` | 116 | — |
+| `cache-poisoning` | 118 | — |
 | `callback-injection` | 1 | — |
 | `captcha-bypass` | 5 | A04:2021 |
 | `case-study` | 350 | — |
@@ -120,7 +120,7 @@ JSON.
 | `certificate-transparency` | 2 | — |
 | `certificate-validation` | 2 | — |
 | `charset` | 41 | A02:2021 |
-| `ci-cd` | 47 | A08:2021 |
+| `ci-cd` | 49 | A08:2021 |
 | `cicd` | 2 | — |
 | `class-pollution` | 5 | A08:2021 |
 | `clickjacking` | 60 | A04:2021 |
@@ -145,8 +145,8 @@ JSON.
 | `credential-exposure` | 6 | — |
 | `credential-theft` | 24 | — |
 | `cross-tenant` | 7 | — |
-| `crypto` | 31 | A02:2021 |
-| `csp` | 88 | A05:2021 |
+| `crypto` | 33 | A02:2021 |
+| `csp` | 89 | A05:2021 |
 | `csp-bypass` | 2 | — |
 | `csrf` | 175 | A01:2021 |
 | `css` | 80 | — |
@@ -214,7 +214,7 @@ JSON.
 | `ghostscript` | 2 | — |
 | `git` | 1 | — |
 | `github` | 31 | — |
-| `github-actions` | 24 | A08:2021 |
+| `github-actions` | 26 | A08:2021 |
 | `gitlab` | 10 | — |
 | `go` | 18 | — |
 | `graph` | 3 | — |
@@ -267,17 +267,17 @@ JSON.
 | `lfi` | 39 | A01:2021, A03:2021 |
 | `libfuzzer` | 2 | — |
 | `linux` | 2 | — |
-| `llm` | 83 | — |
+| `llm` | 84 | — |
 | `llvm` | 2 | — |
 | `load-balancer` | 19 | — |
 | `localhost` | 15 | — |
 | `logic-bug` | 1 | — |
 | `magento` | 1 | — |
-| `malware` | 4 | — |
+| `malware` | 6 | — |
 | `malware-analysis` | 1 | — |
 | `mass-assignment` | 12 | A01:2021 |
 | `mcp` | 17 | — |
-| `measurement-study` | 268 | — |
+| `measurement-study` | 269 | — |
 | `memory-corruption` | 51 | — |
 | `memory-poisoning` | 2 | — |
 | `mercurial` | 1 | — |
@@ -328,7 +328,7 @@ JSON.
 | `powershell` | 1 | — |
 | `predictable-token` | 10 | A02:2021 |
 | `prior-art-extension` | 61 | — |
-| `privacy` | 19 | — |
+| `privacy` | 27 | — |
 | `privilege-escalation` | 153 | A01:2021 |
 | `prng` | 3 | — |
 | `prompt-injection` | 100 | A03:2021 |
@@ -358,7 +358,7 @@ JSON.
 | `same-origin-policy` | 202 | A01:2021 |
 | `saml` | 26 | A07:2021 |
 | `sandbox` | 2 | — |
-| `sandbox-escape` | 114 | — |
+| `sandbox-escape` | 116 | — |
 | `sanitizer-bypass` | 100 | A05:2021 |
 | `scanner` | 7 | — |
 | `scanner-bypass` | 2 | — |
@@ -374,7 +374,7 @@ JSON.
 | `sharepoint` | 1 | — |
 | `side-channel` | 238 | — |
 | `signature-replay` | 2 | — |
-| `signature-verification` | 4 | — |
+| `signature-verification` | 6 | — |
 | `skills` | 2 | — |
 | `smb` | 2 | — |
 | `smtp` | 20 | — |
@@ -386,15 +386,16 @@ JSON.
 | `spring` | 18 | — |
 | `sqli` | 80 | A03:2021 |
 | `sso` | 78 | A07:2021 |
-| `ssrf` | 126 | A10:2021 |
+| `ssrf` | 127 | A10:2021 |
 | `ssti` | 35 | A03:2021 |
 | `state-machine` | 1 | — |
-| `static-analysis` | 93 | — |
+| `static-analysis` | 95 | — |
 | `steganography` | 2 | — |
 | `struts` | 4 | — |
 | `subdomain-takeover` | 3 | — |
+| `subresource-integrity` | 1 | — |
 | `supabase` | 2 | — |
-| `supply-chain` | 104 | A06:2021 |
+| `supply-chain` | 106 | A06:2021 |
 | `survey` | 20 | — |
 | `svg` | 3 | — |
 | `symfony` | 3 | — |
@@ -429,7 +430,8 @@ JSON.
 | `waf` | 17 | A05:2021 |
 | `waf-bypass` | 82 | A05:2021 |
 | `web-cache` | 1 | — |
-| `webassembly` | 6 | — |
+| `web-skimming` | 1 | — |
+| `webassembly` | 7 | — |
 | `webauthn` | 14 | A07:2021 |
 | `webdav` | 2 | — |
 | `webgl` | 2 | — |
@@ -491,7 +493,7 @@ A document earns these from the techniques it is already tagged with; nobody tag
 
 ### Used exactly once
 
-Review these before reusing them: `active-directory`, `adversarial-image`, `ambient-light-sensor`, `aslr`, `backup`, `blind-xss`, `browser-api`, `browser-exploitation`, `build-system`, `c`, `callback-injection`, `cloud-storage`, `code-coverage`, `coercion`, `corb`, `deception`, `deobfuscation`, `differential-fuzzing`, `e2ee`, `exploit-validation`, `filesystem`, `forensics`, `fullscreen`, `gadget-discovery`, `git`, `htaccess`, `image-processing`, `incident-response`, `information-flow`, `insecure-defaults`, `ipc`, `key-management`, `key-reuse`, `keyboard-lock`, `logic-bug`, `magento`, `malware-analysis`, `mercurial`, `native-messaging`, `npm`, `null-byte`, `obfuscation`, `oidc`, `padding-oracle`, `post-exploitation`, `postscript`, `powershell`, `provenance`, `rbac`, `reproduction`, `secret-scanning`, `session-forgery`, `session-hijacking`, `sharepoint`, `smtp-smuggling`, `state-machine`, `test-runner`, `twig`, `uninitialized-memory`, `visual-grounding`, `web-cache`, `xslt`, `xssi`
+Review these before reusing them: `active-directory`, `adversarial-image`, `ambient-light-sensor`, `aslr`, `backup`, `blind-xss`, `browser-exploitation`, `build-system`, `c`, `callback-injection`, `cloud-storage`, `code-coverage`, `coercion`, `corb`, `deception`, `deobfuscation`, `differential-fuzzing`, `e2ee`, `exploit-validation`, `filesystem`, `forensics`, `fullscreen`, `gadget-discovery`, `git`, `htaccess`, `image-processing`, `incident-response`, `information-flow`, `insecure-defaults`, `ipc`, `key-management`, `key-reuse`, `keyboard-lock`, `logic-bug`, `magento`, `malware-analysis`, `mercurial`, `native-messaging`, `npm`, `null-byte`, `obfuscation`, `oidc`, `padding-oracle`, `post-exploitation`, `postscript`, `powershell`, `provenance`, `rbac`, `reproduction`, `secret-scanning`, `session-forgery`, `session-hijacking`, `sharepoint`, `smtp-smuggling`, `state-machine`, `subresource-integrity`, `test-runner`, `twig`, `uninitialized-memory`, `visual-grounding`, `web-cache`, `web-skimming`, `xslt`, `xssi`
 
 ### Carried, but on no document
 

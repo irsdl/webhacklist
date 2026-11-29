@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-11-27T20:54:20+00:00",
+ "updated": "2026-11-29T20:37:59+00:00",
  "urls": {
   "https://0day.click/parser-diff-talk-oc25": {
    "also_at": [],
@@ -16926,6 +16926,114 @@
     }
    },
    "title": "[2603.12277] Prompt Injection as Role Confusion"
+  },
+  "https://arxiv.org/abs/2604.06367v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2604.06367v1"
+   ],
+   "authors": [
+    "Guruprasad Viswanathan Ramesh",
+    "Asmit Nayak",
+    "Basieem Siddique",
+    "Kassem Fawaz"
+   ],
+   "cited_by": [
+    "2026-ai.md:514"
+   ],
+   "cited_title": "WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks",
+   "content_gap": "",
+   "content_sha256": "b53dfbfe1d7ddfcad7f9072acf10ce8be2e27c4450e38125f7450a89cdeaaa65",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "b53dfbfe1d7ddfcad7f9072acf10ce8be2e27c4450e38125f7450a89cdeaaa65",
+    "tags": [
+     "ai-agent",
+     "browser-automation",
+     "benchmark",
+     "privacy"
+    ],
+    "text": "The authors tested web agents on 138 security and privacy tasks across 28 real websites. They varied the starting account settings and evaluated whether agents made the requested change or correctly left an existing preference alone."
+   },
+   "first_seen_utc": "2026-11-29T18:57:24+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "96315e24c55565784b39fcbe59e0b09338eebe571515a14cf80639d87914339c",
+   "linked_document_url": "https://arxiv.org/pdf/2604.06367v1",
+   "publisher": "arXiv",
+   "raw_sha256": "96315e24c55565784b39fcbe59e0b09338eebe571515a14cf80639d87914339c",
+   "slug": "websp-eval-evaluating-web-agents-website-security-privacy-tasks",
+   "spellings": [
+    "https://arxiv.org/abs/2604.06367v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "b53dfbfe1d7ddfcad7f9072acf10ce8be2e27c4450e38125f7450a89cdeaaa65",
+     "extraction": null,
+     "raw_sha256": "96315e24c55565784b39fcbe59e0b09338eebe571515a14cf80639d87914339c",
+     "reason": "",
+     "result": "stored",
+     "slug": "websp-eval-evaluating-web-agents-website-security-privacy-tasks",
+     "utc": "2026-11-29T19:12:27+00:00"
+    },
+    "capture-review": {
+     "content_sha256": "b53dfbfe1d7ddfcad7f9072acf10ce8be2e27c4450e38125f7450a89cdeaaa65",
+     "pdf_sha256": "96315e24c55565784b39fcbe59e0b09338eebe571515a14cf80639d87914339c",
+     "reason": "Document identity, complete extracted text and citation support reviewed; native PDF byte identity or rendered-page fidelity checked separately.",
+     "result": "valid",
+     "reviewed_file_sha256": "296cd8d5a8c5e428e6d6d86a65c1149f89e539aaa05ee80432aa1762bbaa1407",
+     "utc": "2026-11-29T20:35:36+00:00"
+    },
+    "pdf": {
+     "bytes": 4571689,
+     "file": "archived-references/pdf/2026-ai/websp-eval-evaluating-web-agents-website-security-privacy-tasks.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-29T19:22:25+00:00"
+    },
+    "render": {
+     "chars": 134148,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/websp-eval-evaluating-web-agents-website-security-privacy-tasks.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T19:12:28+00:00"
+    }
+   },
+   "title": "WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "b53dfbfe1d7ddfcad7f9072acf10ce8be2e27c4450e38125f7450a89cdeaaa65",
+    "evidence": [
+     "arXiv:2604.06367v1",
+     "Table 2: Dataset overview and judge validation results.",
+     "Table 14: A 20-task subset of the 138 tasks (200 instances) illustrating our dataset."
+    ],
+    "is_same_document": true,
+    "model": "coordinator capture review",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   },
+   "verified": [
+    {
+     "at": "2026-11-29T20:35:36+00:00",
+     "by": "AI capture review"
+    }
+   ]
   },
   "https://arxiv.org/abs/2605.14290v2": {
    "also_at": [
@@ -56629,6 +56737,144 @@
    },
    "title": "Revoking Trust in one CNNIC Intermediate Certificate"
   },
+  "https://blog.mozilla.org/security/2026/11/10/open-research-stronger-privacy-making-firefox-users-harder-to-fingerprint": {
+   "also_at": [],
+   "authors": [
+    "Tom Ritter",
+    "Frederik Braun",
+    "Christoph Kerschbaumer"
+   ],
+   "cited_by": [
+    "2026-ai.md:513"
+   ],
+   "cited_title": "Authors’ overview",
+   "content_gap": "",
+   "content_sha256": "03177fc821f49dc29d5c1e7096d4808b34a3f3b99521e97cbde5718cfb3ab7d5",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "03177fc821f49dc29d5c1e7096d4808b34a3f3b99521e97cbde5718cfb3ab7d5",
+    "tags": [
+     "browser-fingerprinting",
+     "privacy"
+    ],
+    "text": "Mozilla researchers explain how measurements from consenting Firefox users informed changes that make users harder to distinguish. The article illustrates how the distribution of browser characteristics can guide decisions about which attributes to standardize."
+   },
+   "first_seen_utc": "2026-11-29T18:57:24+00:00",
+   "grade": "research",
+   "kind": "article",
+   "language": "en-US",
+   "licence": "unknown",
+   "publisher": "Mozilla Security Blog",
+   "raw_sha256": "a3c0300ab84e65788f86ab131a63c363f5dfb9b50cabe39aa4b95466c70c8048",
+   "slug": "mozilla-security-blog-open-research-stronger-privacy-making-firefox-fingerprint",
+   "spellings": [
+    "https://blog.mozilla.org/security/2026/11/10/open-research-stronger-privacy-making-firefox-users-harder-to-fingerprint/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "03177fc821f49dc29d5c1e7096d4808b34a3f3b99521e97cbde5718cfb3ab7d5",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 8176,
+        "code_blocks": 0,
+        "headings": 3,
+        "images": 0,
+        "links": 19,
+        "name": "precision",
+        "tables": 0,
+        "words": 964
+       },
+       {
+        "chars": 8176,
+        "code_blocks": 0,
+        "headings": 3,
+        "images": 0,
+        "links": 19,
+        "name": "recall",
+        "tables": 0,
+        "words": 964
+       },
+       {
+        "chars": 8277,
+        "code_blocks": 0,
+        "headings": 3,
+        "images": 0,
+        "links": 19,
+        "name": "raw",
+        "tables": 0,
+        "words": 978
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "a3c0300ab84e65788f86ab131a63c363f5dfb9b50cabe39aa4b95466c70c8048",
+     "reason": "",
+     "result": "stored",
+     "slug": "mozilla-security-blog-open-research-stronger-privacy-making-firefox-fingerprint",
+     "utc": "2026-11-29T19:12:54+00:00"
+    },
+    "capture-review": {
+     "content_sha256": "03177fc821f49dc29d5c1e7096d4808b34a3f3b99521e97cbde5718cfb3ab7d5",
+     "pdf_sha256": "0b3025ff6bce1e93cb811bf73eb7eb78940052f8a51b2f84d12ee63e67ca06cc",
+     "reason": "Document identity, complete extracted text and citation support reviewed; native PDF byte identity or rendered-page fidelity checked separately.",
+     "result": "valid",
+     "reviewed_file_sha256": "67925368c9d821363bc3ecb18a27279fd1f1494daea1676ef7f47e001b652527",
+     "utc": "2026-11-29T20:35:36+00:00"
+    },
+    "pdf": {
+     "bytes": 85608,
+     "file": "archived-references/pdf/2026-ai/mozilla-security-blog-open-research-stronger-privacy-making-firefox-fingerprint.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-29T19:19:00+00:00"
+    },
+    "render": {
+     "chars": 10904,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/mozilla-security-blog-open-research-stronger-privacy-making-firefox-fingerprint.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T19:12:55+00:00"
+    }
+   },
+   "title": "Open research, stronger privacy: Making Firefox users harder to fingerprint",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "03177fc821f49dc29d5c1e7096d4808b34a3f3b99521e97cbde5718cfb3ab7d5",
+    "evidence": [
+     "Our research found that protecting just a handful of browser features can significantly weaken popular fingerprinting techniques.",
+     "The study used measurements collected from nearly 25 million Firefox users",
+     "These do not make fingerprinting impossible as trackers can surely adapt."
+    ],
+    "is_same_document": true,
+    "model": "coordinator capture review",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   },
+   "verified": [
+    {
+     "at": "2026-11-29T20:35:36+00:00",
+     "by": "AI capture review"
+    }
+   ]
+  },
   "https://blog.ncircle.com/blogs/vert/miXSS%20Whitepaper.pdf": {
    "also_at": [],
    "cited_by": [
@@ -80859,6 +81105,144 @@
     }
    ]
   },
+  "https://bugcrowd.com/disclosures/3c0e5972-74ad-46a3-ab56-169db3d4c66f/backdooring-the-next-release-of-codex-through-github-action-pipeline-exploit-chaining": {
+   "also_at": [],
+   "authors": [
+    "W0rty"
+   ],
+   "cited_by": [
+    "2026-ai.md:521"
+   ],
+   "cited_title": "Earlier public disclosure",
+   "content_gap": "",
+   "content_sha256": "15ddccd6601712936ba8a1005845a3ea29acf46cf807148f249642c06dd2d341",
+   "decision": {
+    "at": "2026-11-29",
+    "authors": [
+     "W0rty"
+    ],
+    "by": "maintainer",
+    "class": "research",
+    "language": "en",
+    "outcome": "archive",
+    "published": "2026-09-29",
+    "publisher": "Bugcrowd",
+    "reason": "Earlier same-work written disclosure; separately credited from the later full article.",
+    "title": "Backdooring the next release of Codex through GitHub Action pipeline exploit chaining (Earlier public disclosure)"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "15ddccd6601712936ba8a1005845a3ea29acf46cf807148f249642c06dd2d341",
+    "tags": [
+     "github-actions",
+     "ci-cd",
+     "sandbox-escape",
+     "cache-poisoning",
+     "supply-chain"
+    ],
+    "text": "W0rty's September public disclosure summarizes the same Codex CI chain later detailed by DePi: agent-workflow execution, shared CoreCLR diagnostic access, runner-memory credentials and cache-mediated access to privileged workflows. It is preserved as the earlier written disclosure with separate credit."
+   },
+   "first_seen_utc": "2026-11-29T20:04:47+00:00",
+   "grade": "research",
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-09-29",
+   "publisher": "Bugcrowd",
+   "raw_sha256": "9d81cf0c7b4aefac7edadf22c4b4e5e2a09b393f0fce807f91445720cf98cc05",
+   "slug": "bugcrowd-backdooring-next-release-codex-through-github-action-disclosure",
+   "spellings": [
+    "https://bugcrowd.com/disclosures/3c0e5972-74ad-46a3-ab56-169db3d4c66f/backdooring-the-next-release-of-codex-through-github-action-pipeline-exploit-chaining"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "15ddccd6601712936ba8a1005845a3ea29acf46cf807148f249642c06dd2d341",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 1468,
+        "code_blocks": 0,
+        "headings": 3,
+        "images": 1,
+        "links": 2,
+        "name": "precision",
+        "tables": 0,
+        "words": 178
+       },
+       {
+        "chars": 1468,
+        "code_blocks": 0,
+        "headings": 3,
+        "images": 1,
+        "links": 2,
+        "name": "recall",
+        "tables": 0,
+        "words": 178
+       },
+       {
+        "chars": 1581,
+        "code_blocks": 0,
+        "headings": 3,
+        "images": 1,
+        "links": 2,
+        "name": "raw",
+        "tables": 0,
+        "words": 194
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "9d81cf0c7b4aefac7edadf22c4b4e5e2a09b393f0fce807f91445720cf98cc05",
+     "reason": "",
+     "result": "stored",
+     "slug": "bugcrowd-backdooring-next-release-codex-through-github-action-disclosure",
+     "utc": "2026-11-29T20:17:26+00:00"
+    },
+    "pdf": {
+     "bytes": 44416,
+     "file": "archived-references/pdf/2026-ai/bugcrowd-backdooring-next-release-codex-through-github-action-disclosure.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-29T20:19:11+00:00"
+    },
+    "render": {
+     "chars": 4690,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/bugcrowd-backdooring-next-release-codex-through-github-action-disclosure.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T20:17:28+00:00"
+    },
+    "validate": {
+     "content_sha256": "15ddccd6601712936ba8a1005845a3ea29acf46cf807148f249642c06dd2d341",
+     "reason": "Selected source identity, title/byline and substantive contents reviewed; source bytes and published copies checked. No source examples were executed.",
+     "result": "valid",
+     "utc": "2026-11-29T20:24:56+00:00"
+    }
+   },
+   "title": "Backdooring the next release of Codex through GitHub Action pipeline exploit chaining (Earlier public disclosure)",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "15ddccd6601712936ba8a1005845a3ea29acf46cf807148f249642c06dd2d341",
+    "evidence": [
+     "Summary by W0rty",
+     "29 Sep 2026"
+    ],
+    "is_same_document": true,
+    "model": "coordinating-agent",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   }
+  },
   "https://bughunters.google.com/blog/breaking-into-googles-gfile-for-100k": {
    "also_at": [],
    "authors": [
@@ -85354,6 +85738,138 @@
     }
    },
    "title": "OID-See: Giving Your OAuth Apps the Side-Eye"
+  },
+  "https://cispa.de/en/research/publications/213253-trust-on-reload-securing-browser-based-end-to-end-encryption": {
+   "also_at": [],
+   "authors": [
+    "Simon Schwarz",
+    "Florian Bauckholt",
+    "Leon Trampert"
+   ],
+   "cited_by": [
+    "2026-ai.md:516"
+   ],
+   "cited_title": "Trust on Reload: Securing Browser-Based End-to-End Encryption",
+   "content_gap": "",
+   "content_sha256": "4afed2ec05c122c78afb6885d4aeab47ceee13b9ea1c8db644a6e706f89ab969",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "4afed2ec05c122c78afb6885d4aeab47ceee13b9ea1c8db644a6e706f89ab969",
+    "tags": [
+     "browser-extension",
+     "signature-verification",
+     "crypto"
+    ],
+    "text": "CISPA’s publication record summarizes a study of five tools for checking the code served to an end-to-end encrypted web application. The authors describe CodeSeal, a browser extension that blocks modified resources before use, and link their conference paper."
+   },
+   "first_seen_utc": "2026-11-29T19:28:21+00:00",
+   "grade": "research",
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-04-12",
+   "publisher": "CISPA Helmholtz Center for Information Security",
+   "raw_sha256": "350c549b54da5595fcda687a3191124bec08651c2ae52b155204f66da8077f8c",
+   "slug": "cispa-helmholtz-center-for-information-security-trust-reload-securing-record",
+   "spellings": [
+    "https://cispa.de/en/research/publications/213253-trust-on-reload-securing-browser-based-end-to-end-encryption"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "4afed2ec05c122c78afb6885d4aeab47ceee13b9ea1c8db644a6e706f89ab969",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 3675,
+        "code_blocks": 0,
+        "headings": 2,
+        "images": 0,
+        "links": 4,
+        "name": "recall",
+        "tables": 0,
+        "words": 475
+       },
+       {
+        "chars": 3691,
+        "code_blocks": 0,
+        "headings": 2,
+        "images": 0,
+        "links": 4,
+        "name": "raw",
+        "tables": 0,
+        "words": 476
+       }
+      ],
+      "chosen": "raw",
+      "why": "raw kept the most code blocks and text"
+     },
+     "raw_sha256": "350c549b54da5595fcda687a3191124bec08651c2ae52b155204f66da8077f8c",
+     "reason": "",
+     "result": "stored",
+     "slug": "cispa-helmholtz-center-for-information-security-trust-reload-securing-record",
+     "utc": "2026-11-29T19:28:39+00:00"
+    },
+    "capture-review": {
+     "content_sha256": "4afed2ec05c122c78afb6885d4aeab47ceee13b9ea1c8db644a6e706f89ab969",
+     "pdf_sha256": "8887f1ce161a4d9c6fd10701bcf762ebc7dab19412a967d7a92c1e3d618a2fc0",
+     "reason": "Document identity, complete extracted text and citation support reviewed; native PDF byte identity or rendered-page fidelity checked separately.",
+     "result": "valid",
+     "reviewed_file_sha256": "a8f81be28a4dab33fc74b41ea51b2ebbc2d132033f9f421d76d4a4aa3dc3857e",
+     "utc": "2026-11-29T20:35:36+00:00"
+    },
+    "pdf": {
+     "bytes": 48764,
+     "file": "archived-references/pdf/2026-ai/cispa-helmholtz-center-for-information-security-trust-reload-securing-record.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-29T20:37:59+00:00"
+    },
+    "render": {
+     "chars": 6486,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/cispa-helmholtz-center-for-information-security-trust-reload-securing-record.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T19:28:40+00:00"
+    }
+   },
+   "title": "Trust on Reload: Securing Browser-Based End-to-End Encryption (institutional publication record)",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "4afed2ec05c122c78afb6885d4aeab47ceee13b9ea1c8db644a6e706f89ab969",
+    "evidence": [
+     "Securing Browser-Based End-to-End Encryption",
+     "We survey five popular and representative Web application integrity verification tools",
+     "The Web Conference (WWW)",
+     "2026-04-12",
+     "2026-06-24"
+    ],
+    "is_same_document": true,
+    "model": "coordinator capture review",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   },
+   "verified": [
+    {
+     "at": "2026-11-29T20:35:36+00:00",
+     "by": "AI capture review"
+    }
+   ]
   },
   "https://claroty.com/team82/research/js-on-security-off-abusing-json-based-sql-to-bypass-waf": {
    "also_at": [],
@@ -98080,6 +98596,450 @@
    },
    "title": "Bypass for CVE-2024-9956 in Safari on iOS"
   },
+  "https://depi.security/blog/20261111-backdooring-codex": {
+   "also_at": [],
+   "authors": [
+    "Pierre Martin (Worty)",
+    "Garance de la Brosse (Madder)"
+   ],
+   "cited_by": [
+    "2026-ai.md:521"
+   ],
+   "cited_title": "Backdooring the next release of Codex through GitHub Action pipeline exploit chaining",
+   "content_gap": "",
+   "content_sha256": "4a10b53b02e981ed725cda4481565d8772e505bae75d943344cbf55b7a2cf293",
+   "decision": {
+    "at": "2026-11-29",
+    "authors": [
+     "Pierre Martin (Worty)",
+     "Garance de la Brosse (Madder)"
+    ],
+    "by": "maintainer",
+    "class": "research",
+    "language": "en",
+    "outcome": "archive",
+    "published": "2026-11-11",
+    "publisher": "DePi",
+    "reason": "Complete original article assessed under the private research-review workflow; preserve all source evidence inertly.",
+    "title": "Backdooring the next release of Codex through GitHub Action pipeline exploit chaining"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "4a10b53b02e981ed725cda4481565d8772e505bae75d943344cbf55b7a2cf293",
+    "tags": [
+     "github-actions",
+     "ci-cd",
+     "sandbox-escape",
+     "cache-poisoning",
+     "supply-chain"
+    ],
+    "text": "The article traces an agent-workflow compromise through a shared CoreCLR diagnostic channel, runner-memory credentials, CI cache poisoning and more privileged release workflows. It documents restrictions and maintainer-trigger prerequisites while distinguishing the demonstrated chain from an unperformed malicious package publication."
+   },
+   "first_seen_utc": "2026-11-29T20:04:47+00:00",
+   "grade": "research",
+   "images": {
+    "https://depi.security/_astro/attack-path-prompt-injection.6BC4zm8L_rcjBl.webp": {
+     "bytes": 16481,
+     "height": 366,
+     "sha256": "a85711efcf6573f7ee0b14cd7ef4d6426df936229281620dee2d3b69541f5c0f",
+     "width": 871
+    },
+    "https://depi.security/_astro/clr-program-headers.C3h3eCUE_2qzDwz.webp": {
+     "bytes": 49893,
+     "height": 744,
+     "sha256": "cadb698a2eeec6752ee111d2cd647092cd6c3bbd019df146c944e5403e98ca64",
+     "width": 988
+    },
+    "https://depi.security/_astro/code-execution-codex-sandbox.Bskh7Y01_Z1VdNfn.webp": {
+     "bytes": 33562,
+     "height": 211,
+     "sha256": "aa372962098c5b16a9d03b0d6f9be804545479fc1a14e0e3f1f3a26932cb5bf0",
+     "width": 1100
+    },
+    "https://depi.security/_astro/coreclr-protocol-example-1.DkC_hlTB_hJqC4.webp": {
+     "bytes": 86102,
+     "height": 596,
+     "sha256": "6d4ac642840bdaf3b31c83035a5376b6ef7369c0c66bf82030e25ffdb246e707",
+     "width": 1100
+    },
+    "https://depi.security/_astro/coreclr-protocol-example-3.B6lB1M9z_1hCEGU.webp": {
+     "bytes": 22447,
+     "height": 196,
+     "sha256": "3c10fd1aee5d27232ec7f26c7521c6b6305044f79d6d533bc8b5cec7538a4a4b",
+     "width": 1014
+    },
+    "https://depi.security/_astro/corresponding-indexes.DDP6M8P9_Z2m6FMm.webp": {
+     "bytes": 67279,
+     "height": 540,
+     "sha256": "5a429103edea855a63eb64b65c3ece8cdde205b6529784fd8b9c20e4d42f02d9",
+     "width": 1100
+    },
+    "https://depi.security/_astro/dynamic-section-got.7AeA-mJP_Z1pXiU.webp": {
+     "bytes": 60654,
+     "height": 548,
+     "sha256": "a41077351625c2bde36680ebd87e122bf0103ca7247dd4123c6d60d015ad3f1c",
+     "width": 1100
+    },
+    "https://depi.security/_astro/elf-simplified-schema.LfrHVAkG_1bMVLm.webp": {
+     "bytes": 71689,
+     "height": 795,
+     "sha256": "6d7eb73ceeac55561d9a5eb9f9a72c96c550d4ddbd4546dc5cda0c9df5cf2bda",
+     "width": 1100
+    },
+    "https://depi.security/_astro/exploit-chain-steps.BBS85VH4_ZjKjJP.webp": {
+     "bytes": 71098,
+     "height": 1029,
+     "sha256": "41c6b3b7855bdea6ebd671cb35e752300fa60bbb7dd29cd84bd7280f766f6880",
+     "width": 1100
+    },
+    "https://depi.security/_astro/find-comment-get-shell-thumbnail.BwXnqQKJ_1eNzGI.webp": {
+     "bytes": 116330,
+     "height": 619,
+     "sha256": "75a12689d7ceaa10137922b26721d8be62b4c140ed5035957107a7d34389d0ca",
+     "width": 1100
+    },
+    "https://depi.security/_astro/find-dynamic-section.CM4fllu5_Z1o9eNB.webp": {
+     "bytes": 81636,
+     "height": 534,
+     "sha256": "badb16e451798b76de39dbb42c4371557f1788cdd23f60a18135219076e86aa2",
+     "width": 1064
+    },
+    "https://depi.security/_astro/find-elf-magic-bytes.BdxBv8ow_Z2rKfbt.webp": {
+     "bytes": 57110,
+     "height": 827,
+     "sha256": "78e4ffbf7d3d80a3fe9b868f1faab0a1292060b5d31a55c108a9db7037e17fcf",
+     "width": 1100
+    },
+    "https://depi.security/_astro/getdcb-message.DL_0nBl5_ZnzJwd.webp": {
+     "bytes": 40771,
+     "height": 546,
+     "sha256": "3faf23941d04df21e8ee29115f7814c0e37c28802d2f1e072cb88f895126c3a8",
+     "width": 590
+    },
+    "https://depi.security/_astro/github-runner-processes.bLtBOxoJ_Z1qoc3B.webp": {
+     "bytes": 80235,
+     "height": 620,
+     "sha256": "579f4b6fc3b7aafef40b96d7c77d616b472b595c3eb92c1a308dbedb6deca152",
+     "width": 1100
+    },
+    "https://depi.security/_astro/gnu-hash-bucket-lookup.CmEVD40I_1Jnxa4.webp": {
+     "bytes": 78927,
+     "height": 831,
+     "sha256": "bd77b36c73e572e158d7244d17ff288c407c3736f9908d445a39748d37b610bd",
+     "width": 1100
+    },
+    "https://depi.security/_astro/gnu-hash-table-structure.BaYosxos_2bqICu.webp": {
+     "bytes": 76021,
+     "height": 835,
+     "sha256": "f152ca5d9a90a179741782d3afded1f13f5a7a71626629bf1fba8d61c8e51e7f",
+     "width": 1100
+    },
+    "https://depi.security/_astro/handshake-accept.M_BcigJ0_rP4Tp.webp": {
+     "bytes": 19063,
+     "height": 248,
+     "sha256": "4c59afdc97274c1f5eca8c4ee78215c611bd0544eec23ee129df307eab8a151d",
+     "width": 532
+    },
+    "https://depi.security/_astro/handshake-request.B34DWkxg_ijlS8.webp": {
+     "bytes": 48821,
+     "height": 704,
+     "sha256": "f4704ce4082ecda9d8cadf7ad5a1e279c917dc454a335eb4d5f1877dcb6daf2a",
+     "width": 740
+    },
+    "https://depi.security/_astro/illustration-tangled-memory.Bc9wS3E__2u9vjn.webp": {
+     "bytes": 75614,
+     "height": 741,
+     "sha256": "8061afd8f65190ad5c5514ad8d7ee43d4e969a3e26e94a87e0a05e4c260816e6",
+     "width": 1100
+    },
+    "https://depi.security/_astro/img-colour-thumbnail.D9HcU8ck_Z25Hu7S.webp": {
+     "bytes": 111250,
+     "height": 618,
+     "sha256": "af8a97c73bbc258647abd819a9a119c772fe96b53c9dfe903bfb9ea1c1df5e43",
+     "width": 1100
+    },
+    "https://depi.security/_astro/linkmap-entry-structure.Db4J7Rvf_TDU43.webp": {
+     "bytes": 45344,
+     "height": 551,
+     "sha256": "73a7049d1b19a740509eb058fae0b5ccce1735c8a5855b3b61c83017748e6efb",
+     "width": 1100
+    },
+    "https://depi.security/_astro/malicious-issue.CU67A1pf_ZLu2FS.webp": {
+     "bytes": 59167,
+     "height": 685,
+     "sha256": "0b22decedfba1e2261839f96d2fc0f141fbca5c312512011e26ad74727fa8c90",
+     "width": 1100
+    },
+    "https://depi.security/_astro/malicious-release.BlmgaIyN_1Pr4hg.webp": {
+     "bytes": 35801,
+     "height": 676,
+     "sha256": "88f88cfc63bd26dd1d9c9faa0b5283b22fc0aab61543fb8fddd16f63ac9bea57",
+     "width": 1100
+    },
+    "https://depi.security/_astro/meme-address-please.Cg1qyUzF_Z2a0UDw.webp": {
+     "bytes": 23978,
+     "height": 500,
+     "sha256": "7cfabc2bc74476f614c64fd968506a2322ca0974cb020a40543fe2f16f3eb52d",
+     "width": 500
+    },
+    "https://depi.security/_astro/meme-codex-sandbox-rce.GJfZgFJZ_Z1BfSel.webp": {
+     "bytes": 31155,
+     "height": 503,
+     "sha256": "57a8465e0c520e069e88b6d0a28ef09de57ef5e3f3c0980d89306402ac8470fd",
+     "width": 500
+    },
+    "https://depi.security/_astro/meme-dcb-needle.rJaNzbaU_Z1X0uO.webp": {
+     "bytes": 48142,
+     "height": 500,
+     "sha256": "5c8747ac7b52e4d534c5c623fcdf6f9f95c61343d65cde9fa91abeaa627a4e61",
+     "width": 562
+    },
+    "https://depi.security/_astro/meme-debug-pipes.iZtrGFQs_81lsT.webp": {
+     "bytes": 39630,
+     "height": 590,
+     "sha256": "d981bd5d0023ad0291a6c6be4c99e9dfaaec0fc26a7279d72c1410ab63b91cb6",
+     "width": 500
+    },
+    "https://depi.security/_astro/meme-delete-my-release.C9UWEsvA_1owlPa.webp": {
+     "bytes": 29694,
+     "height": 375,
+     "sha256": "da5b2bdec33f5db34c276c598af3a105c4669b566cd4e84a54151c4225e9e57f",
+     "width": 666
+    },
+    "https://depi.security/_astro/meme-elf-excited.C_GBCmeD_W3IGP.webp": {
+     "bytes": 30065,
+     "height": 392,
+     "sha256": "9fb76e39659c10a4dc0ec0e3ce3afe7da4a174c8964f19ce85e3026bc6cdc98f",
+     "width": 639
+    },
+    "https://depi.security/_astro/meme-environ-grail.6t3ju0CS_Z2ksmq7.webp": {
+     "bytes": 30710,
+     "height": 665,
+     "sha256": "d6ceebde9873703b704b057638cd4cac1d395fa1da1b7316cccec0fe0164e35e",
+     "width": 500
+    },
+    "https://depi.security/_astro/meme-explaining-the-exploit.CEszZfSo_Zc2gsS.webp": {
+     "bytes": 51135,
+     "height": 500,
+     "sha256": "bb3045f610857f4fbee223a0ddfeb921518c091e19a1893a4dfe9ba866760099",
+     "width": 667
+    },
+    "https://depi.security/_astro/meme-find-environ.k_U53aMr_Z2qaUJb.webp": {
+     "bytes": 83376,
+     "height": 837,
+     "sha256": "e52a75afbde5ddc34063e48e3745bd9de3333f4a130a115194cc25fadcddf3cb",
+     "width": 1100
+    },
+    "https://depi.security/_astro/meme-finding-the-token.CYR62KaW_22bA8V.webp": {
+     "bytes": 42795,
+     "height": 502,
+     "sha256": "2431d1fd36ddb79267a4858d8da984f06a842fd2fcf1b8def71aaf45017da728",
+     "width": 500
+    },
+    "https://depi.security/_astro/meme-gnu-hash-math.Cgqi93zv_rfCAi.webp": {
+     "bytes": 67345,
+     "height": 613,
+     "sha256": "b95ddd96cfbd7b11102f44390d93f29373101136174d98448bc0e61a418cd545",
+     "width": 500
+    },
+    "https://depi.security/_astro/meme-parent-process-mem-dump.CkWoPyrY_Z2dFQUb.webp": {
+     "bytes": 60280,
+     "height": 721,
+     "sha256": "5597c69a22f2b29b6726c9bc24d1adb8b849ca34996ff75004b9cf2148ad4c4c",
+     "width": 1100
+    },
+    "https://depi.security/_astro/meme-secrets-in-memory.C46ch1Mo_1iO8oj.webp": {
+     "bytes": 87963,
+     "height": 721,
+     "sha256": "081234cd95d707eecc682a0c0a213ddb1d47a3809b82f6eb8677444f83de98b6",
+     "width": 1100
+    },
+    "https://depi.security/_astro/meme-thats-all-folks.DFsTbkS2_Z1bJzkD.webp": {
+     "bytes": 35207,
+     "height": 500,
+     "sha256": "7274812348b9b3461057846e3f81ba1a85aad1829199a1b7ab768447e9a45694",
+     "width": 663
+    },
+    "https://depi.security/_astro/meme-this-will-be-quick.NvaPUGoi_Zhzr58.webp": {
+     "bytes": 26601,
+     "height": 500,
+     "sha256": "0303e7c639533e6ec708c43a5cc84aa488c6793c0baa554cd09def053eea388a",
+     "width": 500
+    },
+    "https://depi.security/_astro/meme-unauthenticated-handshake.D-HagrT-_1nM3FG.webp": {
+     "bytes": 39441,
+     "height": 500,
+     "sha256": "66edecbf43790fc7fe00db554833145c677eb84c464fbafa21c02451d87216df",
+     "width": 500
+    },
+    "https://depi.security/_astro/npx-confusion-thumbnail.k-F8RO3s_2pz4B3.webp": {
+     "bytes": 210090,
+     "height": 618,
+     "sha256": "123e894c70b3cd55e686cdfd8d61b5f57ad33c73b00362ce9e0308da933bac62",
+     "width": 1100
+    },
+    "https://depi.security/_astro/pipes-communication-plan.BERZ1CHF_fMEkt.webp": {
+     "bytes": 74561,
+     "height": 616,
+     "sha256": "cbd8f7c21cf9f12867ea9bd5bdc9aec3c3475919af62d4c5b7cd26155907342f",
+     "width": 1100
+    },
+    "https://depi.security/_astro/python-tests-after-cache.1Wt2xmx1_Zj29XM.webp": {
+     "bytes": 10312,
+     "height": 46,
+     "provenance": "manual-import",
+     "reason": "Reviewed narrow workflow screenshot; pixel-only re-encoded in bounded offline worker, preserving the two-line Test Python wrapper helpers step.",
+     "sha256": "14c53aa1beab935d896af1d9bd15a89826b718f936eab9654597892f12cc08c7",
+     "width": 619
+    },
+    "https://depi.security/_astro/read-memory-protocol.BIQlur4C_2lFQNh.webp": {
+     "bytes": 34025,
+     "height": 450,
+     "sha256": "73e6dbd18f314402423524e236824806bd374a1bb4c34623489c1d0230dfbb52",
+     "width": 592
+    },
+    "https://depi.security/_astro/rust-ci-cache.iMlV6lvI_Z2louUT.webp": {
+     "bytes": 16761,
+     "height": 201,
+     "sha256": "48c231c3cacd8edb38cc612fabbcd9cad1ef74f76b2255d7b117d983b338a3c3",
+     "width": 847
+    },
+    "https://depi.security/_astro/rust-ci-permissions.CTSfFofn_Z1WVtRS.webp": {
+     "bytes": 78696,
+     "height": 1080,
+     "sha256": "4dcf3493f950660f599168387df3f03d2bfe71de90d1c0b49b64b33bce96e389",
+     "width": 787
+    },
+    "https://depi.security/_astro/sketch-clr-base.CBIM-nhO_WNINs.webp": {
+     "bytes": 19982,
+     "height": 417,
+     "sha256": "52191e92e63d3d3ac40eb6a0bc327dcb1f262ac25999830a9bc032a960e1ef5d",
+     "width": 600
+    },
+    "https://depi.security/_astro/symbol-table-entry.C3u5Tf-K_rAlM3.webp": {
+     "bytes": 59336,
+     "height": 722,
+     "sha256": "6c7f6f45facbec023fbed45f18f0334477329cdc25bb1552556baf1039f0924e",
+     "width": 952
+    },
+    "https://depi.security/_astro/symbol-table-structure.BMtvDeuX_121pyC.webp": {
+     "bytes": 79450,
+     "height": 829,
+     "sha256": "1bf0b4de01542487e70aed9d8ed3a82be4a09058e31a6988f474692e19523aa5",
+     "width": 1100
+    },
+    "https://depi.security/_astro/token-leak-output.BeKr-jpF_Z1woumy.webp": {
+     "bytes": 113354,
+     "height": 598,
+     "sha256": "67ad07e70b9e8ea6085bb964a2c64fc33c130de9dc1138bbf1553f3070d1826a",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-11-11",
+   "publisher": "DePi",
+   "raw_sha256": "105be298e6c0dcc526fdcabe1507eee5c3ec96a5d0fccf3936f9e206a80601ff",
+   "slug": "2026-depi-backdooring-next-release-codex-through-github-action-chaining",
+   "spellings": [
+    "https://depi.security/blog/20261111-backdooring-codex/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "4a10b53b02e981ed725cda4481565d8772e505bae75d943344cbf55b7a2cf293",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 52548,
+        "code_blocks": 22,
+        "headings": 34,
+        "images": 49,
+        "links": 26,
+        "name": "precision",
+        "tables": 26,
+        "words": 7420
+       },
+       {
+        "chars": 52820,
+        "code_blocks": 22,
+        "headings": 35,
+        "images": 49,
+        "links": 27,
+        "name": "recall",
+        "tables": 26,
+        "words": 7463
+       },
+       {
+        "chars": 52915,
+        "code_blocks": 22,
+        "headings": 35,
+        "images": 49,
+        "links": 27,
+        "name": "raw",
+        "tables": 26,
+        "words": 7477
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "105be298e6c0dcc526fdcabe1507eee5c3ec96a5d0fccf3936f9e206a80601ff",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-depi-backdooring-next-release-codex-through-github-action-chaining",
+     "utc": "2026-11-29T20:05:26+00:00"
+    },
+    "images": {
+     "bytes": 2829379,
+     "reason": "49 of 49 material images preserved; one reviewed narrow workflow figure retained after isolated pixel-only re-encoding",
+     "result": "stored",
+     "utc": "2026-11-29T20:09:38+00:00"
+    },
+    "pdf": {
+     "bytes": 3376580,
+     "file": "archived-references/pdf/2026-ai/2026-depi-backdooring-next-release-codex-through-github-action-chaining.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-29T20:19:00+00:00"
+    },
+    "render": {
+     "chars": 53726,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-depi-backdooring-next-release-codex-through-github-action-chaining.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T20:05:27+00:00"
+    },
+    "validate": {
+     "content_sha256": "4a10b53b02e981ed725cda4481565d8772e505bae75d943344cbf55b7a2cf293",
+     "reason": "Selected source identity, title/byline and substantive contents reviewed; source bytes and published copies checked. No source examples were executed.",
+     "result": "valid",
+     "utc": "2026-11-29T20:24:56+00:00"
+    }
+   },
+   "title": "Backdooring the next release of Codex through GitHub Action pipeline exploit chaining",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "4a10b53b02e981ed725cda4481565d8772e505bae75d943344cbf55b7a2cf293",
+    "evidence": [
+     "We’re Pierre Martin",
+     "Garance de la Brosse"
+    ],
+    "is_same_document": true,
+    "model": "coordinating-agent",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   }
+  },
   "https://depthfirst.com/research/1-click-rce-to-steal-your-moltbot-data-and-keys": {
    "also_at": [],
    "cited_by": [
@@ -101488,6 +102448,107 @@
    },
    "title": "XSS Vulnerabilities in Common Shockwave Flash Files"
   },
+  "https://docs.google.com/document/d/1m_j0BQEprQleRHZ7tVT7mG-krc8UA171GD5Vl6gZbL0/edit": {
+   "also_at": [
+    "https://docs.google.com/document/d/1m_j0BQEprQleRHZ7tVT7mG-krc8UA171GD5Vl6gZbL0/export?format=pdf"
+   ],
+   "cited_by": [
+    "2026-ai.md:513"
+   ],
+   "cited_title": "Data collection decision brief",
+   "content_gap": "",
+   "content_sha256": "878fc4a01a2f8dd91e0bf084fb4cefbf28ba7be61c9c17cdd71b0fd9ee2e5eab",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "878fc4a01a2f8dd91e0bf084fb4cefbf28ba7be61c9c17cdd71b0fd9ee2e5eab",
+    "tags": [
+     "browser-fingerprinting",
+     "privacy"
+    ],
+    "text": "Mozilla’s decision brief evaluates a proposed Firefox hardware-characteristics study. It sets out the reason to collect the data, the privacy implications of collecting combinations of attributes, and the limits on collection and use."
+   },
+   "first_seen_utc": "2026-11-29T19:09:24+00:00",
+   "grade": "research",
+   "kind": "whitepaper",
+   "licence": "unknown",
+   "linked_document_sha256": "eab0dfad0f183b58ba58bdf2a626774cbccdf8e7b9a2bfcf8ab61d807382f0a9",
+   "linked_document_url": "https://docs.google.com/document/d/1m_j0BQEprQleRHZ7tVT7mG-krc8UA171GD5Vl6gZbL0/export?format=pdf",
+   "publisher": "Mozilla",
+   "raw_sha256": "eab0dfad0f183b58ba58bdf2a626774cbccdf8e7b9a2bfcf8ab61d807382f0a9",
+   "slug": "mozilla-decision-brief-collect-user-hardware-characteristics",
+   "spellings": [
+    "https://docs.google.com/document/d/1m_j0BQEprQleRHZ7tVT7mG-krc8UA171GD5Vl6gZbL0/edit"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "878fc4a01a2f8dd91e0bf084fb4cefbf28ba7be61c9c17cdd71b0fd9ee2e5eab",
+     "extraction": null,
+     "raw_sha256": "eab0dfad0f183b58ba58bdf2a626774cbccdf8e7b9a2bfcf8ab61d807382f0a9",
+     "reason": "",
+     "result": "stored",
+     "slug": "mozilla-decision-brief-collect-user-hardware-characteristics",
+     "utc": "2026-11-29T19:13:55+00:00"
+    },
+    "capture-review": {
+     "content_sha256": "878fc4a01a2f8dd91e0bf084fb4cefbf28ba7be61c9c17cdd71b0fd9ee2e5eab",
+     "pdf_sha256": "eab0dfad0f183b58ba58bdf2a626774cbccdf8e7b9a2bfcf8ab61d807382f0a9",
+     "reason": "Document identity, complete extracted text and citation support reviewed; native PDF byte identity or rendered-page fidelity checked separately.",
+     "result": "valid",
+     "reviewed_file_sha256": "601e51c06d7c684a03d8f1aa073465f3201ca2d947b9ecfb65f2e241fde6b4c4",
+     "utc": "2026-11-29T20:35:36+00:00"
+    },
+    "pdf": {
+     "bytes": 229468,
+     "file": "archived-references/pdf/2026-ai/mozilla-decision-brief-collect-user-hardware-characteristics.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-29T19:19:05+00:00"
+    },
+    "render": {
+     "chars": 26310,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/mozilla-decision-brief-collect-user-hardware-characteristics.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T19:13:56+00:00"
+    }
+   },
+   "title": "Decision Brief - Collect User Hardware Characteristics",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "878fc4a01a2f8dd91e0bf084fb4cefbf28ba7be61c9c17cdd71b0fd9ee2e5eab",
+    "evidence": [
+     "Decision Brief - Collect User Hardware Characteristics",
+     "Status: Accepted, 11/17/2023",
+     "Do not link dataset to existing Telemetry Data",
+     "Limit Collection and Data Retention"
+    ],
+    "is_same_document": true,
+    "model": "coordinator capture review",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   },
+   "verified": [
+    {
+     "at": "2026-11-29T20:35:36+00:00",
+     "by": "AI capture review"
+    }
+   ]
+  },
   "https://docs.google.com/presentation/d/10LlimFowOJ_noDrJsv4CnRgU8XoUKRAa6YjTeJFrs70/edit": {
    "also_at": [],
    "cited_by": [
@@ -104581,6 +105642,115 @@
    },
    "title": "Styled to Steal: The Overlooked Attack Surface in Email Clients"
   },
+  "https://doi.org/10.3390/electronics15143049": {
+   "also_at": [
+    "https://mdpi-res.com/d_attachment/electronics/electronics-15-03049/article_deploy/electronics-15-03049.pdf"
+   ],
+   "authors": [
+    "Yeongmin Moon",
+    "Minhyuk Hong",
+    "Jeman Park"
+   ],
+   "cited_by": [
+    "2026-ai.md:519"
+   ],
+   "cited_title": "The Blind Spot of Extension Security: WebAssembly–JavaScript Collaborative Attacks on Chrome",
+   "content_gap": "",
+   "content_sha256": "3686714f61819ecffe5a1564caa326fb3d87d66ce75bbeb791df8cafe8da5eab",
+   "decision": {
+    "at": "2026-11-29",
+    "authors": [
+     "Yeongmin Moon",
+     "Minhyuk Hong",
+     "Jeman Park"
+    ],
+    "by": "maintainer",
+    "class": "research",
+    "language": "en",
+    "outcome": "archive",
+    "published": "2026-07-11",
+    "publisher": "MDPI Electronics",
+    "reason": "Complete primary source assessed under the private research-review workflow.",
+    "title": "The Blind Spot of Extension Security: WebAssembly–JavaScript Collaborative Attacks on Chrome"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "3686714f61819ecffe5a1564caa326fb3d87d66ce75bbeb791df8cafe8da5eab",
+    "tags": [
+     "browser-extension",
+     "webassembly",
+     "static-analysis",
+     "malware"
+    ],
+    "text": "The authors compare four screening approaches on eight constructed Chrome extension cases combining JavaScript and WebAssembly. A store-derived wrapper-code cohort exposes the difference between alert volume and discrimination; small samples, status-based labels and unreleased examples limit broader claims."
+   },
+   "first_seen_utc": "2026-11-29T19:56:32+00:00",
+   "grade": "research",
+   "kind": "whitepaper",
+   "language": "en",
+   "licence": "unknown",
+   "linked_document_sha256": "d460f42b74e4cd0f1ca9f1f8673d060762affb951417e4a7a4f002dcbd9c4ec3",
+   "linked_document_url": "https://mdpi-res.com/d_attachment/electronics/electronics-15-03049/article_deploy/electronics-15-03049.pdf",
+   "published": "2026-07-11",
+   "publisher": "MDPI Electronics",
+   "raw_sha256": "d460f42b74e4cd0f1ca9f1f8673d060762affb951417e4a7a4f002dcbd9c4ec3",
+   "slug": "mdpi-electronics-blind-spot-extension-security-webassemblyjavascript-chrome",
+   "spellings": [
+    "https://doi.org/10.3390/electronics15143049"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "3686714f61819ecffe5a1564caa326fb3d87d66ce75bbeb791df8cafe8da5eab",
+     "extraction": null,
+     "raw_sha256": "d460f42b74e4cd0f1ca9f1f8673d060762affb951417e4a7a4f002dcbd9c4ec3",
+     "reason": "",
+     "result": "stored",
+     "slug": "mdpi-electronics-blind-spot-extension-security-webassemblyjavascript-chrome",
+     "utc": "2026-11-29T20:17:04+00:00"
+    },
+    "pdf": {
+     "bytes": 565996,
+     "file": "archived-references/pdf/2026-ai/mdpi-electronics-blind-spot-extension-security-webassemblyjavascript-chrome.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-29T20:18:46+00:00"
+    },
+    "render": {
+     "chars": 116613,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/mdpi-electronics-blind-spot-extension-security-webassemblyjavascript-chrome.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T20:17:05+00:00"
+    },
+    "validate": {
+     "content_sha256": "3686714f61819ecffe5a1564caa326fb3d87d66ce75bbeb791df8cafe8da5eab",
+     "reason": "Selected source identity, title/byline and substantive contents reviewed; source bytes and published copies checked. No source examples were executed.",
+     "result": "valid",
+     "utc": "2026-11-29T20:24:56+00:00"
+    }
+   },
+   "title": "The Blind Spot of Extension Security: WebAssembly–JavaScript Collaborative Attacks on Chrome",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "3686714f61819ecffe5a1564caa326fb3d87d66ce75bbeb791df8cafe8da5eab",
+    "evidence": [
+     "Collaborative Attacks on Chrome",
+     "Yeongmin Moon"
+    ],
+    "is_same_document": true,
+    "model": "coordinating-agent",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   }
+  },
   "https://doi.org/10.6084/m9.figshare.30904379.v1": {
    "also_at": [],
    "authors": [
@@ -105145,6 +106315,115 @@
     "https://drive.google.com/file/d/0B0KLoHg_gR_XQnV4RVhlNl96MHM/view"
    ],
    "steps": {}
+  },
+  "https://drive.google.com/file/d/1RmeJtUv3LBITJ5YQL6fRz8i-GAxsyMiM/view": {
+   "also_at": [
+    "https://drive.google.com/uc?export=download&id=1RmeJtUv3LBITJ5YQL6fRz8i-GAxsyMiM"
+   ],
+   "authors": [
+    "Guruprasad Viswanathan Ramesh",
+    "Asmit Nayak",
+    "Basieem Siddique",
+    "Kassem Fawaz"
+   ],
+   "cited_by": [
+    "2026-ai.md:514"
+   ],
+   "cited_title": "Presentation slides",
+   "content_gap": "",
+   "content_sha256": "ef18d74878c0a3be60976e5d50424b51897fc478c39a700638fc8e004514c161",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "ef18d74878c0a3be60976e5d50424b51897fc478c39a700638fc8e004514c161",
+    "tags": [
+     "ai-agent",
+     "browser-automation",
+     "benchmark",
+     "privacy"
+    ],
+    "text": "The authors’ presentation illustrates WebSP-Eval tasks and the browser decisions they require. It uses examples and evaluation results to explain how the benchmark distinguishes task success from security and privacy behavior."
+   },
+   "first_seen_utc": "2026-11-29T19:09:24+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "linked_document_sha256": "1454dc958165a1f13a2c0efa2ae388d5d585f278cdc588075c9db5749f71cc42",
+   "linked_document_url": "https://drive.google.com/uc?export=download&id=1RmeJtUv3LBITJ5YQL6fRz8i-GAxsyMiM",
+   "publisher": "Privacy Enhancing Technologies Symposium",
+   "raw_sha256": "1454dc958165a1f13a2c0efa2ae388d5d585f278cdc588075c9db5749f71cc42",
+   "slug": "privacy-enhancing-technologies-symposium-websp-eval-evaluating-web-slides",
+   "spellings": [
+    "https://drive.google.com/file/d/1RmeJtUv3LBITJ5YQL6fRz8i-GAxsyMiM/view"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "ef18d74878c0a3be60976e5d50424b51897fc478c39a700638fc8e004514c161",
+     "extraction": null,
+     "raw_sha256": "1454dc958165a1f13a2c0efa2ae388d5d585f278cdc588075c9db5749f71cc42",
+     "reason": "",
+     "result": "stored",
+     "slug": "privacy-enhancing-technologies-symposium-websp-eval-evaluating-web-slides",
+     "utc": "2026-11-29T19:13:46+00:00"
+    },
+    "capture-review": {
+     "content_sha256": "ef18d74878c0a3be60976e5d50424b51897fc478c39a700638fc8e004514c161",
+     "pdf_sha256": "1454dc958165a1f13a2c0efa2ae388d5d585f278cdc588075c9db5749f71cc42",
+     "reason": "Document identity, complete extracted text and citation support reviewed; native PDF byte identity or rendered-page fidelity checked separately.",
+     "result": "valid",
+     "reviewed_file_sha256": "fd7d7ae20660c857c47a9e84bc976b489cdf37a89c2825fa2c38fc88c1d72f03",
+     "utc": "2026-11-29T20:35:36+00:00"
+    },
+    "pdf": {
+     "bytes": 3598352,
+     "file": "archived-references/pdf/2026-ai/privacy-enhancing-technologies-symposium-websp-eval-evaluating-web-slides.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-29T19:19:26+00:00"
+    },
+    "render": {
+     "chars": 52938,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/privacy-enhancing-technologies-symposium-websp-eval-evaluating-web-slides.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T19:13:47+00:00"
+    }
+   },
+   "title": "WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks (Slides)",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "ef18d74878c0a3be60976e5d50424b51897fc478c39a700638fc8e004514c161",
+    "evidence": [
+     "WebSP-Eval: Evaluating Web Agents on",
+     "Module 1: Task Curation",
+     "Example Task Instance with Dual State",
+     "Stateful UI elements (like toggles) trigger high failure rates and irreversible"
+    ],
+    "is_same_document": true,
+    "model": "coordinator capture review",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   },
+   "verified": [
+    {
+     "at": "2026-11-29T20:35:36+00:00",
+     "by": "AI capture review"
+    }
+   ]
   },
   "https://drive.google.com/file/d/1e7deupIiaOVN_DPPz4YAs68wRi0QpqUC/view": {
    "also_at": [
@@ -117026,6 +118305,162 @@
     }
    },
    "title": "Brute-forcing a macOS user’s real name from a browser using mDNS"
+  },
+  "https://fingerprinting.study/": {
+   "also_at": [],
+   "authors": [
+    "Tom Ritter",
+    "Fatih Kilic",
+    "Frederik Braun",
+    "Elisa Luo",
+    "Geoffrey M. Voelker",
+    "Stefan Savage",
+    "Christoph Kerschbaumer"
+   ],
+   "cited_by": [
+    "2026-ai.md:513"
+   ],
+   "cited_title": "Project and data",
+   "content_gap": "",
+   "content_sha256": "87269d60b1d7ab891a9b76ea2d56bafdc7b4912ee0d4182dce2a3b0c3440db87",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "87269d60b1d7ab891a9b76ea2d56bafdc7b4912ee0d4182dce2a3b0c3440db87",
+    "tags": [
+     "browser-fingerprinting",
+     "privacy"
+    ],
+    "text": "The project gives the extended Firefox fingerprinting study, supporting analyses, and links to its measurement materials. It organizes the evidence used to compare browser attributes and select changes to Firefox’s exposed fingerprint."
+   },
+   "first_seen_utc": "2026-11-29T18:57:24+00:00",
+   "grade": "research",
+   "images": {
+    "https://fingerprinting.study/assets/figures/protection_chain.light.png": {
+     "bytes": 34242,
+     "height": 565,
+     "sha256": "7453927012ca45ad90f044659583a3ccf6e2c840e9aca7f1e9ab4d8b2b99a792",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "publisher": "fingerprinting.study",
+   "raw_sha256": "482515c9414b256ecb0caa78519e17fe421627b102520d59d3f8ab72ddd0d8c0",
+   "slug": "fingerprinting-study-large-scale-measurement-real-world-mitigation-web-wild",
+   "spellings": [
+    "https://fingerprinting.study/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "87269d60b1d7ab891a9b76ea2d56bafdc7b4912ee0d4182dce2a3b0c3440db87",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 16204,
+        "code_blocks": 0,
+        "headings": 9,
+        "images": 1,
+        "links": 20,
+        "name": "precision",
+        "tables": 0,
+        "words": 2395
+       },
+       {
+        "chars": 16204,
+        "code_blocks": 0,
+        "headings": 9,
+        "images": 1,
+        "links": 20,
+        "name": "recall",
+        "tables": 0,
+        "words": 2395
+       },
+       {
+        "chars": 16297,
+        "code_blocks": 0,
+        "headings": 9,
+        "images": 1,
+        "links": 20,
+        "name": "raw",
+        "tables": 0,
+        "words": 2407
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "482515c9414b256ecb0caa78519e17fe421627b102520d59d3f8ab72ddd0d8c0",
+     "reason": "",
+     "result": "stored",
+     "slug": "fingerprinting-study-large-scale-measurement-real-world-mitigation-web-wild",
+     "utc": "2026-11-29T19:13:11+00:00"
+    },
+    "capture-review": {
+     "content_sha256": "87269d60b1d7ab891a9b76ea2d56bafdc7b4912ee0d4182dce2a3b0c3440db87",
+     "pdf_sha256": "fe6087112039c95f1af5b7edaebb5636e9d3162462b7c8d13fc58dbe08a8ed2e",
+     "reason": "Document identity, complete extracted text and citation support reviewed; native PDF byte identity or rendered-page fidelity checked separately.",
+     "result": "valid",
+     "reviewed_file_sha256": "2e253b99eea6b3fcda616fe39428fd925bf1aed50d0ee6c74b00c23746fccc05",
+     "utc": "2026-11-29T20:35:36+00:00"
+    },
+    "images": {
+     "bytes": 34242,
+     "reason": "1 of 1 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-29T19:17:31+00:00"
+    },
+    "pdf": {
+     "bytes": 154842,
+     "file": "archived-references/pdf/2026-ai/fingerprinting-study-large-scale-measurement-real-world-mitigation-web-wild.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-29T19:18:49+00:00"
+    },
+    "render": {
+     "chars": 18631,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/fingerprinting-study-large-scale-measurement-real-world-mitigation-web-wild.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T19:13:12+00:00"
+    }
+   },
+   "title": "Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "87269d60b1d7ab891a9b76ea2d56bafdc7b4912ee0d4182dce2a3b0c3440db87",
+    "evidence": [
+     "This is the companion site to a study Mozilla ran on browser fingerprinting.",
+     "This dataset enables us to quantify user uniqueness at population scale and identify which characteristics contribute most to this uniqueness.",
+     "The data was retained for 90 days and has since been deleted."
+    ],
+    "is_same_document": true,
+    "model": "coordinator capture review",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   },
+   "verified": [
+    {
+     "at": "2026-11-29T20:35:36+00:00",
+     "by": "AI capture review"
+    }
+   ]
   },
   "https://fingerprintjs.com/blog/external-protocol-flooding": {
    "also_at": [],
@@ -218599,6 +220034,121 @@
     }
    ]
   },
+  "https://lfysec.github.io/paper/bacagent-ccs26.pdf": {
+   "also_at": [],
+   "authors": [
+    "Fengyu Liu",
+    "Yuan Zhang",
+    "Zheng Lou",
+    "Tian Chen",
+    "Youkun Shi",
+    "Jiarun Dai",
+    "Enhao Li",
+    "Guangyu Zhou",
+    "Zhongfu Su",
+    "Zequn Fang"
+   ],
+   "cited_by": [
+    "2026-ai.md:517"
+   ],
+   "cited_title": "BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications",
+   "content_gap": "",
+   "content_sha256": "92df17a81aa44fd85519779eaf3dd37262673f9dccf62ffa8dd273c1c7252c76",
+   "decision": {
+    "at": "2026-11-29",
+    "authors": [
+     "Fengyu Liu",
+     "Yuan Zhang",
+     "Zheng Lou",
+     "Tian Chen",
+     "Youkun Shi",
+     "Jiarun Dai",
+     "Enhao Li",
+     "Guangyu Zhou",
+     "Zhongfu Su",
+     "Zequn Fang"
+    ],
+    "by": "maintainer",
+    "class": "research",
+    "outcome": "archive",
+    "publisher": "ACM CCS",
+    "reason": "Full author paper; printed title and complete byline verified under the source-review workflow.",
+    "title": "BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "92df17a81aa44fd85519779eaf3dd37262673f9dccf62ffa8dd273c1c7252c76",
+    "tags": [
+     "access-control",
+     "static-analysis",
+     "llm"
+    ],
+    "text": "BACAgent combines static analysis with framework-document retrieval and LLM interpretation to infer intended authorization policies from existing checks, database schemas and endpoint semantics. It compares those policies with implemented checks across Java, PHP and Go applications, with limitations from ambiguous intent and static-analysis coverage."
+   },
+   "first_seen_utc": "2026-11-29T19:48:59+00:00",
+   "grade": "research",
+   "kind": "whitepaper",
+   "licence": "unknown",
+   "published": "2026",
+   "publisher": "ACM CCS",
+   "raw_sha256": "f493afca3567cf59baefcff20735b841cf584f5c50019804d0ba36c5e7ce56a5",
+   "slug": "acm-ccs-bacagent-llm-powered-detection-broken-access-control-applications",
+   "spellings": [
+    "https://lfysec.github.io/paper/bacagent-ccs26.pdf"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "92df17a81aa44fd85519779eaf3dd37262673f9dccf62ffa8dd273c1c7252c76",
+     "extraction": null,
+     "raw_sha256": "f493afca3567cf59baefcff20735b841cf584f5c50019804d0ba36c5e7ce56a5",
+     "reason": "",
+     "result": "stored",
+     "slug": "acm-ccs-bacagent-llm-powered-detection-broken-access-control-applications",
+     "utc": "2026-11-29T20:15:16+00:00"
+    },
+    "pdf": {
+     "bytes": 1062576,
+     "file": "archived-references/pdf/2026-ai/acm-ccs-bacagent-llm-powered-detection-broken-access-control-applications.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-29T20:18:41+00:00"
+    },
+    "render": {
+     "chars": 126819,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/acm-ccs-bacagent-llm-powered-detection-broken-access-control-applications.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T20:15:17+00:00"
+    },
+    "validate": {
+     "content_sha256": "92df17a81aa44fd85519779eaf3dd37262673f9dccf62ffa8dd273c1c7252c76",
+     "reason": "Selected source identity, title/byline and substantive contents reviewed; source bytes and published copies checked. No source examples were executed.",
+     "result": "valid",
+     "utc": "2026-11-29T20:24:56+00:00"
+    }
+   },
+   "title": "BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "92df17a81aa44fd85519779eaf3dd37262673f9dccf62ffa8dd273c1c7252c76",
+    "evidence": [
+     "On-demand ACP Inference",
+     "BAC Vulnerability Detection"
+    ],
+    "is_same_document": true,
+    "model": "coordinating-agent",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   }
+  },
   "https://lightningsecurity.io/blog/password-not-provided": {
    "also_at": [],
    "authors": [
@@ -267746,6 +269296,116 @@
    },
    "title": "The Masks We (Think We) Wear: Privacy Threats of Browser-Extension Wallets in the Web3 Ecosystem"
   },
+  "https://petsymposium.org/popets/2026/popets-2026-0140.pdf": {
+   "also_at": [
+    "https://petsymposium.org/popets/2026/popets-2026-0140.pdf"
+   ],
+   "authors": [
+    "Guruprasad Viswanathan Ramesh",
+    "Asmit Nayak",
+    "Basieem Siddique",
+    "Kassem Fawaz"
+   ],
+   "cited_by": [
+    "2026-ai.md:514"
+   ],
+   "cited_title": "Proceedings version",
+   "content_gap": "",
+   "content_sha256": "9207032103bdcc5c74be42186a59acbd0d36561b5c4c1b812fc1b31a2e318a94",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "9207032103bdcc5c74be42186a59acbd0d36561b5c4c1b812fc1b31a2e318a94",
+    "tags": [
+     "ai-agent",
+     "browser-automation",
+     "benchmark",
+     "privacy"
+    ],
+    "text": "The proceedings paper presents WebSP-Eval’s tasks, browser environments and evaluation criteria for website security and privacy decisions by web agents. The authors break down results across tasks and agent configurations and examine where agents fail to protect user interests."
+   },
+   "first_seen_utc": "2026-11-29T19:09:24+00:00",
+   "grade": "research",
+   "kind": "whitepaper",
+   "licence": "unknown",
+   "linked_document_sha256": "03ed87c5cf1d8662c14810b228dc0ac23615b4d692d21d421dbadd48a46142fd",
+   "linked_document_url": "https://petsymposium.org/popets/2026/popets-2026-0140.pdf",
+   "publisher": "Proceedings on Privacy Enhancing Technologies",
+   "raw_sha256": "03ed87c5cf1d8662c14810b228dc0ac23615b4d692d21d421dbadd48a46142fd",
+   "slug": "proceedings-on-privacy-enhancing-technologies-websp-eval-evaluating-web-paper",
+   "spellings": [
+    "https://petsymposium.org/popets/2026/popets-2026-0140.pdf"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "9207032103bdcc5c74be42186a59acbd0d36561b5c4c1b812fc1b31a2e318a94",
+     "extraction": null,
+     "raw_sha256": "03ed87c5cf1d8662c14810b228dc0ac23615b4d692d21d421dbadd48a46142fd",
+     "reason": "",
+     "result": "stored",
+     "slug": "proceedings-on-privacy-enhancing-technologies-websp-eval-evaluating-web-paper",
+     "utc": "2026-11-29T19:13:37+00:00"
+    },
+    "capture-review": {
+     "content_sha256": "9207032103bdcc5c74be42186a59acbd0d36561b5c4c1b812fc1b31a2e318a94",
+     "pdf_sha256": "03ed87c5cf1d8662c14810b228dc0ac23615b4d692d21d421dbadd48a46142fd",
+     "reason": "Document identity, complete extracted text and citation support reviewed; native PDF byte identity or rendered-page fidelity checked separately.",
+     "result": "valid",
+     "reviewed_file_sha256": "1bf1dd828d1c20dfdbf402cf6a4d81bf458701439c8d9057c016cdf384336826",
+     "utc": "2026-11-29T20:35:36+00:00"
+    },
+    "pdf": {
+     "bytes": 22304612,
+     "file": "archived-references/pdf/2026-ai/proceedings-on-privacy-enhancing-technologies-websp-eval-evaluating-web-paper.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-29T19:19:21+00:00"
+    },
+    "render": {
+     "chars": 217597,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/proceedings-on-privacy-enhancing-technologies-websp-eval-evaluating-web-paper.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T19:13:39+00:00"
+    }
+   },
+   "title": "WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks (Proceedings paper)",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "9207032103bdcc5c74be42186a59acbd0d36561b5c4c1b812fc1b31a2e318a94",
+    "evidence": [
+     "WebSP-Eval: Evaluating Web Agents on Website Security and",
+     "Account and State Management",
+     "Human Analysis of Agent Failure",
+     "Scope of Agent Evaluation",
+     "System Prompt of our Automated"
+    ],
+    "is_same_document": true,
+    "model": "coordinator capture review",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   },
+   "verified": [
+    {
+     "at": "2026-11-29T20:35:36+00:00",
+     "by": "AI capture review"
+    }
+   ]
+  },
   "https://phenoelit.org/blog/archives/2012/12/21/let_me_github_that_for_you/index.html": {
    "also_at": [],
    "authors": [
@@ -293614,6 +295274,111 @@
     }
    },
    "title": "Byte Debt (CVE-2026-102479): From an HTTP Header Typo to Cross-User Session Fixation"
+  },
+  "https://research.mozilla.org/files/2026/11/large-Scale_measurement_and_real-world_mitigation_of_web_browser_fingerprinting_in_the_wild_extended_version.pdf": {
+   "also_at": [],
+   "authors": [
+    "Tom Ritter",
+    "Fatih Kilic",
+    "Frederik Braun",
+    "Elisa Luo",
+    "Geoffrey M. Voelker",
+    "Stefan Savage",
+    "Christoph Kerschbaumer"
+   ],
+   "cited_by": [
+    "2026-ai.md:513"
+   ],
+   "cited_title": "Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild",
+   "content_gap": "",
+   "content_sha256": "776364117d105cd65d055514424b5afd8c3a5d28bc5127d7087622639a843a53",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "776364117d105cd65d055514424b5afd8c3a5d28bc5127d7087622639a843a53",
+    "tags": [
+     "browser-fingerprinting",
+     "privacy"
+    ],
+    "text": "The authors measured browser attributes in Firefox and estimated how much information their combinations reveal about users. They used those population measurements to choose and deploy changes to fingerprintable browser APIs, then measured the privacy effect against a compatibility baseline."
+   },
+   "first_seen_utc": "2026-11-29T18:57:24+00:00",
+   "grade": "research",
+   "kind": "whitepaper",
+   "licence": "unknown",
+   "publisher": "Mozilla Research",
+   "raw_sha256": "7ba32b2ae00d3ad8ad719f4354cd01cb92c52584aa6e9c03c4e61e76b43d5ee6",
+   "slug": "large-scale-measurement-real-world-mitigation-web-browser-fingerprinting-wild",
+   "spellings": [
+    "https://research.mozilla.org/files/2026/11/large-Scale_measurement_and_real-world_mitigation_of_web_browser_fingerprinting_in_the_wild_extended_version.pdf"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "776364117d105cd65d055514424b5afd8c3a5d28bc5127d7087622639a843a53",
+     "extraction": null,
+     "raw_sha256": "7ba32b2ae00d3ad8ad719f4354cd01cb92c52584aa6e9c03c4e61e76b43d5ee6",
+     "reason": "",
+     "result": "stored",
+     "slug": "large-scale-measurement-real-world-mitigation-web-browser-fingerprinting-wild",
+     "utc": "2026-11-29T19:12:36+00:00"
+    },
+    "capture-review": {
+     "content_sha256": "776364117d105cd65d055514424b5afd8c3a5d28bc5127d7087622639a843a53",
+     "pdf_sha256": "7ba32b2ae00d3ad8ad719f4354cd01cb92c52584aa6e9c03c4e61e76b43d5ee6",
+     "reason": "Document identity, complete extracted text and citation support reviewed; native PDF byte identity or rendered-page fidelity checked separately.",
+     "result": "valid",
+     "reviewed_file_sha256": "a015cadca0d7833e18f3a439b75815ba338267f6a01107dcb03f4cd5d1fcfa9d",
+     "utc": "2026-11-29T20:35:36+00:00"
+    },
+    "pdf": {
+     "bytes": 1803233,
+     "file": "archived-references/pdf/2026-ai/large-scale-measurement-real-world-mitigation-web-browser-fingerprinting-wild.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-29T19:18:37+00:00"
+    },
+    "render": {
+     "chars": 196118,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/large-scale-measurement-real-world-mitigation-web-browser-fingerprinting-wild.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T19:12:38+00:00"
+    }
+   },
+   "title": "Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "776364117d105cd65d055514424b5afd8c3a5d28bc5127d7087622639a843a53",
+    "evidence": [
+     "Figure 1: Effect of dataset size on fingerprint uniqueness.",
+     "Figure 4: Impact of fingerprinting protections on user uniqueness and cohort score.",
+     "measurements: Windows, Android, macOS, Linux."
+    ],
+    "is_same_document": true,
+    "model": "coordinator capture review",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   },
+   "verified": [
+    {
+     "at": "2026-11-29T20:35:36+00:00",
+     "by": "AI capture review"
+    }
+   ]
   },
   "https://research.nccgroup.com/2020/03/30/impact-of-dns-over-https-doh-on-dns-rebinding-attacks": {
    "also_at": [],
@@ -323895,6 +325660,128 @@
     }
    },
    "title": "[🌐💧💥] HTTP Cache Cross-Site Leaks"
+  },
+  "https://site.guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked": {
+   "also_at": [],
+   "authors": [
+    "Yuval Barkan"
+   ],
+   "capture_provenance": {
+    "captured": "2026-11-29",
+    "expanded_details": true,
+    "kind": "offline-rendered-page-snapshot",
+    "native_publisher_pdf": false,
+    "pages": 23,
+    "sha256": "0ad2e42bef734f416957eb70b98a48f9c952f7cd7f6c389539953407f831333a",
+    "source_url": "https://site.guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked"
+   },
+   "cited_by": [
+    "2026-ai.md:518"
+   ],
+   "cited_title": "CartJacked — One in 195 Online Shops We Scanned Was Hijacked. A Month Later, Most Still Were.",
+   "content_gap": "",
+   "content_sha256": "020fa538701ef77eb3890d33bf81437e54e07cdd003d2492ac0da78c09c238e3",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "maintainer",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "Complete primary source assessed under the private research-review workflow."
+   },
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "020fa538701ef77eb3890d33bf81437e54e07cdd003d2492ac0da78c09c238e3",
+    "tags": [
+     "web-skimming",
+     "measurement-study",
+     "malware"
+    ],
+    "text": "Guardio combines Common Crawl storefront cohorts, sampled classifier calibration and live revisits to study injected shopping-site content. It separates archived planting, observed contact and payload delivery, and reports controlled checkout results while documenting crawl, labeling and persistence-measurement limits."
+   },
+   "first_seen_utc": "2026-11-29T19:56:32+00:00",
+   "grade": "research",
+   "language": "en",
+   "published": "2026-11-09",
+   "publisher": "Guardio Labs",
+   "raw_sha256": "0ad2e42bef734f416957eb70b98a48f9c952f7cd7f6c389539953407f831333a",
+   "slug": "2026-guardio-labs-cartjacked-one-195-online-shops-we-scanned-hijacked-still",
+   "spellings": [
+    "https://site.guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "020fa538701ef77eb3890d33bf81437e54e07cdd003d2492ac0da78c09c238e3",
+     "result": "stored",
+     "retrieved_kind": "manual-import",
+     "utc": "2026-11-29T20:02:50+00:00"
+    },
+    "import": {
+     "chars": 66019,
+     "files_joined": 1,
+     "grade": "research",
+     "result": "stored",
+     "sha256": "020fa538701ef77eb3890d33bf81437e54e07cdd003d2492ac0da78c09c238e3",
+     "utc": "2026-11-29T20:02:50+00:00"
+    },
+    "manual-source": {
+     "bytes": 1693622,
+     "now": "0ad2e42bef734f41",
+     "reason": "the complete PDF supplied for this manual import",
+     "result": "stored",
+     "utc": "2026-11-29T19:57:06+00:00",
+     "was": ""
+    },
+    "pdf": {
+     "bytes": 1693622,
+     "file": "archived-references/pdf/2026-ai/2026-guardio-labs-cartjacked-one-195-online-shops-we-scanned-hijacked-still.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-29T20:18:44+00:00"
+    },
+    "pdf-pages": {
+     "pages": 4,
+     "result": "rendered",
+     "utc": "2026-11-29T20:02:03+00:00"
+    },
+    "pdf-text": {
+     "chars": 64532,
+     "result": "read",
+     "utc": "2026-11-29T20:02:18+00:00"
+    },
+    "render": {
+     "chars": 66019,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-guardio-labs-cartjacked-one-195-online-shops-we-scanned-hijacked-still.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T20:02:50+00:00"
+    },
+    "validate": {
+     "content_sha256": "020fa538701ef77eb3890d33bf81437e54e07cdd003d2492ac0da78c09c238e3",
+     "reason": "Selected source identity, title/byline and substantive contents reviewed; source bytes and published copies checked. No source examples were executed.",
+     "result": "valid",
+     "utc": "2026-11-29T20:24:56+00:00"
+    }
+   },
+   "summary": "Preservation note: the archived PDF is an offline rendered capture of the publisher page, with all FAQ and method details expanded and original numeric charts rendered. It is not a publisher-native PDF. The page declares publication on 9 November 2026 and modification on 22 November 2026; this is the retrieved edition. Static facsimiles of pages 4–17 are included below to preserve chart and table graphics.",
+   "title": "CartJacked — One in 195 Online Shops We Scanned Was Hijacked. A Month Later, Most Still Were.",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "020fa538701ef77eb3890d33bf81437e54e07cdd003d2492ac0da78c09c238e3",
+    "evidence": [
+     "CartJacked",
+     "Yuval Barkan | Guardio Labs | 9 November 2026"
+    ],
+    "is_same_document": true,
+    "model": "coordinating-agent",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   }
   },
   "https://sites.google.com/site/tentacoloviola": {
    "also_at": [],
@@ -355264,6 +357151,110 @@
     }
    },
    "title": "One Ticket to Rule Them All: Authentication and Authorization in SAP (Slides)"
+  },
+  "https://syssec.cispa.de/papers/trust-on-reload-www2026.pdf": {
+   "also_at": [],
+   "authors": [
+    "Simon Schwarz",
+    "Florian Bauckholt",
+    "Leon Trampert"
+   ],
+   "cited_by": [
+    "2026-ai.md:516"
+   ],
+   "cited_title": "Full paper",
+   "content_gap": "",
+   "content_sha256": "54712a257cb3d2a979483a8dac390661160685dd696b6c98882e6674586df6c0",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "maintainer",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "Full author paper; printed title and complete byline verified under the source-review workflow."
+   },
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "54712a257cb3d2a979483a8dac390661160685dd696b6c98882e6674586df6c0",
+    "tags": [
+     "browser-extension",
+     "signature-verification",
+     "csp",
+     "subresource-integrity",
+     "crypto"
+    ],
+    "text": "The paper analyzes five browser code-integrity tools and documents gaps involving headers, service workers and unverified resources. CodeSeal verifies signed page responses before use and delegates resource enforcement to CSP and Integrity Policy; its Firefox prototype requires adapted applications and separately trusted signing keys."
+   },
+   "first_seen_utc": "2026-11-29T19:48:59+00:00",
+   "grade": "research",
+   "kind": "whitepaper",
+   "licence": "CC-BY-4.0",
+   "published": "2026",
+   "publisher": "ACM Web Conference",
+   "raw_sha256": "36a2fa250dbc67900215d631a82480d1019a02591f29935b377a886ec9b75f3b",
+   "slug": "acm-web-conference-trust-reload-securing-browser-based-end-end-encryption-paper",
+   "spellings": [
+    "https://syssec.cispa.de/papers/trust-on-reload-www2026.pdf"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "54712a257cb3d2a979483a8dac390661160685dd696b6c98882e6674586df6c0",
+     "result": "stored",
+     "retrieved_kind": "manual-import",
+     "utc": "2026-11-29T20:16:15+00:00"
+    },
+    "import": {
+     "chars": 93901,
+     "files_joined": 1,
+     "grade": "research",
+     "result": "stored",
+     "sha256": "54712a257cb3d2a979483a8dac390661160685dd696b6c98882e6674586df6c0",
+     "utc": "2026-11-29T20:16:15+00:00"
+    },
+    "pdf": {
+     "bytes": 1232679,
+     "file": "archived-references/pdf/2026-ai/acm-web-conference-trust-reload-securing-browser-based-end-end-encryption-paper.pdf",
+     "result": "copied",
+     "source": "original-pdf",
+     "utc": "2026-11-29T20:18:43+00:00"
+    },
+    "pdf-text": {
+     "chars": 93900,
+     "result": "read",
+     "utc": "2026-11-29T19:50:19+00:00"
+    },
+    "render": {
+     "chars": 93901,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/acm-web-conference-trust-reload-securing-browser-based-end-end-encryption-paper.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T20:16:15+00:00"
+    },
+    "validate": {
+     "content_sha256": "54712a257cb3d2a979483a8dac390661160685dd696b6c98882e6674586df6c0",
+     "reason": "Selected source identity, title/byline and substantive contents reviewed; source bytes and published copies checked. No source examples were executed.",
+     "result": "valid",
+     "utc": "2026-11-29T20:24:56+00:00"
+    }
+   },
+   "title": "Trust on Reload: Securing Browser-Based End-to-End Encryption (Paper)",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "54712a257cb3d2a979483a8dac390661160685dd696b6c98882e6674586df6c0",
+    "evidence": [
+     "Trust on Reload: Securing Browser-Based End-to-End Encryption",
+     "Our Design: CodeSeal"
+    ],
+    "is_same_document": true,
+    "model": "coordinating-agent",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   }
   },
   "https://systemsecurity.com/blog/forging_ciphertexts_under_Galois_Counter_Mode_for_the_Node_js_crypto_module": {
    "also_at": [],
@@ -402546,6 +404537,151 @@
    },
    "title": "$15k - CSPT to full account takeover, then 2FA bypass via the prototype chain"
   },
+  "https://wiscprivacy.com/webspeval": {
+   "also_at": [],
+   "authors": [
+    "Guruprasad Viswanathan Ramesh",
+    "Asmit Nayak",
+    "Basieem Siddique",
+    "Kassem Fawaz"
+   ],
+   "cited_by": [
+    "2026-ai.md:514"
+   ],
+   "cited_title": "Project and later results",
+   "content_gap": "",
+   "content_sha256": "61bd3859a799412dcf4044df5982e68879b404b876918977cb9aa7f78aad392a",
+   "decision": {
+    "at": "2026-11-29",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "61bd3859a799412dcf4044df5982e68879b404b876918977cb9aa7f78aad392a",
+    "tags": [
+     "ai-agent",
+     "browser-automation",
+     "benchmark",
+     "privacy"
+    ],
+    "text": "The WebSP-Eval project describes a benchmark for web agents handling website security and privacy tasks. It connects the paper with the task data and implementation used to evaluate agents in controlled browser sessions."
+   },
+   "first_seen_utc": "2026-11-29T18:57:24+00:00",
+   "grade": "research",
+   "images": {
+    "https://wiscprivacy.com/webspeval/assets/extension-demo-poster.png": {
+     "bytes": 55845,
+     "height": 808,
+     "sha256": "ab1c050c12f4f134949243d62903c772b81dcf39f5a80c04cef49dd7d54f679a",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "publisher": "WI-PI Lab",
+   "raw_sha256": "b165e248565b5ef5d2c4b2c5a051c367a1745d4650ecb51b5089d0995d06d119",
+   "slug": "wiscprivacy-com-websp-eval-evaluating-web-agents-website-security-privacy-tasks",
+   "spellings": [
+    "https://wiscprivacy.com/webspeval/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "61bd3859a799412dcf4044df5982e68879b404b876918977cb9aa7f78aad392a",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 7346,
+        "code_blocks": 1,
+        "headings": 8,
+        "images": 1,
+        "links": 0,
+        "name": "recall",
+        "tables": 10,
+        "words": 1063
+       },
+       {
+        "chars": 7419,
+        "code_blocks": 1,
+        "headings": 8,
+        "images": 1,
+        "links": 0,
+        "name": "raw",
+        "tables": 10,
+        "words": 1073
+       }
+      ],
+      "chosen": "raw",
+      "why": "raw kept the most code blocks and text"
+     },
+     "raw_sha256": "b165e248565b5ef5d2c4b2c5a051c367a1745d4650ecb51b5089d0995d06d119",
+     "reason": "",
+     "result": "stored",
+     "slug": "wiscprivacy-com-websp-eval-evaluating-web-agents-website-security-privacy-tasks",
+     "utc": "2026-11-29T19:13:28+00:00"
+    },
+    "capture-review": {
+     "content_sha256": "61bd3859a799412dcf4044df5982e68879b404b876918977cb9aa7f78aad392a",
+     "pdf_sha256": "9eb7546b16bae4b01bb979b290745b6717135f930ce3718ab013d645c6d5798b",
+     "reason": "Document identity, complete extracted text and citation support reviewed; native PDF byte identity or rendered-page fidelity checked separately.",
+     "result": "valid",
+     "reviewed_file_sha256": "de3db9611a76ea9000859ee9841d33c58510f70b26e3562d12eb840875ed894b",
+     "utc": "2026-11-29T20:35:36+00:00"
+    },
+    "images": {
+     "bytes": 55845,
+     "reason": "1 of 1 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-11-29T19:17:42+00:00"
+    },
+    "pdf": {
+     "bytes": 166973,
+     "file": "archived-references/pdf/2026-ai/wiscprivacy-com-websp-eval-evaluating-web-agents-website-security-privacy-tasks.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-11-29T19:19:17+00:00"
+    },
+    "render": {
+     "chars": 9654,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/wiscprivacy-com-websp-eval-evaluating-web-agents-website-security-privacy-tasks.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-11-29T19:13:29+00:00"
+    }
+   },
+   "title": "WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "61bd3859a799412dcf4044df5982e68879b404b876918977cb9aa7f78aad392a",
+    "evidence": [
+     "This yields 200 instances (138 distinct tasks) across 28 websites and 9 categories.",
+     "A custom Chrome (Manifest V3) extension implements a record-and-replay mechanism",
+     "We instantiate the agent with eight backbone MLLMs and evaluate all 200 instances across four research questions"
+    ],
+    "is_same_document": true,
+    "model": "coordinator capture review",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   },
+   "verified": [
+    {
+     "at": "2026-11-29T20:35:36+00:00",
+     "by": "AI capture review"
+    }
+   ]
+  },
   "https://wisec.it/sectou.php?id=4698ebdc59d15": {
    "also_at": [],
    "authors": [
@@ -409184,6 +411320,376 @@
     }
    },
    "title": "XSinator.com: From a Formal Model to the Automatic Evaluation of Cross-Site Leaks in Web Browsers"
+  },
+  "https://xz.aliyun.com/news/93265": {
+   "also_at": [],
+   "authors": [
+    "北斗"
+   ],
+   "cited_by": [
+    "2026-ai.md:520"
+   ],
+   "cited_title": "CVE-2026-118660：happy-dom 服务端 SSRF 全链路分析",
+   "content_gap": "",
+   "content_sha256": "11fd22fc4513107a634d0971b3ff5b90bef412e0cafdeb75c29ec36d94067308",
+   "decision": {
+    "at": "2026-11-29",
+    "authors": [
+     "北斗"
+    ],
+    "by": "maintainer",
+    "class": "research",
+    "language": "zh",
+    "outcome": "archive",
+    "published": "2026-11-12",
+    "publisher": "先知社区",
+    "reason": "Complete primary source assessed under the private research-review workflow.",
+    "title": "CVE-2026-118660：happy-dom 服务端 SSRF 全链路分析"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-11-29",
+    "by": "webseclist-review/1",
+    "of": "11fd22fc4513107a634d0971b3ff5b90bef412e0cafdeb75c29ec36d94067308",
+    "tags": [
+     "ssrf",
+     "browser-api",
+     "access-control"
+    ],
+    "text": "The article traces happy-dom resource loading and a preload branch omitted from an earlier SSRF fix. It compares policy checks across resource types and examines how preload state, CORS and redirects change request behavior, while separating network contact from deployment-dependent response access."
+   },
+   "first_seen_utc": "2026-11-29T19:56:32+00:00",
+   "grade": "research",
+   "images": {
+    "https://xz.aliyun.com/images/default-avatar.png": {
+     "reason": "no maintainer-supplied raster matched this target"
+    },
+    "https://xzfile.aliyuncs.com/2026/11/12/1219/14fd6325-0b1.png": {
+     "bytes": 76714,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "3da5a1260c34d424c4b13b8da8763d3cd8dcbfec06c06c9fc8ffd50e24c8c41b",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/2026/11/12/1219/ed1c7ab2-ebf.jpg": {
+     "bytes": 67404,
+     "height": 1100,
+     "provenance": "manual-import",
+     "sha256": "8f9581073571570ed567359741f2196485dbfb0d9013c775e824510310ecea85",
+     "width": 889
+    },
+    "https://xzfile.aliyuncs.com/2026/11/12/1225/bb26ea1d-09f.png": {
+     "bytes": 88545,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "d14616a0e50ca3681c13794f4f104c80d1e2a4aabd9396c4975575cda97d2607",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/2026/11/12/1225/de107223-ca0.png": {
+     "bytes": 35592,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "274e1814d03f2686e7d6d9603d516c9f24c766515a685a64a82edf56c5747f4e",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/2026/11/12/1226/18b1b2f9-be1.png": {
+     "bytes": 11940,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "598dcab0e8a3d6e96b3b3da64a22ad278582276cb5c6e30d35a9408f1297ff72",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/2026/11/12/1227/83e4990d-b56.png": {
+     "bytes": 11940,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "598dcab0e8a3d6e96b3b3da64a22ad278582276cb5c6e30d35a9408f1297ff72",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/2026/11/12/1228/0789c9ed-2c8.png": {
+     "bytes": 100014,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "ac7a49857b41b90ad4974e86b4eb6bb3e2de76172ed7452aad922a8c3827c9e5",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123616-9903e5bf-de52-1.png": {
+     "bytes": 109160,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "c6722f8c0b9cd3b358fb66ecfadd0399eebb145e8f76a6b285d66e8fe416a2e6",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123616-9985f155-de52-1.png": {
+     "bytes": 39518,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "34407c2b160a0c9fc1f5b7afc58cfe723c08d267d3676036d9c31ee4b8243651",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123617-99ef6af2-de52-1.png": {
+     "bytes": 27342,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "f77719c09964f2b0482c18b796f8aa42455f6cf65c6c416f6533f304004cffbb",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123618-9a71f540-de52-1.png": {
+     "bytes": 92316,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "2070c27f9754290680626a13df004d483a7f2eea618bc3c8ffacd85596500f62",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123619-9af545cf-de52-1.png": {
+     "bytes": 61288,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "94b090ce5429f86621ce54fc0fc212ead0d831a7730437e3e8488b3cb2cb8aa6",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123620-9b6ee1d7-de52-1.png": {
+     "bytes": 42854,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "635a57751c102b424663fc482fe27e69493ef9b05e62b43d81e9bee3520cd825",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123621-9c04445f-de52-1.png": {
+     "bytes": 106913,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "3f93d44a4517f19b1652fd0999b22d71967beb638dad2b8d1294e638fb74e8b2",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123622-9ca48b64-de52-1.png": {
+     "bytes": 95864,
+     "height": 738,
+     "provenance": "manual-import",
+     "sha256": "09306e400e4ecb442348d59ea3461b6d02b46b424591133abe1816c942ed2cab",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123623-9da3008f-de52-1.png": {
+     "bytes": 67320,
+     "height": 1100,
+     "provenance": "manual-import",
+     "sha256": "b78331085ba7456623377934893be651787a5858b3845fa3489a1da31cd4a499",
+     "width": 813
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123625-9e639539-de52-1.png": {
+     "bytes": 24888,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "cb5383517331fc9958b7b86bf0caf226ebb820948767a1362f9bb455d02c1287",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123626-9f0f1d1c-de52-1.png": {
+     "bytes": 37018,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "17cc0fc39b8355b33f771b1da3201a4b9ee6a71e4bb710f4b130d0dbf789f542",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123627-9fb697eb-de52-1.png": {
+     "bytes": 22465,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "b16f2dcec7899c3b2976b714ee74011bb53442a863bfa8911c51573b622d376e",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123628-a064acdd-de52-1.png": {
+     "bytes": 38586,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "9a07dd8b64f54f75339d19ae7a3d4496e4ac2f2de45db9ee2dd3d55776d943eb",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123629-a1021f63-de52-1.png": {
+     "bytes": 20861,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "a621348bfe903d38ad84bfbe33d2ed41bcde22f57c59a30ff5230d926534a05e",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123630-a1db8c65-de52-1.png": {
+     "bytes": 88033,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "dd748c93c0d82764c19ecfe3ad865eec0ea69ae7c301089b1c22616bf391d41f",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123632-a29912b7-de52-1.png": {
+     "bytes": 41527,
+     "height": 682,
+     "provenance": "manual-import",
+     "sha256": "ddcb5afb6fe554d4183c783c3e7cc3bf05022bfb07c0158a24b126ee8fb59e99",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123633-a31c5684-de52-1.png": {
+     "bytes": 69440,
+     "height": 694,
+     "provenance": "manual-import",
+     "sha256": "3868539815c61549602730b040885f167854be33a21451857a94ac85591be75b",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123633-a3a344d2-de52-1.png": {
+     "bytes": 72113,
+     "height": 739,
+     "provenance": "manual-import",
+     "sha256": "dd0433f4fcf992aed06862e374026483dbdf96fa7387d259e83369d953dbee20",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123635-a4ba30df-de52-1.png": {
+     "bytes": 37841,
+     "height": 593,
+     "provenance": "manual-import",
+     "sha256": "ccf92e66e95295d0a6cab7f36e8dab545ca80eae1a092107882f0d8d3febd9d2",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123636-a558fd92-de52-1.png": {
+     "bytes": 81767,
+     "height": 739,
+     "provenance": "manual-import",
+     "sha256": "8ca6245b79be8c33d18692c4fbac32f054690685d2441601514a8aa3c7a84ce6",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123637-a5dcd271-de52-1.png": {
+     "bytes": 59883,
+     "height": 739,
+     "provenance": "manual-import",
+     "sha256": "24d327754eaebb253957bb0145faae4ece0f99f32f4e4b54a4c1a8ff79963a23",
+     "width": 1100
+    },
+    "https://xzfile.aliyuncs.com/media/upload/picture/20261112123639-a72bb088-de52-1.png": {
+     "bytes": 34758,
+     "height": 576,
+     "provenance": "manual-import",
+     "sha256": "c5a4745926c96962f4dac32a0cee8a58d652b1c14648ca9b6daa851f3b309771",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "zh",
+   "licence": "unknown",
+   "published": "2026-11-12",
+   "publisher": "先知社区",
+   "publisher_english": "Xianzhi Community",
+   "raw_sha256": "d6a26ebf1135df8e7010d202e796b2504df7716dfd83068f1eea3294d789c773",
+   "slug": "cve-2026-118660-happy-dom-ssrf",
+   "spellings": [
+    "https://xz.aliyun.com/news/93265"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "11fd22fc4513107a634d0971b3ff5b90bef412e0cafdeb75c29ec36d94067308",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 80952,
+        "code_blocks": 69,
+        "headings": 106,
+        "images": 30,
+        "links": 20,
+        "name": "precision",
+        "tables": 78,
+        "words": 7108
+       },
+       {
+        "chars": 80986,
+        "code_blocks": 69,
+        "headings": 106,
+        "images": 30,
+        "links": 20,
+        "name": "recall",
+        "tables": 78,
+        "words": 7114
+       },
+       {
+        "chars": 81036,
+        "code_blocks": 69,
+        "headings": 106,
+        "images": 30,
+        "links": 20,
+        "name": "raw",
+        "tables": 78,
+        "words": 7120
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "d6a26ebf1135df8e7010d202e796b2504df7716dfd83068f1eea3294d789c773",
+     "reason": "",
+     "result": "stored",
+     "slug": "cve-2026-118660-happy-dom-ssrf",
+     "utc": "2026-11-29T19:58:52+00:00"
+    },
+    "capture-review": {
+     "bytes": 3450581,
+     "pages": 91,
+     "reason": "Resolved the filed CJK glyph fault with the approved source-workers-5 image containing official font-noto-cjk. Controller visually verified native title/byline on page 1 and technical prose/code on page 45; native text and credits unchanged.",
+     "result": "valid",
+     "reviewed_artifact": "English PDF",
+     "sha256": "5c5eb73c2cab37ce49dab4c765166fb2738aa2e256f36ee810cfd49e5d1fd00d",
+     "utc": "2026-11-29T20:24:56+00:00"
+    },
+    "images": {
+     "bytes": 2935659,
+     "reason": "29 of 30 image(s) preserved from a maintainer-supplied directory",
+     "result": "stored",
+     "utc": "2026-11-29T20:13:38+00:00"
+    },
+    "pdf-translation": {
+     "bytes": 3450581,
+     "file": "archived-references/pdf/2026-ai/cve-2026-118660-happy-dom-ssrf_translate.pdf",
+     "result": "rendered",
+     "source": "markdown-translation",
+     "utc": "2026-11-29T20:22:34+00:00"
+    },
+    "render": {
+     "chars": 83631,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/cve-2026-118660-happy-dom-ssrf.md",
+     "result": "ok",
+     "translation_chars": 142876,
+     "translation_file": "archived-references/md/2026-ai/cve-2026-118660-happy-dom-ssrf_translate.md",
+     "utc": "2026-11-29T20:13:54+00:00"
+    },
+    "translate": {
+     "chars": 140057,
+     "lost_placeholders": 0,
+     "result": "stored",
+     "segments": 12,
+     "sha256": "6f426f19842be55a1105cf936d419feaea1fd0047fe2c64de78b34ec42fc4c98",
+     "utc": "2026-11-29T20:13:51+00:00"
+    },
+    "validate": {
+     "content_sha256": "11fd22fc4513107a634d0971b3ff5b90bef412e0cafdeb75c29ec36d94067308",
+     "reason": "Selected source identity, title/byline and substantive contents reviewed; source bytes and published copies checked. No source examples were executed.",
+     "result": "valid",
+     "utc": "2026-11-29T20:24:56+00:00"
+    }
+   },
+   "title": "CVE-2026-118660：happy-dom 服务端 SSRF 全链路分析",
+   "title_english": "CVE-2026-118660: A Full-Chain Analysis of happy-dom Server-Side SSRF",
+   "translation_sha256": "6f426f19842be55a1105cf936d419feaea1fd0047fe2c64de78b34ec42fc4c98",
+   "validation": {
+    "confidence": "high",
+    "content_damage": [],
+    "content_sha256": "11fd22fc4513107a634d0971b3ff5b90bef412e0cafdeb75c29ec36d94067308",
+    "evidence": [
+     "use-credentials",
+     "about:blank"
+    ],
+    "is_same_document": true,
+    "model": "coordinating-agent",
+    "prompt_version": 1,
+    "recommended_action": "accept",
+    "supports_citation": "yes",
+    "topic_match": "high",
+    "verdict": "valid"
+   }
   },
   "https://yasserali.com/hacking-paypal-accounts-with-one-click": {
    "also_at": [],

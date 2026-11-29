@@ -60,7 +60,7 @@ Keep the production static archive synchronized without confusing an AI-collecte
    - `asOf` for the research coverage checkpoint; `syncedAt` for the actual website sync date (ISO dates)
    - a `notice` containing only `Last synced: D Month YYYY.`, matching `syncedAt`
    - `provenance`, `contentStart`, and `contentEnd`
-   - the same minimal sync banner in every theme and static collection page. Never add coverage, judging, backlog or lifecycle prose to it. A partial review can advance `syncedAt` without advancing `asOf`; keep coverage details in research notes and lifecycle details in metadata/documentation.
+   - the same two-paragraph banner in every theme and static collection page: the concise sync message first, followed by the explanation that this independent AI-assisted collection is not the official final list, including its freeze and official-results transition. Keep coverage, judging and backlog details out of the sync message. A partial review can advance `syncedAt` without advancing `asOf`; keep coverage details in research notes.
    - exact `<!-- archived-references:start -->` and `<!-- archived-references:end -->` boundaries around publishable research bullets
 4. Keep watchlists and dropped candidates outside the registered content boundaries, and all judging marks out of the entire year file. Evaluation details belong in gitignored `.local/ai-evaluation/`; public `ai-evaluation/` records contain outcomes only. Only research leads between the two exact headings become app records.
 5. Never create a Top 10 filter, winner count, rank badge, or yearly results-PDF action for a preliminary record.
@@ -137,7 +137,7 @@ container. Do not substitute a host browser for automated source inspection.
 
 - Confirm the website reports the expected finalized-year and document totals.
 - In `website`, open every one of Museum, Library, Constellation, Hacker Terminal, and Investigation Board on a preliminary year.
-- Confirm every theme shows only the dated sync message in its collection banner, the item count matches the source range, no preliminary item has a rank, and no annual results PDF is offered.
+- Confirm every theme shows the dated sync message followed by the independent AI collection explanation in its collection banner, the item count matches the source range, no preliminary item has a rank, and no annual results PDF is offered.
 - Confirm preserved Markdown, preserved PDF, original-source links, read state, search, and artifact details still work wherever corresponding files exist.
 - Confirm the initial route requests `data/catalogue.json` and one collection shard, not `archived-references/manifest.json` or every root year Markdown file. Confirm global search and Favourites complete after the remaining shards load.
 - At 320 px width, confirm the evidence list is tappable without dragging and the terminal, constellation, Markdown reader, and PDF viewer fit the dynamic viewport. In a normal desktop browser, confirm the persistent top-bar control enters and exits site-wide full screen on every route. Confirm the per-view control is visible and enters/exits focused full screen in Museum, Library, Signals, Constellation, Hacker Terminal, Investigation Board, and Favourites & Read; when the browser withholds its native Fullscreen API, confirm the full-window fallback enters and exits instead.

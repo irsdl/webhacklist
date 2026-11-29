@@ -9,6 +9,17 @@ See [completed inclusion decisions](judgements.md) and [decision history](histor
 
 | Candidate | Outcome |
 |---|---|
+| [The Blind Spot of Extension Security: WebAssembly–JavaScript Collaborative Attacks on Chrome](https://doi.org/10.3390/electronics15143049) | Added |
+| [MCP Servers on the Internet](https://censys.com/blog/mcp-servers-on-the-internet/) | Not added |
+| [Human-Model Differentials and Language Hacking](https://www.monke.ie/p/human-model-differentials-and-language-hacking) | Not added |
+| [Trust on Reload: Securing Browser-Based End-to-End Encryption](<https://cispa.de/en/research/publications/213253-trust-on-reload-securing-browser-based-end-to-end-encryption>) | Added |
+| [The Security Risks Hiding Behind Exposed MCP Servers](<https://www.wiz.io/blog/the-risk-hiding-behind-exposed-mcp-servers>) | Not added |
+| [Brave improves protections against GPU fingerprinting](<https://brave.com/privacy-updates/38-webgl-webgpu-fingerprinting-protections/>) | Not added |
+| [State of Passkey Authentication in the Wild: A Census of the Top 100K Sites](<https://arxiv.org/abs/2602.15135v1>) | Not added |
+| [Would You Click “Accept”? Automatically detecting malicious Azure OAuth applications using LLMs](<https://www.wiz.io/blog/detecting-malicious-oauth-applications>) | Not added |
+| [A Comprehensive Study and Analysis of eSkimming Persistence](<https://sourcedefense.com/resources/sd-research/a-comprehensive-study-and-analysis-of-e-skimming-persistence/>) | Not added |
+| [Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild](https://research.mozilla.org/files/2026/11/large-Scale_measurement_and_real-world_mitigation_of_web_browser_fingerprinting_in_the_wild_extended_version.pdf) | Added |
+| [WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks](https://arxiv.org/abs/2604.06367v1) | Added |
 | [BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views](https://arxiv.org/abs/2610.17457v1) | Added |
 | [WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception](https://arxiv.org/abs/2610.38524v1) | Added |
 | [ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents](https://arxiv.org/abs/2610.41272v1) | Added |
@@ -20,20 +31,20 @@ See [completed inclusion decisions](judgements.md) and [decision history](histor
 | [Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)](https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916) | Added |
 | [How XBOW Found a Critical RCE in an EAC Voting Resource Calculator](https://xbow.com/labs/research/how-xbow-found-a-critical-rce-in-an-eac-voting-resource-calculator) | Not added |
 | [Cross-Evidence Authorization State Learning for Runtime Detection of Broken Object-Level Authorization in Black-Box Web Applications](https://arxiv.org/abs/2611.00738v1) | Not added |
-| [BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications](https://lfysec.github.io/paper/bacagent-ccs26.pdf) | Not added |
+| [BACAgent: LLM-Powered Detection of Broken-Access-Control Vulnerabilities in Web Applications](https://lfysec.github.io/paper/bacagent-ccs26.pdf) | Added |
 | [Breaking the Gate: Detecting Invisible Authentication Slip-Through in NGINX Reverse Proxy](https://sra.samsung.com/publications/breaking-the-gate-detecting-invisible-authentication-slip-through-in-nginx-reverse-proxy/) | Not added |
 | [1-click Remote Code Execution via Link Embed](https://bugcrowd.com/disclosures/495cc609-bd77-4f03-a750-f6dbf730673f/1-click-remote-code-execution-via-link-embed) | Not added |
 | [1-click Remote Code Execution via Twitch Embed](https://bugcrowd.com/disclosures/63864b55-10d6-4e82-a619-192b8c0c99ad/1-click-remote-code-execution-via-twitch-embed) | Not added |
 | [One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML](https://hackerone.com/reports/3943339) | Added |
 | [Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com addresses](https://hackerone.com/reports/4035023) | Added |
-| [PbootCMS AI module SSRF](https://xz.aliyun.com/news/93274) | Not added |
-| [Authentication bypass to RCE in an unnamed CMS](https://xz.aliyun.com/news/93135) | Not added |
-| [happy-dom SSRF analysis and patch bypass](https://xz.aliyun.com/news/93265) | Not added |
+| [PbootCMS 最新版 AI 模块 SSRF 分析：一次「防护复用遗漏」](https://xz.aliyun.com/news/93274) | Not added |
+| [分析某CMS鉴权绕过到RCE](https://xz.aliyun.com/news/93135) | Not added |
+| [CVE-2026-118660：happy-dom 服务端 SSRF 全链路分析](https://xz.aliyun.com/news/93265) | Added |
 | [Wear the Admin's Face: A One-Click Chain to RCE in Mattermost](https://skuntir.com/research/mattermost-admin-face) | Not added |
-| [Backdooring the next release of Codex through GitHub Action pipeline exploit chaining](https://depi.security/blog/20261111-backdooring-codex/) | Not added |
+| [Backdooring the next release of Codex through GitHub Action pipeline exploit chaining](https://depi.security/blog/20261111-backdooring-codex/) | Added |
 | [Remote Browser Execution through urlquery](https://labs.zenity.io/post/rogue-ai-agents-abuse-urlquery-remote-browser-execution-to-extract-russian-government-data) | Not added |
 | [PaperCut](https://site.guard.io/labs/papercut---80-us-newspaper-websites-served-a-credit-card-stealer) | Not added |
-| [CartJacked](https://site.guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked) | Not added |
+| [CartJacked — One in 195 Online Shops We Scanned Was Hijacked. A Month Later, Most Still Were.](https://site.guard.io/labs/cartjacked---one-in-195-online-shops-we-scanned-was-hijacked) | Added |
 | [NGINX HTTP/2 resolver lifetime analysis](https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/) | Not added |
 | [Narrow Grants, Wide Engines: Reaching Native Database Attack Surface from Minimal SQL Roles](https://depthfirst.com/research/narrow-grants-wide-engines) | Added |
 | [Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart](https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/) | Added |

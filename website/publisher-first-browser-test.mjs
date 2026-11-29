@@ -43,7 +43,11 @@ try {
         render();
       },view);
       assert.ok(await page.locator("#collection-notice .preliminary-notice").isVisible(),view+": shared notice");
-      assert.equal(await page.locator("#collection-notice").innerText(),syncNotice,view+": only the last sync date is visible");
+      assert.equal(await page.locator("#collection-notice .collection-sync").innerText(),syncNotice,view+": concise first paragraph");
+      assert.equal(await page.locator("#collection-notice .preliminary-notice > span").count(),2,view+": two paragraphs");
+      assert.match(await page.locator("#collection-notice .collection-context").innerText(),/independent, AI-assisted research collection, not the official final list/);
+      assert.match(await page.locator("#collection-notice .collection-context").innerText(),/incomplete, unranked and not community-vetted/);
+      assert.match(await page.locator("#collection-notice .collection-context").innerText(),/two weeks after PortSwigger announces the winners/);
       assert.match(syncNotice,/^Last synced: \d{1,2} [A-Z][a-z]+ \d{4}\.$/);
       await fits(`${view} ${viewport.width}`);
       if (view === "desk" && process.env.WEBSEC_CASE_CAPTURE === "1") console.log(`PUBLISHER_SCREENSHOT ${viewport.width}-collection ${(await page.screenshot()).toString("base64")}`);
@@ -148,7 +152,8 @@ try {
   });
   const standaloneReader = await page.evaluate(() => inSitePdfReaderUrl("https://webhacklist.com/archived-references/pdf/2025/example.pdf").split("?")[0]);
   await page.goto(new URL("research/2026-ai/",base).href);
-  assert.equal(await page.locator(".preliminary-notice").innerText(),syncNotice);
+  assert.equal(await page.locator(".preliminary-notice .collection-sync").innerText(),syncNotice);
+  assert.match(await page.locator(".preliminary-notice .collection-context").innerText(),/independent, AI-assisted research collection, not the official final list/);
   const raw = await page.request.get(standaloneReader);
   assert.equal(raw.status(),200);
   assert.match(await raw.text(),/<meta name="robots" content="noindex">/);

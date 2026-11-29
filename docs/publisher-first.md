@@ -70,10 +70,13 @@ freezes at **00:00 UTC on 1 January 2027** so PortSwigger's submissions and voti
 can proceed without confusion from changes to this independent list. Keep routine
 collection updates frozen through those rounds **and for fourteen days after
 PortSwigger announces the winners**. Keep the existing research coverage checkpoint.
-The website collection banner contains only `Last synced: D Month YYYY.`, using
-the registry's actual `syncedAt` date; keep it identical across all themes and
-static pages. Do not append coverage, judging, backlog or lifecycle prose. A
-correction can advance the sync date without advancing research coverage.
+The website collection banner starts with only `Last synced: D Month YYYY.`,
+using the registry's actual `syncedAt` date. Preserve its second paragraph explaining
+that this is an independent AI-assisted collection, not the official final list,
+with its freeze and official-results transition. Keep both paragraphs consistent
+across all themes and static collection pages. Do not append coverage, judging or
+backlog details to the sync message. A correction can advance the sync date
+without advancing research coverage.
 Factual, attribution, preservation and broken-link corrections remain available.
 Check the freeze before discovery or merging additions, including repeated
 whole-year sweeps; do not silently advance or unfreeze it.
@@ -85,8 +88,8 @@ year-specific PortSwigger `url`, `verifiedOpen: true`, `checked` date and `evide
 Verify that stage is still open when maintaining it; clear it on closure. Calendar
 dates and last year's pages cannot establish participation. Keep the official
 hub accessible through the site's existing official-project links. Participation
-metadata and the local collection freeze remain separate states; neither adds
-prose to the sync banner.
+metadata and the local collection freeze remain separate states. Explain the
+local freeze in the second paragraph, separately from the concise sync date.
 
 When the actual winner announcement is verified, record its primary URL in
 `resultsAnnouncement`, its actual publication timestamp in `resultsAnnouncedAt`

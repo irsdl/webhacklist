@@ -166,7 +166,7 @@
    "documents": 85
   },
   "access-control": {
-   "documents": 19
+   "documents": 21
   },
   "account-takeover": {
    "documents": 14
@@ -184,7 +184,7 @@
    "documents": 14
   },
   "ai-agent": {
-   "documents": 141
+   "documents": 145
   },
   "ai-agents": {
    "documents": 0
@@ -250,7 +250,7 @@
    "documents": 2
   },
   "benchmark": {
-   "documents": 4
+   "documents": 8
   },
   "binary-planting": {
    "documents": 3
@@ -265,19 +265,19 @@
    "documents": 54
   },
   "browser-api": {
-   "documents": 1
+   "documents": 2
   },
   "browser-automation": {
-   "documents": 9
+   "documents": 13
   },
   "browser-exploitation": {
    "documents": 1
   },
   "browser-extension": {
-   "documents": 101
+   "documents": 104
   },
   "browser-fingerprinting": {
-   "documents": 36
+   "documents": 40
   },
   "browser-history": {
    "documents": 3
@@ -298,7 +298,7 @@
    "documents": 12
   },
   "cache-poisoning": {
-   "documents": 116
+   "documents": 118
   },
   "callback-injection": {
    "documents": 1
@@ -322,7 +322,7 @@
    "documents": 41
   },
   "ci-cd": {
-   "documents": 47
+   "documents": 49
   },
   "cicd": {
    "documents": 2
@@ -397,10 +397,10 @@
    "documents": 7
   },
   "crypto": {
-   "documents": 31
+   "documents": 33
   },
   "csp": {
-   "documents": 88
+   "documents": 89
   },
   "csp-bypass": {
    "documents": 2
@@ -604,7 +604,7 @@
    "documents": 31
   },
   "github-actions": {
-   "documents": 24
+   "documents": 26
   },
   "gitlab": {
    "documents": 10
@@ -763,7 +763,7 @@
    "documents": 2
   },
   "llm": {
-   "documents": 83
+   "documents": 84
   },
   "llvm": {
    "documents": 2
@@ -781,7 +781,7 @@
    "documents": 1
   },
   "malware": {
-   "documents": 4
+   "documents": 6
   },
   "malware-analysis": {
    "documents": 1
@@ -793,7 +793,7 @@
    "documents": 17
   },
   "measurement-study": {
-   "documents": 268
+   "documents": 269
   },
   "memory-corruption": {
    "documents": 51
@@ -946,7 +946,7 @@
    "documents": 61
   },
   "privacy": {
-   "documents": 19
+   "documents": 27
   },
   "privilege-escalation": {
    "documents": 153
@@ -1036,7 +1036,7 @@
    "documents": 2
   },
   "sandbox-escape": {
-   "documents": 114
+   "documents": 116
   },
   "sanitizer-bypass": {
    "documents": 100
@@ -1084,7 +1084,7 @@
    "documents": 2
   },
   "signature-verification": {
-   "documents": 4
+   "documents": 6
   },
   "skills": {
    "documents": 2
@@ -1120,7 +1120,7 @@
    "documents": 78
   },
   "ssrf": {
-   "documents": 126
+   "documents": 127
   },
   "ssti": {
    "documents": 35
@@ -1129,7 +1129,7 @@
    "documents": 1
   },
   "static-analysis": {
-   "documents": 93
+   "documents": 95
   },
   "steganography": {
    "documents": 2
@@ -1140,11 +1140,14 @@
   "subdomain-takeover": {
    "documents": 3
   },
+  "subresource-integrity": {
+   "documents": 1
+  },
   "supabase": {
    "documents": 2
   },
   "supply-chain": {
-   "documents": 104
+   "documents": 106
   },
   "survey": {
    "documents": 20
@@ -1248,8 +1251,11 @@
   "web-cache": {
    "documents": 1
   },
+  "web-skimming": {
+   "documents": 1
+  },
   "webassembly": {
-   "documents": 6
+   "documents": 7
   },
   "webauthn": {
    "documents": 14
@@ -1297,5 +1303,5 @@
    "documents": 3
   }
  },
- "updated": "2026-11-27T20:52:42+00:00"
+ "updated": "2026-11-29T20:38:00+00:00"
 }

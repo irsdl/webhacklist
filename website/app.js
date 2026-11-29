@@ -625,7 +625,20 @@ function isPreliminaryYear(year) {
 function preliminaryNotice(year, now = new Date()) {
   const record = yearRecordFor(year);
   if (record.status !== "preliminary") return "";
-  return `<aside class="preliminary-notice" role="note" data-collection-stage="${h(collectionStage(record, now))}">${h(record.notice)}</aside>`;
+  const lifecycle = record.lifecycle || {};
+  const stage = collectionStage(record, now);
+  const frozen = ["frozen", "results-announced", "official-results"].includes(stage);
+  const displayDate = value => new Date(value).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const freeze = lifecycle.freezeAt ? displayDate(lifecycle.freezeAt) : "1 January 2027";
+  const replacement = "We will import the official results and replace the active 2026-ai collection with 2026 two weeks after PortSwigger announces the winners.";
+  let progress = replacement;
+  const importAt = officialImportNotBefore(record);
+  if (stage === "results-announced" && importAt) {
+    progress = `PortSwigger announced the winners on ${h(displayDate(lifecycle.resultsAnnouncedAt))}. ${replacement} ${now >= new Date(importAt) ? "The two-week waiting period has ended; the results import is pending." : `The import is due no earlier than ${h(displayDate(importAt))}.`}`;
+  } else if (stage === "official-results") {
+    progress = "The official results have been imported into 2026. This preserved AI snapshot remains frozen and unranked.";
+  }
+  return `<aside class="preliminary-notice" role="note" data-collection-stage="${h(stage)}"><span class="collection-sync">${h(record.notice)}</span><span class="collection-context">This is an independent, AI-assisted research collection, not the official final list. It is incomplete, unranked and not community-vetted. ${frozen ? `This collection is frozen from ${h(freeze)}` : `This collection will be frozen from ${h(freeze)}`} to avoid confusion during PortSwigger's submissions and voting. ${progress}${frozen ? " Factual, attribution and broken-link corrections remain welcome." : ""}</span></aside>`;
 }
 
 function safeExternalUrl(value) {
