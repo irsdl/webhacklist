@@ -2704,5 +2704,24 @@
 
 .preliminary-notice { color:var(--ink); font: .85rem/1.6 var(--sans); }
 .preliminary-notice b { color:var(--ink); font-size:.86rem; }
+/* Reserve the space actually used by the introduction and collection notice.
+   A fixed viewport offset becomes too tall when the notice wraps to more lines. */
+@media (min-width:1200px) and (min-height:800px) {
+  :root[data-view="constellation"] main:not(:fullscreen):not(.view-fullscreen-fallback) {
+    display:grid;
+    grid-template-rows:auto auto minmax(0,1fr);
+    height:calc(100dvh - var(--topbar-height,75px));
+    padding-bottom:12px;
+  }
+  :root[data-view="constellation"] main:not(:fullscreen):not(.view-fullscreen-fallback) .view-root {
+    display:grid;
+    grid-template-rows:auto minmax(320px,1fr) auto auto;
+    min-height:0;
+  }
+  :root[data-view="constellation"] main:not(:fullscreen):not(.view-fullscreen-fallback) .constellation-frame {
+    height:auto;
+    min-height:0;
+  }
+}
 .brand-copy strong { font-size:1.12rem; letter-spacing:0; }
 .brand-copy em { line-height:1.5; }

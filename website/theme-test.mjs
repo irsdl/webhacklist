@@ -96,7 +96,9 @@ try {
     return {top:rect.top,bottom:rect.bottom,viewport:innerHeight};
   });
   assert.ok(openingField.top >= 0 && openingField.bottom <= openingField.viewport + 1,
-    "the complete 2026 constellation fits the opening laptop viewport without scrolling");
+    `the complete 2026 constellation fits the opening laptop viewport without scrolling: ${JSON.stringify(openingField)}`);
+  assert.equal(await page.locator("#collection-notice .collection-sync").count(), 1);
+  assert.equal(await page.locator("#collection-notice .collection-context").count(), 1);
   console.log("Constellation: complete 2026 field fits the opening 1440x900 viewport");
   await page.locator("#constellation-space").focus();
   const beforeFish = await page.evaluate(() => constellationExperience.visualTime);
