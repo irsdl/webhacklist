@@ -20,10 +20,10 @@
     "2023.md": "83f82614ce8d467954a51bf578c224ab1f0aed1de9d880a712aba78ab03ae8b9",
     "2024.md": "c39db0c58c1debd0cd23c0209b0d464351e281bf436045a978b61803914b2c67",
     "2025.md": "7a1475dee12f9695e24d3abc648e38b92e954c23f5c3cb4c9d052b6576500973",
-    "2026-ai.md": "013b3f8a20b4d681177a57fd874222380b1c2bc544222f06abc4de9a328d23da",
-    "archived-references/manifest.json": "e92c6187088ea59e1ab494e2ee30be7603ba48bc3d49ab9b765d61f2317974ec",
+    "2026-ai.md": "d19691ab9839ea95129050a42b32851769e420324bc4ffd98fe7422bf9cc6711",
+    "archived-references/manifest.json": "089d0918e19e7f19517e37cdfe4874ebb6fd3cf7b48ce241c3312a0074614538",
     "tools/references/related-sources.json": "12ba52d5c544cb03e5670d7bf1a6a55e913b9d9e33f87202b75868ed8323cd90",
-    "website/archive-years.json": "5edb935d6e50f5ff40a1441ee1dde173bd8f0199fc0f302f33393e03dfccd783"
+    "website/archive-years.json": "fd0a370527365a25d73dd5492ed39f5bfa2ef5a9decda2cc53afddfd5384a8e3"
   },
   "groups": {
     "research-2c0873796e82a32b0e57": {
@@ -77874,6 +77874,28 @@
         "checked": "2026-11-29",
         "scope": "Full November article and earlier dated Bugcrowd public disclosure."
       }
+    },
+    "research-5826428efb0ddf7872d4": {
+      "id": "research-5826428efb0ddf7872d4",
+      "identity": "https://arxiv.org/abs/2611.38652v1",
+      "main": "source-5826428efb0ddf7872d4",
+      "citations": [
+        "2026-ai.md:522"
+      ],
+      "sources": [
+        {
+          "id": "source-5826428efb0ddf7872d4",
+          "label": "“Where You Are Changes What You Get”: How Geography Shapes Web Security and Privacy",
+          "url": "https://arxiv.org/abs/2611.38652v1",
+          "relation": "same-work",
+          "kind": "paper",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:522"
+          ]
+        }
+      ]
     }
   }
 }

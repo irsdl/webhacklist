@@ -18,11 +18,11 @@ Curating the year lists themselves is a separate job. This folder is generated
 by `tools/references/refs.py` from those lists and never edits them.
 
 
-2661 reference(s) archived across 20 year list(s). 2499 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
+2662 reference(s) archived across 20 year list(s). 2500 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
 
 Three more lists complete the picture: [document-gaps.md](document-gaps.md) is everything we WANT and do not have, [excluded.md](excluded.md) is everything the archive deliberately keeps no document for, with the reason, and [store-gaps.md](store-gaps.md) is the archived references whose stored bytes have since gone missing.
 
-## 2026-ai (668)
+## 2026-ai (669)
 
 | Reference | Kind | Publisher | Year | Grade | Cited |
 |---|---|---|---|---|---|
@@ -694,6 +694,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [When Agentic Glue Melts: Exploiting Cloudflare Code Mode & Workers (Slides)](md/2026-ai/check-point-research-when-agentic-glue-melts-exploiting-cloudflare-code-slides.md) | whitepaper | Check Point Research |  | research | 1 |
 | [When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning and Its Countermeasures (Paper)](md/2026-ai/when-cache-poisoning-meets-llm-systems-semantic-cache-poisoning-its-paper.md) | whitepaper |  |  | research | 1 |
 | [Your WAF Blocked Us, That Was The Exploit — Remote Agent Takeover via Cloudflare, Sentry and Claude Zero-Day](md/2026-ai/your-waf-blocked-us-that-exploit-remote-agent-takeover-cloudflare-sentry-day.md) | whitepaper |  |  | research | 1 |
+| [“Where You Are Changes What You Get”: How Geography Shapes Web Security and Privacy](md/2026-ai/2026-arxiv-where-you-changes-what-you-get-how-geography-shapes-web-privacy.md) | whitepaper | arXiv | 2026 | research | 1 |
 
 ## 2025 (190)
 

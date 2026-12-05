@@ -576,6 +576,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Visual Studio Copilot and SSMS Remote Code Execution CVE-2026-103572](<https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/>) | Added |
 | [We Need to Talk About CSRF Again](<https://blog.voorivex.team/we-need-to-talk-about-csrf-again>) | Added |
 | [Web Cache Overflow: Exploiting Imprecise Keys for Cache Degradation and Beyond](<https://arxiv.org/abs/2608.04744>) [Related source](<https://github.com/Golim/web-cache-overflow>) | Added |
+| [Web tracking analysis on top websites through OpenWPM analytics enhancements](<https://link.springer.com/article/10.1007/s10207-026-01356-5>) [Related source](<https://github.com/fernandojavier-almenaras-um-es/OpenWPM-Web-Analysis>) | Not added |
 | [WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception](<https://arxiv.org/abs/2610.38524v1>) | Added |
 | [WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks](<https://arxiv.org/abs/2604.06367v1>) | Added |
 | [What's in a tag name? JavaScript, apparently](<https://portswigger.net/research/whats-in-a-tag-name-javascript-apparently>) | Added |
@@ -617,4 +618,5 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Zero to Calc in Six Days: Inside XBOW’s Chrome Full Chain](<https://xbow.com/labs/research/zero-to-calc-in-six-days-inside-xbow-chrome-full-chain>) | Added |
 | [Zero-Click RCE in Figma Desktop](<https://lab.ctbb.show/research/figma-desktop-zero-click-rce/>) | Added |
 | [zkLogin: when ZKP is not enough](<https://brave.com/blog/zklogin/>) [Related source](<https://eprint.iacr.org/2026/227>) | Added |
+| [“Where You Are Changes What You Get”: How Geography Shapes Web Security and Privacy](<https://arxiv.org/abs/2611.38652v1>) | Added |
 | [分析某CMS鉴权绕过到RCE](<https://xz.aliyun.com/news/93135>) | Not added |

@@ -63,7 +63,7 @@ JSON.
 
 ## The vocabulary
 
-380 tags, across 2555 documents that carry a digest.
+380 tags, across 2556 documents that carry a digest.
 
 | Tag | Documents | OWASP |
 |---|---|---|
@@ -105,7 +105,7 @@ JSON.
 | `browser-automation` | 13 | — |
 | `browser-exploitation` | 1 | — |
 | `browser-extension` | 104 | — |
-| `browser-fingerprinting` | 40 | — |
+| `browser-fingerprinting` | 41 | — |
 | `browser-history` | 3 | — |
 | `bug-bounty` | 170 | — |
 | `build-system` | 1 | — |
@@ -146,7 +146,7 @@ JSON.
 | `credential-theft` | 24 | — |
 | `cross-tenant` | 7 | — |
 | `crypto` | 33 | A02:2021 |
-| `csp` | 89 | A05:2021 |
+| `csp` | 90 | A05:2021 |
 | `csp-bypass` | 2 | — |
 | `csrf` | 175 | A01:2021 |
 | `css` | 80 | — |
@@ -277,7 +277,7 @@ JSON.
 | `malware-analysis` | 1 | — |
 | `mass-assignment` | 12 | A01:2021 |
 | `mcp` | 17 | — |
-| `measurement-study` | 269 | — |
+| `measurement-study` | 270 | — |
 | `memory-corruption` | 51 | — |
 | `memory-poisoning` | 2 | — |
 | `mercurial` | 1 | — |
@@ -328,7 +328,7 @@ JSON.
 | `powershell` | 1 | — |
 | `predictable-token` | 10 | A02:2021 |
 | `prior-art-extension` | 61 | — |
-| `privacy` | 27 | — |
+| `privacy` | 28 | — |
 | `privilege-escalation` | 153 | A01:2021 |
 | `prng` | 3 | — |
 | `prompt-injection` | 100 | A03:2021 |

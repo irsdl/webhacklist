@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-11-29T20:37:59+00:00",
+ "updated": "2026-12-05T00:51:06+00:00",
  "urls": {
   "https://0day.click/parser-diff-talk-oc25": {
    "also_at": [],
@@ -21836,6 +21836,112 @@
     }
    },
    "title": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers"
+  },
+  "https://arxiv.org/abs/2611.38652v1": {
+   "also_at": [
+    "https://arxiv.org/pdf/2611.38652v1"
+   ],
+   "authors": [
+    "Salim Chouaki",
+    "Shubham Agarwal",
+    "Sandra Siby"
+   ],
+   "cited_by": [
+    "2026-ai.md:522"
+   ],
+   "cited_title": "“Where You Are Changes What You Get”: How Geography Shapes Web Security and Privacy",
+   "content_gap": "",
+   "content_sha256": "aa852b4543b9cc27d05786b32d992a97c1a60a9211a533f96684969263fb3194",
+   "decision": {
+    "at": "2026-12-05",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "digest": {
+    "at": "2026-12-05",
+    "by": "webseclist-review/1",
+    "of": "aa852b4543b9cc27d05786b32d992a97c1a60a9211a533f96684969263fb3194",
+    "tags": [
+     "measurement-study",
+     "privacy",
+     "browser-fingerprinting",
+     "csp"
+    ],
+    "text": "The authors repeatedly crawled global and locally popular websites from physical networks in five countries. They distinguished within-location variation from geographic differences in effective security headers, third-party script loading, tracking and browser fingerprinting, and compared physical vantage points with VPN exits."
+   },
+   "first_seen_utc": "2026-12-05T00:41:55+00:00",
+   "grade": "research",
+   "kind": "whitepaper",
+   "licence": "https://creativecommons.org/licenses/by/4.0/",
+   "paper": {
+    "bytes": 602221,
+    "provenance": "fetched",
+    "retrieved_utc": "2026-12-05T00:48:23+00:00",
+    "sha256": "818032a035af75fb2ebe9baf2b94c0c8011d14452bfe6eda53daf4217b5507ab",
+    "url": "https://arxiv.org/pdf/2611.38652v1"
+   },
+   "published": "2026-12-01",
+   "publisher": "arXiv",
+   "slug": "2026-arxiv-where-you-changes-what-you-get-how-geography-shapes-web-privacy",
+   "spellings": [
+    "https://arxiv.org/abs/2611.38652v1"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "aa852b4543b9cc27d05786b32d992a97c1a60a9211a533f96684969263fb3194",
+     "result": "stored",
+     "retrieved_kind": "manual-import",
+     "utc": "2026-12-05T00:48:18+00:00"
+    },
+    "capture-review": {
+     "confidence": "medium",
+     "content_sha256": "aa852b4543b9cc27d05786b32d992a97c1a60a9211a533f96684969263fb3194",
+     "pdf_sha256": "818032a035af75fb2ebe9baf2b94c0c8011d14452bfe6eda53daf4217b5507ab",
+     "reason": "Reviewed document identity, byline, coverage and citation support. Markdown was extracted from the publisher HTML; the original 19-page PDF preserves its figures and typesetting.",
+     "result": "valid",
+     "reviewed_file_sha256": "1a2dff20c775a1a3e1725dfece4d517e3d1570ea2bf1af61fd1d3c3c8c166f7d",
+     "utc": "2026-12-05T00:50:48+00:00"
+    },
+    "import": {
+     "chars": 107053,
+     "files_joined": 1,
+     "grade": "research",
+     "result": "stored",
+     "sha256": "aa852b4543b9cc27d05786b32d992a97c1a60a9211a533f96684969263fb3194",
+     "utc": "2026-12-05T00:48:18+00:00"
+    },
+    "paper": {
+     "bytes": 602221,
+     "file": "",
+     "reason": "fetched: https://arxiv.org/pdf/2611.38652v1",
+     "result": "stored",
+     "utc": "2026-12-05T00:48:23+00:00"
+    },
+    "pdf": {
+     "bytes": 602221,
+     "file": "archived-references/pdf/2026-ai/2026-arxiv-where-you-changes-what-you-get-how-geography-shapes-web-privacy.pdf",
+     "result": "copied",
+     "source": "linked-paper",
+     "utc": "2026-12-05T00:48:26+00:00"
+    },
+    "render": {
+     "chars": 107053,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-arxiv-where-you-changes-what-you-get-how-geography-shapes-web-privacy.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-05T00:48:18+00:00"
+    }
+   },
+   "title": "“Where You Are Changes What You Get”: How Geography Shapes Web Security and Privacy",
+   "verified": [
+    {
+     "at": "2026-12-05",
+     "by": "AI archive validation"
+    }
+   ]
   },
   "https://arxiv.org/pdf/1412.1623v1": {
    "also_at": [],

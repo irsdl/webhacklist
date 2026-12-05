@@ -277,7 +277,7 @@
    "documents": 104
   },
   "browser-fingerprinting": {
-   "documents": 40
+   "documents": 41
   },
   "browser-history": {
    "documents": 3
@@ -400,7 +400,7 @@
    "documents": 33
   },
   "csp": {
-   "documents": 89
+   "documents": 90
   },
   "csp-bypass": {
    "documents": 2
@@ -793,7 +793,7 @@
    "documents": 17
   },
   "measurement-study": {
-   "documents": 269
+   "documents": 270
   },
   "memory-corruption": {
    "documents": 51
@@ -946,7 +946,7 @@
    "documents": 61
   },
   "privacy": {
-   "documents": 27
+   "documents": 28
   },
   "privilege-escalation": {
    "documents": 153
@@ -1303,5 +1303,5 @@
    "documents": 3
   }
  },
- "updated": "2026-11-29T20:38:00+00:00"
+ "updated": "2026-12-05T00:51:12+00:00"
 }
