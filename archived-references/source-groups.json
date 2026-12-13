@@ -20,10 +20,10 @@
     "2023.md": "83f82614ce8d467954a51bf578c224ab1f0aed1de9d880a712aba78ab03ae8b9",
     "2024.md": "c39db0c58c1debd0cd23c0209b0d464351e281bf436045a978b61803914b2c67",
     "2025.md": "7a1475dee12f9695e24d3abc648e38b92e954c23f5c3cb4c9d052b6576500973",
-    "2026-ai.md": "d19691ab9839ea95129050a42b32851769e420324bc4ffd98fe7422bf9cc6711",
-    "archived-references/manifest.json": "089d0918e19e7f19517e37cdfe4874ebb6fd3cf7b48ce241c3312a0074614538",
+    "2026-ai.md": "dce6507444d94461cca850e6e7309077227db832eafb7e7bbe9966a049880366",
+    "archived-references/manifest.json": "b06c0d566d74527e91c30c61cc00304f9206f314220e8c7d9efdb19d4d7f5e2c",
     "tools/references/related-sources.json": "12ba52d5c544cb03e5670d7bf1a6a55e913b9d9e33f87202b75868ed8323cd90",
-    "website/archive-years.json": "fd0a370527365a25d73dd5492ed39f5bfa2ef5a9decda2cc53afddfd5384a8e3"
+    "website/archive-years.json": "c1b0aca0452b92d92d3b924a4a6ad1a42bdc81b23e4aefa8620c0477c7a9f1f3"
   },
   "groups": {
     "research-2c0873796e82a32b0e57": {
@@ -77893,6 +77893,94 @@
           "basis": "list-citation",
           "evidence": [
             "2026-ai.md:522"
+          ]
+        }
+      ]
+    },
+    "research-8c1700e5b042e9dc9644": {
+      "id": "research-8c1700e5b042e9dc9644",
+      "identity": "https://portswigger.net/research/hypertext-mischief-language",
+      "main": "source-8c1700e5b042e9dc9644",
+      "citations": [
+        "2026-ai.md:526"
+      ],
+      "sources": [
+        {
+          "id": "source-8c1700e5b042e9dc9644",
+          "label": "HyperText Mischief Language",
+          "url": "https://portswigger.net/research/hypertext-mischief-language",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:526"
+          ]
+        }
+      ]
+    },
+    "research-1a14ee282a69dc3fc3ed": {
+      "id": "research-1a14ee282a69dc3fc3ed",
+      "identity": "https://portswigger.net/research/racing-past-https-first",
+      "main": "source-1a14ee282a69dc3fc3ed",
+      "citations": [
+        "2026-ai.md:527"
+      ],
+      "sources": [
+        {
+          "id": "source-1a14ee282a69dc3fc3ed",
+          "label": "Racing past HTTPS-First",
+          "url": "https://portswigger.net/research/racing-past-https-first",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:527"
+          ]
+        }
+      ]
+    },
+    "research-feea5ae229664415dc1d": {
+      "id": "research-feea5ae229664415dc1d",
+      "identity": "https://portswigger.net/research/dom-invader-v3",
+      "main": "source-feea5ae229664415dc1d",
+      "citations": [
+        "2026-ai.md:528"
+      ],
+      "sources": [
+        {
+          "id": "source-feea5ae229664415dc1d",
+          "label": "DOM Invader v3",
+          "url": "https://portswigger.net/research/dom-invader-v3",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:528"
+          ]
+        }
+      ]
+    },
+    "research-8527323b3e8551f3efe7": {
+      "id": "research-8527323b3e8551f3efe7",
+      "identity": "https://portswigger.net/research/pwned-as-intended",
+      "main": "source-8527323b3e8551f3efe7",
+      "citations": [
+        "2026-ai.md:529"
+      ],
+      "sources": [
+        {
+          "id": "source-8527323b3e8551f3efe7",
+          "label": "Pwned as intended: weaponizing documentation at scale",
+          "url": "https://portswigger.net/research/pwned-as-intended",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:529"
           ]
         }
       ]

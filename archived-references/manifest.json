@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-05T00:51:06+00:00",
+ "updated": "2026-12-13T14:25:25+00:00",
  "urls": {
   "https://0day.click/parser-diff-talk-oc25": {
    "also_at": [],
@@ -1826,7 +1826,7 @@
     "Abdelmounaim Moulahcene (bl0rph)"
    ],
    "cited_by": [
-    "2026-ai.md:148"
+    "2026-ai.md:149"
    ],
    "cited_title": "Earlier Leaky Avatar disclosure",
    "content_gap": "",
@@ -2069,7 +2069,7 @@
     "Oren Yomtov"
    ],
    "cited_by": [
-    "2026-ai.md:233"
+    "2026-ai.md:234"
    ],
    "cited_title": "Beltdown: Escaping the Claude Code sandbox",
    "content_gap": "",
@@ -2201,7 +2201,7 @@
     "Or Hiltch"
    ],
    "cited_by": [
-    "2026-ai.md:233"
+    "2026-ai.md:234"
    ],
    "cited_title": "Cursor CLI companion",
    "content_gap": "",
@@ -2332,7 +2332,7 @@
     "Oren Yomtov"
    ],
    "cited_by": [
-    "2026-ai.md:232"
+    "2026-ai.md:233"
    ],
    "cited_title": "Escaping the OpenAI Codex sandbox, twice",
    "content_gap": "",
@@ -2465,7 +2465,7 @@
     "Oren Yomtov"
    ],
    "cited_by": [
-    "2026-ai.md:229"
+    "2026-ai.md:230"
    ],
    "cited_title": "SharedRoot: Escaping the Claude Cowork sandbox",
    "content_gap": "",
@@ -4071,7 +4071,7 @@
   "https://adnanthekhan.com/2024/05/06/the-monsters-in-your-build-cache-github-actions-cache-poisoning": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:287"
+    "2026-ai.md:288"
    ],
    "cited_title": "Monsters in your Build Cache",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -4094,7 +4094,7 @@
     "adnanthekhan"
    ],
    "cited_by": [
-    "2026-ai.md:287"
+    "2026-ai.md:288"
    ],
    "cited_title": "Angular compromise through dev infra: GitHub Actions cache poisoning as a vulnerability class",
    "content_gap": "",
@@ -4286,7 +4286,7 @@
     "adnanthekhan"
    ],
    "cited_by": [
-    "2026-ai.md:287"
+    "2026-ai.md:288"
    ],
    "cited_title": "Clinejection",
    "content_gap": "",
@@ -4491,7 +4491,7 @@
     "adnanthekhan"
    ],
    "cited_by": [
-    "2026-ai.md:287"
+    "2026-ai.md:288"
    ],
    "cited_title": "Copilot or Co-conspirator",
    "content_gap": "",
@@ -5121,7 +5121,7 @@
     "Rafał Wójcicki"
    ],
    "cited_by": [
-    "2026-ai.md:472"
+    "2026-ai.md:473"
    ],
    "cited_title": "Earlier credential-theft explanation",
    "content_gap": "",
@@ -5557,7 +5557,7 @@
     "David Kohlbrenner"
    ],
    "cited_by": [
-    "2026-ai.md:259"
+    "2026-ai.md:260"
    ],
    "cited_title": "Agentic Browsers and the Same-Origin Policy",
    "content_gap": "",
@@ -5705,7 +5705,7 @@
     "Tracebit"
    ],
    "cited_by": [
-    "2026-ai.md:231"
+    "2026-ai.md:232"
    ],
    "cited_title": "Context Bombs: stopping AI attackers in their tracks",
    "content_gap": "",
@@ -6022,7 +6022,7 @@
     "Jorian Woltjer"
    ],
    "cited_by": [
-    "2026-ai.md:365"
+    "2026-ai.md:366"
    ],
    "cited_title": "Astro full-read SSRF: Host validation and prerendered error-page fetching",
    "content_gap": "",
@@ -6199,7 +6199,7 @@
     "Jorian Woltjer"
    ],
    "cited_by": [
-    "2026-ai.md:315"
+    "2026-ai.md:316"
    ],
    "cited_title": "NodeBB XSS through translation-template gadgets after HTML escaping",
    "content_gap": "",
@@ -6437,7 +6437,7 @@
     "Joe Leon"
    ],
    "cited_by": [
-    "2026-ai.md:386"
+    "2026-ai.md:387"
    ],
    "cited_title": "Send GitLab an email, push to main",
    "content_gap": "",
@@ -6761,7 +6761,7 @@
     "Jorian Woltjer"
    ],
    "cited_by": [
-    "2026-ai.md:374"
+    "2026-ai.md:375"
    ],
    "cited_title": "SvelteSpill: A Cache Deception Bug in SvelteKit + Vercel",
    "content_gap": "",
@@ -6944,7 +6944,7 @@
     "AISLE Research Team"
    ],
    "cited_by": [
-    "2026-ai.md:61"
+    "2026-ai.md:62"
    ],
    "cited_title": "Firefox / WebRTC Encoded Transforms: UAF via undetached ArrayBuffer (CVE-2025-14321)",
    "content_gap": "",
@@ -7509,7 +7509,7 @@
     "Tzachy Horesh"
    ],
    "cited_by": [
-    "2026-ai.md:404"
+    "2026-ai.md:405"
    ],
    "cited_title": "Revised Homograph Attacks – Part 2",
    "content_gap": "",
@@ -9163,7 +9163,7 @@
     "James Arnott"
    ],
    "cited_by": [
-    "2026-ai.md:58"
+    "2026-ai.md:59"
    ],
    "cited_title": "8 out of 10 Banks HATE This One Weird 3SKey RCE",
    "content_gap": "",
@@ -9311,7 +9311,7 @@
     "James Arnott"
    ],
    "cited_by": [
-    "2026-ai.md:74"
+    "2026-ai.md:75"
    ],
    "cited_title": "Fortinet Privileged Access Agent: Any Site Could Control Your Proxy and Watch Your Tab",
    "content_gap": "",
@@ -9444,7 +9444,7 @@
     "James Arnott"
    ],
    "cited_by": [
-    "2026-ai.md:72"
+    "2026-ai.md:73"
    ],
    "cited_title": "Trusted by NVIDIA, Amazon and Banks, This Extension Let Any Website Run Code on Your PC",
    "content_gap": "",
@@ -10523,7 +10523,7 @@
     "Daniel Freeman"
    ],
    "cited_by": [
-    "2026-ai.md:68"
+    "2026-ai.md:69"
    ],
    "cited_title": "Reverse engineering Claude's CVE-2026-2796 exploit",
    "content_gap": "",
@@ -10670,7 +10670,7 @@
     "Daniel Kachakil"
    ],
    "cited_by": [
-    "2026-ai.md:146"
+    "2026-ai.md:147"
    ],
    "cited_title": "Exploiting AQL Injection Vulnerabilities in ArangoDB",
    "content_gap": "",
@@ -10805,7 +10805,7 @@
     "Tao Sauvage"
    ],
    "cited_by": [
-    "2026-ai.md:146"
+    "2026-ai.md:147"
    ],
    "cited_title": "Security advisory",
    "content_gap": "",
@@ -10900,7 +10900,7 @@
     "Aaron Costello"
    ],
    "cited_by": [
-    "2026-ai.md:329"
+    "2026-ai.md:330"
    ],
    "cited_title": "BodySnatcher: agentic hijacking in ServiceNow",
    "content_gap": "",
@@ -11338,7 +11338,7 @@
     "Lenin Alevski"
    ],
    "cited_by": [
-    "2026-ai.md:355"
+    "2026-ai.md:356"
    ],
    "cited_title": "ROP for the Web: Smuggling XSS, SQLi and Web Shells Past Every WAF Using Compression Dictionaries",
    "content_gap": "",
@@ -12439,7 +12439,7 @@
     "Ilyass El Hadi"
    ],
    "cited_by": [
-    "2026-ai.md:142"
+    "2026-ai.md:143"
    ],
    "cited_title": "Compromising Cleo Harmony: A SAML Bypass Chain to Arbitrary Code Execution",
    "content_gap": "",
@@ -16347,7 +16347,7 @@
     "Ting Yu"
    ],
    "cited_by": [
-    "2026-ai.md:269"
+    "2026-ai.md:270"
    ],
    "cited_title": "Preprint",
    "content_gap": "",
@@ -16439,7 +16439,7 @@
     "Roman Vainshtein"
    ],
    "cited_by": [
-    "2026-ai.md:249"
+    "2026-ai.md:250"
    ],
    "cited_title": "Chat-template backdoors: systematic evaluation and agentic impact",
    "content_gap": "",
@@ -16538,7 +16538,7 @@
     "Guowen Xu"
    ],
    "cited_by": [
-    "2026-ai.md:249"
+    "2026-ai.md:250"
    ],
    "cited_title": "BadTemplate",
    "content_gap": "",
@@ -16637,7 +16637,7 @@
     "Alina Oprea"
    ],
    "cited_by": [
-    "2026-ai.md:267"
+    "2026-ai.md:268"
    ],
    "cited_title": "Preprint",
    "content_gap": "",
@@ -16733,7 +16733,7 @@
     "Dongyoon Lee"
    ],
    "cited_by": [
-    "2026-ai.md:168"
+    "2026-ai.md:169"
    ],
    "cited_title": "Preprint",
    "content_gap": "",
@@ -16825,7 +16825,7 @@
     "Dylan Hadfield-Menell"
    ],
    "cited_by": [
-    "2026-ai.md:255"
+    "2026-ai.md:256"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -16938,7 +16938,7 @@
     "Kassem Fawaz"
    ],
    "cited_by": [
-    "2026-ai.md:514"
+    "2026-ai.md:515"
    ],
    "cited_title": "WebSP-Eval: Evaluating Web Agents on Website Security and Privacy Tasks",
    "content_gap": "",
@@ -17050,7 +17050,7 @@
     "David Wagner"
    ],
    "cited_by": [
-    "2026-ai.md:492"
+    "2026-ai.md:493"
    ],
    "cited_title": "Web Agents Should Adopt the Compile-and-Execute Paradigm",
    "content_gap": "",
@@ -17136,7 +17136,7 @@
     "Min Yang"
    ],
    "cited_by": [
-    "2026-ai.md:264"
+    "2026-ai.md:265"
    ],
    "cited_title": "A First Measurement Study on Authentication Security in Real-World Remote MCP Servers",
    "content_gap": "",
@@ -17251,7 +17251,7 @@
     "Florian Tramèr"
    ],
    "cited_by": [
-    "2026-ai.md:228"
+    "2026-ai.md:229"
    ],
    "cited_title": "Assessing Automated Prompt Injection Attacks in Agentic Environments",
    "content_gap": "",
@@ -17412,7 +17412,7 @@
     "Tom Van Cutsem"
    ],
    "cited_by": [
-    "2026-ai.md:96"
+    "2026-ai.md:97"
    ],
    "cited_title": "Preprint",
    "content_gap": "",
@@ -17501,7 +17501,7 @@
     "Mathias Payer"
    ],
    "cited_by": [
-    "2026-ai.md:47"
+    "2026-ai.md:48"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -17627,7 +17627,7 @@
     "Yuchen Yang"
    ],
    "cited_by": [
-    "2026-ai.md:266"
+    "2026-ai.md:267"
    ],
    "cited_title": "Preprint",
    "content_gap": "",
@@ -17721,7 +17721,7 @@
     "Biplab Sikdar"
    ],
    "cited_by": [
-    "2026-ai.md:337"
+    "2026-ai.md:338"
    ],
    "cited_title": "CDN Tsunami: Exploiting HTTP/3-HTTP/1.1 Conversion for DoS Attacks",
    "content_gap": "",
@@ -17846,7 +17846,7 @@
     "Bruno Crispo"
    ],
    "cited_by": [
-    "2026-ai.md:39"
+    "2026-ai.md:40"
    ],
    "cited_title": "Web Cache Overflow: Exploiting Imprecise Keys for Cache Degradation and Beyond",
    "content_gap": "",
@@ -17973,7 +17973,7 @@
     "Maksym Andriushchenko"
    ],
    "cited_by": [
-    "2026-ai.md:265"
+    "2026-ai.md:266"
    ],
    "cited_title": "Recovering Encrypted LLM Reasoning Traces",
    "content_gap": "",
@@ -18077,7 +18077,7 @@
     "Yinqian Zhang"
    ],
    "cited_by": [
-    "2026-ai.md:40"
+    "2026-ai.md:41"
    ],
    "cited_title": "A Formal Analysis of Agent Payment Protocols",
    "content_gap": "",
@@ -18178,7 +18178,7 @@
     "Luyi Xing"
    ],
    "cited_by": [
-    "2026-ai.md:248"
+    "2026-ai.md:249"
    ],
    "cited_title": "What's in Your Agent's Context? Context Privilege Escalation Attacks against AI Agent Harness",
    "content_gap": "",
@@ -18277,7 +18277,7 @@
     "Qinming He"
    ],
    "cited_by": [
-    "2026-ai.md:384"
+    "2026-ai.md:385"
    ],
    "cited_title": "From Approval to Execution: Reconstruction-Aware Repair Analysis for LLM-Agent Software",
    "content_gap": "",
@@ -18381,7 +18381,7 @@
     "Lei Li"
    ],
    "cited_by": [
-    "2026-ai.md:207"
+    "2026-ai.md:208"
    ],
    "cited_title": "ABSENTIA: Detecting Broken Access Control Vulnerabilities in Web Applications",
    "content_gap": "",
@@ -18467,7 +18467,7 @@
     "Hao Chen"
    ],
    "cited_by": [
-    "2026-ai.md:214"
+    "2026-ai.md:215"
    ],
    "cited_title": "Chaining Skills to Hijack LLM Agents",
    "content_gap": "",
@@ -18552,7 +18552,7 @@
     "Ahmad-Reza Sadeghi"
    ],
    "cited_by": [
-    "2026-ai.md:208"
+    "2026-ai.md:209"
    ],
    "cited_title": "The Innocent Courier: Covert Exfiltration Through Legitimate LLM Web Fetching",
    "content_gap": "",
@@ -18637,7 +18637,7 @@
     "Guanhong Tao"
    ],
    "cited_by": [
-    "2026-ai.md:212"
+    "2026-ai.md:213"
    ],
    "cited_title": "Adversarial Images Hijack Web Agents from Visual Grounding to Browser Execution",
    "content_gap": "",
@@ -18723,7 +18723,7 @@
     "Neil Zhenqiang Gong"
    ],
    "cited_by": [
-    "2026-ai.md:409"
+    "2026-ai.md:410"
    ],
    "cited_title": "Package Hallucination Attacks on Coding Agents through Prompt Injection in Rule Files",
    "content_gap": "",
@@ -18888,7 +18888,7 @@
     "Junjie Wang"
    ],
    "cited_by": [
-    "2026-ai.md:425"
+    "2026-ai.md:426"
    ],
    "cited_title": "When Flaws Cascade: Understanding Vulnerabilities and Exploitation Chains in JavaScript Engines",
    "content_gap": "",
@@ -19032,7 +19032,7 @@
     "Arslan Khan"
    ],
    "cited_by": [
-    "2026-ai.md:209"
+    "2026-ai.md:210"
    ],
    "cited_title": "ToFu: Exploiting and Fuzzing the LLM-Orchestrator-Tool Trust Boundary",
    "content_gap": "",
@@ -19113,7 +19113,7 @@
     "Md Imran Hossen"
    ],
    "cited_by": [
-    "2026-ai.md:210"
+    "2026-ai.md:211"
    ],
    "cited_title": "The Agent Clicks Approve: Injected Page Text Makes Browser Agents Authorize Access the Task Never Named",
    "content_gap": "",
@@ -19202,7 +19202,7 @@
     "Ninghui Li"
    ],
    "cited_by": [
-    "2026-ai.md:503"
+    "2026-ai.md:504"
    ],
    "cited_title": "BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views",
    "content_gap": "",
@@ -19287,7 +19287,7 @@
     "Jiaheng Zhang"
    ],
    "cited_by": [
-    "2026-ai.md:215"
+    "2026-ai.md:216"
    ],
    "cited_title": "CoRedSkill: Stealthy Skill Composition Attacks via AST-Guided Injection",
    "content_gap": "",
@@ -19373,7 +19373,7 @@
     "Pengzhou He"
    ],
    "cited_by": [
-    "2026-ai.md:211"
+    "2026-ai.md:212"
    ],
    "cited_title": "My Credentials, Please: Detecting Filesystem Capability Laundering in MCP Servers at Scale",
    "content_gap": "",
@@ -19461,7 +19461,7 @@
     "Santiago Zanella-Béguelin"
    ],
    "cited_by": [
-    "2026-ai.md:213"
+    "2026-ai.md:214"
    ],
    "cited_title": "SPIDES: Information-Flow Control for Browser Agents",
    "content_gap": "",
@@ -19543,7 +19543,7 @@
     "Luca Zanolini"
    ],
    "cited_by": [
-    "2026-ai.md:401"
+    "2026-ai.md:402"
    ],
    "cited_title": "Correlated Failures of AI Approval Monitors",
    "content_gap": "",
@@ -19680,7 +19680,7 @@
     "Gadi Evron"
    ],
    "cited_by": [
-    "2026-ai.md:400"
+    "2026-ai.md:401"
    ],
    "cited_title": "Where AI Vulnerability Discovery Harnesses Go Quiet: Structural False Negatives and Hidden Vulnerabilities",
    "content_gap": "",
@@ -19807,7 +19807,7 @@
     "Mark Scanlon"
    ],
    "cited_by": [
-    "2026-ai.md:399"
+    "2026-ai.md:400"
    ],
    "cited_title": "Prompt Injection Through Forensic Evidence: A Taxonomy and Proof of Concept of Anti-Forensic Attacks on LLM-Assisted Digital Investigations",
    "content_gap": "",
@@ -19944,7 +19944,7 @@
     "Arshan Dabirsiaghi"
    ],
    "cited_by": [
-    "2026-ai.md:402"
+    "2026-ai.md:403"
    ],
    "cited_title": "Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents",
    "content_gap": "",
@@ -20089,7 +20089,7 @@
     "Lei Li"
    ],
    "cited_by": [
-    "2026-ai.md:433"
+    "2026-ai.md:434"
    ],
    "cited_title": "Ulysses: A Security Harness For Synthesizing Verifiable Web Exploits",
    "content_gap": "",
@@ -20231,7 +20231,7 @@
     "Xiaofei Xie"
    ],
    "cited_by": [
-    "2026-ai.md:434"
+    "2026-ai.md:435"
    ],
    "cited_title": "JANUS: Synthesizing Cross-Layer Defenses Against Web Deserialization Attacks",
    "content_gap": "",
@@ -20372,7 +20372,7 @@
     "Xiaofei Xie"
    ],
    "cited_by": [
-    "2026-ai.md:468"
+    "2026-ai.md:469"
    ],
    "cited_title": "The Agent in the Middle: How AI-Mediated Access Reshapes Web Vulnerability Exploitation",
    "content_gap": "",
@@ -20480,7 +20480,7 @@
     "Michalis Polychronakis"
    ],
    "cited_by": [
-    "2026-ai.md:495"
+    "2026-ai.md:496"
    ],
    "cited_title": "Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms",
    "content_gap": "",
@@ -20563,7 +20563,7 @@
     "Bruno Crispo"
    ],
    "cited_by": [
-    "2026-ai.md:430"
+    "2026-ai.md:431"
    ],
    "cited_title": "When POST Becomes GET: Investigating HTTP Method Interchangeability and Its Security Implications",
    "content_gap": "",
@@ -20703,7 +20703,7 @@
     "Penghui Li"
    ],
    "cited_by": [
-    "2026-ai.md:504"
+    "2026-ai.md:505"
    ],
    "cited_title": "WebMaze: Defending Against LLM-Powered Web Scanners with Functionality-Coupled Deception",
    "content_gap": "",
@@ -20790,7 +20790,7 @@
     "Jason Polakis"
    ],
    "cited_by": [
-    "2026-ai.md:496"
+    "2026-ai.md:497"
    ],
    "cited_title": "AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers",
    "content_gap": "",
@@ -20876,7 +20876,7 @@
     "Jiaheng Wei"
    ],
    "cited_by": [
-    "2026-ai.md:505"
+    "2026-ai.md:506"
    ],
    "cited_title": "ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents",
    "content_gap": "",
@@ -20964,7 +20964,7 @@
     "Jun Jiang"
    ],
    "cited_by": [
-    "2026-ai.md:490"
+    "2026-ai.md:491"
    ],
    "cited_title": "The Long Con on the Web: Earn-then-Exploit Fraud Attacks against Coding Agents",
    "content_gap": "",
@@ -21047,7 +21047,7 @@
     "Jason Polakis"
    ],
    "cited_by": [
-    "2026-ai.md:494"
+    "2026-ai.md:495"
    ],
    "cited_title": "The Native Menace: Host-to-Browser Cross-Boundary Attacks via Native Messaging",
    "content_gap": "",
@@ -21134,7 +21134,7 @@
     "Shigeya Suzuki"
    ],
    "cited_by": [
-    "2026-ai.md:489"
+    "2026-ai.md:490"
    ],
    "cited_title": "A Security Analysis of Verifiable Credential Verification Pipelines: Attack Surface Arising from JSON-LD/RDFC Canonicalization Compared with SD-JWT VC and mdoc",
    "content_gap": "",
@@ -21222,7 +21222,7 @@
     "Julien Piet"
    ],
    "cited_by": [
-    "2026-ai.md:492"
+    "2026-ai.md:493"
    ],
    "cited_title": "Securing Web Agents with the Compile-Then-Execute Paradigm",
    "content_gap": "",
@@ -21313,7 +21313,7 @@
     "Kamalika Chaudhuri"
    ],
    "cited_by": [
-    "2026-ai.md:473"
+    "2026-ai.md:474"
    ],
    "cited_title": "Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
    "content_sha256": "547a3a1523ee4a4b91edf779cd1fc0d7639361e049b7b1c4c0e98efa352adc32",
@@ -21426,7 +21426,7 @@
     "Min Yang"
    ],
    "cited_by": [
-    "2026-ai.md:491"
+    "2026-ai.md:492"
    ],
    "cited_title": "Harness Matters: Measuring and Dissecting Security Resilience in Web Agents",
    "content_gap": "",
@@ -21509,7 +21509,7 @@
     "Sangdon Park"
    ],
    "cited_by": [
-    "2026-ai.md:510"
+    "2026-ai.md:511"
    ],
    "cited_title": "Stopping Is Not the Limit: Understanding and Eliciting Agent Capability in Long-Horizon Vulnerability Exploitation",
    "content_gap": "",
@@ -21592,7 +21592,7 @@
     "Joseph Lucas"
    ],
    "cited_by": [
-    "2026-ai.md:507"
+    "2026-ai.md:508"
    ],
    "cited_title": "Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation",
    "content_gap": "",
@@ -21678,7 +21678,7 @@
     "Penghui Li"
    ],
    "cited_by": [
-    "2026-ai.md:506"
+    "2026-ai.md:507"
    ],
    "cited_title": "Hardening JavaScript Programs against LLM-Based Vulnerability Detection",
    "content_gap": "",
@@ -21763,7 +21763,7 @@
     "David Lie"
    ],
    "cited_by": [
-    "2026-ai.md:488"
+    "2026-ai.md:489"
    ],
    "cited_title": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers",
    "content_gap": "",
@@ -22461,7 +22461,7 @@
     "Xiaofei Xie"
    ],
    "cited_by": [
-    "2026-ai.md:468"
+    "2026-ai.md:469"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -24580,7 +24580,7 @@
     "Tal Skverer"
    ],
    "cited_by": [
-    "2026-ai.md:191"
+    "2026-ai.md:192"
    ],
    "cited_title": "Sub:jugation — Hijacking Cloud Identities by Recycling Namespaces in Global OIDC Issuers",
    "content_gap": "",
@@ -24795,7 +24795,7 @@
   "https://asymmetricsecurity.com/newsroom/rogue-agents-investigation": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:405"
+    "2026-ai.md:406"
    ],
    "cited_title": "Rogue Agents Investigation",
    "content_gap": "",
@@ -24926,7 +24926,7 @@
   "https://atredis.com/blog/2026/3/12/findings-gadgets-like-its-2026": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:158"
+    "2026-ai.md:159"
    ],
    "cited_title": "Finding Gadgets Like it's 2026",
    "content_gap": "",
@@ -25073,7 +25073,7 @@
     "Zack Skolnik"
    ],
    "cited_by": [
-    "2026-ai.md:227"
+    "2026-ai.md:228"
    ],
    "cited_title": "Claude Code audit: unrestricted environment mutation over remote-worker transport",
    "content_gap": "",
@@ -26502,7 +26502,7 @@
     "Ayush Paul"
    ],
    "cited_by": [
-    "2026-ai.md:244"
+    "2026-ai.md:245"
    ],
    "cited_title": "The Memory Heist",
    "content_gap": "",
@@ -27178,7 +27178,7 @@
     "Kevin Joensen"
    ],
    "cited_by": [
-    "2026-ai.md:273"
+    "2026-ai.md:274"
    ],
    "cited_title": "RCE in Strix Agent: A practical guide to prompt injections with impact",
    "content_gap": "",
@@ -27536,7 +27536,7 @@
     "beaksec"
    ],
    "cited_by": [
-    "2026-ai.md:59"
+    "2026-ai.md:60"
    ],
    "cited_title": "Telegram Desktop: one-click account takeover via IPC injection",
    "content_gap": "",
@@ -28509,7 +28509,7 @@
     "Phantom Labs®"
    ],
    "cited_by": [
-    "2026-ai.md:342"
+    "2026-ai.md:343"
    ],
    "cited_title": "Wrestling with a Python: Escaping Copilot Studio’s AI-Guarded Sandbox",
    "content_gap": "",
@@ -28707,7 +28707,7 @@
     "Phantom Labs"
    ],
    "cited_by": [
-    "2026-ai.md:223"
+    "2026-ai.md:224"
    ],
    "cited_title": "How Command Injection in OpenAI Codex Led to GitHub Token Compromise",
    "content_gap": "",
@@ -29240,7 +29240,7 @@
     "Haakon Holm Gulbrandsrud"
    ],
    "cited_by": [
-    "2026-ai.md:294"
+    "2026-ai.md:295"
    ],
    "cited_title": "Azure’s Weakest Link - Full Cross-Tenant Compromise",
    "content_gap": "",
@@ -29556,7 +29556,7 @@
     "Haakon Wik Gulbrandsrud"
    ],
    "cited_by": [
-    "2026-ai.md:294"
+    "2026-ai.md:295"
    ],
    "cited_title": "Azure’s Weakest Link - Five Full Cross-Tenant Compromises",
    "content_gap": "",
@@ -37052,7 +37052,7 @@
   "https://blackhat.com/us-26/briefings/schedule/index.html": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:336"
+    "2026-ai.md:337"
    ],
    "cited_title": "One Key to Rule Them All: Taking Over a Flagship Cloud Service",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -37723,7 +37723,7 @@
     "Ammar Askar"
    ],
    "cited_by": [
-    "2026-ai.md:87"
+    "2026-ai.md:88"
    ],
    "cited_title": "Stealing GitHub tokens via VS Code webview keyboard event bubbling",
    "content_gap": "",
@@ -40126,7 +40126,7 @@
     "arkark"
    ],
    "cited_by": [
-    "2026-ai.md:349"
+    "2026-ai.md:350"
    ],
    "cited_title": "SECCON CTF 14 Finals: Shadow CSS and friends",
    "content_gap": "",
@@ -41078,7 +41078,7 @@
     "Salvatore Abello (babelo)"
    ],
    "cited_by": [
-    "2026-ai.md:147"
+    "2026-ai.md:148"
    ],
    "cited_title": "ELF in the Pixels: Building Shared Object–Image Polyglots",
    "content_gap": "",
@@ -41594,7 +41594,7 @@
     "Calif"
    ],
    "cited_by": [
-    "2026-ai.md:126"
+    "2026-ai.md:127"
    ],
    "cited_title": "Claude + Humans vs nginx: CVE-2026-27654",
    "content_gap": "",
@@ -41705,7 +41705,7 @@
     "Calif"
    ],
    "cited_by": [
-    "2026-ai.md:46"
+    "2026-ai.md:47"
    ],
    "cited_title": "Codex Discovered a Hidden HTTP/2 Bomb",
    "content_gap": "",
@@ -41856,7 +41856,7 @@
     "Calif Newsletter"
    ],
    "cited_by": [
-    "2026-ai.md:130"
+    "2026-ai.md:131"
    ],
    "cited_title": "Squidbleed (CVE-2026-47729)",
    "content_gap": "",
@@ -42027,7 +42027,7 @@
     "Calif"
    ],
    "cited_by": [
-    "2026-ai.md:163"
+    "2026-ai.md:164"
    ],
    "cited_title": "Escalation to root",
    "content_gap": "",
@@ -43328,7 +43328,7 @@
   "https://blog.darkforge.io/yaml/merge/parser/differential/research/2026/02/11/YAML-Merge-Tags-and-Parser-Differentials.html": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:117"
+    "2026-ai.md:118"
    ],
    "cited_title": "YAML Merge Tags and Parser Differentials",
    "content_gap": "",
@@ -46023,7 +46023,7 @@
     "Mohamed Ouad"
    ],
    "cited_by": [
-    "2026-ai.md:199"
+    "2026-ai.md:200"
    ],
    "cited_title": "The Danger of Multi-SSO AWS Cognito User Pools",
    "content_gap": "",
@@ -46207,7 +46207,7 @@
     "Adrian Denkiewicz"
    ],
    "cited_by": [
-    "2026-ai.md:326"
+    "2026-ai.md:327"
    ],
    "cited_title": "When Filenames Become Attack Surfaces: Weaponizing NASA's CFITSIO Extended Filename Syntax",
    "content_gap": "",
@@ -46353,7 +46353,7 @@
     "Mohamed Ouad"
    ],
    "cited_by": [
-    "2026-ai.md:343"
+    "2026-ai.md:344"
    ],
    "cited_title": "Navigating Lax Load Balancers: When an Intersection Gets You Inside",
    "content_gap": "",
@@ -46530,7 +46530,7 @@
     "Leonardo Giovannini"
    ],
    "cited_by": [
-    "2026-ai.md:77"
+    "2026-ai.md:78"
    ],
    "cited_title": "One Tap Too Far: Using Shortcuts to Bypass Chrome for iOS Call Prompts",
    "content_gap": "",
@@ -46908,7 +46908,7 @@
   "https://blog.flatt.tech/entry/kindarails2shell_rails": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:148"
+    "2026-ai.md:149"
    ],
    "cited_title": "深刻度「緊急」のRails脆弱性「KindaRails2Shell」（CVE-2026-66066）の概要と対応指針",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -46925,7 +46925,7 @@
     "Eui Chul Chung"
    ],
    "cited_by": [
-    "2026-ai.md:159"
+    "2026-ai.md:160"
    ],
    "cited_title": "Path traversal in signed URLs — present even in the official AWS SDKs",
    "content_gap": "",
@@ -48214,7 +48214,7 @@
     "ikaes"
    ],
    "cited_by": [
-    "2026-ai.md:171"
+    "2026-ai.md:172"
    ],
    "cited_title": "Exfiltration using numeric-only outputs",
    "content_gap": "",
@@ -48400,7 +48400,7 @@
     "bartosz (skarn958)"
    ],
    "cited_by": [
-    "2026-ai.md:57"
+    "2026-ai.md:58"
    ],
    "cited_title": "yet another way to invoke functions without parentheses",
    "content_gap": "",
@@ -48724,7 +48724,7 @@
     "Laurence Tennant"
    ],
    "cited_by": [
-    "2026-ai.md:467"
+    "2026-ai.md:468"
    ],
    "cited_title": "Abliterated Models in Appsec Pentesting",
    "content_gap": "",
@@ -53310,7 +53310,7 @@
    ],
    "browser_dom_sha256": "aaf9f0f50400271ede5669480dff20c85befb15ef2ba1f343473d63c7609f9d4",
    "cited_by": [
-    "2026-ai.md:143"
+    "2026-ai.md:144"
    ],
    "cited_title": "Casse-Spip - From an Unauthenticated SQL Injection to Remote Command Execution",
    "content_gap": "",
@@ -53631,7 +53631,7 @@
     "N. Maccary"
    ],
    "cited_by": [
-    "2026-ai.md:316"
+    "2026-ai.md:317"
    ],
    "cited_title": "SELECT-only PostgreSQL exploitation: Drupal case study",
    "content_gap": "",
@@ -56512,7 +56512,7 @@
     "@firefox"
    ],
    "cited_by": [
-    "2026-ai.md:68"
+    "2026-ai.md:69"
    ],
    "cited_title": "Mozilla validation",
    "content_gap": "",
@@ -56851,7 +56851,7 @@
     "Christoph Kerschbaumer"
    ],
    "cited_by": [
-    "2026-ai.md:513"
+    "2026-ai.md:514"
    ],
    "cited_title": "Authors’ overview",
    "content_gap": "",
@@ -59816,7 +59816,7 @@
     "Orange Tsai"
    ],
    "cited_by": [
-    "2026-ai.md:422"
+    "2026-ai.md:423"
    ],
    "cited_title": "The Last Proof of Human Craft: Forging a Microsoft Edge Full Chain with Logic Bugs Only!",
    "content_gap": "",
@@ -62282,7 +62282,7 @@
     "Ayoub El Yadini"
    ],
    "cited_by": [
-    "2026-ai.md:484"
+    "2026-ai.md:485"
    ],
    "cited_title": "I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion",
    "content_gap": "",
@@ -62506,7 +62506,7 @@
     "Lucas Laise"
    ],
    "cited_by": [
-    "2026-ai.md:452"
+    "2026-ai.md:453"
    ],
    "cited_title": "MyReport Updater: From gRPC to SYSTEM",
    "content_gap": "",
@@ -62734,7 +62734,7 @@
   "https://blog.raphael.karger.is/articles/2026-08/bh-2026": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:284"
+    "2026-ai.md:285"
    ],
    "cited_title": "Research writeup",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -63049,7 +63049,7 @@
     "Scott Helme"
    ],
    "cited_by": [
-    "2026-ai.md:499"
+    "2026-ai.md:500"
    ],
    "cited_title": "World’s Largest Brands Infected With Malware Via Optimizely",
    "content_gap": "",
@@ -63530,7 +63530,7 @@
   "https://blog.rubygems.org/2026/07/22/security-advisory-legacy-api-key-leak.html": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:341"
+    "2026-ai.md:342"
    ],
    "cited_title": "RubyGems legacy API key leak",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -66082,7 +66082,7 @@
     "Mattia (0xbro) Brollo"
    ],
    "cited_by": [
-    "2026-ai.md:123"
+    "2026-ai.md:124"
    ],
    "cited_title": "Exploiting a PHP Object Injection in Profile Builder Pro in the era of AI",
    "content_gap": "",
@@ -67439,7 +67439,7 @@
     "Slonser"
    ],
    "cited_by": [
-    "2026-ai.md:312"
+    "2026-ai.md:313"
    ],
    "cited_title": "Never Trust the Output: semantic data pollution in AI agents and MCP",
    "content_gap": "",
@@ -68958,7 +68958,7 @@
    "also_at": [],
    "cited_by": [
     "2019.md:24",
-    "2026-ai.md:141"
+    "2026-ai.md:142"
    ],
    "cited_title": "Exploiting padding oracles with fixed IVs",
    "content_gap": "faulty capture: both code listings are absent - the file ends on \"Exploit code (prints out the flag after a couple minutes):\" with nothing after it, and refers to a server.js that was never published; the stored source shows both were GitHub gist embeds that the capture route dropped, and a superscript exponent was also lost (reported 2026-08-15)",
@@ -69615,7 +69615,7 @@
     "Tjaden Hess"
    ],
    "cited_by": [
-    "2026-ai.md:241"
+    "2026-ai.md:242"
    ],
    "cited_title": "The sorry state of skill distribution",
    "content_gap": "",
@@ -69718,7 +69718,7 @@
     "Keegan Ryan"
    ],
    "cited_by": [
-    "2026-ai.md:415"
+    "2026-ai.md:416"
    ],
    "cited_title": "Package managers have an integrity problem",
    "content_gap": "",
@@ -69864,7 +69864,7 @@
     "Marcelo Morales"
    ],
    "cited_by": [
-    "2026-ai.md:397"
+    "2026-ai.md:398"
    ],
    "cited_title": "Your AI agent fixed the bug, but what else did it change?",
    "content_gap": "",
@@ -70650,7 +70650,7 @@
    "browser_dom_sha256": "ea3a2fb2bd9258b94334b1320ee6b27ddb6cf393d87da23a2562e18b545ff25a",
    "cited_by": [
     "2025.md:46",
-    "2026-ai.md:139"
+    "2026-ai.md:140"
    ],
    "cited_title": "SharePoint ToolShell – One Request PreAuth RCE chain CVE-2025-53770",
    "commit": "",
@@ -70944,7 +70944,7 @@
    ],
    "browser_dom_sha256": "7527c1cffc3a17409feb2d785af98828d341bcfac0f9699345fd007bacbaeb7b",
    "cited_by": [
-    "2026-ai.md:139"
+    "2026-ai.md:140"
    ],
    "cited_title": "SharePoint CVE-2026-65660: From Anonymous Access to Pre-Auth RCE via EditingPageParser Type-Check Bypass",
    "content_gap": "",
@@ -71772,7 +71772,7 @@
     "Amirmohammad Safari"
    ],
    "cited_by": [
-    "2026-ai.md:324"
+    "2026-ai.md:325"
    ],
    "cited_title": "Content-Type Override to Stored XSS on public objects",
    "content_gap": "",
@@ -72098,7 +72098,7 @@
     "Yashar Shahinzadeh"
    ],
    "cited_by": [
-    "2026-ai.md:360"
+    "2026-ai.md:361"
    ],
    "cited_title": "My First RCE by Reverse Engineering an EXE File With the Help of AI",
    "content_gap": "",
@@ -72779,7 +72779,7 @@
     "Amirmohammad Safari"
    ],
    "cited_by": [
-    "2026-ai.md:500"
+    "2026-ai.md:501"
    ],
    "cited_title": "Is Hostname Validation Enough? Exploring Unusual OAuth Attack Vectors",
    "content_gap": "",
@@ -72885,7 +72885,7 @@
     "Yashar Shahinzadeh"
    ],
    "cited_by": [
-    "2026-ai.md:91"
+    "2026-ai.md:92"
    ],
    "cited_title": "JavaScript Functions Overload Confusion",
    "content_gap": "faulty capture: the opening paragraphs are missing, so the body starts mid-argument on a back-reference with no antecedent (\"That is why a small postMessage challenge on Twitter caught my eye ... the exact confusion I had been abusing in the wild\"); re-acquire (reported 2026-08-15)",
@@ -73679,7 +73679,7 @@
     "Amirmohammad Safari"
    ],
    "cited_by": [
-    "2026-ai.md:357"
+    "2026-ai.md:358"
    ],
    "cited_title": "Shaking the MCP Tree: A Security Deep Dive",
    "content_gap": "",
@@ -73936,7 +73936,7 @@
     "Amirmohammad Safari"
    ],
    "cited_by": [
-    "2026-ai.md:149"
+    "2026-ai.md:150"
    ],
    "cited_title": "Three 0-Day Vulnerabilities in Adminer",
    "content_gap": "",
@@ -74039,7 +74039,7 @@
     "HamidSj"
    ],
    "cited_by": [
-    "2026-ai.md:82"
+    "2026-ai.md:83"
    ],
    "cited_title": "The Usual Suspect: Type Confusion in Twelve Bytes",
    "content_gap": "",
@@ -74142,7 +74142,7 @@
     "Yashar Shahinzadeh"
    ],
    "cited_by": [
-    "2026-ai.md:359"
+    "2026-ai.md:360"
    ],
    "cited_title": "uXSS on Samsung Browser (CVE-2025-58485 · SVE-2025-1879)",
    "content_gap": "",
@@ -74349,7 +74349,7 @@
     "Amirmohammad Safari"
    ],
    "cited_by": [
-    "2026-ai.md:90"
+    "2026-ai.md:91"
    ],
    "cited_title": "We Need to Talk About CSRF Again",
    "content_gap": "",
@@ -74485,7 +74485,7 @@
     "Amirmohammad Safari"
    ],
    "cited_by": [
-    "2026-ai.md:358"
+    "2026-ai.md:359"
    ],
    "cited_title": "When Two Parsers Disagree: Exploiting Query String Differentials for XSS",
    "content_gap": "",
@@ -78950,7 +78950,7 @@
    ],
    "browser_dom_sha256": "02236edbb29dac901960d4423c65f505946f32c9b1b29e1c038c25de1cf1edad",
    "cited_by": [
-    "2026-ai.md:97"
+    "2026-ai.md:98"
    ],
    "cited_title": "Sleeping Agent: Silent persistent C2 through Web Push",
    "content_gap": "",
@@ -79092,7 +79092,7 @@
     "Ali Shahin Shamsabadi"
    ],
    "cited_by": [
-    "2026-ai.md:262"
+    "2026-ai.md:263"
    ],
    "cited_title": "Privacy risks of agentic oversharing on the Web (SPILLAGE)",
    "content_gap": "",
@@ -79257,7 +79257,7 @@
     "Brave Software"
    ],
    "cited_by": [
-    "2026-ai.md:197"
+    "2026-ai.md:198"
    ],
    "cited_title": "zkLogin: when ZKP is not enough",
    "content_gap": "",
@@ -79577,7 +79577,7 @@
   "https://browsergate.eu/how-it-works": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:71"
+    "2026-ai.md:72"
    ],
    "cited_title": "BrowserGate: LinkedIn's browser-extension scanning system",
    "content_gap": "",
@@ -81007,7 +81007,7 @@
     "BobAshEf"
    ],
    "cited_by": [
-    "2026-ai.md:320"
+    "2026-ai.md:321"
    ],
    "cited_title": "Blind enumeration of unreadable records via a sort oracle in Trello",
    "content_gap": "",
@@ -81356,7 +81356,7 @@
    ],
    "browser_dom_sha256": "ce856cca3282677f99157974d0c05a12ac544c2e78977c0fc89c0f16cac3e1ef",
    "cited_by": [
-    "2026-ai.md:177"
+    "2026-ai.md:178"
    ],
    "cited_title": "Breaking into Google's GFile for $100k",
    "content_gap": "",
@@ -83391,7 +83391,7 @@
     "Quang Luong"
    ],
    "cited_by": [
-    "2026-ai.md:476"
+    "2026-ai.md:477"
    ],
    "cited_title": "Java4Shell: Write once, RCE everywhere",
    "content_gap": "",
@@ -83595,7 +83595,7 @@
     "Ryan Austin"
    ],
    "cited_by": [
-    "2026-ai.md:403"
+    "2026-ai.md:404"
    ],
    "cited_title": "PHP2Shell: A tale of two PHP remote vulnerabilities",
    "content_gap": "",
@@ -84432,7 +84432,7 @@
    ],
    "browser_dom_sha256": "42789143c2e3d5e94f38260afd83e99792927e8d24f450e3698ace2d16c397a0",
    "cited_by": [
-    "2026-ai.md:230"
+    "2026-ai.md:231"
    ],
    "cited_title": "DuneSlide: Two Critical RCE vulnerabilities via Zero-Click Prompt Injection in Cursor IDE",
    "content_gap": "",
@@ -84572,7 +84572,7 @@
   "https://cert.europa.eu/blog/taking-execute-logging-a-bit-too-literally-cve-2026-88771": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:389"
+    "2026-ai.md:390"
    ],
    "cited_title": "Independent incident analysis",
    "content_gap": "",
@@ -84677,7 +84677,7 @@
   "https://certgrep.sh/": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:375"
+    "2026-ai.md:376"
    ],
    "cited_title": "Tool",
    "content_gap": "",
@@ -84735,7 +84735,7 @@
     "Alexander Hurbean"
    ],
    "cited_by": [
-    "2026-ai.md:69"
+    "2026-ai.md:70"
    ],
    "cited_title": "Abusing Modern Browser Features for Phishing",
    "content_gap": "",
@@ -85692,7 +85692,7 @@
   "https://cirriustech.co.uk/blog/oidsee": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:181"
+    "2026-ai.md:182"
    ],
    "cited_title": "OID-See: Giving Your OAuth Apps the Side-Eye",
    "content_gap": "",
@@ -86285,7 +86285,7 @@
     "Vera Mens"
    ],
    "cited_by": [
-    "2026-ai.md:62"
+    "2026-ai.md:63"
    ],
    "cited_title": "New Architecture, New Risks: One Click to Pwn IDIS IP Cameras",
    "content_gap": "",
@@ -87008,7 +87008,7 @@
    ],
    "cited_by": [
     "2023.md:99",
-    "2026-ai.md:139"
+    "2026-ai.md:140"
    ],
    "cited_title": "Exploiting ASP.NET TemplateParser — Part I",
    "content_gap": "",
@@ -87196,7 +87196,7 @@
    ],
    "cited_by": [
     "2023.md:99",
-    "2026-ai.md:139"
+    "2026-ai.md:140"
    ],
    "cited_title": "Part II: SharePoint (CVE-2023-33160)",
    "content_gap": "",
@@ -87606,6 +87606,18 @@
     }
    },
    "title": "Teaching the Old .NET Remoting New Exploitation Tricks"
+  },
+  "https://code.claude.com/docs/en/skills": {
+   "also_at": [],
+   "cited_by": [
+    "docs/skills.md:97"
+   ],
+   "cited_title": "Claude Code",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://code.claude.com/docs/en/skills"
+   ],
+   "steps": {}
   },
   "https://code.google.com/p/dominator": {
    "also_at": [],
@@ -88170,7 +88182,7 @@
     "Aviv Ben-Yosef"
    ],
    "cited_by": [
-    "2026-ai.md:189"
+    "2026-ai.md:190"
    ],
    "cited_title": "Earlier authentication-key example (2014)",
    "content_gap": "",
@@ -89533,7 +89545,7 @@
   "https://community.citrix.com/techzone-blogs/110_security-updates/netscaler-adc-and-netscaler-gateway-security-bulletin-for-cve-2026-88771-through-cve-2026-88778": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:389"
+    "2026-ai.md:390"
    ],
    "cited_title": "NetScaler security bulletin for CVE-2026-88771 through CVE-2026-88778",
    "decision": {
@@ -90186,7 +90198,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:407"
+    "2026-ai.md:408"
    ],
    "cited_title": "CVE-2026-21589 arbitrary file access vulnerability impacts multiple products",
    "content_gap": "",
@@ -90621,7 +90633,7 @@
     "Alex Scheel"
    ],
    "cited_by": [
-    "2026-ai.md:136"
+    "2026-ai.md:137"
    ],
    "cited_title": "A Realistic Code Execution Exploit Chain in OpenBao and Vault",
    "content_gap": "",
@@ -91209,7 +91221,7 @@
     "@ggdaniel"
    ],
    "cited_by": [
-    "2026-ai.md:36"
+    "2026-ai.md:37"
    ],
    "cited_title": "Slow JSON Stream: A Low-Bandwidth Denial-of-Service Attack Against HTTP APIs with JSON Request Bodies",
    "content_gap": "",
@@ -91605,7 +91617,7 @@
     "CryptoCat"
    ],
    "cited_by": [
-    "2026-ai.md:498"
+    "2026-ai.md:499"
    ],
    "cited_title": "GeoServer Pre-Authentication RCE via WFS and HSQLDB",
    "content_gap": "",
@@ -93408,7 +93420,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:109"
+    "2026-ai.md:110"
    ],
    "cited_title": "DIVD-2026-00015 - Vulnerabilities in Zammad",
    "content_gap": "",
@@ -93760,7 +93772,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:453"
+    "2026-ai.md:454"
    ],
    "cited_title": "Project advisory",
    "content_gap": "",
@@ -93855,6 +93867,18 @@
     }
    },
    "title": "FTP wildcard write callback mixup"
+  },
+  "https://cursor.com/docs/skills": {
+   "also_at": [],
+   "cited_by": [
+    "docs/skills.md:102"
+   ],
+   "cited_title": "Cursor",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://cursor.com/docs/skills"
+   ],
+   "steps": {}
   },
   "https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-0224": {
    "also_at": [],
@@ -94682,7 +94706,7 @@
   "https://cyberark.com/resources/threat-research-blog/the-art-of-the-invisible-key-passkey-global-breakthrough": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:305"
+    "2026-ai.md:306"
    ],
    "cited_title": "Passwordless authentication, part 1",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -94699,7 +94723,7 @@
     "Ofek Itach"
    ],
    "cited_by": [
-    "2026-ai.md:366"
+    "2026-ai.md:367"
    ],
    "cited_title": "NemoClaw drive-by agent hijacking: bind-dependent defenses and persistent template poisoning",
    "content_gap": "",
@@ -94856,7 +94880,7 @@
     "Dor Attias"
    ],
    "cited_by": [
-    "2026-ai.md:111"
+    "2026-ai.md:112"
    ],
    "cited_title": "Ni8mare: Unauthenticated Remote Code Execution in n8n (CVE-2026-21858)",
    "content_gap": "",
@@ -95191,7 +95215,7 @@
     "Vladimir Tokarev"
    ],
    "cited_by": [
-    "2026-ai.md:322"
+    "2026-ai.md:323"
    ],
    "cited_title": "Proto6: The Schema Was Not Supposed to Run",
    "content_gap": "",
@@ -95397,7 +95421,7 @@
     "Saar Pearl"
    ],
    "cited_by": [
-    "2026-ai.md:319"
+    "2026-ai.md:320"
    ],
    "cited_title": "Sandcastles, Not Sandboxes: auditing Pyodide-to-host trust boundaries",
    "content_gap": "",
@@ -95584,7 +95608,7 @@
     "Ilan Kalendarov"
    ],
    "cited_by": [
-    "2026-ai.md:458"
+    "2026-ai.md:459"
    ],
    "cited_title": "CVE-2026-85267: CloudShell WSSnatch",
    "content_gap": "",
@@ -95689,7 +95713,7 @@
     "Elad Beber"
    ],
    "cited_by": [
-    "2026-ai.md:224"
+    "2026-ai.md:225"
    ],
    "cited_title": "Configuration-Based Sandbox Escape in AI Coding Tools",
    "content_gap": "",
@@ -95824,7 +95848,7 @@
     "Elad Beber"
    ],
    "cited_by": [
-    "2026-ai.md:224"
+    "2026-ai.md:225"
    ],
    "cited_title": "Prompt-to-host RCE follow-up",
    "content_gap": "",
@@ -98197,7 +98221,7 @@
     "Cynthia Ardman"
    ],
    "cited_by": [
-    "2026-ai.md:361"
+    "2026-ai.md:362"
    ],
    "cited_title": "Salesforce Apex Predator: Breaking Salesforce Sites",
    "content_gap": "",
@@ -98573,7 +98597,7 @@
    ],
    "cited_by": [
     "2025.md:126",
-    "2026-ai.md:77"
+    "2026-ai.md:78"
    ],
    "cited_title": "Bypass for CVE-2024-9956 in Safari on iOS",
    "content_gap": "",
@@ -99149,7 +99173,7 @@
   "https://depthfirst.com/research/1-click-rce-to-steal-your-moltbot-data-and-keys": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:217"
+    "2026-ai.md:218"
    ],
    "cited_title": "1-Click RCE To Steal Your OpenClaw Data and Keys",
    "content_gap": "",
@@ -99285,7 +99309,7 @@
     "Zheng Yu"
    ],
    "cited_by": [
-    "2026-ai.md:486"
+    "2026-ai.md:487"
    ],
    "cited_title": "Narrow Grants, Wide Engines: Reaching Native Database Attack Surface from Minimal SQL Roles",
    "content_gap": "",
@@ -99391,7 +99415,7 @@
     "Zhenpeng (Leo) Lin"
    ],
    "cited_by": [
-    "2026-ai.md:170"
+    "2026-ai.md:171"
    ],
    "cited_title": "NGINX Rift: Achieving NGINX Remote Code Execution via an 18-Year-Old Vulnerability",
    "content_gap": "",
@@ -99543,7 +99567,7 @@
     "Yuhang Wu"
    ],
    "cited_by": [
-    "2026-ai.md:482"
+    "2026-ai.md:483"
    ],
    "cited_title": "phpAfterShell: From Interrupted Session Writes to Remote Code Execution",
    "content_gap": "",
@@ -99844,7 +99868,7 @@
     "Antonio De Turris"
    ],
    "cited_by": [
-    "2026-ai.md:234"
+    "2026-ai.md:235"
    ],
    "cited_title": "Ask the Agent Nicely: Two Authorization Bypasses in n8n AI Agents",
    "content_gap": "",
@@ -100256,6 +100280,30 @@
     }
    },
    "title": "Universal Deserialisation Gadget for Ruby 2.x-3.x"
+  },
+  "https://developers.google.com/search/docs/crawling-indexing/block-indexing": {
+   "also_at": [],
+   "cited_by": [
+    "docs/publisher-first.md:133"
+   ],
+   "cited_title": "Google's guidance",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
+   ],
+   "steps": {}
+  },
+  "https://developers.openai.com/codex/skills": {
+   "also_at": [],
+   "cited_by": [
+    "docs/skills.md:98"
+   ],
+   "cited_title": "Codex",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://developers.openai.com/codex/skills/"
+   ],
+   "steps": {}
   },
   "https://dhanjani.com/blog/2008/05/safari-carpet-b.html": {
    "also_at": [],
@@ -101030,7 +101078,7 @@
     "Dirk-jan Mollema"
    ],
    "cited_by": [
-    "2026-ai.md:192"
+    "2026-ai.md:193"
    ],
    "cited_title": "Borrowing Windows Hello Keys for Authentication and Persistence",
    "content_gap": "",
@@ -101370,7 +101418,7 @@
     "Jacob Walls"
    ],
    "cited_by": [
-    "2026-ai.md:33"
+    "2026-ai.md:34"
    ],
    "cited_title": "Django security releases issued: 6.0.4, 5.2.13, and 4.2.30",
    "content_gap": "",
@@ -102420,6 +102468,30 @@
    },
    "title": "Windows DNS Server Cache Poisoning"
   },
+  "https://docs.cline.bot/customization/skills": {
+   "also_at": [],
+   "cited_by": [
+    "docs/skills.md:103"
+   ],
+   "cited_title": "Cline",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://docs.cline.bot/customization/skills"
+   ],
+   "steps": {}
+  },
+  "https://docs.github.com/en/copilot/concepts/customizations/agent-skills": {
+   "also_at": [],
+   "cited_by": [
+    "docs/skills.md:99"
+   ],
+   "cited_title": "Copilot",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://docs.github.com/en/copilot/concepts/customizations/agent-skills"
+   ],
+   "steps": {}
+  },
   "https://docs.google.com/View?docid=ajfxntc4dmsq_14dt57ssdw&pli=1": {
    "also_at": [],
    "authors": [
@@ -102559,7 +102631,7 @@
     "https://docs.google.com/document/d/1m_j0BQEprQleRHZ7tVT7mG-krc8UA171GD5Vl6gZbL0/export?format=pdf"
    ],
    "cited_by": [
-    "2026-ai.md:513"
+    "2026-ai.md:514"
    ],
    "cited_title": "Data collection decision brief",
    "content_gap": "",
@@ -102790,7 +102862,7 @@
     "Egidio Romano"
    ],
    "cited_by": [
-    "2026-ai.md:131"
+    "2026-ai.md:132"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -103352,7 +103424,7 @@
   "https://doctoreww.github.io/EvilFontTool": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:73"
+    "2026-ai.md:74"
    ],
    "cited_title": "Demos",
    "content_gap": "",
@@ -106295,7 +106367,7 @@
   "https://doyensec.com/resources/BSides-Luxembourg-2026-CFITSIO-EFS.pdf": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:326"
+    "2026-ai.md:327"
    ],
    "cited_title": "CFITSIO BSides Luxembourg slides",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -106433,7 +106505,7 @@
     "Kassem Fawaz"
    ],
    "cited_by": [
-    "2026-ai.md:514"
+    "2026-ai.md:515"
    ],
    "cited_title": "Presentation slides",
    "content_gap": "",
@@ -106540,7 +106612,7 @@
     "Inti De Ceukelaire"
    ],
    "cited_by": [
-    "2026-ai.md:250"
+    "2026-ai.md:251"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -106796,7 +106868,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:104"
+    "2026-ai.md:105"
    ],
    "cited_title": "Drupal SA-CORE-2026-014",
    "content_gap": "",
@@ -106880,7 +106952,7 @@
   "https://drupal.org/sa-core-2026-017": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:483"
+    "2026-ai.md:484"
    ],
    "cited_title": "Drupal core - Remote code execution - SA-CORE-2026-017",
    "decision": null,
@@ -107313,7 +107385,7 @@
     "@MGrafnetter"
    ],
    "cited_by": [
-    "2026-ai.md:190"
+    "2026-ai.md:191"
    ],
    "cited_title": "Pass-the-Passkey Family of Attacks",
    "content_gap": "",
@@ -109268,7 +109340,7 @@
     "Matt Jones"
    ],
    "cited_by": [
-    "2026-ai.md:138"
+    "2026-ai.md:139"
    ],
    "cited_title": "ATT&CKing TACACS+ to Pwn Your Network via a Pre-Auth RCE",
    "content_gap": "",
@@ -109557,7 +109629,7 @@
     "Jia Hao Poh"
    ],
    "cited_by": [
-    "2026-ai.md:150"
+    "2026-ai.md:151"
    ],
    "cited_title": "Cruising for Shells in Flowise",
    "content_gap": "",
@@ -109650,7 +109722,7 @@
     "Alex Brown"
    ],
    "cited_by": [
-    "2026-ai.md:308"
+    "2026-ai.md:309"
    ],
    "cited_title": "Exploiting Auth0 Defaults in XSS Attacks",
    "content_gap": "",
@@ -109995,7 +110067,7 @@
     "Alex Brown"
    ],
    "cited_by": [
-    "2026-ai.md:321"
+    "2026-ai.md:322"
    ],
    "cited_title": "Golang code review notes II",
    "content_gap": "",
@@ -110137,7 +110209,7 @@
   "https://elttam.com/blog/golang-codereview": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:321"
+    "2026-ai.md:322"
    ],
    "cited_title": "Golang code review notes",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -110303,7 +110375,7 @@
     "Ben Cambourne"
    ],
    "cited_by": [
-    "2026-ai.md:339"
+    "2026-ai.md:340"
    ],
    "cited_title": "Jupyter Enterprise Gateway - From Notebook to Kubernetes Cluster Admin",
    "content_gap": "",
@@ -111491,7 +111563,7 @@
     "Luke Jahnke"
    ],
    "cited_by": [
-    "2026-ai.md:167"
+    "2026-ai.md:168"
    ],
    "cited_title": "Ruby 4.0 Universal RCE Deserialization Gadget Chain",
    "content_gap": "",
@@ -111780,7 +111852,7 @@
     "Luke Jahnke"
    ],
    "cited_by": [
-    "2026-ai.md:167"
+    "2026-ai.md:168"
    ],
    "cited_title": "Follow-up: Ruby Marshal Kick-off Gadgets",
    "content_gap": "",
@@ -111920,7 +111992,7 @@
     "Jia Hao Poh"
    ],
    "cited_by": [
-    "2026-ai.md:166"
+    "2026-ai.md:167"
    ],
    "cited_title": "Your House Has an FFmpeg Problem",
    "content_gap": "",
@@ -112076,7 +112148,7 @@
   "https://embracethered.com/blog/downloads/from-select-to-sysadmin.pdf": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:391"
+    "2026-ai.md:392"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -112147,7 +112219,7 @@
     "Johann Rehberger"
    ],
    "cited_by": [
-    "2026-ai.md:391"
+    "2026-ai.md:392"
    ],
    "cited_title": "From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)",
    "content_gap": "",
@@ -112336,7 +112408,7 @@
     "Johann Rehberger"
    ],
    "cited_by": [
-    "2026-ai.md:363"
+    "2026-ai.md:364"
    ],
    "cited_title": "LLM Heist: auditing LiteLLM traffic rerouting, provider-key exposure and tool-call injection",
    "content_gap": "",
@@ -112568,7 +112640,7 @@
     "wunderwuzzi"
    ],
    "cited_by": [
-    "2026-ai.md:265"
+    "2026-ai.md:266"
    ],
    "cited_title": "Reproduction",
    "content_gap": "",
@@ -112727,7 +112799,7 @@
     "Johann Rehberger"
    ],
    "cited_by": [
-    "2026-ai.md:247"
+    "2026-ai.md:248"
    ],
    "cited_title": "Computer-Use and TOCTOU: What You Click Is Not What You Get!",
    "content_gap": "",
@@ -112829,7 +112901,7 @@
     "wunderwuzzi"
    ],
    "cited_by": [
-    "2026-ai.md:438"
+    "2026-ai.md:439"
    ],
    "cited_title": "Visual Studio Copilot and SSMS Remote Code Execution CVE-2026-103572",
    "content_gap": "",
@@ -113052,7 +113124,7 @@
     "Peyton Kennedy"
    ],
    "cited_by": [
-    "2026-ai.md:501"
+    "2026-ai.md:502"
    ],
    "cited_title": "Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)",
    "content_gap": "",
@@ -113177,7 +113249,7 @@
     "Peyton Kennedy"
    ],
    "cited_by": [
-    "2026-ai.md:432"
+    "2026-ai.md:433"
    ],
    "cited_title": "Endor Labs AI SAST Finds Two Apache Kafka Zero-Days: Unbounded Memory Allocation from Brokers to Kafka Streams",
    "content_gap": "",
@@ -113369,7 +113441,7 @@
     "Peyton Kennedy"
    ],
    "cited_by": [
-    "2026-ai.md:501"
+    "2026-ai.md:502"
    ],
    "cited_title": "Project mount symlink traversal in Brig: How a sandbox reaches host directories it was never given",
    "content_gap": "",
@@ -113649,7 +113721,7 @@
     "Kenneth G. Paterson"
    ],
    "cited_by": [
-    "2026-ai.md:194"
+    "2026-ai.md:195"
    ],
    "cited_title": "Zero Knowledge (About) Encryption: A Comparative Security Analysis of Three Cloud-based Password Managers",
    "content_gap": "",
@@ -113784,7 +113856,7 @@
     "Kyle Den Hartog"
    ],
    "cited_by": [
-    "2026-ai.md:197"
+    "2026-ai.md:198"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -114383,7 +114455,7 @@
     "Adel Assakaf"
    ],
    "cited_by": [
-    "2026-ai.md:478"
+    "2026-ai.md:479"
    ],
    "cited_title": "Keycloak theme-cache exhaustion and alternate-entry PKCE bypass",
    "content_gap": "",
@@ -114569,7 +114641,7 @@
     "Adel Assakaf"
    ],
    "cited_by": [
-    "2026-ai.md:479"
+    "2026-ai.md:480"
    ],
    "cited_title": "Gitea public-only token restrictions bypassed on the admin API",
    "content_gap": "",
@@ -114737,7 +114809,7 @@
     "Ethiack Research Team"
    ],
    "cited_by": [
-    "2026-ai.md:148"
+    "2026-ai.md:149"
    ],
    "cited_title": "KindaRails2Shell: how a MATLAB file reads your secrets and pops a shell on Rails",
    "content_gap": "",
@@ -114844,7 +114916,7 @@
     "Bruno Mendes"
    ],
    "cited_by": [
-    "2026-ai.md:156"
+    "2026-ai.md:157"
    ],
    "cited_title": "Write Once, Shell Everywhere: Turning Arbitrary File Writes into RCE",
    "content_gap": "faulty capture: seven fenced code blocks are published empty, including the newline-sled payload and the Kubernetes Job example - the known HTML-comment-wrapped-listing class sanitise.py and extract_html.py were fixed for; re-extract offline with acquire --force (reported 2026-08-15)",
@@ -117381,7 +117453,7 @@
     "Maxime Rinaudo"
    ],
    "cited_by": [
-    "2026-ai.md:278"
+    "2026-ai.md:279"
    ],
    "cited_title": "Open Build Service, one year later: command execution through Mercurial argument injection",
    "content_gap": "",
@@ -118056,7 +118128,7 @@
     "Fide AI"
    ],
    "cited_by": [
-    "2026-ai.md:405"
+    "2026-ai.md:406"
    ],
    "cited_title": "Forensic reconstruction",
    "content_gap": "",
@@ -118424,7 +118496,7 @@
     "Christoph Kerschbaumer"
    ],
    "cited_by": [
-    "2026-ai.md:513"
+    "2026-ai.md:514"
    ],
    "cited_title": "Project and data",
    "content_gap": "",
@@ -119329,7 +119401,7 @@
     "RyotaK"
    ],
    "cited_by": [
-    "2026-ai.md:257"
+    "2026-ai.md:258"
    ],
    "cited_title": "Poisoning Claude Code: One GitHub Issue to Break the Supply Chain",
    "content_gap": "",
@@ -119509,7 +119581,7 @@
     "RyotaK"
    ],
    "cited_by": [
-    "2026-ai.md:268"
+    "2026-ai.md:269"
    ],
    "cited_title": "Pwning Claude Code in 8 Different Ways",
    "content_gap": "",
@@ -119647,7 +119719,7 @@
     "RyotaK"
    ],
    "cited_by": [
-    "2026-ai.md:160"
+    "2026-ai.md:161"
    ],
    "cited_title": "Remote Command Execution in Google Cloud with Single Directory Deletion",
    "content_gap": "",
@@ -119819,7 +119891,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:277"
+    "2026-ai.md:278"
    ],
    "cited_title": "Software Supply Chain Attack on @subql/common: Overview and Response Guidance",
    "content_gap": "",
@@ -120416,7 +120488,7 @@
     "Gal Weizman"
    ],
    "cited_by": [
-    "2026-ai.md:382"
+    "2026-ai.md:383"
    ],
    "cited_title": "BragJack: extension access to privileged browser-agent channels",
    "content_gap": "",
@@ -120514,7 +120586,7 @@
     "Gal Weizman"
    ],
    "cited_by": [
-    "2026-ai.md:382"
+    "2026-ai.md:383"
    ],
    "cited_title": "Research overview",
    "content_gap": "",
@@ -120710,7 +120782,7 @@
     "Gal Weizman"
    ],
    "cited_by": [
-    "2026-ai.md:461"
+    "2026-ai.md:462"
    ],
    "cited_title": "ThisBash Escape: Claude Dispatch Flaw Enables Browser Extensions RCE on the OS",
    "content_gap": "",
@@ -120852,7 +120924,7 @@
    ],
    "browser_dom_sha256": "1a0bf12d1fac7aa96d0aaa1aa421eef42ebca5e1cdf3bedd9a49f000a0b590fd",
    "cited_by": [
-    "2026-ai.md:104"
+    "2026-ai.md:105"
    ],
    "cited_title": "CVE-2026-108097 Deep Dive: Turning a Drupal Field UI Callback Into RCE",
    "content_gap": "",
@@ -120955,7 +121027,7 @@
     "Adrian Tiron"
    ],
    "cited_by": [
-    "2026-ai.md:390"
+    "2026-ai.md:391"
    ],
    "cited_title": "CVE-2026-32740: RCE in a PIE Next.js sharp/libheif stack",
    "content_gap": "",
@@ -121069,7 +121141,7 @@
     "Adrian Tiron"
    ],
    "cited_by": [
-    "2026-ai.md:403"
+    "2026-ai.md:404"
    ],
    "cited_title": "CMS lifecycle analysis",
    "content_gap": "",
@@ -121312,7 +121384,7 @@
    ],
    "browser_dom_sha256": "3d6d66c11719620a5561b8960054f4fa79ed0e3d1b055b4938d4aeb8c06cedcb",
    "cited_by": [
-    "2026-ai.md:105"
+    "2026-ai.md:106"
    ],
    "cited_title": "WordPress libheif RCE",
    "content_gap": "",
@@ -121774,7 +121846,7 @@
     "David Kohlbrenner"
    ],
    "cited_by": [
-    "2026-ai.md:259"
+    "2026-ai.md:260"
    ],
    "cited_title": "PDF",
    "content_gap": "",
@@ -122633,7 +122705,7 @@
     "Paolo Gabriele Schiraldi"
    ],
    "cited_by": [
-    "2026-ai.md:135"
+    "2026-ai.md:136"
    ],
    "cited_title": "No Extensions? You Forgot One: Writing Shared Objects to RCE via SQLite's dbpage",
    "content_gap": "",
@@ -124033,7 +124105,7 @@
     "Jeevan Jutla"
    ],
    "cited_by": [
-    "2026-ai.md:221"
+    "2026-ai.md:222"
    ],
    "cited_title": "RCE in Your Test Suite: AI Agent Skills and the Attack Vector Skill Scanners Miss",
    "content_gap": "",
@@ -124197,6 +124269,18 @@
     }
    },
    "title": "RCE in Your Test Suite: AI Agent Skills and the Attack Vector Skill Scanners Miss"
+  },
+  "https://geminicli.com/docs/cli/skills": {
+   "also_at": [],
+   "cited_by": [
+    "docs/skills.md:100"
+   ],
+   "cited_title": "Gemini CLI",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://geminicli.com/docs/cli/skills/"
+   ],
+   "steps": {}
   },
   "https://georgemauer.net/2017/10/07/csv-injection.html": {
    "also_at": [],
@@ -124371,7 +124455,7 @@
     "Renwa"
    ],
    "cited_by": [
-    "2026-ai.md:372"
+    "2026-ai.md:373"
    ],
    "cited_title": "Original code",
    "content_gap": "",
@@ -125157,7 +125241,7 @@
     "vladko312"
    ],
    "cited_by": [
-    "2026-ai.md:102"
+    "2026-ai.md:103"
    ],
    "cited_title": "CVE-2026-46633 writeup",
    "content_gap": "",
@@ -125584,7 +125668,7 @@
   "https://github.blog/changelog/2026-04-23-immutable-subject-claims-for-github-actions-oidc-tokens": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:191"
+    "2026-ai.md:192"
    ],
    "cited_title": "Immutable subject claims for GitHub Actions OIDC tokens",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -125601,7 +125685,7 @@
     "Peter Stöckli"
    ],
    "cited_by": [
-    "2026-ai.md:220"
+    "2026-ai.md:221"
    ],
    "cited_title": "How to scan for vulnerabilities with GitHub Security Lab's open source AI-powered framework",
    "content_gap": "",
@@ -125797,7 +125881,7 @@
   "https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:303"
+    "2026-ai.md:304"
    ],
    "cited_title": "GitHub response and technical analysis",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -126230,7 +126314,7 @@
     "0xbigshaq"
    ],
    "cited_by": [
-    "2026-ai.md:298"
+    "2026-ai.md:299"
    ],
    "cited_title": "Tool",
    "commit": "8301d701975187ef0e4ae339ddca04e6eaad61ec",
@@ -126342,7 +126426,7 @@
     "Adnan Khan"
    ],
    "cited_by": [
-    "2026-ai.md:287"
+    "2026-ai.md:288"
    ],
    "cited_title": "Cacheract",
    "commit": "10f00b0cfba6a416c86a16145698720281436358",
@@ -126466,7 +126550,7 @@
   "https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/BLOGPOST.md": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:355"
+    "2026-ai.md:356"
    ],
    "cited_title": "ROP for the Web blog write-up",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -126479,7 +126563,7 @@
   "https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/RESEARCH-LOG.md": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:355"
+    "2026-ai.md:356"
    ],
    "cited_title": "ROP for the Web research log",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -126492,7 +126576,7 @@
   "https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/ROP%20for%20the%20Web.pdf": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:355"
+    "2026-ai.md:356"
    ],
    "cited_title": "ROP for the Web",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -126505,7 +126589,7 @@
   "https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/TRAINER-RUNBOOK.md": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:355"
+    "2026-ai.md:356"
    ],
    "cited_title": "ROP for the Web trainer runbook",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -126521,7 +126605,7 @@
     "Lenin Alevski"
    ],
    "cited_by": [
-    "2026-ai.md:355"
+    "2026-ai.md:356"
    ],
    "cited_title": "Code",
    "content_gap": "",
@@ -126676,7 +126760,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:206"
+    "2026-ai.md:207"
    ],
    "cited_title": "Server-side request forgery via the user_config request parameter in LiteLLM Proxy",
    "content_gap": "",
@@ -126751,7 +126835,7 @@
   "https://github.com/BlackFan/content-type-research/blob/master/XSS.md": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:89"
+    "2026-ai.md:90"
    ],
    "cited_title": "BlackFan's original Content-Type technique",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -126767,7 +126851,7 @@
    ],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:398"
+    "2026-ai.md:399"
    ],
    "cited_title": "Pathrunner: Getting Started",
    "content_gap": "",
@@ -126902,7 +126986,7 @@
     "DepthFirstDisclosures"
    ],
    "cited_by": [
-    "2026-ai.md:170"
+    "2026-ai.md:171"
    ],
    "cited_title": "PoC",
    "commit": "b9045c32af035d2d6638c29e4822c7da0aab5ade",
@@ -126999,7 +127083,7 @@
     "DoctorEww"
    ],
    "cited_by": [
-    "2026-ai.md:73"
+    "2026-ai.md:74"
    ],
    "cited_title": "EvilFontTool: cross-format glyph-remapping deception labs",
    "commit": "6368550da17ec04f2c8ac76a27068143f6b4d3af",
@@ -127097,7 +127181,7 @@
     "DoctorEww"
    ],
    "cited_by": [
-    "2026-ai.md:73"
+    "2026-ai.md:74"
    ],
    "cited_title": "Evil Font Labs: cross-format glyph-remapping deception",
    "content_gap": "",
@@ -127193,7 +127277,7 @@
     "FORTBRIDGE-UK"
    ],
    "cited_by": [
-    "2026-ai.md:390"
+    "2026-ai.md:391"
    ],
    "cited_title": "PoC and lab",
    "commit": "77772816fe3912959d02e954d00423936857683d",
@@ -127265,7 +127349,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:105"
+    "2026-ai.md:106"
    ],
    "cited_title": "WordPress, ImageMagick and libheif unci RCE",
    "commit": "4052d18f3f8c141157ce1c7fe58d6033eddc0838",
@@ -127542,7 +127626,7 @@
   "https://github.com/FirebirdSQL/firebird/security/advisories/GHSA-mfpr-9886-xjhg": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:325"
+    "2026-ai.md:326"
    ],
    "cited_title": "Firebird client information disclosure",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -127555,7 +127639,7 @@
   "https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-3hjv-c53m-58jj": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:150"
+    "2026-ai.md:151"
    ],
    "cited_title": "Earlier CSVAgent disclosure",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -127568,7 +127652,7 @@
   "https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-5w3r-f6gm-c25w": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:150"
+    "2026-ai.md:151"
    ],
    "cited_title": "Earlier sandbox escape disclosure",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -127581,7 +127665,7 @@
   "https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-cvrr-qhgw-2mm6": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:150"
+    "2026-ai.md:151"
    ],
    "cited_title": "Earlier MCP environment-variable disclosure",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -127595,7 +127679,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:39"
+    "2026-ai.md:40"
    ],
    "cited_title": "Code",
    "commit": "5b336dcdad3c753f84c4c7ca8a6cc667cd6ff0dd",
@@ -127662,7 +127746,7 @@
     "Mathias Payer"
    ],
    "cited_by": [
-    "2026-ai.md:47"
+    "2026-ai.md:48"
    ],
    "cited_title": "Tool",
    "commit": "8992d71e1795c8ef590e07682379b0a2b6acd255",
@@ -127900,7 +127984,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:474"
+    "2026-ai.md:475"
    ],
    "cited_title": "Able2Shell: N-central session confusion and exploit chains",
    "content_gap": "",
@@ -127991,7 +128075,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:474"
+    "2026-ai.md:475"
    ],
    "cited_title": "Agent2Shell follow-up",
    "content_gap": "",
@@ -128080,7 +128164,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:474"
+    "2026-ai.md:475"
    ],
    "cited_title": "4EverAble2Shell follow-up",
    "content_gap": "",
@@ -128171,7 +128255,7 @@
    "authors": [],
    "browser_dom_sha256": "50601d548b565fe295785229b194256299087155fcddbc55e9d9652a5a6d7b55",
    "cited_by": [
-    "2026-ai.md:214"
+    "2026-ai.md:215"
    ],
    "cited_title": "Chaining Skills to Hijack LLM Agents",
    "content_gap": "",
@@ -128259,7 +128343,7 @@
     "Mindgard"
    ],
    "cited_by": [
-    "2026-ai.md:272"
+    "2026-ai.md:273"
    ],
    "cited_title": "Patterns",
    "commit": "377a85143fcee73bfc230681ccdf3dd640119ed0",
@@ -128356,7 +128440,7 @@
     "ModernPentest"
    ],
    "cited_by": [
-    "2026-ai.md:297"
+    "2026-ai.md:298"
    ],
    "cited_title": "SupaBomb",
    "commit": "3ccc6befa598ea015f48d3e3563d0f9ac417a4f6",
@@ -128472,7 +128556,7 @@
     "Guanhong Tao"
    ],
    "cited_by": [
-    "2026-ai.md:212"
+    "2026-ai.md:213"
    ],
    "cited_title": "WebMirage",
    "commit": "8238326116896d040e131bc516898209d2a361c2",
@@ -128552,7 +128636,7 @@
     "OID-See"
    ],
    "cited_by": [
-    "2026-ai.md:181"
+    "2026-ai.md:182"
    ],
    "cited_title": "Tool",
    "commit": "1e37c909c34dba5c0ad9df8f5b185bd4a503c3c6",
@@ -128881,7 +128965,7 @@
     "skarn958"
    ],
    "cited_by": [
-    "2026-ai.md:57"
+    "2026-ai.md:58"
    ],
    "cited_title": "add function constructor in error.prepareStackTrace",
    "content_gap": "",
@@ -128963,7 +129047,7 @@
     "Jörg Schwenk"
    ],
    "cited_by": [
-    "2026-ai.md:196"
+    "2026-ai.md:197"
    ],
    "cited_title": "Artifacts",
    "commit": "0905470c983c46baaecbfa17044d2219e6cdd100",
@@ -129077,7 +129161,7 @@
     "Jörg Schwenk"
    ],
    "cited_by": [
-    "2026-ai.md:196"
+    "2026-ai.md:197"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -129390,7 +129474,7 @@
     "SecCoreGmbH"
    ],
    "cited_by": [
-    "2026-ai.md:299"
+    "2026-ai.md:300"
    ],
    "cited_title": "WebRelayX",
    "commit": "ef223a48523e5a785d2ce2cd848e962fa0737df4",
@@ -129503,7 +129587,7 @@
     "SecPriv"
    ],
    "cited_by": [
-    "2026-ai.md:193"
+    "2026-ai.md:194"
    ],
    "cited_title": "AutoFail: Breaking Web Boundaries using Android's Autofill Framework",
    "commit": "2ffc2fcc1c10c147c0524b18e75076916152d120",
@@ -129601,7 +129685,7 @@
     "Yariv Tal"
    ],
    "cited_by": [
-    "2026-ai.md:362"
+    "2026-ai.md:363"
    ],
    "cited_title": "Constrained application",
    "commit": "5e578e471fdbc9db38c70d2075a285c0507ee6e2",
@@ -129726,7 +129810,7 @@
     "Yariv Tal"
    ],
    "cited_by": [
-    "2026-ai.md:362"
+    "2026-ai.md:363"
    ],
    "cited_title": "Control",
    "commit": "1271837b7d6205536569c1f1f036ab67cd76a9e0",
@@ -129851,7 +129935,7 @@
     "David Kohlbrenner"
    ],
    "cited_by": [
-    "2026-ai.md:259"
+    "2026-ai.md:260"
    ],
    "cited_title": "Code",
    "commit": "de27d0cabe122488fa69df9947a6d187bca731f3",
@@ -130578,7 +130662,7 @@
     "Sooel Son"
    ],
    "cited_by": [
-    "2026-ai.md:270"
+    "2026-ai.md:271"
    ],
    "cited_title": "Artifacts",
    "commit": "0141f169d7f07ddbeef097540a78b7dfb71a91dc",
@@ -130683,7 +130767,7 @@
     "Seongil Wi"
    ],
    "cited_by": [
-    "2026-ai.md:92"
+    "2026-ai.md:93"
    ],
    "cited_title": "Code",
    "commit": "4d573c437f0ca88824b9a15af66255ad147a5f49",
@@ -130798,7 +130882,7 @@
     "Haipeng Qu"
    ],
    "cited_by": [
-    "2026-ai.md:251"
+    "2026-ai.md:252"
    ],
    "cited_title": "Code",
    "commit": "480d9ad4b9798b3a42b9441a11d2e8a1c0ea70ca",
@@ -130910,7 +130994,7 @@
     "YichiCS"
    ],
    "cited_by": [
-    "2026-ai.md:266"
+    "2026-ai.md:267"
    ],
    "cited_title": "Code",
    "commit": "f9a5c07bddeae9ef4e04582f4ab114f26c9cbec3",
@@ -131059,7 +131143,7 @@
   "https://github.com/advisories/GHSA-c65p-x677-fgj6": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:251"
+    "2026-ai.md:252"
    ],
    "cited_title": "Image Hash Collision (tobytes) advisory",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -131260,7 +131344,7 @@
   "https://github.com/advisories/GHSA-rm76-4mrf-v9r8": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:251"
+    "2026-ai.md:252"
    ],
    "cited_title": "Kv Cache Collision advisory",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -131274,7 +131358,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:371"
+    "2026-ai.md:372"
    ],
    "cited_title": "Upstream advisory",
    "content_gap": "",
@@ -131472,7 +131556,7 @@
   "https://github.com/advisories/GHSA-wpqr-jcpx-745r": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:309"
+    "2026-ai.md:310"
    ],
    "cited_title": "ujson parser differential advisory",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -131677,7 +131761,7 @@
   "https://github.com/anomalyco/opencode/security/advisories/GHSA-632h-h47v-g4x4": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:387"
+    "2026-ai.md:388"
    ],
    "cited_title": "Cross-site OpenCode server upgrade request can install arbitrary packages for npm-based installations",
    "content_gap": "",
@@ -131750,7 +131834,7 @@
     "cantina_xyz"
    ],
    "cited_by": [
-    "2026-ai.md:222"
+    "2026-ai.md:223"
    ],
    "cited_title": "Claude Code workspace trust dialog bypass via repo-controlled settings",
    "content_gap": "",
@@ -131856,7 +131940,7 @@
     "Daniel Kachakil"
    ],
    "cited_by": [
-    "2026-ai.md:146"
+    "2026-ai.md:147"
    ],
    "cited_title": "Tool",
    "commit": "8c6a58f356f3d41e7cca7e1dbec87bc4d743b8cd",
@@ -131961,7 +132045,7 @@
   "https://github.com/argoproj/argo-helm/security/advisories/GHSA-47m3-95c7-g2g8": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:285"
+    "2026-ai.md:286"
    ],
    "cited_title": "Argo Helm remediation advisory",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -132139,7 +132223,7 @@
     "Assetnote Security Research Team"
    ],
    "cited_by": [
-    "2026-ai.md:403"
+    "2026-ai.md:404"
    ],
    "cited_title": "php2shell-scanner documentation",
    "content_gap": "",
@@ -132257,7 +132341,7 @@
     "atredispartners"
    ],
    "cited_by": [
-    "2026-ai.md:158"
+    "2026-ai.md:159"
    ],
    "cited_title": "Tool",
    "commit": "264d91f1ee4ef65ea6f84280531dd4f8e810fc7d",
@@ -132352,7 +132436,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:207"
+    "2026-ai.md:208"
    ],
    "cited_title": "Absentia",
    "commit": "80e30361ebe3d6a779886ecb42a8ecbe7e75a561",
@@ -132430,7 +132514,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:459"
+    "2026-ai.md:460"
    ],
    "cited_title": "Better Auth: OAuth state can be used as a Magic Link to sign in as another user",
    "content_gap": "",
@@ -132531,7 +132615,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:459"
+    "2026-ai.md:460"
    ],
    "cited_title": "OAuth Proxy companion",
    "content_gap": "",
@@ -132633,7 +132717,7 @@
     "Jelle Besseling"
    ],
    "cited_by": [
-    "2026-ai.md:103"
+    "2026-ai.md:104"
    ],
    "cited_title": "StyleSmuggler deferred-directives fix",
    "content_gap": "",
@@ -132708,7 +132792,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:286"
+    "2026-ai.md:287"
    ],
    "cited_title": "Tool",
    "commit": "3b2873dbecac0d7c5a66d32bbc5de4865342f8da",
@@ -132768,7 +132852,7 @@
   "https://github.com/boostsecurityio/smokedmeat/blob/main/TUTORIAL.md": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:286"
+    "2026-ai.md:287"
    ],
    "cited_title": "Step-by-step tutorial",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -132784,7 +132868,7 @@
     "bountyyfi"
    ],
    "cited_by": [
-    "2026-ai.md:97"
+    "2026-ai.md:98"
    ],
    "cited_title": "PoC",
    "commit": "784f58545958d5d1f9d4e2a02b376ed3acde3fe0",
@@ -132879,7 +132963,7 @@
   "https://github.com/califio/publications/blob/main/MADBugs/wp2root/writeups/FULL_CHAIN_WRITEUP.md": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:163"
+    "2026-ai.md:164"
    ],
    "cited_title": "Calif full-chain technical writeup",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -132892,7 +132976,7 @@
   "https://github.com/califio/publications/blob/main/MADBugs/wp2root/writeups/WP2SHELL_WRITEUP.md": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:163"
+    "2026-ai.md:164"
    ],
    "cited_title": "Calif technical wp2shell writeup",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -132908,7 +132992,7 @@
     "califio"
    ],
    "cited_by": [
-    "2026-ai.md:126"
+    "2026-ai.md:127"
    ],
    "cited_title": "PoCs",
    "commit": "1fa250dc3f622dfb28a5b47cf2f9045bf9cb6f23",
@@ -132981,7 +133065,7 @@
   "https://github.com/califio/publications/tree/main/MADBugs/squidbleed": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:130"
+    "2026-ai.md:131"
    ],
    "cited_title": "PoCs",
    "first_seen_utc": "2026-10-02T00:07:04+00:00",
@@ -132997,7 +133081,7 @@
     "canonicalmg"
    ],
    "cited_by": [
-    "2026-ai.md:219"
+    "2026-ai.md:220"
    ],
    "cited_title": "Code and data",
    "commit": "6093f1d6852ab08f488a008b544996a702013e9d",
@@ -133178,7 +133262,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:241"
+    "2026-ai.md:242"
    ],
    "cited_title": "Earlier structural validation contribution",
    "content_gap": "",
@@ -133247,7 +133331,7 @@
     "Ben Stock"
    ],
    "cited_by": [
-    "2026-ai.md:198"
+    "2026-ai.md:199"
    ],
    "cited_title": "Artifacts",
    "commit": "a94de83622865368dd30915eeface824fdc003b0",
@@ -133509,7 +133593,7 @@
   "https://github.com/coreruleset/coreruleset/security/advisories/GHSA-36fv-25j3-r2c5": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:332"
+    "2026-ai.md:333"
    ],
    "cited_title": "OWASP CRS CVE-2026-21876 advisory",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -133522,7 +133606,7 @@
   "https://github.com/cr0hn/slowjson": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:36"
+    "2026-ai.md:37"
    ],
    "cited_title": "Code and testbed",
    "first_seen_utc": "2026-10-02T00:07:04+00:00",
@@ -133622,8 +133706,8 @@
     "KabirAcharya"
    ],
    "cited_by": [
-    "2026-ai.md:80",
-    "2026-ai.md:477"
+    "2026-ai.md:81",
+    "2026-ai.md:478"
    ],
    "cited_title": "DOMPurify XSS via `<selectedcontent>` re-clone",
    "content_gap": "",
@@ -133686,7 +133770,7 @@
   "https://github.com/cure53/DOMPurify/security/advisories/GHSA-v9jr-rg53-9pgp": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:371"
+    "2026-ai.md:372"
    ],
    "cited_title": "DOMPurify prototype fallback advisory",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -134308,7 +134392,7 @@
     "darkforge-labs"
    ],
    "cited_by": [
-    "2026-ai.md:117"
+    "2026-ai.md:118"
    ],
    "cited_title": "Code",
    "commit": "499fe5f41389ebeb1a39f5e9aeef3aae8e728f4b",
@@ -134384,7 +134468,7 @@
     "dequeueing"
    ],
    "cited_by": [
-    "2026-ai.md:271"
+    "2026-ai.md:272"
    ],
    "cited_title": "Code",
    "commit": "1fd553d34a5d4fe115a26d8aa45c5aaeac8cfece",
@@ -134549,7 +134633,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:103"
+    "2026-ai.md:104"
    ],
    "cited_title": "BlockStrap validation lab",
    "content_gap": "",
@@ -134625,7 +134709,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:103"
+    "2026-ai.md:104"
    ],
    "cited_title": "BlockStrap validation evidence",
    "content_gap": "",
@@ -134702,7 +134786,7 @@
     "Nicolas Krassas"
    ],
    "cited_by": [
-    "2026-ai.md:103"
+    "2026-ai.md:104"
    ],
    "cited_title": "CVE-2026-103849 PoC re-analysis",
    "content_gap": "",
@@ -134781,7 +134865,7 @@
     "dinosn"
    ],
    "cited_by": [
-    "2026-ai.md:133"
+    "2026-ai.md:134"
    ],
    "cited_title": "CVE-2026-19478: GitLab GraphQL `@gl_introduced` validation lab",
    "commit": "5c2dcfe624e6214d809e2815997224df8b4ee991",
@@ -134880,7 +134964,7 @@
     "dinosn"
    ],
    "cited_by": [
-    "2026-ai.md:134"
+    "2026-ai.md:135"
    ],
    "cited_title": "CVE-2026-82222: GiveWP object-injection RCE validation lab",
    "commit": "87742d778b656228070efffd4d68d4cee9ad4c2f",
@@ -135067,7 +135151,7 @@
   "https://github.com/discourse/discourse/security/advisories/GHSA-7wq5-jgww-5rw3": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:408"
+    "2026-ai.md:409"
    ],
    "cited_title": "Image-upload advisory",
    "content_gap": "",
@@ -135158,7 +135242,7 @@
   "https://github.com/discourse/discourse/security/advisories/GHSA-qx4v-rg4v-pm2g": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:408"
+    "2026-ai.md:409"
    ],
    "cited_title": "Cache-poisoning advisory",
    "content_gap": "",
@@ -135523,7 +135607,7 @@
     "doyensec"
    ],
    "cited_by": [
-    "2026-ai.md:199"
+    "2026-ai.md:200"
    ],
    "cited_title": "Lab",
    "commit": "9bd5d19017be6d5a49bbce039db091f8ba5ed3e8",
@@ -135621,7 +135705,7 @@
     "Mohamed Ouad"
    ],
    "cited_by": [
-    "2026-ai.md:343"
+    "2026-ai.md:344"
    ],
    "cited_title": "ELBaph",
    "commit": "015a4f32c333ac1a7414ad1fa8c08cb6e682fb2d",
@@ -136196,7 +136280,7 @@
     "Matt Jones"
    ],
    "cited_by": [
-    "2026-ai.md:138"
+    "2026-ai.md:139"
    ],
    "cited_title": "Technical advisory",
    "content_gap": "",
@@ -136292,7 +136376,7 @@
   "https://github.com/elttam/publications/blob/master/writeups/ffmpeg-arbitrary-file-read-advisory.md": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:166"
+    "2026-ai.md:167"
    ],
    "cited_title": "FFmpeg arbitrary-file-read advisory",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -136676,7 +136760,7 @@
   "https://github.com/envoyproxy/envoy/security/advisories/GHSA-22m2-hvr2-xqc8": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:46"
+    "2026-ai.md:47"
    ],
    "cited_title": "patches",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -137065,7 +137149,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:104"
+    "2026-ai.md:105"
    ],
    "cited_title": "CVE-2026-108097: Drupal Field UI callback flaw — conditional lab research pack",
    "commit": "1b8509713064e440068b0561eaf4a2a458831b2b",
@@ -137151,7 +137235,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:104"
+    "2026-ai.md:105"
    ],
    "cited_title": "Drupal callback gadget analysis",
    "content_gap": "",
@@ -137232,7 +137316,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:104"
+    "2026-ai.md:105"
    ],
    "cited_title": "Drupal RCE capability witness",
    "content_gap": "",
@@ -137309,7 +137393,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:104"
+    "2026-ai.md:105"
    ],
    "cited_title": "Drupal synthetic HTTP witness",
    "content_gap": "",
@@ -137384,7 +137468,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:104"
+    "2026-ai.md:105"
    ],
    "cited_title": "Drupal upload-staged witness",
    "content_gap": "",
@@ -137460,7 +137544,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:104"
+    "2026-ai.md:105"
    ],
    "cited_title": "Drupal conditional lab",
    "content_gap": "",
@@ -137654,7 +137738,7 @@
     "fproulx-boostsecurity"
    ],
    "cited_by": [
-    "2026-ai.md:487"
+    "2026-ai.md:488"
    ],
    "cited_title": "Full-SHA lock entries can accept a fork-only commit under the upstream action name",
    "content_gap": "",
@@ -137721,7 +137805,7 @@
   "https://github.com/go-gitea/gitea/security/advisories/GHSA-37xv-m4w7-j2fh": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:479"
+    "2026-ai.md:480"
    ],
    "cited_title": "Original advisory",
    "content_gap": "",
@@ -137846,7 +137930,7 @@
   "https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:314"
+    "2026-ai.md:315"
    ],
    "cited_title": "Gemini CLI GHSA-wpqr-6v78-jr5g",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -137859,7 +137943,7 @@
   "https://github.com/google/security-research/security/advisories/GHSA-mp56-7vrw-qxvf": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:247"
+    "2026-ai.md:248"
    ],
    "cited_title": "Original race-condition disclosure",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -138228,7 +138312,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:296"
+    "2026-ai.md:297"
    ],
    "cited_title": "CVE-2026-106173",
    "commit": "e6f3976d181cff580e8025e24a36d0f6624e6e08",
@@ -138308,7 +138392,7 @@
     "horizon3ai"
    ],
    "cited_by": [
-    "2026-ai.md:113"
+    "2026-ai.md:114"
    ],
    "cited_title": "PoC",
    "commit": "06a50ca2b192ee91d1cc6cb60a3b4553392c2654",
@@ -138703,7 +138787,7 @@
   "https://github.com/jgru/prompt-injection-through-forensic-evidence": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:399"
+    "2026-ai.md:400"
    ],
    "cited_title": "Artifacts",
    "first_seen_utc": "2026-10-22T10:46:49+00:00",
@@ -138814,7 +138898,7 @@
   "https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-cfw7-6c5v-2wjq": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:339"
+    "2026-ai.md:340"
    ],
    "cited_title": "CVE-2026-44182",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -138827,7 +138911,7 @@
   "https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-chq7-94j8-cj28": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:339"
+    "2026-ai.md:340"
    ],
    "cited_title": "CVE-2026-44180",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -138840,7 +138924,7 @@
   "https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-f49j-v924-fx9w": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:339"
+    "2026-ai.md:340"
    ],
    "cited_title": "CVE-2026-44181",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -138856,7 +138940,7 @@
     "kabiri-labs"
    ],
    "cited_by": [
-    "2026-ai.md:300"
+    "2026-ai.md:301"
    ],
    "cited_title": "RCEKit: proof-backed RCE detection and confirmation",
    "commit": "236ecdf0480766dd6f5d3eb19bb579669cc3259e",
@@ -139117,7 +139201,7 @@
     "abstractj"
    ],
    "cited_by": [
-    "2026-ai.md:478"
+    "2026-ai.md:479"
    ],
    "cited_title": "Original PKCE issue",
    "content_gap": "",
@@ -139710,7 +139794,7 @@
   "https://github.com/microsoft/vscode/issues/319593": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:87"
+    "2026-ai.md:88"
    ],
    "cited_title": "VSCode issue tracker",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -139724,7 +139808,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:460"
+    "2026-ai.md:461"
    ],
    "cited_title": "MCP App escapes its CSP by navigating its own frame",
    "content_gap": "",
@@ -139824,7 +139908,7 @@
   "https://github.com/moment/moment/security/advisories/GHSA-8hfj-j24r-96c4": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:150"
+    "2026-ai.md:151"
    ],
    "cited_title": "Moment vulnerability used in sandbox escape",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -140446,7 +140530,7 @@
     "Nitay Bachrach"
    ],
    "cited_by": [
-    "2026-ai.md:361"
+    "2026-ai.md:362"
    ],
    "cited_title": "LWRed",
    "content_gap": "",
@@ -140598,7 +140682,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:313"
+    "2026-ai.md:314"
    ],
    "cited_title": "Fix and regression test",
    "content_gap": "",
@@ -140972,7 +141056,7 @@
     "M0ses"
    ],
    "cited_by": [
-    "2026-ai.md:278"
+    "2026-ai.md:279"
    ],
    "cited_title": "Fix Mercurial revision argument injection",
    "content_gap": "",
@@ -141245,7 +141329,7 @@
   "https://github.com/patriksimek/vm2/security/advisories/GHSA-99p7-6v5w-7xg8": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:150"
+    "2026-ai.md:151"
    ],
    "cited_title": "VM2 vulnerability used in the chain",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -141261,7 +141345,7 @@
     "paultendo"
    ],
    "cited_by": [
-    "2026-ai.md:67"
+    "2026-ai.md:68"
    ],
    "cited_title": "Tool and data",
    "commit": "e5b74b38d9882c197be942369fffff8c16348df7",
@@ -141422,7 +141506,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:403"
+    "2026-ai.md:404"
    ],
    "cited_title": "RCE via stale global state",
    "content_gap": "",
@@ -141514,7 +141598,7 @@
   "https://github.com/php/php-src/security/advisories/GHSA-8xr5-qppj-gvwj": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:325"
+    "2026-ai.md:326"
    ],
    "cited_title": "CVE-2025-14180",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -141527,7 +141611,7 @@
   "https://github.com/php/php-src/security/advisories/GHSA-fm2m-fjf5-v3cp": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:482"
+    "2026-ai.md:483"
    ],
    "cited_title": "Partially overwritten session files can lead to remote code execution",
    "content_gap": "",
@@ -141608,7 +141692,7 @@
   "https://github.com/php/php-src/security/advisories/GHSA-w476-322c-wpvm": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:325"
+    "2026-ai.md:326"
    ],
    "cited_title": "CVE-2025-14179",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -141622,7 +141706,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:403"
+    "2026-ai.md:404"
    ],
    "cited_title": "RCE via OOM corruption",
    "content_gap": "",
@@ -141713,7 +141797,7 @@
   "https://github.com/pixee/compaction-laundering": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:402"
+    "2026-ai.md:403"
    ],
    "cited_title": "Research artifacts",
    "first_seen_utc": "2026-10-22T10:42:45+00:00",
@@ -141729,7 +141813,7 @@
     "podiumdesu"
    ],
    "cited_by": [
-    "2026-ai.md:96"
+    "2026-ai.md:97"
    ],
    "cited_title": "Code",
    "commit": "0219ebc49acd69ce26640dc2b33329d168d7c310",
@@ -141800,7 +141884,7 @@
     "portswigger"
    ],
    "cited_by": [
-    "2026-ai.md:84"
+    "2026-ai.md:85"
    ],
    "cited_title": "Code",
    "commit": "2aa5850e95c842b0c0f1f670c872a677bdf5520e",
@@ -141910,7 +141994,7 @@
     "portswigger"
    ],
    "cited_by": [
-    "2026-ai.md:42"
+    "2026-ai.md:43"
    ],
    "cited_title": "Tool",
    "commit": "874682cdbdd176099f5a1ddadd647fe1e66b5940",
@@ -142082,7 +142166,7 @@
     "dimasma0305"
    ],
    "cited_by": [
-    "2026-ai.md:310"
+    "2026-ai.md:311"
    ],
    "cited_title": "Invalid Signed HTTP Exchange fallback navigation: SekaiCTF Filtered Reality",
    "content_gap": "",
@@ -142202,7 +142286,7 @@
     "dcodeIO"
    ],
    "cited_by": [
-    "2026-ai.md:322"
+    "2026-ai.md:323"
    ],
    "cited_title": "Fix",
    "content_gap": "",
@@ -142316,7 +142400,7 @@
   "https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-2pr8-phx7-x9h3": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:322"
+    "2026-ai.md:323"
    ],
    "cited_title": "CVE-2026-44294",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -142329,7 +142413,7 @@
   "https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-685m-2w69-288q": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:322"
+    "2026-ai.md:323"
    ],
    "cited_title": "CVE-2026-44289",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -142345,7 +142429,7 @@
     "dcodeIO"
    ],
    "cited_by": [
-    "2026-ai.md:322"
+    "2026-ai.md:323"
    ],
    "cited_title": "Static-output advisory",
    "content_gap": "",
@@ -142462,7 +142546,7 @@
     "dcodeIO"
    ],
    "cited_by": [
-    "2026-ai.md:322"
+    "2026-ai.md:323"
    ],
    "cited_title": "Runtime code-generation advisory",
    "content_gap": "",
@@ -142577,7 +142661,7 @@
   "https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-fx83-v9x8-x52w": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:322"
+    "2026-ai.md:323"
    ],
    "cited_title": "CVE-2026-44292",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -142590,7 +142674,7 @@
   "https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-jvwf-75h9-cwgg": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:322"
+    "2026-ai.md:323"
    ],
    "cited_title": "CVE-2026-44290",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -142810,7 +142894,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:148"
+    "2026-ai.md:149"
    ],
    "cited_title": "Rails technical details",
    "commit": "81805d617de6b82c35908ff11bf7df6e5e2e6dba",
@@ -142870,7 +142954,7 @@
   "https://github.com/rails/rails/security/advisories/GHSA-xr9x-r78c-5hrm": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:148"
+    "2026-ai.md:149"
    ],
    "cited_title": "Rails security advisory",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -142956,7 +143040,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:110"
+    "2026-ai.md:111"
    ],
    "cited_title": "Denial of Service Vulnerability in React Server Components",
    "content_gap": "",
@@ -143032,7 +143116,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:284"
+    "2026-ai.md:285"
    ],
    "cited_title": "Lab",
    "commit": "cac9a2800fded4fe83aaaedca9114e6c7188ead5",
@@ -143093,7 +143177,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:284"
+    "2026-ai.md:285"
    ],
    "cited_title": "Tool",
    "commit": "96b78fe50f8be8714f56e4e4c01e03c6cdd82085",
@@ -143238,7 +143322,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:424"
+    "2026-ai.md:425"
    ],
    "cited_title": "Incorrect tokenization of bad URLs enables CSS sanitizer bypass",
    "content_gap": "",
@@ -143371,7 +143455,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:423"
+    "2026-ai.md:424"
    ],
    "cited_title": "CSS property and URL allowlists can be bypassed via CSS nesting in stylesheets",
    "content_gap": "",
@@ -143502,7 +143586,7 @@
   "https://github.com/rubygems/rubygems.org/security/advisories/GHSA-9j48-x3c3-mrp2": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:341"
+    "2026-ai.md:342"
    ],
    "cited_title": "RubyGems legacy API-key cache leak",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -143860,7 +143944,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:105"
+    "2026-ai.md:106"
    ],
    "cited_title": "Out-of-bounds read and write in derived-item and pixel-plane handling",
    "content_gap": "",
@@ -143935,7 +144019,7 @@
   "https://github.com/strukturag/libheif/security/advisories/GHSA-frfr-f3vg-2g6j": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:390"
+    "2026-ai.md:391"
    ],
    "cited_title": "libheif advisory",
    "content_gap": "",
@@ -144004,7 +144088,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:105"
+    "2026-ai.md:106"
    ],
    "cited_title": "Heap buffer overflow in unci mixed-interleave decoding with unequal chroma bit depths",
    "content_gap": "",
@@ -144080,7 +144164,7 @@
   "https://github.com/sveltejs/kit/security/advisories/GHSA-9pq4-5hcf-288c": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:374"
+    "2026-ai.md:375"
    ],
    "cited_title": "SvelteSpill CVE-2026-27118",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -144093,7 +144177,7 @@
   "https://github.com/sveltejs/kit/security/advisories/GHSA-j62c-4x62-9r35": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:152"
+    "2026-ai.md:153"
    ],
    "cited_title": "SvelteKit security advisory",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -144107,7 +144191,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:107"
+    "2026-ai.md:108"
    ],
    "cited_title": "CVE-2026-108082: ReDoS in HeaderUtils::split",
    "content_gap": "",
@@ -144186,7 +144270,7 @@
     "t0xodile"
    ],
    "cited_by": [
-    "2026-ai.md:45"
+    "2026-ai.md:46"
    ],
    "cited_title": "Scanner",
    "commit": "8b21e786dfe46784bad389a9ebf8dd0f877eabb4",
@@ -144584,7 +144668,7 @@
     "Michael S. Tsirkin"
    ],
    "cited_by": [
-    "2026-ai.md:413"
+    "2026-ai.md:414"
    ],
    "cited_title": "Accepted fix",
    "content_gap": "",
@@ -144693,7 +144777,7 @@
     "tracebit-com"
    ],
    "cited_by": [
-    "2026-ai.md:231"
+    "2026-ai.md:232"
    ],
    "cited_title": "Code",
    "commit": "7d0d23834ed7b37225bc0ade405aea126547c8fa",
@@ -144787,7 +144871,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:241"
+    "2026-ai.md:242"
    ],
    "cited_title": "Test corpus",
    "commit": "4ffbf9461ef0505f9ce76a0d3694a18ec33ea531",
@@ -144851,7 +144935,7 @@
     "t0xodile"
    ],
    "cited_by": [
-    "2026-ai.md:45"
+    "2026-ai.md:46"
    ],
    "cited_title": "Toolkit",
    "commit": "da6c9a11ba7d805e94d0379002106e19bee05d5a",
@@ -145071,7 +145155,7 @@
   "https://github.com/vercel/next.js/security/advisories/GHSA-4342-x723-ch2f": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:306"
+    "2026-ai.md:307"
    ],
    "cited_title": "Next.js CVE-2025-57822 disclosure",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -145329,7 +145413,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:417"
+    "2026-ai.md:418"
    ],
    "cited_title": "Maintainer advisory",
    "content_gap": "",
@@ -145599,7 +145683,7 @@
     "Emilio"
    ],
    "cited_by": [
-    "2026-ai.md:102"
+    "2026-ai.md:103"
    ],
    "cited_title": "CVE-2026-46633.py",
    "content_gap": "",
@@ -145677,7 +145761,7 @@
     "Emilio"
    ],
    "cited_by": [
-    "2026-ai.md:102"
+    "2026-ai.md:103"
    ],
    "cited_title": "CVE-2026-46633_legacy.py",
    "content_gap": "",
@@ -145751,7 +145835,7 @@
   "https://github.com/vllm-project/vllm/security/advisories/GHSA-8jr5-v98p-w75m": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:251"
+    "2026-ai.md:252"
    ],
    "cited_title": "PNG tRNS Transparency Bypass advisory",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -145814,7 +145898,7 @@
     "Yordan Ganchev"
    ],
    "cited_by": [
-    "2026-ai.md:407"
+    "2026-ai.md:408"
    ],
    "cited_title": "Detection generator",
    "commit": "25f732dd5fd03e1135dee815575f60d0dcdeee8d",
@@ -145921,7 +146005,7 @@
     "watchtowrlabs"
    ],
    "cited_by": [
-    "2026-ai.md:389"
+    "2026-ai.md:390"
    ],
    "cited_title": "Detection generator",
    "commit": "2e9bae2551e32dddb5b868f8c8dff4acc6e1e7eb",
@@ -145994,7 +146078,7 @@
     "Piotr Bazydlo"
    ],
    "cited_by": [
-    "2026-ai.md:410"
+    "2026-ai.md:411"
    ],
    "cited_title": "Detection generator",
    "commit": "a10a46a35a268141a44bfd4efcb02f2afa08fcbe",
@@ -146272,7 +146356,7 @@
   "https://github.com/withastro/astro/security/advisories/GHSA-qq67-mvv5-fw3g": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:365"
+    "2026-ai.md:366"
    ],
    "cited_title": "Astro CVE-2026-25545",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -146301,7 +146385,7 @@
     "wunderwuzzi23"
    ],
    "cited_by": [
-    "2026-ai.md:391"
+    "2026-ai.md:392"
    ],
    "cited_title": "System prompt",
    "content_gap": "",
@@ -146497,7 +146581,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:81"
+    "2026-ai.md:82"
    ],
    "cited_title": "Labs",
    "commit": "2f195c4f6f2b497cd105da8005942fe4a02372b8",
@@ -146560,7 +146644,7 @@
     "Yarden Porat"
    ],
    "cited_by": [
-    "2026-ai.md:254"
+    "2026-ai.md:255"
    ],
    "cited_title": "PoCs",
    "commit": "34acae89a9e5dfdb689b19ff1e9f9ba954c1080c",
@@ -146749,7 +146833,7 @@
     "zack-eth"
    ],
    "cited_by": [
-    "2026-ai.md:227"
+    "2026-ai.md:228"
    ],
    "cited_title": "PoC",
    "commit": "61c2b98fed06644f5520433ff434f4c6f7d9e28b",
@@ -153724,7 +153808,7 @@
     "Graham Helton"
    ],
    "cited_by": [
-    "2026-ai.md:114"
+    "2026-ai.md:115"
    ],
    "cited_title": "Kubernetes Remote Code Execution Via Nodes/Proxy GET Permission",
    "content_gap": "",
@@ -155676,7 +155760,7 @@
     "Shaked Biner"
    ],
    "cited_by": [
-    "2026-ai.md:304"
+    "2026-ai.md:305"
    ],
    "cited_title": "HermeticReader: turning Adobe's 300M-install extension into a WhatsApp takeover",
    "content_gap": "",
@@ -169283,7 +169367,7 @@
     "daytriftnewgen (some0ne)"
    ],
    "cited_by": [
-    "2026-ai.md:332"
+    "2026-ai.md:333"
    ],
    "cited_title": "CVE-2026-21876: bypassing OWASP CRS by overwriting the multipart charset in a later segment",
    "content_gap": "",
@@ -169469,7 +169553,7 @@
     "Sergey Bobrov (BlackFan)"
    ],
    "cited_by": [
-    "2026-ai.md:293"
+    "2026-ai.md:294"
    ],
    "cited_title": "Getting Started in Bug Bounty: Ten Non-obvious S3 Integration Vulnerabilities in Web Applications",
    "content_gap": "",
@@ -172527,7 +172611,7 @@
    ],
    "browser_dom_sha256": "e80b5d596fe6b97dd51e88600a24a76fae60be203b40366ef75a0e5c2b61196d",
    "cited_by": [
-    "2026-ai.md:157"
+    "2026-ai.md:158"
    ],
    "cited_title": "HashDoS in V8's array-index string hash, and a seeded but invertible permutation as the fix",
    "commit": "",
@@ -172766,7 +172850,7 @@
     "tmeletlidis"
    ],
    "cited_by": [
-    "2026-ai.md:313"
+    "2026-ai.md:314"
    ],
    "cited_title": "Unicode-dot normalization bypasses Node.js TLS wildcard depth checks",
    "content_gap": "faulty capture: the full public HackerOne report body is unavailable; preserve its separately cited Node.js fix and regression test, and recover the report body when accessible (reported 2026-09-13)",
@@ -172895,7 +172979,7 @@
     "Masahiro Kawada (kawakatz)"
    ],
    "cited_by": [
-    "2026-ai.md:369"
+    "2026-ai.md:370"
    ],
    "cited_title": "Burp Suite Professional: browser-powered crawl writes attacker-controlled files",
    "content_gap": "",
@@ -173016,7 +173100,7 @@
     "griffinf"
    ],
    "cited_by": [
-    "2026-ai.md:352"
+    "2026-ai.md:353"
    ],
    "cited_title": "Unauthenticated RCE in Taskcluster via a GraphQL filter reaching sift's `$where`",
    "content_gap": "",
@@ -173140,7 +173224,7 @@
     "pirikara"
    ],
    "cited_by": [
-    "2026-ai.md:508"
+    "2026-ai.md:509"
    ],
    "cited_title": "One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML",
    "content_gap": "",
@@ -173228,7 +173312,7 @@
     "Joshua Rogers"
    ],
    "cited_by": [
-    "2026-ai.md:453"
+    "2026-ai.md:454"
    ],
    "cited_title": "CVE-2026-92388: FTP wildcard write callback mixup",
    "content_gap": "",
@@ -173336,7 +173420,7 @@
     "gachikuku"
    ],
    "cited_by": [
-    "2026-ai.md:509"
+    "2026-ai.md:510"
    ],
    "cited_title": "Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.com addresses",
    "content_gap": "",
@@ -173522,7 +173606,7 @@
     "rootxharsh"
    ],
    "cited_by": [
-    "2026-ai.md:184"
+    "2026-ai.md:185"
    ],
    "cited_title": "When Your VPN Opens Your Private Network to the Public",
    "content_gap": "",
@@ -173843,7 +173927,7 @@
     "sudi"
    ],
    "cited_by": [
-    "2026-ai.md:236"
+    "2026-ai.md:237"
    ],
    "cited_title": "RCE in Google's AI code editor Antigravity - $10000 Bounty",
    "content_gap": "",
@@ -174417,7 +174501,7 @@
     "s1r1us"
    ],
    "cited_by": [
-    "2026-ai.md:140"
+    "2026-ai.md:141"
    ],
    "cited_title": "$170k in Bypasses: The Vercel React2Shell Challenge",
    "content_gap": "",
@@ -175064,7 +175148,7 @@
     "Juxhin D. Brigjaj"
    ],
    "cited_by": [
-    "2026-ai.md:375"
+    "2026-ai.md:376"
    ],
    "cited_title": "Launch post",
    "content_gap": "",
@@ -175178,7 +175262,7 @@
     "Juxhin D. Brigjaj"
    ],
    "cited_by": [
-    "2026-ai.md:375"
+    "2026-ai.md:376"
    ],
    "cited_title": "Building certgrep.sh: a free certificate transparency search engine",
    "content_gap": "",
@@ -175307,7 +175391,7 @@
     "Leanne Briffa"
    ],
    "cited_by": [
-    "2026-ai.md:404"
+    "2026-ai.md:405"
    ],
    "cited_title": "Turning IDN edge cases into typosquats",
    "content_gap": "",
@@ -175599,7 +175683,7 @@
     "Asim Viladi Oglu Manizada"
    ],
    "cited_by": [
-    "2026-ai.md:127"
+    "2026-ai.md:128"
    ],
    "cited_title": "Spooler Alert: Remote Unauthenticated RCE-to-root Chain in CUPS",
    "content_gap": "",
@@ -176540,7 +176624,7 @@
    ],
    "browser_dom_sha256": "4e600c5324a08da161e6b712e7f76334312c79a10aab048a8f4dc8a130837ebb",
    "cited_by": [
-    "2026-ai.md:113"
+    "2026-ai.md:114"
    ],
    "cited_title": "Ticket to Shell: Exploiting PHP Filters and CNEXT in osTicket (CVE-2026-22200)",
    "content_gap": "",
@@ -176811,7 +176895,7 @@
     "Zach Hanley"
    ],
    "cited_by": [
-    "2026-ai.md:296"
+    "2026-ai.md:297"
    ],
    "cited_title": "CVE-2026-106173 Deep Dive: FortiSIEM gRPC Path Traversal, File Write, and RCE",
    "content_gap": "",
@@ -176904,7 +176988,7 @@
    "also_at": [],
    "browser_dom_sha256": "1984f11f6e8a4d8a1a0fb0676aa0aefd2bc964333c3f2287c59591a802832320",
    "cited_by": [
-    "2026-ai.md:201"
+    "2026-ai.md:202"
    ],
    "cited_title": "Full technical account",
    "content_gap": "",
@@ -177062,7 +177146,7 @@
     "Zach Hanley"
    ],
    "cited_by": [
-    "2026-ai.md:109"
+    "2026-ai.md:110"
    ],
    "cited_title": "CVE-2026-102489: Zammad Session Leak to RCE",
    "content_gap": "",
@@ -177190,7 +177274,7 @@
    ],
    "browser_dom_sha256": "713f1adec398401ae37364a9b1816e25f2c61767f29af5ab3a060d60352ac534",
    "cited_by": [
-    "2026-ai.md:128"
+    "2026-ai.md:129"
    ],
    "cited_title": "10 Minutes with Claude: Remote Code Execution in Apache ActiveMQ (CVE-2026-34197)",
    "content_gap": "",
@@ -178487,7 +178571,7 @@
     "Zhihui Chen"
    ],
    "cited_by": [
-    "2026-ai.md:161"
+    "2026-ai.md:162"
    ],
    "cited_title": "Cast Attack: A New Threat Posed by Ghost Bits in Java",
    "content_gap": "",
@@ -178706,7 +178790,7 @@
     "Jilong Wang"
    ],
    "cited_by": [
-    "2026-ai.md:43"
+    "2026-ai.md:44"
    ],
    "cited_title": "One Char to Rule Them All: DNS Silent Vulnerabilities in Domain Name Resolution",
    "content_gap": "",
@@ -178812,7 +178896,7 @@
     "Tsi-Lin Ng"
    ],
    "cited_by": [
-    "2026-ai.md:288"
+    "2026-ai.md:289"
    ],
    "cited_title": "Hack the Source, Of the Source",
    "content_gap": "",
@@ -178930,7 +179014,7 @@
     "Yacong Gu"
    ],
    "cited_by": [
-    "2026-ai.md:251"
+    "2026-ai.md:252"
    ],
    "cited_title": "Cache Me, Catch You: Exploiting LLM Caching Layers in vLLM, GPTCache & Friends",
    "content_gap": "",
@@ -179685,7 +179769,7 @@
     "Michael Grafnetter"
    ],
    "cited_by": [
-    "2026-ai.md:190"
+    "2026-ai.md:191"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -179792,7 +179876,7 @@
     "Michael Grafnetter"
    ],
    "cited_by": [
-    "2026-ai.md:190"
+    "2026-ai.md:191"
    ],
    "cited_title": "Whitepaper",
    "content_gap": "",
@@ -179900,7 +179984,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:84"
+    "2026-ai.md:85"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -180008,7 +180092,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:84"
+    "2026-ai.md:85"
    ],
    "cited_title": "Whitepaper",
    "content_gap": "",
@@ -180115,7 +180199,7 @@
     "Ori Lahav"
    ],
    "cited_by": [
-    "2026-ai.md:258"
+    "2026-ai.md:259"
    ],
    "cited_title": "ChatMate: Remote Prompt Execution on AI Assistants through Sandbox Escaping",
    "content_gap": "",
@@ -180221,7 +180305,7 @@
     "Oleksandr Mirosh"
    ],
    "cited_by": [
-    "2026-ai.md:154"
+    "2026-ai.md:155"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -180328,8 +180412,8 @@
     "Oleksandr Mirosh"
    ],
    "cited_by": [
-    "2026-ai.md:154",
-    "2026-ai.md:139"
+    "2026-ai.md:155",
+    "2026-ai.md:140"
    ],
    "cited_title": "Transformers: Dark Side of the Type — Weaponizing the Conversion Layer",
    "content_gap": "",
@@ -180437,7 +180521,7 @@
     "Isabella Barnett"
    ],
    "cited_by": [
-    "2026-ai.md:331"
+    "2026-ai.md:332"
    ],
    "cited_title": "Beyond Normalization: The Expanding Unicode Attack Surface",
    "content_gap": "",
@@ -180561,7 +180645,7 @@
     "Shahar Tal"
    ],
    "cited_by": [
-    "2026-ai.md:252"
+    "2026-ai.md:253"
    ],
    "cited_title": "No Tools Required: Post-Injection Exploitation Across AI Agent Frameworks",
    "content_gap": "",
@@ -180672,7 +180756,7 @@
     "Shahar Tal"
    ],
    "cited_by": [
-    "2026-ai.md:254"
+    "2026-ai.md:255"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -180788,7 +180872,7 @@
     "Hedi Ingber"
    ],
    "cited_by": [
-    "2026-ai.md:256"
+    "2026-ai.md:257"
    ],
    "cited_title": "The CoreBreak Attack: Turning AI Agents into Credentials Exfiltration Vectors",
    "content_gap": "faulty capture: ti/tt ligatures render as wrong characters inside words (\"virtualiza?on\", \"Founda9ons\", \"Ques%ons\", \"AXack\", \"AcLons\"). Poppler was tried on 2026-08-15 and reproduced the SAME forms, so the fault is the source PDF's own ToUnicode table rather than our extraction; a re-render cannot fix it and rewriting quoted source text is not allowed - needs the publisher's corrected PDF or OCR (reported 2026-08-15)",
@@ -180900,7 +180984,7 @@
     "Raphael Karger"
    ],
    "cited_by": [
-    "2026-ai.md:284"
+    "2026-ai.md:285"
    ],
    "cited_title": "Scanning the Scanners: Turning Security Vendors into Supply-Chain Weapons",
    "content_gap": "",
@@ -180964,7 +181048,7 @@
     "Tsi-Lin Ng"
    ],
    "cited_by": [
-    "2026-ai.md:288"
+    "2026-ai.md:289"
    ],
    "cited_title": "Born Corrupted",
    "content_gap": "",
@@ -181070,7 +181154,7 @@
     "Tom Stacey"
    ],
    "cited_by": [
-    "2026-ai.md:45"
+    "2026-ai.md:46"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -181184,7 +181268,7 @@
     "Mathy Vanhoef"
    ],
    "cited_by": [
-    "2026-ai.md:41"
+    "2026-ai.md:42"
    ],
    "cited_title": "Time for ACKrobatics: Abusing TCP Timestamps to Improve Remote Timing Attacks",
    "content_gap": "",
@@ -183670,7 +183754,7 @@
     "Yinzhi Cao"
    ],
    "cited_by": [
-    "2026-ai.md:370"
+    "2026-ai.md:371"
    ],
    "cited_title": "Poisoned by the Host: Large-Scale Measurement of Host Name Poisoning in Web Applications",
    "content_gap": "",
@@ -184139,7 +184223,7 @@
     "Rafie Muhammad"
    ],
    "cited_by": [
-    "2026-ai.md:381"
+    "2026-ai.md:382"
    ],
    "cited_title": "Comment2XSS: chained comment-formatting transformations in WordPress",
    "content_gap": "",
@@ -188364,7 +188448,7 @@
     "Ron Masas"
    ],
    "cited_by": [
-    "2026-ai.md:431"
+    "2026-ai.md:432"
    ],
    "cited_title": "Node2Shell: From Brotli Data to Remote Code Execution",
    "content_gap": "",
@@ -190004,7 +190088,7 @@
     "Innora AI Security Research"
    ],
    "cited_by": [
-    "2026-ai.md:70"
+    "2026-ai.md:71"
    ],
    "cited_title": "Alipay DeepLink Attack Surface Analysis",
    "content_gap": "",
@@ -191552,7 +191636,7 @@
     "Inti De Ceukelaire"
    ],
    "cited_by": [
-    "2026-ai.md:250"
+    "2026-ai.md:251"
    ],
    "cited_title": "Hacking AI customer service agents",
    "content_gap": "",
@@ -193340,7 +193424,7 @@
     "Sven Nobis"
    ],
    "cited_by": [
-    "2026-ai.md:187"
+    "2026-ai.md:188"
    ],
    "cited_title": "Security Considerations on Istio’s CRDs with Namespace-based Multi-Tenancy",
    "content_gap": "",
@@ -198143,7 +198227,7 @@
    ],
    "cited_by": [
     "2025.md:141",
-    "2026-ai.md:439"
+    "2026-ai.md:440"
    ],
    "cited_title": "Critical RCE Vulnerability in mcp-remote: CVE-2025-6514 Threatens LLM Clients",
    "content_gap": "",
@@ -198431,7 +198515,7 @@
     "Natan Nehorai"
    ],
    "cited_by": [
-    "2026-ai.md:462"
+    "2026-ai.md:463"
    ],
    "cited_title": "bREACHYing the Perimeter: How One HTTP Request can Hijack your AI Robot",
    "content_gap": "",
@@ -198905,7 +198989,7 @@
     "Jorian Woltjer"
    ],
    "cited_by": [
-    "2026-ai.md:309"
+    "2026-ai.md:310"
    ],
    "cited_title": "L3akCTF 2026 \"Squid\": racing `/proc/self/fd` symlinks against Flask `send_file`",
    "content_gap": "",
@@ -199269,7 +199353,7 @@
     "Jorian Woltjer"
    ],
    "cited_by": [
-    "2026-ai.md:318"
+    "2026-ai.md:319"
    ],
    "cited_title": "Shazzer XSS: blob origins, failed cleanup and sandbox navigation",
    "content_gap": "",
@@ -200859,7 +200943,7 @@
     "Haifei"
    ],
    "cited_by": [
-    "2026-ai.md:302"
+    "2026-ai.md:303"
    ],
    "cited_title": "EXPMON detected sophisticated zero-day fingerprinting attack targeting Adobe Reader users",
    "content_gap": "",
@@ -201688,7 +201772,7 @@
   "https://karmainsecurity.com/chaining-bugs-in-discuz-from-race-condition-to-rce": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:131"
+    "2026-ai.md:132"
    ],
    "cited_title": "Chaining Security Bugs in Discuz! X5.0: from Race Condition to Pre-Auth RCE",
    "content_gap": "",
@@ -201861,7 +201945,7 @@
   "https://karmainsecurity.com/pocs/discuz_rce.zip": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:131"
+    "2026-ai.md:132"
    ],
    "cited_title": "PoC bundle",
    "first_seen_utc": "2026-10-02T00:07:04+00:00",
@@ -202271,7 +202355,7 @@
     "Timur Snoke"
    ],
    "cited_by": [
-    "2026-ai.md:414"
+    "2026-ai.md:415"
    ],
    "cited_title": "Google BoringSSL Name Constraints Bypass in SAN Validation Logic",
    "content_gap": "",
@@ -202390,7 +202474,7 @@
     "Timur Snoke"
    ],
    "cited_by": [
-    "2026-ai.md:414"
+    "2026-ai.md:415"
    ],
    "cited_title": "Name-Constraint Inconsistency in RFC 5280 Implementation",
    "content_gap": "",
@@ -202509,7 +202593,7 @@
     "Timur Snoke"
    ],
    "cited_by": [
-    "2026-ai.md:414"
+    "2026-ai.md:415"
    ],
    "cited_title": "Multiple TLS Libraries can Bypass Delegation Enforcement",
    "content_gap": "",
@@ -202625,7 +202709,7 @@
   "https://kb.isc.org/docs/cve-2025-40780": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:48"
+    "2026-ai.md:49"
    ],
    "cited_title": "Advisory",
    "content_gap": "",
@@ -203307,7 +203391,7 @@
   "https://kqx.io/post/firefox0day": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:66"
+    "2026-ai.md:67"
    ],
    "cited_title": "How a single typo led to RCE in Firefox",
    "content_gap": "",
@@ -204109,7 +204193,7 @@
     "Nils Amiet"
    ],
    "cited_by": [
-    "2026-ai.md:280"
+    "2026-ai.md:281"
    ],
    "cited_title": "How We Exploited Qodo: From a PR Comment to RCE and an AWS Admin Key — Leaked Twice",
    "content_gap": "",
@@ -205853,7 +205937,7 @@
     "Benjamin Mamoud (DavenSec)"
    ],
    "cited_by": [
-    "2026-ai.md:79"
+    "2026-ai.md:80"
    ],
    "cited_title": "Zero-Click RCE in Figma Desktop",
    "content_gap": "",
@@ -205955,7 +206039,7 @@
     "Tang Cheuk Hei"
    ],
    "cited_by": [
-    "2026-ai.md:89"
+    "2026-ai.md:90"
    ],
    "cited_title": "Parse and Parse: MIME Validation Bypass to XSS via Parser Differential",
    "content_gap": "",
@@ -206117,7 +206201,7 @@
     "Jorian Woltjer"
    ],
    "cited_by": [
-    "2026-ai.md:93"
+    "2026-ai.md:94"
    ],
    "cited_title": "Solving an ORB mystery",
    "content_gap": "",
@@ -206418,7 +206502,7 @@
     "Jonathan Dunn (xssdoctor)"
    ],
    "cited_by": [
-    "2026-ai.md:81"
+    "2026-ai.md:82"
    ],
    "cited_title": "The Dot-Dot-Slash That Frameworks Hand You: CSPT Across Every Major Frontend Framework",
    "content_gap": "",
@@ -207757,7 +207841,7 @@
     "Boost Security Labs"
    ],
    "cited_by": [
-    "2026-ai.md:289"
+    "2026-ai.md:290"
    ],
    "cited_title": "Deployment Poisoning: A(nother) Novel Attack Vector for GitHub Actions",
    "content_gap": "",
@@ -207935,7 +208019,7 @@
     "François Proulx"
    ],
    "cited_by": [
-    "2026-ai.md:286"
+    "2026-ai.md:287"
    ],
    "cited_title": "Living Off The Pipeline: Defensive Research, Weaponized (SmokedMeat / Brisket)",
    "content_gap": "",
@@ -208036,7 +208120,7 @@
     "Sébastien Graveline"
    ],
    "cited_by": [
-    "2026-ai.md:493"
+    "2026-ai.md:494"
    ],
    "cited_title": "NuGet: More Than You Bargained to Restore",
    "content_gap": "",
@@ -208157,7 +208241,7 @@
     "François Proulx"
    ],
    "cited_by": [
-    "2026-ai.md:487"
+    "2026-ai.md:488"
    ],
    "cited_title": "Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart",
    "content_gap": "",
@@ -208263,7 +208347,7 @@
     "Boost Security Labs"
    ],
    "cited_by": [
-    "2026-ai.md:191"
+    "2026-ai.md:192"
    ],
    "cited_title": "Sleeper squats follow-up",
    "content_gap": "",
@@ -208429,7 +208513,7 @@
     "François Proulx"
    ],
    "cited_by": [
-    "2026-ai.md:323"
+    "2026-ai.md:324"
    ],
    "cited_title": "Trusted Publishing, Untrusted Branch: Inside the Red Hat npm Compromise",
    "content_gap": "",
@@ -210490,7 +210574,7 @@
     "Niels Teusink"
    ],
    "cited_by": [
-    "2026-ai.md:498"
+    "2026-ai.md:499"
    ],
    "cited_title": "Unauthenticated remote code execution vulnerability in GeoServer",
    "content_gap": "",
@@ -211607,7 +211691,7 @@
     "Paul Reed"
    ],
    "cited_by": [
-    "2026-ai.md:368"
+    "2026-ai.md:369"
    ],
    "cited_title": "Trust Transitions in Email: When Sanitizers and CSS Engines Disagree",
    "content_gap": "",
@@ -211760,7 +211844,7 @@
   "https://labs.trace37.com/blog/dompurify-evolutionary-fuzzer-part1": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:371"
+    "2026-ai.md:372"
    ],
    "cited_title": "DOMPurify evolutionary fuzzer, part 1",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -211776,7 +211860,7 @@
     "Paul Reed"
    ],
    "cited_by": [
-    "2026-ai.md:371"
+    "2026-ai.md:372"
    ],
    "cited_title": "CVE-2026-41238: How Prototype Pollution Turns DOMPurify Into an XSS Gadget",
    "content_gap": "",
@@ -212270,7 +212354,7 @@
     "Piotr Bazydlo"
    ],
    "cited_by": [
-    "2026-ai.md:112"
+    "2026-ai.md:113"
    ],
    "cited_title": "Authentication-bypass follow-up",
    "content_gap": "",
@@ -212462,7 +212546,7 @@
     "Sina Kheirkhah"
    ],
    "cited_by": [
-    "2026-ai.md:451"
+    "2026-ai.md:452"
    ],
    "cited_title": "Barracuda Networks is your new best friend (Barracuda Email Security Gateway Pre-Auth Remote Root RCE CVE-2026-116606 / CVE-2026-111560)",
    "content_gap": "",
@@ -212634,7 +212718,7 @@
     "Piotr Bazydlo (@chudyPB)"
    ],
    "cited_by": [
-    "2026-ai.md:119"
+    "2026-ai.md:120"
    ],
    "cited_title": "Buy A Help Desk, Bundle A Remote Access Solution? SolarWinds Web Help Desk Pre-Auth RCE Chains",
    "content_gap": "",
@@ -213581,7 +213665,7 @@
     "Piotr Bazydlo"
    ],
    "cited_by": [
-    "2026-ai.md:410"
+    "2026-ai.md:411"
    ],
    "cited_title": "Death By A Thousand PaperCuts: PaperCut pre-authentication RCE and patch bypasses",
    "content_gap": "",
@@ -213794,7 +213878,7 @@
     "Sina Kheirkhah"
    ],
    "cited_by": [
-    "2026-ai.md:112"
+    "2026-ai.md:113"
    ],
    "cited_title": "Do Smart People Ever Say They're Smart? SmarterMail Pre-Auth RCE (CVE-2025-52691)",
    "content_gap": "",
@@ -214139,7 +214223,7 @@
     "Sina Kheirkhah"
    ],
    "cited_by": [
-    "2026-ai.md:388"
+    "2026-ai.md:389"
    ],
    "cited_title": "F5 BIG-IP OAuth heap overflow: using a process-finish hook past SELinux execution restrictions",
    "content_gap": "",
@@ -214535,7 +214619,7 @@
     "Sina Kheirkhah"
    ],
    "cited_by": [
-    "2026-ai.md:389"
+    "2026-ai.md:390"
    ],
    "cited_title": "Citrix NetScaler pre-auth command injection through privileged log processing (CVE-2026-88771)",
    "content_gap": "",
@@ -214979,7 +215063,7 @@
     "Jake Knott"
    ],
    "cited_by": [
-    "2026-ai.md:115"
+    "2026-ai.md:116"
    ],
    "cited_title": "Someone Knows Bash Far Too Well: Ivanti EPMM Pre-Auth RCEs (CVE-2026-1281 and CVE-2026-1340)",
    "content_gap": "",
@@ -215171,7 +215255,7 @@
     "Sonny"
    ],
    "cited_by": [
-    "2026-ai.md:122"
+    "2026-ai.md:123"
    ],
    "cited_title": "The Most Organized Threat Actors Use Your ITSM: BMC FootPrints Pre-Auth RCE Chains",
    "content_gap": "",
@@ -215391,7 +215475,7 @@
     "Sina Kheirkhah"
    ],
    "cited_by": [
-    "2026-ai.md:185"
+    "2026-ai.md:186"
    ],
    "cited_title": "The Internet Is Falling Down, Falling Down, Falling Down (cPanel & WHM CVE-2026-41940)",
    "content_gap": "",
@@ -215858,7 +215942,7 @@
     "Piotr Bazydlo"
    ],
    "cited_by": [
-    "2026-ai.md:144"
+    "2026-ai.md:145"
    ],
    "cited_title": "Why Use App-Level Auth When Every Database Has Auth? (Splunk Enterprise CVE-2026-20253)",
    "content_gap": "",
@@ -216089,7 +216173,7 @@
     "Sonny"
    ],
    "cited_by": [
-    "2026-ai.md:407"
+    "2026-ai.md:408"
    ],
    "cited_title": "Atlassian web-resource traversal and Crowd credential exposure (CVE-2026-21589)",
    "content_gap": "",
@@ -216286,7 +216370,7 @@
     "Sonny"
    ],
    "cited_by": [
-    "2026-ai.md:145"
+    "2026-ai.md:146"
    ],
    "cited_title": "You're Not Supposed To ShareFile With Everyone (CVE-2026-2699 & CVE-2026-2701)",
    "content_gap": "",
@@ -216532,7 +216616,7 @@
     "João Donato"
    ],
    "cited_by": [
-    "2026-ai.md:246"
+    "2026-ai.md:247"
    ],
    "cited_title": "Technical deep dive",
    "content_gap": "",
@@ -216635,7 +216719,7 @@
     "Lana Salameh"
    ],
    "cited_by": [
-    "2026-ai.md:216"
+    "2026-ai.md:217"
    ],
    "cited_title": "AgentCorruption: Credential Theft from AWS Secrets Manager and More",
    "content_gap": "",
@@ -216775,7 +216859,7 @@
     "Lana Salameh"
    ],
    "cited_by": [
-    "2026-ai.md:216"
+    "2026-ai.md:217"
    ],
    "cited_title": "AgentCorruption: How a Single Prompt Collapsed the Entire Cloud Security Model",
    "content_gap": "",
@@ -216923,7 +217007,7 @@
     "Dmitry Lozovoy"
    ],
    "cited_by": [
-    "2026-ai.md:216"
+    "2026-ai.md:217"
    ],
    "cited_title": "AgentCorruption: Initial IMDS Access",
    "content_gap": "",
@@ -217063,7 +217147,7 @@
     "Dmitry Lozovoy"
    ],
    "cited_by": [
-    "2026-ai.md:216"
+    "2026-ai.md:217"
    ],
    "cited_title": "AgentCorruption: One Role to Rule Them All",
    "content_gap": "",
@@ -217180,7 +217264,7 @@
     "Lana Salameh"
    ],
    "cited_by": [
-    "2026-ai.md:216"
+    "2026-ai.md:217"
    ],
    "cited_title": "AgentCorruption: Weaponizing Agent Memory for Persistent Hijacking",
    "content_gap": "",
@@ -217302,7 +217386,7 @@
     "Mike Takahashi"
    ],
    "cited_by": [
-    "2026-ai.md:243"
+    "2026-ai.md:244"
    ],
    "cited_title": "AgentForger: ChatGPT Cross-Site Agent Forgery",
    "content_gap": "",
@@ -217404,7 +217488,7 @@
     "Mike Takahashi"
    ],
    "cited_by": [
-    "2026-ai.md:243"
+    "2026-ai.md:244"
    ],
    "cited_title": "Part 2",
    "content_gap": "",
@@ -217507,7 +217591,7 @@
     "João Donato"
    ],
    "cited_by": [
-    "2026-ai.md:246"
+    "2026-ai.md:247"
    ],
    "cited_title": "Injection analysis",
    "content_gap": "",
@@ -217611,7 +217695,7 @@
     "João Donato"
    ],
    "cited_by": [
-    "2026-ai.md:246"
+    "2026-ai.md:247"
    ],
    "cited_title": "Claude in Chrome: from alert(1) to full account takeover",
    "content_gap": "",
@@ -217714,7 +217798,7 @@
     "Stav Cohen"
    ],
    "cited_by": [
-    "2026-ai.md:245"
+    "2026-ai.md:246"
    ],
    "cited_title": "Grand Theft Atlas",
    "content_gap": "",
@@ -217980,7 +218064,7 @@
     "Noy Pearl"
    ],
    "cited_by": [
-    "2026-ai.md:226"
+    "2026-ai.md:227"
    ],
    "cited_title": "Thinking Outside The Box: Exfiltrating OpenClaw Data from NVIDIA's new Sandbox",
    "content_gap": "",
@@ -220787,7 +220871,7 @@
     "Paulos Yibelo"
    ],
    "cited_by": [
-    "2026-ai.md:413"
+    "2026-ai.md:414"
    ],
    "cited_title": "Earlier technical disclosure",
    "content_gap": "",
@@ -221053,7 +221137,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:416"
+    "2026-ai.md:417"
    ],
    "cited_title": "Lix: generated sandbox policies and verify-after-replace repairs",
    "content_gap": "",
@@ -223029,7 +223113,7 @@
     "Ax Sharma"
    ],
    "cited_by": [
-    "2026-ai.md:405"
+    "2026-ai.md:406"
    ],
    "cited_title": "Earlier urlscan route",
    "content_gap": "",
@@ -223150,7 +223234,7 @@
     "Francisco Rosales"
    ],
    "cited_by": [
-    "2026-ai.md:233"
+    "2026-ai.md:234"
    ],
    "cited_title": "Earlier GitSpawn disclosure",
    "content_gap": "",
@@ -223282,7 +223366,7 @@
     "Ax Sharma"
    ],
    "cited_by": [
-    "2026-ai.md:382"
+    "2026-ai.md:383"
    ],
    "cited_title": "Earlier Claude onboarding analysis",
    "content_gap": "",
@@ -223439,7 +223523,7 @@
     "Stefan Esser"
    ],
    "cited_by": [
-    "2026-ai.md:403"
+    "2026-ai.md:404"
    ],
    "cited_title": "PHP memory_limit remote vulnerability",
    "content_gap": "",
@@ -229134,7 +229218,7 @@
     "Aviv Donenfeld"
    ],
    "cited_by": [
-    "2026-ai.md:263"
+    "2026-ai.md:264"
    ],
    "cited_title": "LGTM: Bypassing an LLM Build Gate When Prompt Injection Fails",
    "content_gap": "faulty capture: only 46 of the deck's 110 pages are present (the stored PDF declares /Count 110; the document ends mid-talk at \"## Page 46\", before the payoff its own agenda promises). Poppler was tried on 2026-08-15 and returned NO text at all - the PDF is image-only, so pdf-text and acquire --force cannot help; needs pdf-pages and a reader, or OCR (reported 2026-08-15)",
@@ -229255,7 +229339,7 @@
     "Barak Sternberg"
    ],
    "cited_by": [
-    "2026-ai.md:260"
+    "2026-ai.md:261"
    ],
    "cited_title": "Your WAF Blocked Us, That Was The Exploit — Remote Agent Takeover via Cloudflare, Sentry and Claude Zero-Day",
    "content_gap": "",
@@ -229373,7 +229457,7 @@
     "Nicholas Gould"
    ],
    "cited_by": [
-    "2026-ai.md:330"
+    "2026-ai.md:331"
    ],
    "cited_title": "No Socket, No Privs, No Problem: Weaponizing OCI Registries for SSRF, Credential Theft, and Container Escapes",
    "content_gap": "",
@@ -229497,7 +229581,7 @@
     "Yinzhi Cao"
    ],
    "cited_by": [
-    "2026-ai.md:155"
+    "2026-ai.md:156"
    ],
    "cited_title": "Get Set, Exploit! Unveiling Python Class Pollution In-the-Wild",
    "content_gap": "",
@@ -229617,7 +229701,7 @@
     "Giacomo Lenzini"
    ],
    "cited_by": [
-    "2026-ai.md:328"
+    "2026-ai.md:329"
    ],
    "cited_title": "Gotta Phish 'Em All! Novel Attack Techniques via Persistent Browser-in-the-Middle",
    "content_gap": "",
@@ -229735,7 +229819,7 @@
     "James Arnott"
    ],
    "cited_by": [
-    "2026-ai.md:344"
+    "2026-ai.md:345"
    ],
    "cited_title": "8 Out of 10 Banks in Belgium HATE This One Weird eID RCE",
    "content_gap": "",
@@ -229854,7 +229938,7 @@
     "Ji'an Zhou"
    ],
    "cited_by": [
-    "2026-ai.md:253"
+    "2026-ai.md:254"
    ],
    "cited_title": "One Chain to Own Them All: Breaking AI Infrastructures",
    "content_gap": "faulty capture: the 143-slide deck yielded only title text - 148 of 351 non-blank lines are a bare page number and slide headings stand with nothing under them, because the substance is in screenshots the text layer does not carry; needs pdf-pages and a reader, or OCR (reported 2026-08-15)",
@@ -229967,7 +230051,7 @@
     "Keanu Nys"
    ],
    "cited_by": [
-    "2026-ai.md:188"
+    "2026-ai.md:189"
    ],
    "cited_title": "This Message Was Sent by Microsoft: Turning Microsoft Apps into our Phishing Platform",
    "content_gap": "",
@@ -230031,7 +230115,7 @@
     "Matteo Giordano"
    ],
    "cited_by": [
-    "2026-ai.md:333"
+    "2026-ai.md:334"
    ],
    "cited_title": "Beyond the Ceremony: The 2026 Passkey Attack Surface",
    "content_gap": "",
@@ -230149,7 +230233,7 @@
     "Peyton Kennedy"
    ],
    "cited_by": [
-    "2026-ai.md:261"
+    "2026-ai.md:262"
    ],
    "cited_title": "Hacking Your Life with AI Can Get You Hacked: How AI Orchestration Platforms Ship RCE by Design",
    "content_gap": "",
@@ -230266,7 +230350,7 @@
     "Yaara Shriki"
    ],
    "cited_by": [
-    "2026-ai.md:311"
+    "2026-ai.md:312"
    ],
    "cited_title": "OffGuard: LiteLLM authentication and proxy-boundary case study",
    "content_gap": "",
@@ -231275,7 +231359,7 @@
     "aviral srivastava"
    ],
    "cited_by": [
-    "2026-ai.md:124"
+    "2026-ai.md:125"
    ],
    "cited_title": "CVE-2026-33017: Unauthenticated RCE in Langflow through a surviving public execution path",
    "content_gap": "",
@@ -233221,7 +233305,7 @@
   "https://medium.com/@renwa/copy-drag-paste-drop-2fd4613ad1d1": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:372"
+    "2026-ai.md:373"
    ],
    "cited_title": "Copy / Drag / Paste / Drop",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -233237,7 +233321,7 @@
     "Renwa"
    ],
    "cited_by": [
-    "2026-ai.md:372"
+    "2026-ai.md:373"
    ],
    "cited_title": "iframe sandbox bypass, cross-origin drag-and-drop, unvalidated postMessage origin, cookie bomb to account takeover",
    "content_gap": "",
@@ -233400,7 +233484,7 @@
     "Renwa"
    ],
    "cited_by": [
-    "2026-ai.md:340"
+    "2026-ai.md:341"
    ],
    "cited_title": "Site-DOM-XSS using Cookie Injection: The AI Hackers are Coming Faster than You Think",
    "content_gap": "",
@@ -236126,7 +236210,7 @@
     "Mehmet Ince"
    ],
    "cited_by": [
-    "2026-ai.md:502"
+    "2026-ai.md:503"
    ],
    "cited_title": "Part 2/6 | Breaking the Superuser Guardrails: Attacking Security-Hardening Extensions and Systemic Risks in the Managed PostgreSQL Industry",
    "content_gap": "",
@@ -236248,7 +236332,7 @@
     "Mehmet Ince"
    ],
    "cited_by": [
-    "2026-ai.md:502"
+    "2026-ai.md:503"
    ],
    "cited_title": "Part 3/6 | How I Ended Up Turning a 22-Year-Old PostgreSQL Type-Confusion Primitive into RCE (CVE-2026-6460)",
    "content_gap": "",
@@ -238746,7 +238830,7 @@
     "Piotr Ryciak"
    ],
    "cited_by": [
-    "2026-ai.md:272"
+    "2026-ai.md:273"
    ],
    "cited_title": "Approve Once, Exploit Forever: The Trust Persistence Problem in Claude Code, Codex and Gemini-CLI",
    "content_gap": "",
@@ -239371,7 +239455,7 @@
   "https://mizu.re/post/dompurify-bypass-smil-animatetransform-safari": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:94"
+    "2026-ai.md:95"
    ],
    "cited_title": "DOMPurify bypass via SMIL animateTransform on Safari",
    "content_gap": "",
@@ -239784,7 +239868,7 @@
     "kevin_mizu"
    ],
    "cited_by": [
-    "2026-ai.md:162"
+    "2026-ai.md:163"
    ],
    "cited_title": "FCSC 2026 writeups: Firefox `execCommand` ICU-vs-JS case-folding differential, Gunicorn `HEAd` smuggling, libmagic polyglots",
    "content_gap": "",
@@ -240874,7 +240958,7 @@
     "Antoine Morin"
    ],
    "cited_by": [
-    "2026-ai.md:108"
+    "2026-ai.md:109"
    ],
    "cited_title": "Unauthenticated SQL injection in GLPI",
    "content_gap": "",
@@ -241006,7 +241090,7 @@
     "Wing Cheong Lau"
    ],
    "cited_by": [
-    "2026-ai.md:356"
+    "2026-ai.md:357"
    ],
    "cited_title": "Demystifying the (In)Security of OAuth-based Account Linking in Connector Ecosystems",
    "content_gap": "",
@@ -241139,7 +241223,7 @@
     "Wing Cheong Lau"
    ],
    "cited_by": [
-    "2026-ai.md:356"
+    "2026-ai.md:357"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -241258,7 +241342,7 @@
     "Victor"
    ],
    "cited_by": [
-    "2026-ai.md:297"
+    "2026-ai.md:298"
    ],
    "cited_title": "20 Million Rows Exposed: A Supabase Security Study of YC Startups",
    "content_gap": "",
@@ -241579,7 +241663,7 @@
     "moltenbit"
    ],
    "cited_by": [
-    "2026-ai.md:132"
+    "2026-ai.md:133"
    ],
    "cited_title": "Auditing OpenReception: 16 CVEs in an end-to-end encrypted appointment booking platform",
    "content_gap": "",
@@ -241712,7 +241796,7 @@
     "Marcus Graves"
    ],
    "cited_by": [
-    "2026-ai.md:219"
+    "2026-ai.md:220"
    ],
    "cited_title": "Reverse CAPTCHA: Evaluating LLM Susceptibility to Invisible Unicode Instruction Injection",
    "content_gap": "",
@@ -241819,7 +241903,7 @@
   "https://morganrobertson.net/p4wned": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:282"
+    "2026-ai.md:283"
    ],
    "cited_title": "P4WNED: How Insecure Defaults in Perforce Expose Source Code Across the Internet",
    "content_gap": "",
@@ -242211,7 +242295,7 @@
   "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65669": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:391"
+    "2026-ai.md:392"
    ],
    "cited_title": "MSRC advisory",
    "decision": {
@@ -242552,7 +242636,7 @@
   "https://nastystereo.com/security/cross-site-post-without-content-type.html": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:90"
+    "2026-ai.md:91"
    ],
    "cited_title": "This write-up",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -246179,7 +246263,7 @@
     "Haipeng Qu"
    ],
    "cited_by": [
-    "2026-ai.md:251"
+    "2026-ai.md:252"
    ],
    "cited_title": "Paper (NDSS 2026)",
    "content_gap": "",
@@ -249698,7 +249782,7 @@
     "Yinqian Zhang"
    ],
    "cited_by": [
-    "2026-ai.md:271"
+    "2026-ai.md:272"
    ],
    "cited_title": "When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning",
    "content_gap": "",
@@ -254352,7 +254436,7 @@
     "Yinqian Zhang"
    ],
    "cited_by": [
-    "2026-ai.md:271"
+    "2026-ai.md:272"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -254444,7 +254528,7 @@
     "Baosheng Wang"
    ],
    "cited_by": [
-    "2026-ai.md:195"
+    "2026-ai.md:196"
    ],
    "cited_title": "Token Time Bomb: Evaluating JWT Implementations for Vulnerability Discovery",
    "content_gap": "",
@@ -254602,7 +254686,7 @@
     "Martin Johns"
    ],
    "cited_by": [
-    "2026-ai.md:86"
+    "2026-ai.md:87"
    ],
    "cited_title": "Are your Sites Truly Isolated? Automatically Detecting Logic Bugs in Site Isolation Implementations",
    "content_gap": "",
@@ -254968,7 +255052,7 @@
     "Baosheng Wang"
    ],
    "cited_by": [
-    "2026-ai.md:195"
+    "2026-ai.md:196"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -255083,7 +255167,7 @@
     "Martin Johns"
    ],
    "cited_by": [
-    "2026-ai.md:86"
+    "2026-ai.md:87"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -256110,7 +256194,7 @@
     "Alex Manson"
    ],
    "cited_by": [
-    "2026-ai.md:172"
+    "2026-ai.md:173"
    ],
    "cited_title": "RCE and arbitrary file write in Vitess `vtbackup` via untrusted `MANIFEST` fields",
    "content_gap": "",
@@ -256243,7 +256327,7 @@
     "Seokchan Yoon"
    ],
    "cited_by": [
-    "2026-ai.md:33"
+    "2026-ai.md:34"
    ],
    "cited_title": "Django Pre-auth Denial of Service: Multipart Base64 CPU Amplification",
    "content_gap": "",
@@ -257546,7 +257630,7 @@
     "Joyee Cheung"
    ],
    "cited_by": [
-    "2026-ai.md:157"
+    "2026-ai.md:158"
    ],
    "cited_title": "Writeup",
    "content_gap": "",
@@ -257703,7 +257787,7 @@
     "The Node.js Project"
    ],
    "cited_by": [
-    "2026-ai.md:431"
+    "2026-ai.md:432"
    ],
    "cited_title": "Wednesday, October 21, 2026 Security Releases",
    "content_gap": "",
@@ -259394,7 +259478,7 @@
     "Elad Meged"
    ],
    "cited_by": [
-    "2026-ai.md:314"
+    "2026-ai.md:315"
    ],
    "cited_title": "Coding-agent trust handoffs: shell validation, output channels and shared workspaces",
    "content_gap": "",
@@ -259734,7 +259818,7 @@
     "nullcathedral"
    ],
    "cited_by": [
-    "2026-ai.md:348"
+    "2026-ai.md:349"
    ],
    "cited_title": "Roundcube: remote-content and CSS sanitizer bypasses",
    "content_gap": "",
@@ -259888,7 +259972,7 @@
     "_NULL"
    ],
    "cited_by": [
-    "2026-ai.md:121"
+    "2026-ai.md:122"
    ],
    "cited_title": "Perfex CRM unauthenticated RCE via insecure deserialization",
    "content_gap": "",
@@ -260021,7 +260105,7 @@
     "nullcathedral"
    ],
    "cited_by": [
-    "2026-ai.md:348"
+    "2026-ai.md:349"
    ],
    "cited_title": "Three follow-up bypasses",
    "content_gap": "",
@@ -260309,7 +260393,7 @@
     "Elad Luz"
    ],
    "cited_by": [
-    "2026-ai.md:238"
+    "2026-ai.md:239"
    ],
    "cited_title": "PromptFiction: a one-click flaw that made Claude Desktop act without consent",
    "content_gap": "",
@@ -260430,7 +260514,7 @@
     "Sagi Layani"
    ],
    "cited_by": [
-    "2026-ai.md:353"
+    "2026-ai.md:354"
    ],
    "cited_title": "Cline Kanban WebSocket Hijack",
    "content_gap": "",
@@ -260577,7 +260661,7 @@
     "Elad Luz"
    ],
    "cited_by": [
-    "2026-ai.md:237"
+    "2026-ai.md:238"
    ],
    "cited_title": "Envade: One Click in VS Code, Full Shell for the Attacker",
    "content_gap": "",
@@ -260713,7 +260797,7 @@
     "Sagi Layani"
    ],
    "cited_by": [
-    "2026-ai.md:353"
+    "2026-ai.md:354"
    ],
    "cited_title": "Paperclip: agent import authorization and DNS rebinding",
    "content_gap": "",
@@ -260872,7 +260956,7 @@
   "https://oasis.security/resources/reports/cline-kanban-websocket-hijack-technical-report": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:353"
+    "2026-ai.md:354"
    ],
    "cited_title": "Cline Kanban WebSocket Hijack",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -260885,7 +260969,7 @@
   "https://oathe.ai/engineering/we-audited-1620-ai-agent-skills": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:218"
+    "2026-ai.md:219"
    ],
    "cited_title": "ClawMutiny: We Audited 1,620 OpenClaw Skills",
    "content_gap": "",
@@ -261144,7 +261228,7 @@
    ],
    "cited_by": [
     "2022.md:53",
-    "2026-ai.md:78"
+    "2026-ai.md:79"
    ],
    "cited_title": "Bypass CSP Using WordPress By Abusing Same Origin Method Execution",
    "content_gap": "faulty capture: the HTML listing the argument depends on published EMPTY (lines 138-140 are a blank html fence) with a second empty promise at line 146, and none of the three figures the prose calls for were preserved; re-acquire the article (reported 2026-08-15)",
@@ -261315,7 +261399,7 @@
   "https://offsec.almond.consulting/bypassing-apache-fop-escaping-to-reach-ghostscript.html": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:118"
+    "2026-ai.md:119"
    ],
    "cited_title": "Bypassing Apache FOP PostScript escaping to reach Ghostscript",
    "content_gap": "",
@@ -261825,7 +261909,7 @@
     "Omer Amiad"
    ],
    "cited_by": [
-    "2026-ai.md:116"
+    "2026-ai.md:117"
    ],
    "cited_title": "GatewayToHeaven: Finding a Critical Cross-Tenant Exploit in GCP's Apigee",
    "content_gap": "",
@@ -262320,10 +262404,22 @@
     }
    ]
   },
+  "https://opencode.ai/docs/skills": {
+   "also_at": [],
+   "cited_by": [
+    "docs/skills.md:101"
+   ],
+   "cited_title": "OpenCode",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://opencode.ai/docs/skills/"
+   ],
+   "steps": {}
+  },
   "https://openjdk.org/groups/vulnerability/advisories/2026-11-17": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:476"
+    "2026-ai.md:477"
    ],
    "cited_title": "OpenJDK advisory",
    "content_gap": "",
@@ -262637,7 +262733,7 @@
     "Christian Brabandt"
    ],
    "cited_by": [
-    "2026-ai.md:417"
+    "2026-ai.md:418"
    ],
    "cited_title": "Vim R Markdown: UTF-8 filter mismatch reaches shell-backed globbing",
    "content_gap": "",
@@ -262768,7 +262864,7 @@
     "Thomas GERBET"
    ],
    "cited_by": [
-    "2026-ai.md:416"
+    "2026-ai.md:417"
    ],
    "cited_title": "Coordinated Nix/Lix disclosure",
    "content_gap": "",
@@ -265249,7 +265345,7 @@
     "Elad Luz"
    ],
    "cited_by": [
-    "2026-ai.md:237"
+    "2026-ai.md:238"
    ],
    "cited_title": "Envade: A Hidden env Becomes a One-Click Remote Code Execution in VS Code (Technical Report)",
    "content_gap": "",
@@ -265351,7 +265447,7 @@
     "Elad Luz"
    ],
    "cited_by": [
-    "2026-ai.md:238"
+    "2026-ai.md:239"
    ],
    "cited_title": "PromptFiction: Hijacking Claude Desktop Through the claude:// URL Scheme (Technical Report)",
    "content_gap": "",
@@ -265450,7 +265546,7 @@
   "https://palk.sh/unauthenticated-arbitrary-code-execution-in-servicenow": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:164"
+    "2026-ai.md:165"
    ],
    "cited_title": "Independent analysis and alternate chain",
    "content_gap": "",
@@ -265851,7 +265947,7 @@
     "Oleh Konko"
    ],
    "cited_by": [
-    "2026-ai.md:414"
+    "2026-ai.md:415"
    ],
    "cited_title": "Findings and fixes",
    "content_gap": "",
@@ -265981,7 +266077,7 @@
     "Oleh Konko"
    ],
    "cited_by": [
-    "2026-ai.md:414"
+    "2026-ai.md:415"
    ],
    "cited_title": "Paperlock: testing X.509 Name Constraints across TLS validators",
    "content_gap": "",
@@ -266112,7 +266208,7 @@
     "Mukul Goyal"
    ],
    "cited_by": [
-    "2026-ai.md:55"
+    "2026-ai.md:56"
    ],
    "cited_title": "Do the Math: How We Took Over ChatGPT Accounts",
    "content_gap": "",
@@ -266413,7 +266509,7 @@
     "Jörg Schwenk"
    ],
    "cited_by": [
-    "2026-ai.md:196"
+    "2026-ai.md:197"
    ],
    "cited_title": "Tool",
    "content_gap": "",
@@ -266684,7 +266780,7 @@
     "Chazz Wolcott"
    ],
    "cited_by": [
-    "2026-ai.md:379"
+    "2026-ai.md:380"
    ],
    "cited_title": "Technical explanation",
    "content_gap": "",
@@ -266808,7 +266904,7 @@
     "Patchstack"
    ],
    "cited_by": [
-    "2026-ai.md:381"
+    "2026-ai.md:382"
    ],
    "cited_title": "Disclosure-partner technical explanation",
    "content_gap": "",
@@ -266897,7 +266993,7 @@
   "https://patchstack.com/database/wordpress/plugin/give/vulnerability/wordpress-givewp-plugin-4-16-7-1-remote-code-execution-rce-vulnerability": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:134"
+    "2026-ai.md:135"
    ],
    "cited_title": "Advisory",
    "content_gap": "",
@@ -267850,8 +267946,8 @@
   "https://paultendo.github.io/posts/confusable-vision-visual-similarity": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:67",
-    "2026-ai.md:404"
+    "2026-ai.md:68",
+    "2026-ai.md:405"
    ],
    "cited_title": "I rendered 1,418 Unicode confusable pairs across 230 fonts",
    "content_gap": "",
@@ -268960,7 +269056,7 @@
   "https://perplexity.ai/hub/blog/browsesafe-plus-plus": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:503"
+    "2026-ai.md:504"
    ],
    "cited_title": "BrowseSafe++",
    "decision": null,
@@ -269298,7 +269394,7 @@
     "Tom Van Cutsem"
    ],
    "cited_by": [
-    "2026-ai.md:96"
+    "2026-ai.md:97"
    ],
    "cited_title": "The Masks We (Think We) Wear: Privacy Threats of Browser-Extension Wallets in the Web3 Ecosystem",
    "content_gap": "",
@@ -269413,7 +269509,7 @@
     "Kassem Fawaz"
    ],
    "cited_by": [
-    "2026-ai.md:514"
+    "2026-ai.md:515"
    ],
    "cited_title": "Proceedings version",
    "content_gap": "",
@@ -269663,7 +269759,7 @@
     "PhishU"
    ],
    "cited_by": [
-    "2026-ai.md:200"
+    "2026-ai.md:201"
    ],
    "cited_title": "Vaultjacking: One Captured PIN, the Entire Google Password Manager Vault",
    "content_gap": "",
@@ -270306,7 +270402,7 @@
     "Eilon Cohen"
    ],
    "cited_by": [
-    "2026-ai.md:439"
+    "2026-ai.md:440"
    ],
    "cited_title": "Open and Shut: Remote Code Execution in opencode via MCP OAuth",
    "content_gap": "",
@@ -272855,7 +272951,7 @@
     "PortSwigger"
    ],
    "cited_by": [
-    "2026-ai.md:369"
+    "2026-ai.md:370"
    ],
    "cited_title": "Vendor release",
    "content_gap": "",
@@ -273315,7 +273411,7 @@
     "James Kettle"
    ],
    "cited_by": [
-    "2026-ai.md:42"
+    "2026-ai.md:43"
    ],
    "cited_title": "Whitepaper",
    "content_gap": "",
@@ -273669,8 +273765,8 @@
     "Masato Kinugawa"
    ],
    "cited_by": [
-    "2026-ai.md:477",
-    "2026-ai.md:80"
+    "2026-ai.md:478",
+    "2026-ai.md:81"
    ],
    "cited_title": "Achieving the impossible: XSS in innerHTML without equals",
    "content_gap": "",
@@ -274214,7 +274310,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:472"
+    "2026-ai.md:473"
    ],
    "cited_title": "Blind trust: stealing credentials through CSP",
    "content_gap": "",
@@ -275391,7 +275487,7 @@
     "James Kettle"
    ],
    "cited_by": [
-    "2026-ai.md:42"
+    "2026-ai.md:43"
    ],
    "cited_title": "Can AI do novel security research? Meet the HTTP Terminator",
    "content_gap": "",
@@ -275825,7 +275921,7 @@
     "Tobia Righi"
    ],
    "cited_by": [
-    "2026-ai.md:45"
+    "2026-ai.md:46"
    ],
    "cited_title": "CRLF-Powered Desync Attacks: Beheading HTTP Streams",
    "content_gap": "",
@@ -275994,8 +276090,8 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:84",
-    "2026-ai.md:406"
+    "2026-ai.md:85",
+    "2026-ai.md:407"
    ],
    "cited_title": "CSS: the bomb inside your inbox",
    "content_gap": "",
@@ -276533,6 +276629,105 @@
     }
    },
    "title": "DOM Clobbering strikes back"
+  },
+  "https://portswigger.net/research/dom-invader-v3": {
+   "also_at": [],
+   "authors": [
+    "Gareth Heyes"
+   ],
+   "cited_by": [
+    "2026-ai.md:528"
+   ],
+   "cited_title": "DOM Invader v3",
+   "content_gap": "",
+   "content_sha256": "ca0241d05510071d2f3f296e45fd048fa4ec1a51b208b795a2e1adc612119664",
+   "decision": {
+    "at": "2026-12-13",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "ca0241d05510071d2f3f296e45fd048fa4ec1a51b208b795a2e1adc612119664",
+    "tags": [
+     "tooling",
+     "dynamic-analysis",
+     "dom",
+     "dom-clobbering",
+     "xss",
+     "csp"
+    ],
+    "text": "The rebuilt DOM Invader adds scans for DOM clobbering, HTML attribute gadgets, URL parameters and structured response data. It also checks whether a reported client-side flow executes and reports how CSP or Trusted Types affects it, with public test pages illustrating the result states."
+   },
+   "first_seen_utc": "2026-12-13T14:20:56+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "published": "2026-12-11",
+   "publisher": "PortSwigger Research",
+   "raw_sha256": "bde934dba97be6d4992ac7b4387683073071326aa2eb4c0997132778e2994966",
+   "slug": "2026-portswigger-research-dom-invader-v3",
+   "spellings": [
+    "https://portswigger.net/research/dom-invader-v3"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "ca0241d05510071d2f3f296e45fd048fa4ec1a51b208b795a2e1adc612119664",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 22777,
+        "code_blocks": 1,
+        "headings": 23,
+        "images": 20,
+        "links": 40,
+        "name": "recall",
+        "tables": 0,
+        "words": 3018
+       },
+       {
+        "chars": 22816,
+        "code_blocks": 1,
+        "headings": 23,
+        "images": 20,
+        "links": 40,
+        "name": "raw",
+        "tables": 0,
+        "words": 3024
+       }
+      ],
+      "chosen": "raw",
+      "why": "raw kept the most code blocks and text"
+     },
+     "raw_sha256": "bde934dba97be6d4992ac7b4387683073071326aa2eb4c0997132778e2994966",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-portswigger-research-dom-invader-v3",
+     "utc": "2026-12-13T14:21:22+00:00"
+    },
+    "pdf": {
+     "bytes": 204727,
+     "file": "archived-references/pdf/2026-ai/2026-portswigger-research-dom-invader-v3.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T14:25:15+00:00"
+    },
+    "render": {
+     "chars": 24700,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-portswigger-research-dom-invader-v3.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T14:21:23+00:00"
+    }
+   },
+   "title": "DOM Invader v3"
   },
   "https://portswigger.net/research/exploiting-cors-misconfigurations-for-bitcoins-and-bounties": {
    "also_at": [],
@@ -278870,8 +279065,8 @@
     "Tom Stacey"
    ],
    "cited_by": [
-    "2026-ai.md:383",
-    "2026-ai.md:295"
+    "2026-ai.md:384",
+    "2026-ai.md:296"
    ],
    "cited_title": "HTTP/3 in Burp Suite: programmable HTTP/3 testing and race tooling",
    "content_gap": "",
@@ -279145,6 +279340,104 @@
      "url": "https://www.youtube.com/watch?v=ha6LD1-RiJU"
     }
    ]
+  },
+  "https://portswigger.net/research/hypertext-mischief-language": {
+   "also_at": [],
+   "authors": [
+    "Gareth Heyes"
+   ],
+   "cited_by": [
+    "2026-ai.md:526"
+   ],
+   "cited_title": "HyperText Mischief Language",
+   "content_gap": "",
+   "content_sha256": "f149f3f171ac1b7761a7c18cbc8a50d2e0e6c458fa62f3faebf5eb16edcaed71",
+   "decision": {
+    "at": "2026-12-13",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "f149f3f171ac1b7761a7c18cbc8a50d2e0e6c458fa62f3faebf5eb16edcaed71",
+    "tags": [
+     "xss",
+     "sanitizer-bypass",
+     "parser-differential",
+     "dom-clobbering",
+     "encoding"
+    ],
+    "text": "A comparative review of fifteen HTML sanitizers identifies parser and serializer differences that can alter how browsers interpret filtered content. The article documents cases involving DOM clobbering, entity handling, comments, foreign content and marker processing instructions, while distinguishing established techniques from new variants."
+   },
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "published": "2026-12-02",
+   "publisher": "PortSwigger Research",
+   "raw_sha256": "8132a3480c33a6e3c88714ffc76ab9f3e51b36875b456fac33518e9e68078983",
+   "slug": "2026-portswigger-research-hypertext-mischief-language",
+   "spellings": [
+    "https://portswigger.net/research/hypertext-mischief-language"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "f149f3f171ac1b7761a7c18cbc8a50d2e0e6c458fa62f3faebf5eb16edcaed71",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 16104,
+        "code_blocks": 14,
+        "headings": 17,
+        "images": 2,
+        "links": 34,
+        "name": "recall",
+        "tables": 17,
+        "words": 2042
+       },
+       {
+        "chars": 16156,
+        "code_blocks": 14,
+        "headings": 17,
+        "images": 2,
+        "links": 34,
+        "name": "raw",
+        "tables": 17,
+        "words": 2048
+       }
+      ],
+      "chosen": "raw",
+      "why": "raw kept the most code blocks and text"
+     },
+     "raw_sha256": "8132a3480c33a6e3c88714ffc76ab9f3e51b36875b456fac33518e9e68078983",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-portswigger-research-hypertext-mischief-language",
+     "utc": "2026-12-13T14:19:37+00:00"
+    },
+    "pdf": {
+     "bytes": 180483,
+     "file": "archived-references/pdf/2026-ai/2026-portswigger-research-hypertext-mischief-language.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T14:24:56+00:00"
+    },
+    "render": {
+     "chars": 18187,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-portswigger-research-hypertext-mischief-language.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T14:19:39+00:00"
+    }
+   },
+   "title": "HyperText Mischief Language"
   },
   "https://portswigger.net/research/inline-style-exfiltration": {
    "also_at": [],
@@ -280244,7 +280537,7 @@
     "Tom Stacey"
    ],
    "cited_by": [
-    "2026-ai.md:45"
+    "2026-ai.md:46"
    ],
    "cited_title": "Automation methodology",
    "content_gap": "",
@@ -280730,6 +281023,204 @@
     }
    },
    "title": "Provoking browser quirks with behavioural fuzzing"
+  },
+  "https://portswigger.net/research/pwned-as-intended": {
+   "also_at": [],
+   "authors": [
+    "Zakhar Fedotkin"
+   ],
+   "cited_by": [
+    "2026-ai.md:529"
+   ],
+   "cited_title": "Pwned as intended: weaponizing documentation at scale",
+   "content_gap": "",
+   "content_sha256": "1a47daf68829ef9d985a6cb71ae8c48901f5e6131e89b2f63c81131bd5529d0c",
+   "decision": {
+    "at": "2026-12-13",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "1a47daf68829ef9d985a6cb71ae8c48901f5e6131e89b2f63c81131bd5529d0c",
+    "tags": [
+     "tooling",
+     "header-injection",
+     "reverse-proxy",
+     "cdn",
+     "cache-poisoning",
+     "ssrf",
+     "attack-chain"
+    ],
+    "text": "A header-focused testing workflow combines parameter discovery with manual and assisted analysis of cloud and proxy behavior. Case studies trace unexpected effects across object response overrides, cache keys, internal proxy headers and edge debugging features, showing how deployed components interact across trust boundaries."
+   },
+   "first_seen_utc": "2026-12-13T14:20:56+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "published": "2026-12-12",
+   "publisher": "PortSwigger Research",
+   "raw_sha256": "ad6992a538f028f40a379fd91b8da1d073cc6faed3144ed1b34c609584f5cdad",
+   "slug": "2026-portswigger-research-pwned-as-intended-weaponizing-documentation-scale",
+   "spellings": [
+    "https://portswigger.net/research/pwned-as-intended"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "1a47daf68829ef9d985a6cb71ae8c48901f5e6131e89b2f63c81131bd5529d0c",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 23597,
+        "code_blocks": 3,
+        "headings": 16,
+        "images": 5,
+        "links": 25,
+        "name": "recall",
+        "tables": 0,
+        "words": 3145
+       },
+       {
+        "chars": 23675,
+        "code_blocks": 3,
+        "headings": 16,
+        "images": 5,
+        "links": 25,
+        "name": "raw",
+        "tables": 0,
+        "words": 3155
+       }
+      ],
+      "chosen": "raw",
+      "why": "raw kept the most code blocks and text"
+     },
+     "raw_sha256": "ad6992a538f028f40a379fd91b8da1d073cc6faed3144ed1b34c609584f5cdad",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-portswigger-research-pwned-as-intended-weaponizing-documentation-scale",
+     "utc": "2026-12-13T14:21:48+00:00"
+    },
+    "pdf": {
+     "bytes": 173725,
+     "file": "archived-references/pdf/2026-ai/2026-portswigger-research-pwned-as-intended-weaponizing-documentation-scale.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T14:25:25+00:00"
+    },
+    "render": {
+     "chars": 25781,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-portswigger-research-pwned-as-intended-weaponizing-documentation-scale.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T14:21:49+00:00"
+    }
+   },
+   "title": "Pwned as intended: weaponizing documentation at scale"
+  },
+  "https://portswigger.net/research/racing-past-https-first": {
+   "also_at": [],
+   "authors": [
+    "Gareth Heyes"
+   ],
+   "cited_by": [
+    "2026-ai.md:527"
+   ],
+   "cited_title": "Racing past HTTPS-First",
+   "content_gap": "",
+   "content_sha256": "58830ac1892dff315b72573768f2a593a9d34744423511c338fe150e4b021408",
+   "decision": {
+    "at": "2026-12-11",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "58830ac1892dff315b72573768f2a593a9d34744423511c338fe150e4b021408",
+    "tags": [
+     "browser",
+     "https",
+     "tls",
+     "timing-attack",
+     "case-study"
+    ],
+    "text": "Chrome's HTTPS upgrade interceptor and navigation throttle consult different navigation state. A timing overlap can therefore allow a top-level HTTP load without the expected warning after an earlier failed upgrade; the article traces the checks and demonstrates the outcome in a browser lab."
+   },
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "grade": "research",
+   "kind": "article",
+   "licence": "unknown",
+   "published": "2026-12-08",
+   "publisher": "PortSwigger Research",
+   "raw_sha256": "875ecb60cce24188864412f58ae53ce55f4aa410eff11b4c06d0b4cd259c0ca2",
+   "slug": "2026-portswigger-research-racing-past-https-first",
+   "spellings": [
+    "https://portswigger.net/research/racing-past-https-first"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "58830ac1892dff315b72573768f2a593a9d34744423511c338fe150e4b021408",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 7123,
+        "code_blocks": 3,
+        "headings": 7,
+        "images": 2,
+        "links": 9,
+        "name": "recall",
+        "tables": 0,
+        "words": 878
+       },
+       {
+        "chars": 7171,
+        "code_blocks": 3,
+        "headings": 7,
+        "images": 2,
+        "links": 9,
+        "name": "raw",
+        "tables": 0,
+        "words": 884
+       }
+      ],
+      "chosen": "raw",
+      "why": "raw kept the most code blocks and text"
+     },
+     "raw_sha256": "875ecb60cce24188864412f58ae53ce55f4aa410eff11b4c06d0b4cd259c0ca2",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-portswigger-research-racing-past-https-first",
+     "utc": "2026-12-11T12:48:15+00:00"
+    },
+    "pdf": {
+     "bytes": 107323,
+     "file": "archived-references/pdf/2026-ai/2026-portswigger-research-racing-past-https-first.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T14:25:05+00:00"
+    },
+    "render": {
+     "chars": 9175,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-portswigger-research-racing-past-https-first.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-11T12:48:17+00:00"
+    }
+   },
+   "title": "Racing past HTTPS-First"
   },
   "https://portswigger.net/research/redefining-impossible-xss-without-arbitrary-javascript": {
    "also_at": [],
@@ -281239,7 +281730,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:421"
+    "2026-ai.md:422"
    ],
    "cited_title": "Scalable Vector Grief",
    "content_gap": "",
@@ -281940,7 +282431,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:406"
+    "2026-ai.md:407"
    ],
    "cited_title": "Smashing the token limit with overlapping fragments",
    "content_gap": "",
@@ -282864,6 +283355,32 @@
    },
    "title": "The single-packet attack: making remote race-conditions 'local'"
   },
+  "https://portswigger.net/research/top-10-web-hacking-techniques": {
+   "also_at": [],
+   "cited_by": [
+    ".github/ISSUE_TEMPLATE/01-submit-research.yml:12",
+    "CONTRIBUTING.md:33",
+    "docs/publisher-first.md:5"
+   ],
+   "cited_title": "Official Top 10 process",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://portswigger.net/research/top-10-web-hacking-techniques"
+   ],
+   "steps": {}
+  },
+  "https://portswigger.net/research/top-10-web-hacking-techniques-of-2017": {
+   "also_at": [],
+   "cited_by": [
+    "docs/publisher-first.md:54"
+   ],
+   "cited_title": "2016/17",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://portswigger.net/research/top-10-web-hacking-techniques-of-2017"
+   ],
+   "steps": {}
+  },
   "https://portswigger.net/research/top-10-web-hacking-techniques-of-2017-nominations-open": {
    "also_at": [],
    "authors": [
@@ -283003,6 +283520,42 @@
     }
    },
    "title": "Top 10 Web Hacking Techniques of 2017"
+  },
+  "https://portswigger.net/research/top-10-web-hacking-techniques-of-2019": {
+   "also_at": [],
+   "cited_by": [
+    "docs/publisher-first.md:57"
+   ],
+   "cited_title": "2019",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://portswigger.net/research/top-10-web-hacking-techniques-of-2019"
+   ],
+   "steps": {}
+  },
+  "https://portswigger.net/research/top-10-web-hacking-techniques-of-2024": {
+   "also_at": [],
+   "cited_by": [
+    "docs/publisher-first.md:60"
+   ],
+   "cited_title": "2024",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://portswigger.net/research/top-10-web-hacking-techniques-of-2024"
+   ],
+   "steps": {}
+  },
+  "https://portswigger.net/research/top-10-web-hacking-techniques-of-2025": {
+   "also_at": [],
+   "cited_by": [
+    "docs/publisher-first.md:63"
+   ],
+   "cited_title": "2025",
+   "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "spellings": [
+    "https://portswigger.net/research/top-10-web-hacking-techniques-of-2025"
+   ],
+   "steps": {}
   },
   "https://portswigger.net/research/turbo-intruder-embracing-the-billion-request-attack": {
    "also_at": [],
@@ -283356,7 +283909,7 @@
    ],
    "cited_by": [
     "2020.md:21",
-    "2026-ai.md:37"
+    "2026-ai.md:38"
    ],
    "cited_title": "Web Cache Entanglement: Novel Pathways to Poisoning",
    "content_gap": "",
@@ -283557,7 +284110,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:83"
+    "2026-ai.md:84"
    ],
    "cited_title": "What's in a tag name? JavaScript, apparently",
    "content_gap": "",
@@ -284412,7 +284965,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:502"
+    "2026-ai.md:503"
    ],
    "cited_title": "CVE-2026-6460: PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code",
    "content_gap": "",
@@ -285036,7 +285589,7 @@
   "https://pretalx.com/bsidesluxembourg-2026/talk/WDFHHV": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:326"
+    "2026-ai.md:327"
    ],
    "cited_title": "CFITSIO BSides Luxembourg presentation",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -286935,7 +287488,7 @@
     "Samuel Groß"
    ],
    "cited_by": [
-    "2026-ai.md:466"
+    "2026-ai.md:467"
    ],
    "cited_title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
    "content_gap": "",
@@ -287337,7 +287890,7 @@
     "Rachel Rabin"
    ],
    "cited_by": [
-    "2026-ai.md:351"
+    "2026-ai.md:352"
    ],
    "cited_title": "OAuth Client ID Spoofing: Why Fake Client IDs Are Gaining Traction for Stealthy Enumeration",
    "content_gap": "",
@@ -287702,7 +288255,7 @@
   "https://ptswarm.com/blog/attack-arithmetic-how-an-integer-overflow-in-postgresql-libpq-leads-to-denial-of-service": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:325"
+    "2026-ai.md:326"
    ],
    "cited_title": "Attack arithmetic: integer overflow in PostgreSQL libpq",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -288363,7 +288916,7 @@
   "https://purpleshift.io/articles/2026-04-21-openclaw": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:225"
+    "2026-ai.md:226"
    ],
    "cited_title": "Attacks via OpenClaw: when your LLM can make RCE",
    "content_gap": "",
@@ -288517,7 +289070,7 @@
     "PWNAI Research"
    ],
    "cited_by": [
-    "2026-ai.md:379"
+    "2026-ai.md:380"
    ],
    "cited_title": "Click2Shell: theme-selector injection and preactivation code execution in WordPress",
    "content_gap": "",
@@ -288612,7 +289165,7 @@
     "PWNAI Research"
    ],
    "cited_by": [
-    "2026-ai.md:125"
+    "2026-ai.md:126"
    ],
    "cited_title": "ImageMagick: From Arbitrary File Read to RCE In Every Policy",
    "content_gap": "",
@@ -288747,7 +289300,7 @@
     "Paulos Yibelo"
    ],
    "cited_by": [
-    "2026-ai.md:413"
+    "2026-ai.md:414"
    ],
    "cited_title": "PwnEscape: deferred checksum writes and IPv4 header mutation",
    "content_gap": "",
@@ -288922,7 +289475,7 @@
     "Nigusu Kasahun"
    ],
    "cited_by": [
-    "2026-ai.md:78"
+    "2026-ai.md:79"
    ],
    "cited_title": "XSS2Shell: WordPress Preauth XSS to RCE Chain (CVE-2026-64638)",
    "content_gap": "",
@@ -289024,7 +289577,7 @@
     "0xbigshaq"
    ],
    "cited_by": [
-    "2026-ai.md:298"
+    "2026-ai.md:299"
    ],
    "cited_title": "apatchy: in-process fuzzing for Apache HTTPD modules",
    "content_gap": "",
@@ -290100,7 +290653,7 @@
     "Martino Spagnuolo"
    ],
    "cited_by": [
-    "2026-ai.md:345"
+    "2026-ai.md:346"
    ],
    "cited_title": "The Forgotten Bug: How a Node.js Core Design Flaw Enables HTTP Request Splitting",
    "content_gap": "",
@@ -290277,7 +290830,7 @@
     "@Martino Spagnuolo"
    ],
    "cited_by": [
-    "2026-ai.md:35"
+    "2026-ai.md:36"
    ],
    "cited_title": "HAProxy HTTP/3 → HTTP/1 Desync: Cross-Protocol Smuggling via a Standalone QUIC FIN (CVE-2026-33555)",
    "content_gap": "",
@@ -290441,7 +290994,7 @@
     "Martino Spagnuolo"
    ],
    "cited_by": [
-    "2026-ai.md:107"
+    "2026-ai.md:108"
    ],
    "cited_title": "CVE-2026-108082: Symfony ReDoS. One request. Seconds of CPU",
    "content_gap": "",
@@ -291256,7 +291809,7 @@
     "Stephen Fewer"
    ],
    "cited_by": [
-    "2026-ai.md:481"
+    "2026-ai.md:482"
    ],
    "cited_title": "Rapid7 discloses a critical vulnerability affecting NGINX HTTP/2 that can lead to remote code execution",
    "content_gap": "",
@@ -291389,7 +291942,7 @@
     "Jonah Burgess (CryptoCat)"
    ],
    "cited_by": [
-    "2026-ai.md:497"
+    "2026-ai.md:498"
    ],
    "cited_title": "From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)",
    "content_gap": "",
@@ -291930,7 +292483,7 @@
     "Orange Tsai"
    ],
    "cited_by": [
-    "2026-ai.md:422"
+    "2026-ai.md:423"
    ],
    "cited_title": "The Last Proof of Human Craft (Slides)",
    "content_gap": "",
@@ -292065,7 +292618,7 @@
     "M. Hirani"
    ],
    "cited_by": [
-    "2026-ai.md:222"
+    "2026-ai.md:223"
    ],
    "cited_title": "Technical analysis",
    "content_gap": "",
@@ -292195,7 +292748,7 @@
   "https://rcesecurity.com/2026/02/when-audits-fail-from-pre-auth-ssrf-to-rce-in-trufusion-enterprise": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:120"
+    "2026-ai.md:121"
    ],
    "cited_title": "When Audits Fail Part 2: From Pre-Auth SSRF to RCE in TRUfusion Enterprise",
    "content_gap": "",
@@ -292765,7 +293318,7 @@
    ],
    "browser_dom_sha256": "7a641798c6bf30d102a433c841847cfba49d9ffc0049b4a1376645645d81d183",
    "cited_by": [
-    "2026-ai.md:129"
+    "2026-ai.md:130"
    ],
    "cited_title": "ReactGhost: A Study in Flight Protocol Trust Boundaries",
    "content_gap": "",
@@ -293341,7 +293894,7 @@
     "Alexey Bukhteyev"
    ],
    "cited_by": [
-    "2026-ai.md:454"
+    "2026-ai.md:455"
    ],
    "cited_title": "ChatGPT Lockdown Mode Bypass: Phishing, Malware Delivery, and Silent Data Exfiltration",
    "content_gap": "",
@@ -293533,7 +294086,7 @@
     "Alexey Bukhteyev"
    ],
    "cited_by": [
-    "2026-ai.md:392"
+    "2026-ai.md:393"
    ],
    "cited_title": "The Shared Clipboard Inside the Sandbox: Cross-Account Data Leakage in ChatGPT",
    "content_gap": "",
@@ -293731,7 +294284,7 @@
     "Yarden Porat"
    ],
    "cited_by": [
-    "2026-ai.md:254"
+    "2026-ai.md:255"
    ],
    "cited_title": "When Agentic Glue Melts: Exploiting Cloudflare Code Mode and Workers",
    "content_gap": "",
@@ -293985,7 +294538,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:206"
+    "2026-ai.md:207"
    ],
    "cited_title": "When LLM Gateways Go Wrong: Findings from LiteLLM",
    "content_gap": "",
@@ -294770,7 +295323,7 @@
     "Yair Benamou"
    ],
    "cited_by": [
-    "2026-ai.md:441"
+    "2026-ai.md:442"
    ],
    "cited_title": "Beyond testmetest: Native Addon Camouflage and 42 Armed GitHub Repositories Reveal a Hidden npm Publisher",
    "content_gap": "",
@@ -295001,7 +295554,7 @@
     "Ofri Ouzan"
    ],
    "cited_by": [
-    "2026-ai.md:431"
+    "2026-ai.md:432"
    ],
    "cited_title": "Brotli2Shell: Beyond Node(2Shell) and HTTP(2Shell)",
    "content_gap": "",
@@ -295210,7 +295763,7 @@
     "Afek Berger"
    ],
    "cited_by": [
-    "2026-ai.md:450"
+    "2026-ai.md:451"
    ],
    "cited_title": "Byte Debt (CVE-2026-102479): From an HTTP Header Typo to Cross-User Session Fixation",
    "content_gap": "",
@@ -295393,7 +295946,7 @@
     "Christoph Kerschbaumer"
    ],
    "cited_by": [
-    "2026-ai.md:513"
+    "2026-ai.md:514"
    ],
    "cited_title": "Large-Scale Measurement and Real-World Mitigation of Web Browser Fingerprinting in the Wild",
    "content_gap": "",
@@ -297554,7 +298107,7 @@
     "Robert Ressl"
    ],
    "cited_by": [
-    "2026-ai.md:380"
+    "2026-ai.md:381"
    ],
    "cited_title": "CVE-2026-87902: WordPress file inclusion and conditional code execution",
    "content_gap": "",
@@ -299733,7 +300286,7 @@
     "Dylan Hadfield-Menell"
    ],
    "cited_by": [
-    "2026-ai.md:255"
+    "2026-ai.md:256"
    ],
    "cited_title": "Prompt Injection as Role Confusion (CoT Forgery)",
    "content_gap": "",
@@ -300214,7 +300767,7 @@
     "SafeDep Team"
    ],
    "cited_by": [
-    "2026-ai.md:429"
+    "2026-ai.md:430"
    ],
    "cited_title": "eMudhra CA Key Compromise: Response Guide for Developers",
    "content_gap": "",
@@ -300432,7 +300985,7 @@
     "SafeDep Team"
    ],
    "cited_by": [
-    "2026-ai.md:283"
+    "2026-ai.md:284"
    ],
    "cited_title": "MemTensor npm and PyPI Packages Hit by a Go Worm",
    "content_gap": "",
@@ -300589,7 +301142,7 @@
     "SafeDep Team"
    ],
    "cited_by": [
-    "2026-ai.md:283"
+    "2026-ai.md:284"
    ],
    "cited_title": "Loader and implant analysis",
    "content_gap": "",
@@ -300740,7 +301293,7 @@
     "Kunal Singh"
    ],
    "cited_by": [
-    "2026-ai.md:441"
+    "2026-ai.md:442"
    ],
    "cited_title": "testmetest npm Packages Carry a Miasma-Family Worm",
    "content_gap": "",
@@ -303722,7 +304275,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:103"
+    "2026-ai.md:104"
    ],
    "cited_title": "BlockStrap: Magento and Adobe Commerce RCE",
    "content_gap": "",
@@ -306123,7 +306676,7 @@
     "Pascal Schärli"
    ],
    "cited_by": [
-    "2026-ai.md:178"
+    "2026-ai.md:179"
    ],
    "cited_title": "Post-Quantum Crypto Won't Fix Your Architecture",
    "content_gap": "",
@@ -306263,7 +306816,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:178"
+    "2026-ai.md:179"
    ],
    "cited_title": "Internxt disclosure details",
    "content_gap": "",
@@ -307363,7 +307916,7 @@
     "Scott Helme"
    ],
    "cited_by": [
-    "2026-ai.md:429"
+    "2026-ai.md:430"
    ],
    "cited_title": "Eight bits of trust: eMudhra’s CA keys cracked in milliseconds",
    "content_gap": "",
@@ -308175,7 +308728,7 @@
     "Timo Longin"
    ],
    "cited_by": [
-    "2026-ai.md:34"
+    "2026-ai.md:35"
    ],
    "cited_title": "From: anyone@icloud.com - Spoofing Arbitrary Apple iCloud Identities",
    "content_gap": "",
@@ -309067,7 +309620,7 @@
     "Patrick Pongratz"
    ],
    "cited_by": [
-    "2026-ai.md:299"
+    "2026-ai.md:300"
    ],
    "cited_title": "NTLM-Relaying in 2026",
    "content_gap": "",
@@ -314518,7 +315071,7 @@
     "Yariv Tal"
    ],
    "cited_by": [
-    "2026-ai.md:362"
+    "2026-ai.md:363"
    ],
    "cited_title": "The API Made Me Do It: Do Bad APIs Lead AI to Generate Vulnerable Code?",
    "content_gap": "",
@@ -319737,7 +320290,7 @@
     "Nick Frichette"
    ],
    "cited_by": [
-    "2026-ai.md:338"
+    "2026-ai.md:339"
    ],
    "cited_title": "Before the first prompt: Code execution paths in trusted coding-agent projects",
    "content_gap": "",
@@ -319920,7 +320473,7 @@
     "Seth Art"
    ],
    "cited_by": [
-    "2026-ai.md:398"
+    "2026-ai.md:399"
    ],
    "cited_title": "Introducing pathrunner: An AWS privilege escalation framework",
    "content_gap": "",
@@ -320122,7 +320675,7 @@
     "Feras Al-Kassar"
    ],
    "cited_by": [
-    "2026-ai.md:205"
+    "2026-ai.md:206"
    ],
    "cited_title": "Jev as a judge: How counterfeit policy steers Jev",
    "content_gap": "",
@@ -320289,7 +320842,7 @@
     "Christophe Tafani-Dereeper"
    ],
    "cited_by": [
-    "2026-ai.md:387"
+    "2026-ai.md:388"
    ],
    "cited_title": "OpenCode upgrade RCE: text/plain JSON, top-level navigation and package-install targets",
    "content_gap": "",
@@ -324068,7 +324621,7 @@
     "Simon Koeck"
    ],
    "cited_by": [
-    "2026-ai.md:106"
+    "2026-ai.md:107"
    ],
    "cited_title": "How I Found a $90,000 Remote Code Execution Vulnerability in Google",
    "content_gap": "",
@@ -324181,7 +324734,7 @@
     "Simon Koeck"
    ],
    "cited_by": [
-    "2026-ai.md:110"
+    "2026-ai.md:111"
    ],
    "cited_title": "CVE-2026-23870: A Single POST Freezes Any Next.js Server",
    "content_gap": "",
@@ -328404,7 +328957,7 @@
     "Adam Kues"
    ],
    "cited_by": [
-    "2026-ai.md:151"
+    "2026-ai.md:152"
    ],
    "cited_title": "Almost Impossible: Java Deserialization Through Broken Crypto in OpenText Directory Services",
    "content_gap": "",
@@ -328499,7 +329052,7 @@
     "Dylan Pindur"
    ],
    "cited_by": [
-    "2026-ai.md:347"
+    "2026-ai.md:348"
    ],
    "cited_title": "CargoWise WebTracker — The Keys Were in the Cargo",
    "content_gap": "",
@@ -328707,7 +329260,7 @@
     "Adam Kues"
    ],
    "cited_by": [
-    "2026-ai.md:346"
+    "2026-ai.md:347"
    ],
    "cited_title": "Ghosts of Encryption Past: Salesforce Marketing Cloud / ExactTarget",
    "content_gap": "",
@@ -328921,7 +329474,7 @@
     "Adam Kues"
    ],
    "cited_by": [
-    "2026-ai.md:317"
+    "2026-ai.md:318"
    ],
    "cited_title": "cPanel file read through SMTP-created paths and CalDAV parser collisions",
    "content_gap": "",
@@ -329117,7 +329670,7 @@
     "@searchlightsec"
    ],
    "cited_by": [
-    "2026-ai.md:164"
+    "2026-ai.md:165"
    ],
    "cited_title": "Smashing the ServiceNow Sandbox – Pre-Authentication RCE",
    "content_gap": "faulty capture: result screenshot after \"validate unsandboxed execution\" and before \"Success!\" is absent from Markdown and PDF page 9; preserve source figure 6a7b7338f4235f9cc7add5fc_gapZE3mEwu1OGeT526Okqbtg.png and regenerate the PDF (reported 2026-11-07)",
@@ -329264,7 +329817,7 @@
     "@searchlightsec"
    ],
    "cited_by": [
-    "2026-ai.md:85"
+    "2026-ai.md:86"
    ],
    "cited_title": "Two Bypasses for Chrome's Sanitizer API",
    "content_gap": "",
@@ -329410,7 +329963,7 @@
     "@searchlightsec"
    ],
    "cited_by": [
-    "2026-ai.md:163"
+    "2026-ai.md:164"
    ],
    "cited_title": "wp2shell: Pre-Authentication RCE in WordPress Core",
    "content_gap": "",
@@ -329544,7 +330097,7 @@
     "Kevin Gervot"
    ],
    "cited_by": [
-    "2026-ai.md:408"
+    "2026-ai.md:409"
    ],
    "cited_title": "A JPEG, a Race, and a Ghost: Breaking Discourse's Image Pipeline",
    "content_gap": "",
@@ -329759,7 +330312,7 @@
     "Adam Kues"
    ],
    "cited_by": [
-    "2026-ai.md:445"
+    "2026-ai.md:446"
    ],
    "cited_title": "Cache Me If You Can: XSS in Cloudflare's /cdn-cgi/image/",
    "content_sha256": "9af9d54c27d884a2dde496f32bf3b6b9a2f296511f96b4872846ded44e3e52fc",
@@ -330007,7 +330560,7 @@
     "Adam Kues"
    ],
    "cited_by": [
-    "2026-ai.md:163"
+    "2026-ai.md:164"
    ],
    "cited_title": "Exploit brokers pay $500,000 for a WordPress RCE. I found one with GPT5.6 Sol Ultra and $25",
    "content_gap": "",
@@ -330172,7 +330725,7 @@
     "Adam Kues"
    ],
    "cited_by": [
-    "2026-ai.md:483"
+    "2026-ai.md:484"
    ],
    "cited_title": "Fail2Install: Turning System Limits into Pre-Auth RCE in Drupal",
    "content_gap": "",
@@ -330403,7 +330956,7 @@
     "Dylan Pindur"
    ],
    "cited_by": [
-    "2026-ai.md:412"
+    "2026-ai.md:413"
    ],
    "cited_title": "Finding Critical Bugs in Adobe Experience Manager",
    "content_gap": "",
@@ -330573,7 +331126,7 @@
     "Kevin Gervot"
    ],
    "cited_by": [
-    "2026-ai.md:403"
+    "2026-ai.md:404"
    ],
    "cited_title": "High Fidelity Detection Mechanism for php2shell (CVE-2026-109618 and CVE-2026-109619)",
    "content_gap": "",
@@ -330743,7 +331296,7 @@
     "Patrik Grobshäuser"
    ],
    "cited_by": [
-    "2026-ai.md:295"
+    "2026-ai.md:296"
    ],
    "cited_title": "How practical is 100k requests per second? Introducing h3fuzz",
    "content_gap": "",
@@ -331012,7 +331565,7 @@
     "Tomais Williamson"
    ],
    "cited_by": [
-    "2026-ai.md:334"
+    "2026-ai.md:335"
    ],
    "cited_title": "Keys to the Kingdom: Anonymous SQL Injection in Drupal Core (CVE-2026-9082)",
    "content_gap": "",
@@ -331180,7 +331733,7 @@
     "Dylan Pindur"
    ],
    "cited_by": [
-    "2026-ai.md:412"
+    "2026-ai.md:413"
    ],
    "cited_title": "More Critical Bugs in Adobe Experience Manager: Pre-Auth RCE",
    "content_gap": "",
@@ -331317,7 +331870,7 @@
     "Adam Kues"
    ],
    "cited_by": [
-    "2026-ai.md:153"
+    "2026-ai.md:154"
    ],
    "cited_title": "Out of Bounds, Out of Sandbox: RCE in Go JavaScript Engine",
    "content_gap": "",
@@ -337413,7 +337966,7 @@
    "cited_by": [
     "2023.md:59",
     "2023.md:42",
-    "2026-ai.md:76"
+    "2026-ai.md:77"
    ],
    "cited_title": "Code Vulnerabilities Put Proton Mails at Risk",
    "commit": "",
@@ -338523,7 +339076,7 @@
     "Yaniv Nizry"
    ],
    "cited_by": [
-    "2026-ai.md:335"
+    "2026-ai.md:336"
    ],
    "cited_title": "Hidden security risks in Jupyter notebooks",
    "content_gap": "",
@@ -346633,7 +347186,7 @@
   "https://speakerdeck.com/masatokinugawa/shibuya-dot-xss-techtalk-number-13?slide=41": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:349"
+    "2026-ai.md:350"
    ],
    "cited_title": "Shadow DOM CSS leakage background",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -349128,7 +349681,7 @@
    "authors": [],
    "browser_dom_sha256": "f9677db7733fd242d212495178b88d342678aa3cc13a57fef5cf28b0491a384d",
    "cited_by": [
-    "2026-ai.md:56"
+    "2026-ai.md:57"
    ],
    "cited_title": "LG webOS sync-demo Preauth RCE",
    "content_gap": "",
@@ -349225,7 +349778,7 @@
     "Aloïs Colléaux-Le Chêne"
    ],
    "cited_by": [
-    "2026-ai.md:176"
+    "2026-ai.md:177"
    ],
    "cited_title": "One Ticket to Rule Them All: Authorization and Authentication in SAP",
    "content_gap": "",
@@ -349758,7 +350311,7 @@
     "Shreyas Penkar"
    ],
    "cited_by": [
-    "2026-ai.md:302"
+    "2026-ai.md:303"
    ],
    "cited_title": "Three Bugs Walk Into a PDF: Prototype Pollution, Served Cold",
    "content_gap": "",
@@ -349930,7 +350483,7 @@
     "Bruce Chen"
    ],
    "cited_by": [
-    "2026-ai.md:240"
+    "2026-ai.md:241"
    ],
    "cited_title": "Race Against The Patch: Four Exploit Chains in LiteLLM",
    "content_gap": "",
@@ -350696,7 +351249,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:277"
+    "2026-ai.md:278"
    ],
    "cited_title": "SubQuery Ecosystem Compromise: Hidden Credential Theft and Backdoors",
    "content_gap": "",
@@ -352946,7 +353499,7 @@
     "Ben Stock"
    ],
    "cited_by": [
-    "2026-ai.md:198"
+    "2026-ai.md:199"
    ],
    "cited_title": "LeakyLinks: Measuring the Security and Privacy Risks of URL Scanning Services",
    "content_gap": "",
@@ -354279,7 +354832,7 @@
     "Nikita Sveshnikov"
    ],
    "cited_by": [
-    "2026-ai.md:325"
+    "2026-ai.md:326"
    ],
    "cited_title": "Hack the Elephant One Bite at a Time: NUL byte SQL Injection in pdo_firebird",
    "content_gap": "",
@@ -355128,7 +355681,7 @@
     "@Psych0tr1a"
    ],
    "cited_by": [
-    "2026-ai.md:95"
+    "2026-ai.md:96"
    ],
    "cited_title": "The Click that shouldn't have worked: RCE via clickjacking in Internet Explorer",
    "content_gap": "",
@@ -355650,7 +356203,7 @@
     "Hugo Vincent"
    ],
    "cited_by": [
-    "2026-ai.md:285"
+    "2026-ai.md:286"
    ],
    "cited_title": "Caught in the Octopus Trap: Unauthenticated RCE in Argo CD",
    "content_gap": "",
@@ -355751,7 +356304,7 @@
     "Paul Barbé"
    ],
    "cited_by": [
-    "2026-ai.md:327"
+    "2026-ai.md:328"
    ],
    "cited_title": "Charting your way in: Helm template injection",
    "content_gap": "",
@@ -355920,7 +356473,7 @@
     "Léo Desmonts"
    ],
    "cited_by": [
-    "2026-ai.md:364"
+    "2026-ai.md:365"
    ],
    "cited_title": "KYC age-verification bypass: generative video and browser liveness-integration testing",
    "content_gap": "",
@@ -357194,7 +357747,7 @@
     "Aloïs Colléaux-Le Chêne"
    ],
    "cited_by": [
-    "2026-ai.md:176"
+    "2026-ai.md:177"
    ],
    "cited_title": "One Ticket to Rule Them All: Authentication and Authorization in SAP (Slides)",
    "content_gap": "",
@@ -357471,8 +358024,8 @@
     "Marcio Almeida"
    ],
    "cited_by": [
-    "2026-ai.md:141",
-    "2026-ai.md:446"
+    "2026-ai.md:142",
+    "2026-ai.md:447"
    ],
    "cited_title": "From Padding Oracle to Shell: Unauthenticated RCE in Telerik UI for ASP.NET AJAX",
    "content_gap": "faulty capture: fifteen explanatory SVG figures were refused by the current image-preservation route; preserve figures through an approved inert conversion and regenerate the PDF (reported 2026-09-18)",
@@ -357666,7 +358219,7 @@
     "Marcio Almeida"
    ],
    "cited_by": [
-    "2026-ai.md:446"
+    "2026-ai.md:447"
    ],
    "cited_title": "From Arbitrary File Read to Shell: Yet Another RCE in Telerik",
    "content_sha256": "1bde154969c48e0972bd29d4496fecb059e4ad76035cb56c9aa8b77c54648522",
@@ -358655,7 +359208,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:446"
+    "2026-ai.md:447"
    ],
    "cited_title": "Critical Security Bulletin - RadImageEditor and RadEditor CVE-2026-18672 and CVE-2026-19219 (2026 Q3)",
    "content_gap": "",
@@ -358817,7 +359370,7 @@
     "Moshe Bernstein"
    ],
    "cited_by": [
-    "2026-ai.md:101"
+    "2026-ai.md:102"
    ],
    "cited_title": "GCP Apigee Space and Environment Isolation Bypass Using Internal Services",
    "content_gap": "",
@@ -358955,7 +359508,7 @@
   "https://tenetsecurity.ai/blog/agentjacking-coding-agents-with-fake-sentry-errors": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:260"
+    "2026-ai.md:261"
    ],
    "cited_title": "Agentjacking",
    "commit": "",
@@ -365365,7 +365918,7 @@
     "Tom Stacey"
    ],
    "cited_by": [
-    "2026-ai.md:45"
+    "2026-ai.md:46"
    ],
    "cited_title": "Author's post",
    "content_gap": "faulty capture: the capture is the pre-talk teaser and Black Hat abstract, not the write-up - 1,902 characters with no case studies, payloads or code; a live re-fetch on 2026-08-15 returned byte-identical bytes (raw_sha256 unchanged), so the author has not published the write-up at this URL - watch the post, and meanwhile the research is archived from the PortSwigger article and the Black Hat slides cited alongside it (reported 2026-08-15)",
@@ -365645,7 +366198,7 @@
     "Alex Aguiar"
    ],
    "cited_by": [
-    "2026-ai.md:302"
+    "2026-ai.md:303"
    ],
    "cited_title": "Adobe Acrobat Reader CVE: Active exploitation via prototype pollution",
    "content_gap": "",
@@ -369371,7 +369924,7 @@
   "https://tokay0.com/posts/millions-of-shark-vacuums-vulnerable-to-rce.html": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:301"
+    "2026-ai.md:302"
    ],
    "cited_title": "No Shark is Safe: Millions of Shark Vacuums are Vulnerable to RCE",
    "content_gap": "",
@@ -369881,7 +370434,7 @@
     "Selena Zhang"
    ],
    "cited_by": [
-    "2026-ai.md:405"
+    "2026-ai.md:406"
    ],
    "cited_title": "Earlier core discovery",
    "content_gap": "",
@@ -370007,7 +370560,7 @@
     "Laura Ruis"
    ],
    "cited_by": [
-    "2026-ai.md:405"
+    "2026-ai.md:406"
    ],
    "cited_title": "North American and archive-service evidence",
    "content_gap": "",
@@ -370631,7 +371184,7 @@
     "Jun Sheng Shi"
    ],
    "cited_by": [
-    "2026-ai.md:354"
+    "2026-ai.md:355"
    ],
    "cited_title": "Slides",
    "content_gap": "",
@@ -370874,7 +371427,7 @@
     "Jun Sheng Shi"
    ],
    "cited_by": [
-    "2026-ai.md:354"
+    "2026-ai.md:355"
    ],
    "cited_title": "Nested APP Authentication — Undocumented Risk and Conditional Access Bypass",
    "content_gap": "",
@@ -372017,7 +372570,7 @@
     "Luke Marshall"
    ],
    "cited_by": [
-    "2026-ai.md:373"
+    "2026-ai.md:374"
    ],
    "cited_title": "API Keys Leaking in PNG Metadata of AI Images",
    "content_gap": "",
@@ -372229,7 +372782,7 @@
     "Joe Leon"
    ],
    "cited_by": [
-    "2026-ai.md:182"
+    "2026-ai.md:183"
    ],
    "cited_title": "Google API Keys Weren't Secrets. But then Gemini Changed the Rules",
    "content_gap": "",
@@ -372815,7 +373368,7 @@
     "Luke Marshall"
    ],
    "cited_by": [
-    "2026-ai.md:341"
+    "2026-ai.md:342"
    ],
    "cited_title": "Securing the Supply Chain: Cache Vulnerability in RubyGems",
    "content_gap": "",
@@ -373054,7 +373607,7 @@
     "Ben Zimmermann"
    ],
    "cited_by": [
-    "2026-ai.md:281"
+    "2026-ai.md:282"
    ],
    "cited_title": "Thousands of Live Secrets Found Across Four Cloud Development Environments",
    "content_gap": "",
@@ -373239,7 +373792,7 @@
     "Robert Vähhi"
    ],
    "cited_by": [
-    "2026-ai.md:60"
+    "2026-ai.md:61"
    ],
    "cited_title": "Divergence: formatting a script can turn it into a different program, across 37+ JavaScript processors",
    "content_gap": "",
@@ -373527,7 +374080,7 @@
   "https://turtlesec.io/blog/posts/crlf-powered-desync-attacks": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:45"
+    "2026-ai.md:46"
    ],
    "cited_title": "Coauthor's version",
    "first_seen_utc": "2026-09-13T23:26:55+00:00",
@@ -374455,7 +375008,7 @@
   "https://unit42.paloaltonetworks.com/passwordless-authentication": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:305"
+    "2026-ai.md:306"
    ],
    "cited_title": "Passwordless authentication, part 2",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -374471,7 +375024,7 @@
     "Arie Olshtein"
    ],
    "cited_by": [
-    "2026-ai.md:305"
+    "2026-ai.md:306"
    ],
    "cited_title": "Pass the Passkey: A Novel Attack Surface in Passwordless Authentication",
    "content_gap": "",
@@ -374627,7 +375180,7 @@
     "urlscan.io"
    ],
    "cited_by": [
-    "2026-ai.md:405"
+    "2026-ai.md:406"
    ],
    "cited_title": "urlscan provider telemetry",
    "content_gap": "",
@@ -382369,7 +382922,7 @@
     "Gang Wang"
    ],
    "cited_by": [
-    "2026-ai.md:404"
+    "2026-ai.md:405"
    ],
    "cited_title": "Assessing Browser-level Defense against IDN-based Phishing",
    "content_gap": "",
@@ -389252,7 +389805,7 @@
     "Jean Paul Degabriele"
    ],
    "cited_by": [
-    "2026-ai.md:49"
+    "2026-ai.md:50"
    ],
    "cited_title": "Analyzing the WebRTC Ecosystem and Breaking Authentication in DTLS-SRTP",
    "content_gap": "",
@@ -389341,7 +389894,7 @@
     "Amit Klein"
    ],
    "cited_by": [
-    "2026-ai.md:48"
+    "2026-ai.md:49"
    ],
    "cited_title": "DNS Cache Poisoning Like it's 2006",
    "content_gap": "",
@@ -389428,7 +389981,7 @@
     "Ting Yu"
    ],
    "cited_by": [
-    "2026-ai.md:269"
+    "2026-ai.md:270"
    ],
    "cited_title": "Overcoming the Retrieval Barrier: Indirect Prompt Injection in the Wild for LLM Systems",
    "content_gap": "",
@@ -389517,7 +390070,7 @@
     "Jörg Schwenk"
    ],
    "cited_by": [
-    "2026-ai.md:38"
+    "2026-ai.md:39"
    ],
    "cited_title": "Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker",
    "content_gap": "",
@@ -389594,7 +390147,7 @@
     "Jörg Schwenk"
    ],
    "cited_by": [
-    "2026-ai.md:196"
+    "2026-ai.md:197"
    ],
    "cited_title": "The State of Passkeys: Studying the Adoption and Security of Passkeys on the Web",
    "content_gap": "",
@@ -389721,7 +390274,7 @@
     "Seongil Wi"
    ],
    "cited_by": [
-    "2026-ai.md:92"
+    "2026-ai.md:93"
    ],
    "cited_title": "BUIzz: Finding Policy Enforcement Bugs via Interaction Simulation on the Browser User Interface",
    "content_gap": "",
@@ -389812,7 +390365,7 @@
     "Jun Shao"
    ],
    "cited_by": [
-    "2026-ai.md:44"
+    "2026-ai.md:45"
    ],
    "cited_title": "Alias Equals Zone? Large-Scale and Stealthy Takeover of Domain Hosting Service via CNAME-Following Cross-Domain Verification",
    "content_gap": "",
@@ -389931,7 +390484,7 @@
     "Dongyoon Lee"
    ],
    "cited_by": [
-    "2026-ai.md:168"
+    "2026-ai.md:169"
    ],
    "cited_title": "Regular Expression Denial of Service Induced by Backreferences",
    "content_gap": "",
@@ -390030,7 +390583,7 @@
     "Liqun Yang"
    ],
    "cited_by": [
-    "2026-ai.md:307"
+    "2026-ai.md:308"
    ],
    "cited_title": "H3Act: Automated Measuring Semantic Conversion Anomalies of HTTP/3-to-HTTP/1.1 Translation in CDNs",
    "content_gap": "",
@@ -390159,7 +390712,7 @@
     "Alina Oprea"
    ],
    "cited_by": [
-    "2026-ai.md:267"
+    "2026-ai.md:268"
    ],
    "cited_title": "MUZZLE: Adaptive Agentic Red-Teaming of Web Agents Against Indirect Prompt Injection",
    "content_gap": "",
@@ -390252,7 +390805,7 @@
     "Mathias Payer"
    ],
    "cited_by": [
-    "2026-ai.md:47"
+    "2026-ai.md:48"
    ],
    "cited_title": "When HTTP 402 Meets the Blockchain: Risks on Emerging x402 Payments",
    "content_gap": "",
@@ -390363,7 +390916,7 @@
     "Zhiyun Qian"
    ],
    "cited_by": [
-    "2026-ai.md:169"
+    "2026-ai.md:170"
    ],
    "cited_title": "Melting the Flesh of PHP's Memory Hardening",
    "content_gap": "",
@@ -390453,7 +391006,7 @@
     "Ruiying Du"
    ],
    "cited_by": [
-    "2026-ai.md:186"
+    "2026-ai.md:187"
    ],
    "cited_title": "When Authorization Loses Its Meaning: Breaking and Fixing Third-Party Online Payments",
    "content_gap": "",
@@ -390529,7 +391082,7 @@
     "Yuchen Yang"
    ],
    "cited_by": [
-    "2026-ai.md:266"
+    "2026-ai.md:267"
    ],
    "cited_title": "HijackKV: New Threat in Position-Independent KV Cache Reuse",
    "content_gap": "",
@@ -394438,7 +394991,7 @@
     "Jean Paul Degabriele"
    ],
    "cited_by": [
-    "2026-ai.md:49"
+    "2026-ai.md:50"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -394523,7 +395076,7 @@
     "Amit Klein"
    ],
    "cited_by": [
-    "2026-ai.md:48"
+    "2026-ai.md:49"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -394606,7 +395159,7 @@
     "Ting Yu"
    ],
    "cited_by": [
-    "2026-ai.md:269"
+    "2026-ai.md:270"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -394686,7 +395239,7 @@
   "https://usenix.org/system/files/usenixsecurity26-erinola.pdf": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:38"
+    "2026-ai.md:39"
    ],
    "cited_title": "Paper",
    "decision": {
@@ -394847,7 +395400,7 @@
     "Seongil Wi"
    ],
    "cited_by": [
-    "2026-ai.md:92"
+    "2026-ai.md:93"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -394933,7 +395486,7 @@
     "Marco Squarcina"
    ],
    "cited_by": [
-    "2026-ai.md:193"
+    "2026-ai.md:194"
    ],
    "cited_title": "AutoFail: Breaking Web Boundaries using Android’s Autofill Framework",
    "content_gap": "",
@@ -395123,7 +395676,7 @@
     "Dongyoon Lee"
    ],
    "cited_by": [
-    "2026-ai.md:168"
+    "2026-ai.md:169"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -395219,7 +395772,7 @@
     "Liqun Yang"
    ],
    "cited_by": [
-    "2026-ai.md:307"
+    "2026-ai.md:308"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -395344,7 +395897,7 @@
     "Alina Oprea"
    ],
    "cited_by": [
-    "2026-ai.md:267"
+    "2026-ai.md:268"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -395432,7 +395985,7 @@
     "Zhiyun Qian"
    ],
    "cited_by": [
-    "2026-ai.md:169"
+    "2026-ai.md:170"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -395511,7 +396064,7 @@
   "https://usenix.org/system/files/usenixsecurity26-xiao.pdf": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:186"
+    "2026-ai.md:187"
    ],
    "cited_title": "Paper",
    "decision": {
@@ -395544,7 +396097,7 @@
     "Yuchen Yang"
    ],
    "cited_by": [
-    "2026-ai.md:266"
+    "2026-ai.md:267"
    ],
    "cited_title": "Paper",
    "content_gap": "",
@@ -395795,7 +396348,7 @@
     "Dolev Taler"
    ],
    "cited_by": [
-    "2026-ai.md:242"
+    "2026-ai.md:243"
    ],
    "cited_title": "SearchLeak: Parameter-to-Prompt injection in Microsoft Copilot",
    "content_gap": "",
@@ -397312,7 +397865,7 @@
   "https://vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-key": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:201"
+    "2026-ai.md:202"
    ],
    "cited_title": "Rejetto HFS session forgery via a predictable signing key",
    "content_gap": "",
@@ -397882,7 +398435,7 @@
    ],
    "cited_by": [
     "2023.md:26",
-    "2026-ai.md:88"
+    "2026-ai.md:89"
    ],
    "cited_title": "Earlier CSS injection technique",
    "content_gap": "",
@@ -398366,7 +398919,7 @@
     "@ph0r3nsic"
    ],
    "cited_by": [
-    "2026-ai.md:498"
+    "2026-ai.md:499"
    ],
    "cited_title": "GeoServer — From Unauthenticated XXE to RCE",
    "content_gap": "",
@@ -402083,7 +402636,7 @@
     "Mohamed Benchikh"
    ],
    "cited_by": [
-    "2026-ai.md:183"
+    "2026-ai.md:184"
    ],
    "cited_title": "Confused Deputy: Google IdP Universal Account Takeover via Device Code Flow Hijacking",
    "content_gap": "",
@@ -404501,7 +405054,7 @@
     "whoareme"
    ],
    "cited_by": [
-    "2026-ai.md:189"
+    "2026-ai.md:190"
    ],
    "cited_title": "$15k - CSPT to full account takeover, then 2FA bypass via the prototype chain",
    "content_gap": "",
@@ -404652,7 +405205,7 @@
     "Kassem Fawaz"
    ],
    "cited_by": [
-    "2026-ai.md:514"
+    "2026-ai.md:515"
    ],
    "cited_title": "Project and later results",
    "content_gap": "",
@@ -405664,7 +406217,7 @@
     "Kurt Giacchino"
    ],
    "cited_by": [
-    "2026-ai.md:393"
+    "2026-ai.md:394"
    ],
    "cited_title": "Artifactory Under Attack: In-the-Wild Exploitation of CVE-2026-42016, CVE-2026-42018 & CVE-2026-82329",
    "content_gap": "",
@@ -406008,7 +406561,7 @@
     "Lior Maman"
    ],
    "cited_by": [
-    "2026-ai.md:336"
+    "2026-ai.md:337"
    ],
    "cited_title": "CosmosEscape: Taking Over Every Database in Azure Cosmos DB",
    "content_gap": "",
@@ -406165,7 +406718,7 @@
     "Shay Berkovich"
    ],
    "cited_by": [
-    "2026-ai.md:440"
+    "2026-ai.md:441"
    ],
    "cited_title": "The Pwn Request Reckoning: What Still Works Against GitHub Actions",
    "content_gap": "",
@@ -406335,7 +406888,7 @@
     "Sagi Tzadik"
    ],
    "cited_by": [
-    "2026-ai.md:303"
+    "2026-ai.md:304"
    ],
    "cited_title": "GitHub RCE Vulnerability: CVE-2026-3854",
    "content_gap": "",
@@ -406695,7 +407248,7 @@
     "Yaara Shriki"
    ],
    "cited_by": [
-    "2026-ai.md:311"
+    "2026-ai.md:312"
    ],
    "cited_title": "Expanded article",
    "content_gap": "",
@@ -406830,7 +407383,7 @@
     "Tomer Schwartz"
    ],
    "cited_by": [
-    "2026-ai.md:403"
+    "2026-ai.md:404"
    ],
    "cited_title": "PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet",
    "content_gap": "",
@@ -406964,7 +407517,7 @@
     "Nir Ohfeld"
    ],
    "cited_by": [
-    "2026-ai.md:279"
+    "2026-ai.md:280"
    ],
    "cited_title": "CodeBreach: Infiltrating the AWS Console Supply Chain and Hijacking AWS GitHub Repositories via CodeBuild",
    "content_gap": "",
@@ -407236,7 +407789,7 @@
    "also_at": [],
    "authors": [],
    "cited_by": [
-    "2026-ai.md:179"
+    "2026-ai.md:180"
    ],
    "cited_title": "From SAML vulnerability report to remediation",
    "content_gap": "",
@@ -407376,7 +407929,7 @@
     "_Worty"
    ],
    "cited_by": [
-    "2026-ai.md:350"
+    "2026-ai.md:351"
    ],
    "cited_title": "FCSC 2026 \"Aquarium\": escaping the Node.js Permission Model",
    "content_gap": "",
@@ -407535,7 +408088,7 @@
     "Adam Kues"
    ],
    "cited_by": [
-    "2026-ai.md:163"
+    "2026-ai.md:164"
    ],
    "cited_title": "Checker and mitigations",
    "content_gap": "",
@@ -407643,7 +408196,7 @@
     "Sooel Son"
    ],
    "cited_by": [
-    "2026-ai.md:270"
+    "2026-ai.md:271"
    ],
    "cited_title": "Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions",
    "content_gap": "",
@@ -408620,7 +409173,7 @@
   "https://x.com/AmirMSafari/status/2020569860472750512": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:358"
+    "2026-ai.md:359"
    ],
    "cited_title": "Query parser differential challenge",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -408736,7 +409289,7 @@
     "Nico Waisman"
    ],
    "cited_by": [
-    "2026-ai.md:165"
+    "2026-ai.md:166"
    ],
    "cited_title": "A Shell Is Worth a Thousand Images: Bing Images RCEs",
    "content_gap": "",
@@ -408900,7 +409453,7 @@
     "Brendan Dolan-Gavitt"
    ],
    "cited_by": [
-    "2026-ai.md:54"
+    "2026-ai.md:55"
    ],
    "cited_title": "Zero to Calc in Six Days: Inside XBOW’s Chrome Full Chain",
    "content_gap": "",
@@ -409074,7 +409627,7 @@
     "XENOPS Research"
    ],
    "cited_by": [
-    "2026-ai.md:76"
+    "2026-ai.md:77"
    ],
    "cited_title": "The Last Writer Wins: A Chess.com Account Takeover via postMessage XSS",
    "content_gap": "",
@@ -409219,7 +409772,7 @@
     "Xint researchers (@imssm99, @cdor1, @tjbecker, @yves)"
    ],
    "cited_by": [
-    "2026-ai.md:481"
+    "2026-ai.md:482"
    ],
    "cited_title": "NGINX2Root: New Remote Code Execution Vulnerabilities in nginx Require Urgent Patching",
    "content_gap": "",
@@ -411992,7 +412545,7 @@
     "Alex Brumen"
    ],
    "cited_by": [
-    "2026-ai.md:37"
+    "2026-ai.md:38"
    ],
    "cited_title": "Cache key injection: Smuggling poison through the door",
    "content_gap": "faulty capture: extraction truncated several code examples containing comment-like delimiters; recover a faithful inert source capture and regenerate Markdown/PDF (reported 2026-09-18)",
@@ -413669,7 +414222,7 @@
     "Pedro Cruz (gankd)"
    ],
    "cited_by": [
-    "2026-ai.md:53"
+    "2026-ai.md:54"
    ],
    "cited_title": "Client-Side Path Traversal in the Wild: From Stored XSS to Account Deletion",
    "content_gap": "",
@@ -419753,7 +420306,7 @@
     "Youssef Sammouda"
    ],
    "cited_by": [
-    "2026-ai.md:64"
+    "2026-ai.md:65"
    ],
    "cited_title": "Multiple cross-site leaks disclosing Facebook users in third-party websites",
    "content_gap": "",
@@ -419897,7 +420450,7 @@
     "Youssef Sammouda"
    ],
    "cited_by": [
-    "2026-ai.md:63"
+    "2026-ai.md:64"
    ],
    "cited_title": "Instagram account takeover via Meta Pixel script abuse",
    "content_gap": "",
@@ -420040,7 +420593,7 @@
     "Youssef Sammouda"
    ],
    "cited_by": [
-    "2026-ai.md:180"
+    "2026-ai.md:181"
    ],
    "cited_title": "Leaking Meta FXAuth Token leading to 2-click Account Takeover",
    "content_gap": "",
@@ -420183,8 +420736,8 @@
     "Youssef Sammouda"
    ],
    "cited_by": [
-    "2026-ai.md:65",
-    "2026-ai.md:201"
+    "2026-ai.md:66",
+    "2026-ai.md:202"
    ],
    "cited_title": "Account Takeover in Facebook mobile app due to Math.random and XSS in the Facebook JS SDK",
    "content_gap": "",
@@ -420648,7 +421201,7 @@
     "Jörg Schwenk"
    ],
    "cited_by": [
-    "2026-ai.md:38"
+    "2026-ai.md:39"
    ],
    "cited_title": "Artifact v1",
    "decision": null,
@@ -420682,7 +421235,7 @@
   "https://zenodo.org/records/20762298": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:168"
+    "2026-ai.md:169"
    ],
    "cited_title": "Artifact",
    "decision": null,
@@ -422173,7 +422726,7 @@
     "John Walker"
    ],
    "cited_by": [
-    "2026-ai.md:217"
+    "2026-ai.md:218"
    ],
    "cited_title": "Browser-relay credential theft",
    "content_gap": "",
@@ -422342,7 +422895,7 @@
    "also_at": [],
    "cited_by": [
     "2019.md:109",
-    "2026-ai.md:59"
+    "2026-ai.md:60"
    ],
    "cited_title": "Fun with URI Handlers",
    "content_gap": "",
@@ -422601,7 +423154,7 @@
   "https://zhero-web-sec.github.io/ctf-intigriti-0825": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:306"
+    "2026-ai.md:307"
    ],
    "cited_title": "Intigriti 0825 SSRF challenge",
    "first_seen_utc": "2026-09-14T07:11:02+00:00",
@@ -422858,7 +423411,7 @@
     "Yasser Allam (inzo_)"
    ],
    "cited_by": [
-    "2026-ai.md:152"
+    "2026-ai.md:153"
    ],
    "cited_title": "Avoiding the paradox: A native full-read SSRF and one-shot DoS in SvelteKit",
    "content_gap": "",
@@ -423825,7 +424378,7 @@
     "inzo_"
    ],
    "cited_by": [
-    "2026-ai.md:88"
+    "2026-ai.md:89"
    ],
    "content_gap": "",
    "content_sha256": "13592cf42b25c350cdef556688f5a0ccb2643abb6c507dc04d59ecc6a18374db",
@@ -424022,7 +424575,7 @@
     "inzo_"
    ],
    "cited_by": [
-    "2026-ai.md:306"
+    "2026-ai.md:307"
    ],
    "cited_title": "Re:CACHE — Excessive reflection, type confusion, and 0-click SXSS on Next.js",
    "content_gap": "",
@@ -424220,7 +424773,7 @@
     "Kenneth G. Paterson"
    ],
    "cited_by": [
-    "2026-ai.md:194"
+    "2026-ai.md:195"
    ],
    "cited_title": "Zero Knowledge (About) Encryption",
    "content_gap": "",

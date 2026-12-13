@@ -63,7 +63,7 @@ JSON.
 
 ## The vocabulary
 
-380 tags, across 2556 documents that carry a digest.
+380 tags, across 2560 documents that carry a digest.
 
 | Tag | Documents | OWASP |
 |---|---|---|
@@ -87,7 +87,7 @@ JSON.
 | `argument-injection` | 7 | A03:2021 |
 | `aslr` | 1 | — |
 | `aspnet` | 57 | — |
-| `attack-chain` | 321 | — |
+| `attack-chain` | 322 | — |
 | `auth-bypass` | 446 | A01:2021 |
 | `authentication` | 6 | — |
 | `authorization-bypass` | 2 | — |
@@ -100,7 +100,7 @@ JSON.
 | `binary-planting` | 3 | — |
 | `blind-xss` | 1 | A03:2021 |
 | `blockchain` | 8 | — |
-| `browser` | 54 | — |
+| `browser` | 55 | — |
 | `browser-api` | 2 | — |
 | `browser-automation` | 13 | — |
 | `browser-exploitation` | 1 | — |
@@ -112,11 +112,11 @@ JSON.
 | `c` | 1 | — |
 | `cache` | 82 | — |
 | `cache-deception` | 12 | — |
-| `cache-poisoning` | 118 | — |
+| `cache-poisoning` | 119 | — |
 | `callback-injection` | 1 | — |
 | `captcha-bypass` | 5 | A04:2021 |
-| `case-study` | 350 | — |
-| `cdn` | 63 | — |
+| `case-study` | 351 | — |
+| `cdn` | 64 | — |
 | `certificate-transparency` | 2 | — |
 | `certificate-validation` | 2 | — |
 | `charset` | 41 | A02:2021 |
@@ -146,7 +146,7 @@ JSON.
 | `credential-theft` | 24 | — |
 | `cross-tenant` | 7 | — |
 | `crypto` | 33 | A02:2021 |
-| `csp` | 90 | A05:2021 |
+| `csp` | 91 | A05:2021 |
 | `csp-bypass` | 2 | — |
 | `csrf` | 175 | A01:2021 |
 | `css` | 80 | — |
@@ -172,21 +172,21 @@ JSON.
 | `dns` | 101 | — |
 | `dns-rebinding` | 39 | A10:2021 |
 | `docker` | 10 | A05:2021 |
-| `dom` | 152 | — |
-| `dom-clobbering` | 16 | A08:2021 |
+| `dom` | 153 | — |
+| `dom-clobbering` | 18 | A08:2021 |
 | `domain-takeover` | 6 | — |
 | `dompurify` | 3 | — |
 | `dos` | 143 | — |
 | `dotnet` | 82 | — |
 | `drupal` | 15 | — |
-| `dynamic-analysis` | 101 | — |
+| `dynamic-analysis` | 102 | — |
 | `e2ee` | 1 | — |
 | `egress` | 2 | — |
 | `elasticsearch` | 3 | — |
 | `electron` | 20 | — |
 | `email` | 66 | — |
 | `embedded-device` | 12 | — |
-| `encoding` | 94 | — |
+| `encoding` | 95 | — |
 | `entra` | 4 | — |
 | `environment-variables` | 4 | — |
 | `evaluation` | 5 | — |
@@ -221,7 +221,7 @@ JSON.
 | `graphql` | 17 | — |
 | `grpc` | 2 | — |
 | `hash-collision` | 7 | A02:2021 |
-| `header-injection` | 81 | A03:2021 |
+| `header-injection` | 82 | A03:2021 |
 | `heap-overflow` | 2 | — |
 | `homograph` | 5 | — |
 | `htaccess` | 1 | — |
@@ -230,7 +230,7 @@ JSON.
 | `http` | 264 | — |
 | `http2` | 37 | — |
 | `http3` | 15 | — |
-| `https` | 108 | A02:2021 |
+| `https` | 109 | A02:2021 |
 | `iam` | 8 | — |
 | `identity` | 41 | A07:2021 |
 | `idor` | 30 | A01:2021 |
@@ -307,7 +307,7 @@ JSON.
 | `openid` | 35 | A07:2021 |
 | `origin-validation` | 15 | — |
 | `padding-oracle` | 1 | — |
-| `parser-differential` | 265 | — |
+| `parser-differential` | 266 | — |
 | `passkeys` | 13 | A07:2021 |
 | `password-manager` | 5 | — |
 | `patch-bypass` | 6 | — |
@@ -352,14 +352,14 @@ JSON.
 | `response-splitting` | 20 | A03:2021 |
 | `rest-api` | 60 | — |
 | `reverse-engineering` | 4 | — |
-| `reverse-proxy` | 68 | — |
+| `reverse-proxy` | 69 | — |
 | `ruby` | 43 | — |
 | `rust` | 4 | — |
 | `same-origin-policy` | 202 | A01:2021 |
 | `saml` | 26 | A07:2021 |
 | `sandbox` | 2 | — |
 | `sandbox-escape` | 116 | — |
-| `sanitizer-bypass` | 100 | A05:2021 |
+| `sanitizer-bypass` | 101 | A05:2021 |
 | `scanner` | 7 | — |
 | `scanner-bypass` | 2 | — |
 | `secret-scanning` | 1 | — |
@@ -386,7 +386,7 @@ JSON.
 | `spring` | 18 | — |
 | `sqli` | 80 | A03:2021 |
 | `sso` | 78 | A07:2021 |
-| `ssrf` | 127 | A10:2021 |
+| `ssrf` | 128 | A10:2021 |
 | `ssti` | 35 | A03:2021 |
 | `state-machine` | 1 | — |
 | `static-analysis` | 95 | — |
@@ -401,12 +401,12 @@ JSON.
 | `symfony` | 3 | — |
 | `symlink` | 2 | — |
 | `test-runner` | 1 | — |
-| `timing-attack` | 103 | — |
-| `tls` | 129 | A02:2021 |
+| `timing-attack` | 104 | — |
+| `tls` | 130 | A02:2021 |
 | `toctou` | 19 | A04:2021 |
 | `token-theft` | 5 | — |
 | `tool-use` | 3 | — |
-| `tooling` | 415 | — |
+| `tooling` | 417 | — |
 | `trust-boundary` | 15 | — |
 | `twig` | 1 | — |
 | `type-confusion` | 10 | — |
@@ -443,7 +443,7 @@ JSON.
 | `xml` | 12 | — |
 | `xsleak` | 81 | — |
 | `xslt` | 1 | — |
-| `xss` | 468 | A03:2021 |
+| `xss` | 470 | A03:2021 |
 | `xssi` | 1 | — |
 | `xxe` | 49 | A03:2021 |
 | `yaml` | 3 | — |

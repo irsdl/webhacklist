@@ -523,7 +523,11 @@ def _render(node, out, base_url, stack):
 
     if tag == "#text":
         if "pre" in stack:
-            out.append(node.text)
+            # HTMLParser has already decoded one layer. Keep literal entity
+            # syntax in code when to_markdown decodes prose below.
+            out.append(node.text.replace("&", "&amp;"))
+        elif "code" in stack:
+            out.append(re.sub(r"\s+", " ", node.text).replace("&", "&amp;"))
         elif _is_markdown_source(node.text):
             # A TEXT NODE THAT IS ALREADY A MARKDOWN DOCUMENT. matanber.com
             # renders its article with JavaScript and leaves the article's own
@@ -570,11 +574,11 @@ def _render(node, out, base_url, stack):
             ticks = max((len(match.group()) for match in re.finditer(r"`+", source)),
                         default=0)
             fence = "`" * max(3, ticks + 1)
-            out.append("\n\n" + fence + _code_language(node) + "\n" + source
+            out.append("\n\n" + fence + _code_language(node) + "\n" + source.replace("&", "&amp;")
                        + "\n" + fence + "\n\n")
             return
         out.append("`")
-        _children(node, out, base_url, stack)
+        _children(node, out, base_url, stack + ["code"])
         out.append("`")
         return
 

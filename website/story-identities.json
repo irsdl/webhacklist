@@ -2251,7 +2251,11 @@
       "https://doi.org/10.3390/electronics15143049": "2026-ai-r-6a2f902676d42f5c1c7867e4",
       "https://xz.aliyun.com/news/93265": "2026-ai-r-5b3237464a879c1f1b684989",
       "https://depi.security/blog/20261111-backdooring-codex": "2026-ai-r-d27f252b873f12605247dfbf",
-      "https://arxiv.org/abs/2611.38652v1": "2026-ai-r-a06199089dfadea78922ae5f"
+      "https://arxiv.org/abs/2611.38652v1": "2026-ai-r-a06199089dfadea78922ae5f",
+      "https://portswigger.net/research/hypertext-mischief-language": "2026-ai-r-a13aa17dd1a43fb32e1e942f",
+      "https://portswigger.net/research/racing-past-https-first": "2026-ai-r-ea2df6a58ccad080ab383432",
+      "https://portswigger.net/research/dom-invader-v3": "2026-ai-r-142c43bc43e9b8fa8f8bb1c4",
+      "https://portswigger.net/research/pwned-as-intended": "2026-ai-r-55e34029b35653ff20e7e7fe"
     }
   },
   "disambiguators": {

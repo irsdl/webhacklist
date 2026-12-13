@@ -66,6 +66,15 @@ PAGE = """
 
 
 class TestTablePreservation(unittest.TestCase):
+    def test_literal_entities_in_code_survive_one_prose_decode(self):
+        page = ('<main><p>&amp;lt; is prose</p>'
+                '<pre><code>&amp;#x10000000000000061;</code></pre>'
+                '<code>&amp;#x0f;</code></main>')
+        markdown = extract_html.candidates(page)[0].markdown
+        self.assertIn('&#x10000000000000061;', markdown)
+        self.assertIn('`&#x0f;`', markdown)
+        self.assertIn('< is prose', markdown)
+
     def test_block_cells_keep_columns_and_markdown_delimiter(self):
         markup = ('<main><table><tr><th><p>Runtime</p></th><th>Limit</th></tr>'
                   '<tr><td><p>PHP <code>8.5</code></p></td>'

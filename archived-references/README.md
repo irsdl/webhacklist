@@ -18,11 +18,11 @@ Curating the year lists themselves is a separate job. This folder is generated
 by `tools/references/refs.py` from those lists and never edits them.
 
 
-2662 reference(s) archived across 20 year list(s). 2500 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
+2666 reference(s) archived across 20 year list(s). 2504 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
 
 Three more lists complete the picture: [document-gaps.md](document-gaps.md) is everything we WANT and do not have, [excluded.md](excluded.md) is everything the archive deliberately keeps no document for, with the reason, and [store-gaps.md](store-gaps.md) is the archived references whose stored bytes have since gone missing.
 
-## 2026-ai (669)
+## 2026-ai (673)
 
 | Reference | Kind | Publisher | Year | Grade | Cited |
 |---|---|---|---|---|---|
@@ -217,6 +217,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Do Smart People Ever Say They’re Smart? (SmarterTools SmarterMail Pre-Auth RCE CVE-2025-52691)](md/2026-ai/2026-watchtowr-labs-do-smart-people-ever-say-theyre-smart-smartertools-52691.md) | article | watchTowr Labs | 2026 | research | 1 |
 | [Do the Math: How We Took Over ChatGPT Accounts](md/2026-ai/2026-parameter-do-math-how-we-took-over-chatgpt-accounts.md) | article | Parameter | 2026 | research | 1 |
 | [Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)](md/2026-ai/endor-labs-docker-sandboxes-vulnerability-lets-ai-agents-access-103916.md) | article | Endor Labs | 2026 | research | 1 |
+| [DOM Invader v3](md/2026-ai/2026-portswigger-research-dom-invader-v3.md) | article | PortSwigger Research | 2026 | research | 1 |
 | [DOMPurify ≤3.2.6 bypass via SMIL animateTransform on Safari. Tags:Article - Article - Web](md/2026-ai/mizu-re-dompurify-3-2-6-bypass-smil-animatetransform-safari-tags-article-web.md) | article | mizu.re |  | research | 1 |
 | [Drive-By Agent Hijacking: One Website Visit, Persistent Model Poisoning](md/2026-ai/2026-cyera-research-drive-agent-hijacking-one-website-visit-poisoning.md) | article | Cyera Research | 2026 | research | 1 |
 | [Drupal core - Critical - Remote code execution - SA-CORE-2026-014](md/2026-ai/drupal-sa-core-2026-014.md) | article | Drupal.org | 2026 | research | 1 |
@@ -286,6 +287,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [How We Exploited Qodo: From a PR Comment to RCE and an AWS Admin Key - Leaked Twice](md/2026-ai/kudelskisecurity-com-how-we-exploited-qodo-pr-comment-rce-aws-admin-key-twice.md) | article | Kudelski Security Research |  | research | 1 |
 | [How We Got Admin Access to Every Copilot Studio Agent Sandbox on Earth](md/2026-ai/beyondtrust-how-we-got-admin-access-every-copilot-studio-agent-sandbox-earth.md) | article | BeyondTrust |  | research | 1 |
 | [HTTP/3 in Burp Suite - it’s time to find a bigger wordlist](md/2026-ai/2026-portswigger-research-http-3-burp-suite-its-time-find-bigger-wordlist.md) | article | PortSwigger | 2026 | research | 2 |
+| [HyperText Mischief Language](md/2026-ai/2026-portswigger-research-hypertext-mischief-language.md) | article | PortSwigger Research | 2026 | research | 1 |
 | [I rendered 1,418 Unicode confusable pairs across 230 fonts. Most aren’t confusable to the eye.](md/2026-ai/paultendo-github-io-i-rendered-1-418-unicode-confusable-pairs-across-230-eye.md) | article | paultendo.github.io |  | research | 2 |
 | [I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion](md/2026-ai/quarkslab-i-ll-have-raw-json-please-leaking-langchain-assistant-coercion.md) | article | Quarkslab | 2026 | research | 1 |
 | [iframe sandbox bypass, cross-origin drag-and-drop, unvalidated postMessage origin, cookie bomb to account takeover](md/2026-ai/medium-iframe-sandbox-bypass-cross-origin-drag-drop-unvalidated-takeover.md) | article | Medium |  | research | 1 |
@@ -388,9 +390,11 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Prompt Injection as Role Confusion](md/2026-ai/role-confusion-github-io-prompt-injection-as-role-confusion.md) | article | role-confusion.github.io |  | research | 1 |
 | [Prompt Injection Through Forensic Evidence: A Taxonomy and Proof of Concept of Anti-Forensic Attacks on LLM-Assisted Digital Investigations](md/2026-ai/arxiv-prompt-injection-through-forensic-evidence-taxonomy-proof-investigations.md) | article | arXiv | 2026 | research | 1 |
 | [Proto6: The Schema Was Not Supposed to Run](md/2026-ai/2026-cyera-research-proto6-schema-not-supposed-run.md) | article | Cyera Research | 2026 | research | 1 |
+| [Pwned as intended: weaponizing documentation at scale](md/2026-ai/2026-portswigger-research-pwned-as-intended-weaponizing-documentation-scale.md) | article | PortSwigger Research | 2026 | research | 1 |
 | [PwnEscape: Guest-to-Host KVM Escape (CVE-2026-99999)](md/2026-ai/pwn-ai-pwnescape-guest-host-kvm-escape-cve-2026-99999.md) | article | pwn.ai |  | research | 1 |
 | [Pwning Claude Code in 8 Different Ways](md/2026-ai/2026-gmo-flatt-security-research-pwning-claude-code-8-different-ways.md) | article | GMO Flatt Security Research | 2026 | research | 1 |
 | [Race Against The Patch: Four Exploit Chains in LiteLLM](md/2026-ai/star-labs-race-against-patch-four-exploit-chains-litellm.md) | article | STAR Labs |  | research | 1 |
+| [Racing past HTTPS-First](md/2026-ai/2026-portswigger-research-racing-past-https-first.md) | article | PortSwigger Research | 2026 | research | 1 |
 | [Rapid7 discloses a critical vulnerability affecting NGINX HTTP/2 that can lead to remote code execution](md/2026-ai/rapid7-rapid7-discloses-critical-vulnerability-affecting-nginx-http-2-execution.md) | article | Rapid7 | 2026 | research | 1 |
 | [RCE and arbitrary file write in Vitess vtbackup via untrusted MANIFEST fields](md/2026-ai/2026-neurowinter-rce-arbitrary-file-write-vitess-vtbackup-untrusted-fields.md) | article | neurowinter | 2026 | research | 1 |
 | [RCE in Google's AI code editor Antigravity](md/2026-ai/2026-hacktron-ai-rce-google-s-ai-code-editor-antigravity.md) | article | Hacktron AI | 2026 | research | 1 |
@@ -2877,10 +2881,16 @@ each one is re-runnable.
 | <https://bugzilla.mozilla.org/show_bug.cgi?id=665814> | not yet acquired |
 | <https://chromium-poc-53c4.xssam.workers.dev/?id=../../redirect/?url=https://chromium-poc-cors-dd35.xssam.workers.dev/> | not yet acquired |
 | <https://cm2.pw/poc/chrome/xssi.php> | extraction produced 0 characters, below the floor |
+| <https://code.claude.com/docs/en/skills> | not yet acquired |
 | <https://community.citrix.com/techzone-blogs/110_security-updates/netscaler-adc-and-netscaler-gateway-security-bulletin-for-cve-2026-88771-through-cve-2026-88778/> | Retain the vendor bulletin as an outbound companion link; its bot wall remained unresolved by the isolated browser ladder, while the complete watchTowr and CERT-EU analyses are archived separately. |
+| <https://cursor.com/docs/skills> | not yet acquired |
 | <https://defcon.org/html/defcon-29/dc-29-speakers.html#kettle> | not yet acquired |
 | <https://demo.ripstech.com/projects/shopware_5.3.3> | http 0 on acquisition |
 | <https://demo.vwzq.net/cloudflare/> | unreadable over plain HTTP and no browser DOM stored |
+| <https://developers.google.com/search/docs/crawling-indexing/block-indexing> | not yet acquired |
+| <https://developers.openai.com/codex/skills/> | not yet acquired |
+| <https://docs.cline.bot/customization/skills> | not yet acquired |
+| <https://docs.github.com/en/copilot/concepts/customizations/agent-skills> | not yet acquired |
 | <https://docs.google.com/presentation/d/10LlimFowOJ_noDrJsv4CnRgU8XoUKRAa6YjTeJFrs70/edit> | not yet acquired |
 | <https://docs.google.com/presentation/d/1jW0o1YO3FNXlXVkAziM_wSGQqRdLP2kmfoBb6mF1bGY/edit?usp=sharing> | The private 2024 workshop deck is retained beside Ryan and Isabella Barnett's later expanded written treatment at https://webappdefender.blogspot.com/2026/02/lost-in-translation-exploiting-unicode.html. The article preserves the authors' developed research and links their 2025 Black Hat slides; it is identified as a later expansion, not asserted to be a byte-identical copy. Direct export returned HTTP 401 and Docker Chromium did not expose the deck. |
 | <https://docs.google.com/presentation/d/1raF7g-RJKcOgNYusBIWLfOAUvUZhsmSn4XHDe1b5a7A/present?slide=id.g50b75dafb_3_58> | not yet acquired |
@@ -2888,6 +2898,7 @@ each one is re-runnable.
 | <https://fahrplan.events.ccc.de/congress/2011/Fahrplan/attachments/2007_28C3_Effective_DoS_on_web_application_platforms.pdf> | not yet acquired |
 | <https://frederik-braun.com/firefox-ui-xss-leading-to-rce.html> | not yet acquired |
 | <https://fscked.org/blog/why-full-disclosure> | not yet acquired |
+| <https://geminicli.com/docs/cli/skills/> | not yet acquired |
 | <https://github.blog/changelog/2026-04-23-immutable-subject-claims-for-github-actions-oidc-tokens/> | not yet acquired |
 | <https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/> | not yet acquired |
 | <https://github.com/0xacb/recollapse/blob/main/slides/bsideslisbon_2022_till_recollapse.pdf> | the URL served a web page rather than a whitepaper, and that page extracted to only 122 characters |
@@ -2984,6 +2995,7 @@ each one is re-runnable.
 | <https://nastystereo.com/security/cross-site-post-without-content-type.html> | not yet acquired |
 | <https://noahblog-360-cn.translate.goog/xalan-j-integer-truncation-reproduce-cve-2022-34169/?_x_tr_sch=http&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp> | http 404 on acquisition |
 | <https://nodejs.org/en/blog/vulnerability/april-2024-security-releases-2> | not yet acquired |
+| <https://opencode.ai/docs/skills/> | not yet acquired |
 | <https://owasp.org/www-chapter-london/assets/slides/OWASPLondon_PostMessage_Security_in_Chrome_Extensions.pdf> | not yet acquired |
 | <https://portswigger-labs.net/css-exfiltration-38654E0E45/steal-attribute-values-checkboxes/test.html> | not yet acquired |
 | <https://portswigger-labs.net/css-exfiltration-38654E0E45/steal-first-line-safari/test.html> | not yet acquired |
@@ -2996,6 +3008,11 @@ each one is re-runnable.
 | <https://portswigger-labs.net/xss/xss.php?x=%3Cscript%20src%3D%22https%3A%2F%2Fcdnjs.cloudflare.com%2Fajax%2Flibs%2Fdompurify%2F3.1.2%2Fpurify.min.js%22%20integrity%3D%22sha512-Qv%2FFE%2F4VEODlbctXAQe4OHnXmoHiiMitTJv6D%2F80eCQRviSGZENG4bSOSZ0eE%2B%2BlRkyuxMxID0Dh90gPkq39Pg%3D%3D%22%20crossorigin%3D%22anonymous%22%20referrerpolicy%3D%22no-referrer%22%3E%3C%2Fscript%3E%0A%3Cscript%3E%0Avar%20n%20%3D%20510%3B%0Avar%20payload%20%3D%20%60%0A%24%7B%22%3Cform%3E%3Ch1%3E%3C%2Fform%3E%3Ctable%3E%3Cform%3E%3C%2Fform%3E%3C%2Ftable%3E%3C%2Fform%3E%3C%2Ftable%3E%3C%2Fh1%3E%3C%2Fform%3E%22.repeat%28n%29%7D%0A%3Cmath%3E%0A%20%20%20%20%3Cmi%3E%0A%20%20%20%20%20%20%20%20%3Cstyle%3E%3C%21--%3C%2Fstyle%3E%0A%20%20%20%20%20%20%20%20%3Cstyle%20id%3D%22--%3E%3C%2Fstyle%3E%3C%2Fmi%3E%3C%2Fmath%3E%3Cimg%20src%3D%27x%27%20onerror%3D%27alert%281%29%27%3E%22%3E%3C%2Fstyle%3E%0A%20%20%20%20%3C%2Fmi%3E%0A%3C%2Fmath%3E%0A%60%3B%0Adocument.body.innerHTML%20%3D%20DOMPurify.sanitize%28payload%29%0Adocument.body.innerHTML%20%3D%20document.body.innerHTML%3B%0A%3C%2Fscript%3E&context=html> | not yet acquired |
 | <https://portswigger.net/knowledgebase/papers/exploitingcorsmisconfigurations.pdf> | not yet acquired |
 | <https://portswigger.net/knowledgebase/papers/huntingasynchronousvulnerabilities.pdf> | not yet acquired |
+| <https://portswigger.net/research/top-10-web-hacking-techniques> | not yet acquired |
+| <https://portswigger.net/research/top-10-web-hacking-techniques-of-2017> | not yet acquired |
+| <https://portswigger.net/research/top-10-web-hacking-techniques-of-2019> | not yet acquired |
+| <https://portswigger.net/research/top-10-web-hacking-techniques-of-2024> | not yet acquired |
+| <https://portswigger.net/research/top-10-web-hacking-techniques-of-2025> | not yet acquired |
 | <https://pretalx.com/bsidesluxembourg-2026/talk/WDFHHV/> | not yet acquired |
 | <https://ptswarm.com/blog/attack-arithmetic-how-an-integer-overflow-in-postgresql-libpq-leads-to-denial-of-service/> | not yet acquired |
 | <https://pulsesecurity.co.nz/articles/mssql-unicode-collation-bugs?ref=decrypt.lol> | not yet acquired |

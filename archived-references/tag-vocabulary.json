@@ -223,7 +223,7 @@
    "documents": 57
   },
   "attack-chain": {
-   "documents": 321
+   "documents": 322
   },
   "auth-bypass": {
    "documents": 446
@@ -262,7 +262,7 @@
    "documents": 8
   },
   "browser": {
-   "documents": 54
+   "documents": 55
   },
   "browser-api": {
    "documents": 2
@@ -298,7 +298,7 @@
    "documents": 12
   },
   "cache-poisoning": {
-   "documents": 118
+   "documents": 119
   },
   "callback-injection": {
    "documents": 1
@@ -307,10 +307,10 @@
    "documents": 5
   },
   "case-study": {
-   "documents": 350
+   "documents": 351
   },
   "cdn": {
-   "documents": 63
+   "documents": 64
   },
   "certificate-transparency": {
    "documents": 2
@@ -400,7 +400,7 @@
    "documents": 33
   },
   "csp": {
-   "documents": 90
+   "documents": 91
   },
   "csp-bypass": {
    "documents": 2
@@ -478,10 +478,10 @@
    "documents": 10
   },
   "dom": {
-   "documents": 152
+   "documents": 153
   },
   "dom-clobbering": {
-   "documents": 16
+   "documents": 18
   },
   "domain-takeover": {
    "documents": 6
@@ -499,7 +499,7 @@
    "documents": 15
   },
   "dynamic-analysis": {
-   "documents": 101
+   "documents": 102
   },
   "e2ee": {
    "documents": 1
@@ -520,7 +520,7 @@
    "documents": 12
   },
   "encoding": {
-   "documents": 94
+   "documents": 95
   },
   "entra": {
    "documents": 4
@@ -625,7 +625,7 @@
    "documents": 7
   },
   "header-injection": {
-   "documents": 81
+   "documents": 82
   },
   "heap-overflow": {
    "documents": 2
@@ -652,7 +652,7 @@
    "documents": 15
   },
   "https": {
-   "documents": 108
+   "documents": 109
   },
   "iam": {
    "documents": 8
@@ -883,7 +883,7 @@
    "documents": 1
   },
   "parser-differential": {
-   "documents": 265
+   "documents": 266
   },
   "passkeys": {
    "documents": 13
@@ -1018,7 +1018,7 @@
    "documents": 4
   },
   "reverse-proxy": {
-   "documents": 68
+   "documents": 69
   },
   "ruby": {
    "documents": 43
@@ -1039,7 +1039,7 @@
    "documents": 116
   },
   "sanitizer-bypass": {
-   "documents": 100
+   "documents": 101
   },
   "scanner": {
    "documents": 7
@@ -1120,7 +1120,7 @@
    "documents": 78
   },
   "ssrf": {
-   "documents": 127
+   "documents": 128
   },
   "ssti": {
    "documents": 35
@@ -1165,10 +1165,10 @@
    "documents": 1
   },
   "timing-attack": {
-   "documents": 103
+   "documents": 104
   },
   "tls": {
-   "documents": 129
+   "documents": 130
   },
   "toctou": {
    "documents": 19
@@ -1180,7 +1180,7 @@
    "documents": 3
   },
   "tooling": {
-   "documents": 415
+   "documents": 417
   },
   "trust-boundary": {
    "documents": 15
@@ -1291,7 +1291,7 @@
    "documents": 1
   },
   "xss": {
-   "documents": 468
+   "documents": 470
   },
   "xssi": {
    "documents": 1
@@ -1303,5 +1303,5 @@
    "documents": 3
   }
  },
- "updated": "2026-12-05T00:51:12+00:00"
+ "updated": "2026-12-13T14:24:40+00:00"
 }

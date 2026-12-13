@@ -195,6 +195,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Do the Math: How We Took Over ChatGPT Accounts](<https://www.parameter.ai/labs/we-found-a-gap-at-openai>) | Added |
 | [Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)](<https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916>) | Added |
 | [Dollar-Quote Bypass: Blind SQLi Against Regex-Sanitized Dynamic PL/pgSQL](<https://jrbusiness.github.io/Dollar-Quote-Desync/>) | Not added |
+| [DOM Invader v3](<https://portswigger.net/research/dom-invader-v3>) | Added |
 | [Domain Decoupling Attack: Exploiting the Validation Gap Between Protective DNS and Shared Edge Routing](<https://arxiv.org/abs/2608.00643>) | Not added |
 | [DOMPurify bypass via SMIL animateTransform on Safari](<https://mizu.re/post/dompurify-bypass-smil-animatetransform-safari>) | Added |
 | [DOMPurify mXSS via Re-Contextualization (CVE-2026-0540)](<https://fluidattacks.com/advisories/daft>) | Not added |
@@ -284,6 +285,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [HTTP/2 WAF Bypass: A Black-Box Methodology (h2 framing)](<https://lab.ctbb.show/research/h2-WAF-Bypasses>) [Related source](<https://gist.github.com/apostolovd/42a91d54ee27c50b46b15166d610b19a>) | Not added |
 | [HTTP/3 in Burp Suite](<https://portswigger.net/research/http3-in-burp-suite>) | Added |
 | [Human-Model Differentials and Language Hacking](<https://www.monke.ie/p/human-model-differentials-and-language-hacking>) | Not added |
+| [HyperText Mischief Language](<https://portswigger.net/research/hypertext-mischief-language>) | Added |
 | [I rendered 1,418 Unicode confusable pairs across 230 fonts](<https://paultendo.github.io/posts/confusable-vision-visual-similarity/>) [Related source](<https://github.com/paultendo/confusable-vision>) | Added |
 | [I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion](<https://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html>) | Added |
 | [Identifying Logical Vulnerabilities in QUIC Implementations](<https://www.ndss-symposium.org/wp-content/uploads/2026-s1777-paper.pdf>) [Related source](<https://zenodo.org/records/17015304>) [Related source](<https://github.com/k4ra5u/MerCuriuzz>) | Not added |
@@ -431,11 +433,13 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Proto6: The Schema Was Not Supposed to Run](<https://www.cyera.com/research/proto6-the-schema-was-not-supposed-to-run>) [Related source](<https://github.com/protobufjs/protobuf.js/pull/2163>) [Related source](<https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-75px-5xx7-5xc7>) [Related source](<https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-6r35-46g8-jcw9>) | Added |
 | [Proton Pass: Second-Password Bypass Through Emergency Access](<https://www.zolder.io/blog/proton-pass-second-password-bypass-through-emergency-access/>) | Not added |
 | [Pwn for fun: path traversal bypass using NFKD in sanitize-filename on PyPI](<https://www.yeswehack.com/learn-bug-bounty/pwn-for-fun-pypi-sanitize-filename>) | Not added |
+| [Pwned as intended: weaponizing documentation at scale](<https://portswigger.net/research/pwned-as-intended>) | Added |
 | [PwnEscape: Guest-to-Host KVM Escape](<https://pwn.ai/blog/pwnescape>) | Added |
 | [Pwning Agentic Browsers with PleaseFix](<https://zenity.io/research/pleasefix-vulnerabilities>) | Not added |
 | [Pwning Claude Code in 8 Different Ways](<https://flatt.tech/research/posts/pwning-claude-code-in-8-different-ways/>) | Added |
 | [QUIC-er Races: HTTP/3 won’t save you from TOCTOU vulnerabilities](<https://link.springer.com/article/10.1007/s10207-026-01258-6>) [Related source](<https://github.com/nxenon/H3SpaceX>) [Related source](<https://github.com/nxenon/H2SpaceX>) | Not added |
 | [Race Against The Patch: Four Exploit Chains in LiteLLM](<https://starlabs.sg/blog/2026/05-race-against-the-patch-the-evolution-of-four-exploit-chains-in-litellm/>) | Added |
+| [Racing past HTTPS-First](<https://portswigger.net/research/racing-past-https-first>) | Added |
 | [RCE (kind of) in Transmission BitTorrentâ€™s daemon](<https://joshua.hu/transmission-cors-rpc-csrf-rce-drive-by-exploit>) | Not added |
 | [RCE and arbitrary file write in Vitess vtbackup via untrusted MANIFEST fields](<https://neurowinter.com/security/2026/05/18/RCE-and-arbitrary-file-write-in-Vitess-vtbackup-via-untrusted-MANIFEST-fields/>) | Added |
 | [RCE in Google's AI code editor Antigravity - $10000 Bounty](<https://www.hacktron.ai/blog/hacking-google-antigravity>) | Added |
