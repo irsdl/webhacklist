@@ -623,7 +623,7 @@ or fix the route and re-run.
 ## https://code.claude.com/docs/en/skills
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: vendor-doc
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/skills.md:97`
@@ -631,7 +631,7 @@ or fix the route and re-run.
 ## https://cursor.com/docs/skills
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: vendor-doc
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/skills.md:102`
@@ -647,7 +647,7 @@ or fix the route and re-run.
 ## https://developers.google.com/search/docs/crawling-indexing/block-indexing
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: vendor-doc
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/publisher-first.md:133`
@@ -655,7 +655,7 @@ or fix the route and re-run.
 ## https://developers.openai.com/codex/skills/
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: article
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/skills.md:98`
@@ -663,7 +663,7 @@ or fix the route and re-run.
 ## https://docs.cline.bot/customization/skills
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: article
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/skills.md:103`
@@ -671,7 +671,7 @@ or fix the route and re-run.
 ## https://docs.github.com/en/copilot/concepts/customizations/agent-skills
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: article
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/skills.md:99`
@@ -727,7 +727,7 @@ or fix the route and re-run.
 ## https://geminicli.com/docs/cli/skills/
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: vendor-doc
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/skills.md:100`
@@ -1399,7 +1399,7 @@ or fix the route and re-run.
 ## https://opencode.ai/docs/skills/
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: vendor-doc
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/skills.md:101`
@@ -1495,7 +1495,7 @@ or fix the route and re-run.
 ## https://portswigger.net/research/top-10-web-hacking-techniques
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: article
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `.github/ISSUE_TEMPLATE/01-submit-research.yml:12`, `CONTRIBUTING.md:33`, `docs/publisher-first.md:5`
@@ -1503,7 +1503,7 @@ or fix the route and re-run.
 ## https://portswigger.net/research/top-10-web-hacking-techniques-of-2017
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: article
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/publisher-first.md:54`
@@ -1511,7 +1511,7 @@ or fix the route and re-run.
 ## https://portswigger.net/research/top-10-web-hacking-techniques-of-2019
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: article
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/publisher-first.md:57`
@@ -1519,7 +1519,7 @@ or fix the route and re-run.
 ## https://portswigger.net/research/top-10-web-hacking-techniques-of-2024
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: article
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/publisher-first.md:60`
@@ -1527,7 +1527,7 @@ or fix the route and re-run.
 ## https://portswigger.net/research/top-10-web-hacking-techniques-of-2025
 
 - Outcome: `?` (no bytes stored)
-- Kind: unknown
+- Kind: article
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `docs/publisher-first.md:63`
@@ -5479,7 +5479,7 @@ or fix the route and re-run.
 ## https://www.perplexity.ai/hub/blog/browsesafe-plus-plus
 
 - Outcome: `failed` (no bytes stored)
-- Kind: unknown
+- Kind: article
 - Reason: http 403 on acquisition
 - What would fix it: The fetch was refused. Try the browser ladder, or a capture.
 - Cited at: `2026-ai.md:504`
@@ -5559,7 +5559,7 @@ or fix the route and re-run.
 ## https://www.drupal.org/sa-core-2026-017
 
 - Outcome: `needs-browser`
-- Kind: unknown
+- Kind: article
 - Reason: extraction produced 228 characters, below the floor
 - What would fix it: The page is built by JavaScript and the browser ladder could not settle it. Try saving the page by hand and importing it.
 - Cited at: `2026-ai.md:484`

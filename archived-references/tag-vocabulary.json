@@ -184,7 +184,7 @@
    "documents": 14
   },
   "ai-agent": {
-   "documents": 145
+   "documents": 147
   },
   "ai-agents": {
    "documents": 0
@@ -223,10 +223,10 @@
    "documents": 57
   },
   "attack-chain": {
-   "documents": 322
+   "documents": 324
   },
   "auth-bypass": {
-   "documents": 446
+   "documents": 448
   },
   "authentication": {
    "documents": 6
@@ -307,7 +307,7 @@
    "documents": 5
   },
   "case-study": {
-   "documents": 351
+   "documents": 353
   },
   "cdn": {
    "documents": 64
@@ -406,7 +406,7 @@
    "documents": 2
   },
   "csrf": {
-   "documents": 175
+   "documents": 177
   },
   "css": {
    "documents": 80
@@ -859,7 +859,7 @@
    "documents": 1
   },
   "oauth": {
-   "documents": 103
+   "documents": 105
   },
   "obfuscation": {
    "documents": 1
@@ -1210,7 +1210,7 @@
    "documents": 14
   },
   "url-parsing": {
-   "documents": 138
+   "documents": 139
   },
   "url-spoofing": {
    "documents": 12
@@ -1303,5 +1303,5 @@
    "documents": 3
   }
  },
- "updated": "2026-12-13T14:24:40+00:00"
+ "updated": "2026-12-13T15:01:06+00:00"
 }

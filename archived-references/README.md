@@ -18,11 +18,11 @@ Curating the year lists themselves is a separate job. This folder is generated
 by `tools/references/refs.py` from those lists and never edits them.
 
 
-2666 reference(s) archived across 20 year list(s). 2504 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
+2668 reference(s) archived across 20 year list(s). 2506 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
 
 Three more lists complete the picture: [document-gaps.md](document-gaps.md) is everything we WANT and do not have, [excluded.md](excluded.md) is everything the archive deliberately keeps no document for, with the reason, and [store-gaps.md](store-gaps.md) is the archived references whose stored bytes have since gone missing.
 
-## 2026-ai (673)
+## 2026-ai (675)
 
 | Reference | Kind | Publisher | Year | Grade | Cited |
 |---|---|---|---|---|---|
@@ -353,6 +353,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [One Fake Bug Report Hijacked a $250B Company’s AI Agent](md/2026-ai/2026-tenet-security-one-fake-bug-report-hijacked-250b-companys-ai-agent.md) | article | Tenet Security | 2026 | research | 1 |
 | [One Tap Too Far: Using Shortcuts to Bypass Chrome for iOS Call Prompts](md/2026-ai/blog-doyensec-com-one-tap-too-far-using-shortcuts-bypass-chrome-ios-call-prompts.md) | article | Doyensec | 2026 | research | 1 |
 | [One trigram at a time: XSLeak via Universal CSS Injection and DoS in Opera (GX)](md/2026-ai/2026-zhero-web-security-one-trigram-time-xsleak-universal-css-injection-dos-gx.md) | article | zhero_web_security | 2026 | research | 1 |
+| [One-Click Account Takeovers Through MCP OAuth](md/2026-ai/salt-security-one-click-account-takeovers-through-mcp-oauth.md) | article | Salt Labs |  | research | 1 |
 | [One-Click Attack on VS Code Exposes Developer Machines](md/2026-ai/2026-oasis-security-one-click-attack-vs-code-exposes-developer-machines.md) | article | Oasis Security | 2026 | research | 1 |
 | [One-click cross-account JavaScript execution steals a victim write token through Turbo pagination and unattached Active Storage HTML](md/2026-ai/2026-hackerone-one-click-cross-account-javascript-execution-steals-victim-html.md) | article | HackerOne | 2026 | research | 1 |
 | [Open and Shut: Remote Code Execution in opencode via MCP OAuth](md/2026-ai/2026-pillar-security-open-shut-remote-code-execution-opencode-mcp-oauth.md) | article | Pillar Security | 2026 | research | 1 |
@@ -520,6 +521,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [When Flaws Cascade: Understanding Vulnerabilities and Exploitation Chains in JavaScript Engines](md/2026-ai/arxiv-when-flaws-cascade-understanding-vulnerabilities-exploitation-engines.md) | article | arXiv | 2026 | research | 1 |
 | [When HTTP 402 Meets the Blockchain: Risks on Emerging x402 Payments](md/2026-ai/usenix-org-when-http-402-meets-blockchain-risks-emerging-x402-payments.md) | article | USENIX |  | research | 1 |
 | [When LLM Gateways Go Wrong: Findings from LiteLLM](md/2026-ai/2026-check-point-research-when-llm-gateways-go-wrong-findings-litellm.md) | article | Check Point Research | 2026 | research | 1 |
+| [When MCP Meets OAuth: Common Pitfalls Leading to One-Click Account Takeover](md/2026-ai/obsidian-security-when-mcp-meets-oauth-common-pitfalls-leading-one-takeover.md) | article | Obsidian Security |  | research | 1 |
 | [When POST Becomes GET: Investigating HTTP Method Interchangeability and Its Security Implications](md/2026-ai/arxiv-when-post-becomes-get-investigating-http-method-implications.md) | article | arXiv | 2026 | research | 1 |
 | [When Two Parsers Disagree: Exploiting Query String Differentials for XSS](md/2026-ai/2026-voorivex-when-two-parsers-disagree-exploiting-query-string-xss.md) | article | Voorivex | 2026 | research | 1 |
 | [Where AI Vulnerability Discovery Harnesses Go Quiet: Structural False Negatives and Hidden Vulnerabilities](md/2026-ai/arxiv-where-ai-vulnerability-discovery-harnesses-go-quiet-vulnerabilities.md) | article | arXiv | 2026 | research | 1 |

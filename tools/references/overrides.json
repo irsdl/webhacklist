@@ -43,6 +43,22 @@
   "author_copies": [],
   "canonical_sources": [],
   "decisions": {
+    "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth": {
+      "authors": ["Research Team"],
+      "publisher": "Salt Labs",
+      "published": "2026-12-01",
+      "class": "research",
+      "outcome": "archive",
+      "reason": "The Salt Labs article visibly dates itself 1 December 2026 and credits Research Team; duplicate Salt Labs metadata names are not separate authors."
+    },
+    "https://www.obsidiansecurity.com/blog/when-mcp-meets-oauth-common-pitfalls-leading-to-one-click-account-takeover": {
+      "authors": ["Fenix Qiao", "Shuyang Wang"],
+      "publisher": "Obsidian Security",
+      "published": "2026-01-29",
+      "class": "research",
+      "outcome": "archive",
+      "reason": "The article names Fenix Qiao and Shuyang Wang and gives 29 January 2026 as its publication date; its September update date is not the first publication date."
+    },
     "https://cispa.de/en/research/publications/213253-trust-on-reload-securing-browser-based-end-to-end-encryption": {
       "authors": [
         "Simon Schwarz",

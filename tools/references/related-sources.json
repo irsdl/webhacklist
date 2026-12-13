@@ -15,6 +15,25 @@
     }
   ],
   "groups": {
+    "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth": {
+      "sources": [
+        {
+          "url": "https://www.obsidiansecurity.com/blog/when-mcp-meets-oauth-common-pitfalls-leading-to-one-click-account-takeover",
+          "kind": "article",
+          "relation": "background",
+          "label": "Earlier MCP OAuth analysis",
+          "preservation": "archive",
+          "reason": "Obsidian Security described one-click account takeovers and consent reuse through dynamically registered remote MCP clients before the Salt Labs case studies.",
+          "evidence": [
+            "https://www.obsidiansecurity.com/blog/when-mcp-meets-oauth-common-pitfalls-leading-to-one-click-account-takeover",
+            "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth"
+          ]
+        }
+      ],
+      "review": {
+        "checked": "2026-12-13"
+      }
+    },
     "https://cispa.de/en/research/publications/213253-trust-on-reload-securing-browser-based-end-to-end-encryption": {
       "sources": [
         {

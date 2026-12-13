@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-13T14:25:25+00:00",
+ "updated": "2026-12-13T15:01:05+00:00",
  "urls": {
   "https://0day.click/parser-diff-talk-oc25": {
    "also_at": [],
@@ -87614,6 +87614,7 @@
    ],
    "cited_title": "Claude Code",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "vendor-doc",
    "spellings": [
     "https://code.claude.com/docs/en/skills"
    ],
@@ -93875,6 +93876,7 @@
    ],
    "cited_title": "Cursor",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "vendor-doc",
    "spellings": [
     "https://cursor.com/docs/skills"
    ],
@@ -100288,6 +100290,7 @@
    ],
    "cited_title": "Google's guidance",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "vendor-doc",
    "spellings": [
     "https://developers.google.com/search/docs/crawling-indexing/block-indexing"
    ],
@@ -100300,6 +100303,7 @@
    ],
    "cited_title": "Codex",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "article",
    "spellings": [
     "https://developers.openai.com/codex/skills/"
    ],
@@ -102475,6 +102479,7 @@
    ],
    "cited_title": "Cline",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "article",
    "spellings": [
     "https://docs.cline.bot/customization/skills"
    ],
@@ -102487,6 +102492,7 @@
    ],
    "cited_title": "Copilot",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "article",
    "spellings": [
     "https://docs.github.com/en/copilot/concepts/customizations/agent-skills"
    ],
@@ -106960,6 +106966,7 @@
    "health": {
     "evidence": " | browser ladder could not confirm: the rendered DOM exposed only 366 visible characters after 30s"
    },
+   "kind": "article",
    "raw_sha256": "4965d403ea8006362b7b9527e254092d06a584fa5335eddaca51255af1efe08e",
    "spellings": [
     "https://www.drupal.org/sa-core-2026-017"
@@ -124277,6 +124284,7 @@
    ],
    "cited_title": "Gemini CLI",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "vendor-doc",
    "spellings": [
     "https://geminicli.com/docs/cli/skills/"
    ],
@@ -261221,6 +261229,238 @@
    },
    "title": "OAuth Security Advisory 2009.1 — OAuth"
   },
+  "https://obsidiansecurity.com/blog/when-mcp-meets-oauth-common-pitfalls-leading-to-one-click-account-takeover": {
+   "also_at": [],
+   "authors": [
+    "Fenix Qiao",
+    "Shuyang Wang"
+   ],
+   "cited_by": [
+    "2026-ai.md:526"
+   ],
+   "cited_title": "Earlier MCP OAuth analysis",
+   "content_gap": "",
+   "content_sha256": "2b1f5097d126ac4d1d8ccc701a30aa79493388bd8bc0b639645c34659a4ca7aa",
+   "decision": {
+    "at": "2026-12-13",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "2b1f5097d126ac4d1d8ccc701a30aa79493388bd8bc0b639645c34659a4ca7aa",
+    "tags": [
+     "oauth",
+     "auth-bypass",
+     "csrf",
+     "attack-chain",
+     "case-study",
+     "ai-agent"
+    ],
+    "text": "Obsidian Security analyzes remote MCP servers that proxy OAuth through a shared upstream client identity. It documents how dynamic registration, remembered consent and missing session binding can let a different MCP client receive an authorization code after one click, with production case studies and mitigations for each trust boundary."
+   },
+   "first_seen_utc": "2026-12-13T14:53:39+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://www.obsidiansecurity.com/blog/when-mcp-meets-oauth-common-pitfalls-leading-to-one-click-account-takeover",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 25190,
+    "title": "When MCP Meets OAuth: Common Pitfalls Leading to One-Click Account Takeover"
+   },
+   "images": {
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697baf3aa1f99401a4a9da24_1.png": {
+     "bytes": 106179,
+     "height": 1094,
+     "sha256": "d4c7662ab05837ef1def7affa28cdfbd197800d753587cb962119deaff809445",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bafa36efbbce54f3f9518_2.png": {
+     "bytes": 91913,
+     "height": 1013,
+     "sha256": "bef9dbbca04ed8ca56022608d9ce1d016a171c9ab0054e7cd90e1d115e9c56fd",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697baff82308948be989d005_3.png": {
+     "bytes": 67811,
+     "height": 737,
+     "sha256": "a79d1ce32a1fb0820732727df0c020c71553d7f22fbd412a12846d28104494f0",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb01719361967390b543c_4.png": {
+     "bytes": 61727,
+     "height": 673,
+     "sha256": "18cdde9f98f5abc45816d53af3d35ed2e116b089ae13c5af427711a055ba01d8",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb035796a10200b256c18_5.png": {
+     "bytes": 94126,
+     "height": 1039,
+     "sha256": "16c0ebd8885a44b5e86f8ef470aaf8e66f4474434785b24473294810a1540b0d",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb053ef7b740f74caa9f5_6.png": {
+     "bytes": 76387,
+     "height": 912,
+     "sha256": "364e142265037609ede1a364ef5deabcb4923d433d244002ac94ae20727075bc",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb07b7460201e30f0b585_7.png": {
+     "bytes": 58107,
+     "height": 659,
+     "sha256": "eef30b32e175a9a2e8439b3b4e74cbe19c2888b1615700f3042a27aaf95133ed",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb203c66b183365a7a073_Screenshot%202026-01-29%20at%2011.14.50%E2%80%AFAM%201%20(1": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb2d9372ec6ea3dfe6c47_Screenshot%202026-01-29%20at%2011.18.05%E2%80%AFAM%201%20(1": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb2e43f8bb75ea0de0223_Screenshot%202026-01-29%20at%2011.18.54%E2%80%AFAM%201.png": {
+     "bytes": 10320,
+     "height": 232,
+     "sha256": "29e1b13619d73bf47714f176821b639a8e9b54278ed1a1755241cf7a56329a37",
+     "width": 992
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb3fe99794b4fbada39cd_Screenshot%202026-01-29%20at%2011.24.02%E2%80%AFAM%201.png": {
+     "bytes": 16642,
+     "height": 307,
+     "sha256": "87fd5eebd7dc76ceb1e8456a960d496c4a27f6614fc1758f5eb8d0e676ab444c",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb42dc53e0707044b4fcb_Screenshot%202026-01-29%20at%2011.25.04%E2%80%AFAM%201.png": {
+     "bytes": 19129,
+     "height": 280,
+     "sha256": "fc49003e0ab57657704a025e0237c2f7a4bfe8addc0ebe9481601ac1991b3e11",
+     "width": 992
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb45642f9e1328a4f7666_Screenshot%202026-01-29%20at%2011.25.49%E2%80%AFAM%201.png": {
+     "bytes": 46568,
+     "height": 417,
+     "sha256": "587d21e84f1e774f0a670950a473c17bfc625e7c5894dddad23c8d46c7de8bc4",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb4b3bc0d57a9b4c6ad70_Screenshot%202026-01-29%20at%2011.27.10%E2%80%AFAM%201.png": {
+     "bytes": 12802,
+     "height": 276,
+     "sha256": "ecd0ff2367cb754d80de04765734fd6bd6e71042e25a864838feae3f7fe25f95",
+     "width": 974
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bb536a07afde4a96928d7_8.png": {
+     "bytes": 93299,
+     "height": 1047,
+     "sha256": "fd8ed7f6f57611ed7ba8ef99cd47a4dc31ea8f45121d9cf7c566b9e17af22037",
+     "width": 1100
+    },
+    "https://cdn.prod.website-files.com/67b3bf2003f9c3d795e75e7b/697bfb5bac785cc7301da5fb_Blog%20Image%20-%20When%20MCP%20Meets%20OAuth.jpg": {
+     "bytes": 42894,
+     "height": 733,
+     "sha256": "82acb124eebfd035c380a7e51a2958703f18d2bed5aeb3d9c919b1ac9b0f5790",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "publisher": "Obsidian Security",
+   "raw_sha256": "fea70842aadbf687bea1b06288c58838b880e0cdcfe1199de8cb09e17c8b08b3",
+   "slug": "obsidian-security-when-mcp-meets-oauth-common-pitfalls-leading-one-takeover",
+   "spellings": [
+    "https://www.obsidiansecurity.com/blog/when-mcp-meets-oauth-common-pitfalls-leading-to-one-click-account-takeover"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "2b1f5097d126ac4d1d8ccc701a30aa79493388bd8bc0b639645c34659a4ca7aa",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 22535,
+        "code_blocks": 0,
+        "headings": 19,
+        "images": 16,
+        "links": 7,
+        "name": "recall",
+        "tables": 0,
+        "words": 3086
+       },
+       {
+        "chars": 22612,
+        "code_blocks": 0,
+        "headings": 19,
+        "images": 16,
+        "links": 7,
+        "name": "raw",
+        "tables": 0,
+        "words": 3097
+       }
+      ],
+      "chosen": "raw",
+      "why": "raw kept the most code blocks and text"
+     },
+     "raw_sha256": "fea70842aadbf687bea1b06288c58838b880e0cdcfe1199de8cb09e17c8b08b3",
+     "reason": "",
+     "result": "stored",
+     "slug": "obsidian-security-when-mcp-meets-oauth-common-pitfalls-leading-one-takeover",
+     "utc": "2026-12-13T14:54:50+00:00"
+    },
+    "attribution": {
+     "authors": [
+      "Fenix Qiao",
+      "Shuyang Wang"
+     ],
+     "publisher": "Obsidian Security",
+     "reason": "maintainer-stated attribution from overrides.json",
+     "result": "applied",
+     "utc": "2026-12-13T14:55:53+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://www.obsidiansecurity.com/blog/when-mcp-meets-oauth-common-pitfalls-leading-to-one-click-account-takeover",
+     "http": 200,
+     "kind": "article",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 25190,
+     "title": "When MCP Meets OAuth: Common Pitfalls Leading to One-Click Account Takeover",
+     "utc": "2026-12-13T14:53:59+00:00"
+    },
+    "images": {
+     "bytes": 797904,
+     "reason": "14 of 16 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-12-13T14:59:45+00:00"
+    },
+    "pdf": {
+     "bytes": 1024914,
+     "file": "archived-references/pdf/2026-ai/obsidian-security-when-mcp-meets-oauth-common-pitfalls-leading-one-takeover.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T15:01:05+00:00"
+    },
+    "render": {
+     "chars": 25118,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/obsidian-security-when-mcp-meets-oauth-common-pitfalls-leading-one-takeover.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T14:54:52+00:00"
+    }
+   },
+   "title": "When MCP Meets OAuth: Common Pitfalls Leading to One-Click Account Takeover"
+  },
   "https://octagon.net/blog/2022/05/29/bypass-csp-using-wordpress-by-abusing-same-origin-method-execution": {
    "also_at": [],
    "authors": [
@@ -262411,6 +262651,7 @@
    ],
    "cited_title": "OpenCode",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "vendor-doc",
    "spellings": [
     "https://opencode.ai/docs/skills/"
    ],
@@ -269061,6 +269302,7 @@
    "cited_title": "BrowseSafe++",
    "decision": null,
    "first_seen_utc": "2026-11-27T20:28:14+00:00",
+   "kind": "article",
    "spellings": [
     "https://www.perplexity.ai/hub/blog/browsesafe-plus-plus"
    ],
@@ -276636,7 +276878,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:528"
+    "2026-ai.md:529"
    ],
    "cited_title": "DOM Invader v3",
    "content_gap": "",
@@ -279347,7 +279589,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:526"
+    "2026-ai.md:527"
    ],
    "cited_title": "HyperText Mischief Language",
    "content_gap": "",
@@ -281030,7 +281272,7 @@
     "Zakhar Fedotkin"
    ],
    "cited_by": [
-    "2026-ai.md:529"
+    "2026-ai.md:530"
    ],
    "cited_title": "Pwned as intended: weaponizing documentation at scale",
    "content_gap": "",
@@ -281130,7 +281372,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:527"
+    "2026-ai.md:528"
    ],
    "cited_title": "Racing past HTTPS-First",
    "content_gap": "",
@@ -283364,6 +283606,7 @@
    ],
    "cited_title": "Official Top 10 process",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "article",
    "spellings": [
     "https://portswigger.net/research/top-10-web-hacking-techniques"
    ],
@@ -283376,6 +283619,7 @@
    ],
    "cited_title": "2016/17",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "article",
    "spellings": [
     "https://portswigger.net/research/top-10-web-hacking-techniques-of-2017"
    ],
@@ -283528,6 +283772,7 @@
    ],
    "cited_title": "2019",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "article",
    "spellings": [
     "https://portswigger.net/research/top-10-web-hacking-techniques-of-2019"
    ],
@@ -283540,6 +283785,7 @@
    ],
    "cited_title": "2024",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "article",
    "spellings": [
     "https://portswigger.net/research/top-10-web-hacking-techniques-of-2024"
    ],
@@ -283552,6 +283798,7 @@
    ],
    "cited_title": "2025",
    "first_seen_utc": "2026-12-11T12:39:53+00:00",
+   "kind": "article",
    "spellings": [
     "https://portswigger.net/research/top-10-web-hacking-techniques-of-2025"
    ],
@@ -302143,6 +302390,229 @@
     }
    },
    "title": "Salt Labs Finds OAuth Abuse Used to Take Over Accounts"
+  },
+  "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth": {
+   "also_at": [],
+   "authors": [
+    "Research Team"
+   ],
+   "cited_by": [
+    "2026-ai.md:526"
+   ],
+   "cited_title": "Registered Is Not Trusted: One-Click Account Takeovers Through MCP OAuth",
+   "content_gap": "",
+   "content_sha256": "4e7f8b193f4b1ee7da7c1d3bb0849f11a3b82c337f2bd3bb33aae8b828f1e638",
+   "decision": {
+    "at": "2026-12-13",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "4e7f8b193f4b1ee7da7c1d3bb0849f11a3b82c337f2bd3bb33aae8b828f1e638",
+    "tags": [
+     "oauth",
+     "auth-bypass",
+     "csrf",
+     "attack-chain",
+     "case-study",
+     "ai-agent",
+     "url-parsing"
+    ],
+    "text": "Salt Labs examines three MCP OAuth services where open client registration combined with a redirect URI validation error, a cross-site consent request, or consent reused for a different client. The case studies show how authorization codes reached an untrusted client and describe separate checks for registration, redirect destinations, consent and request binding."
+   },
+   "first_seen_utc": "2026-12-13T14:53:39+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 30185,
+    "title": "One-Click Account Takeovers Through MCP OAuth"
+   },
+   "images": {
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/660482157480105cc048fe54_SaltLabs.jpg": {
+     "bytes": 4157,
+     "height": 200,
+     "sha256": "07dff6901ee49a05bc05414b5bd3983f461b2c0d3efca9bd8171ae0b8100b15a",
+     "width": 200
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b04931016a7976192d4e430_Picture1.jpg": {
+     "bytes": 23525,
+     "height": 320,
+     "sha256": "b8f5c8a01fb63ee0e389fd6666517d4f55d6f87172f3ffc9076243de552e4220",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b0495222cca669c2fa494ac_Picture2.jpg": {
+     "bytes": 51668,
+     "height": 532,
+     "sha256": "aa89b57e770690a6cad87fa8e7923bf395d91a681cdc113ead61e1d6dd7c22f3",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b04953bcaa7a2ad869e0d53_Picture3.jpg": {
+     "bytes": 55547,
+     "height": 538,
+     "sha256": "090fa738a946e0b67960874421f0ec9d3c78e7cc48d9064f33bafaef54646dc2",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b0495e0b9ee0c5135e3711a_Picture4.jpg": {
+     "bytes": 35938,
+     "height": 540,
+     "sha256": "e203f3f9558b3e02ae0afaa0850cc03cf9237c8881494732ee3853ba29ef01eb",
+     "width": 890
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b0496082cca669c2fa4d7b5_Picture5.jpg": {
+     "bytes": 18810,
+     "height": 342,
+     "sha256": "5784958ffa837b65e400e4d161177911e98636d86802441d5e43b60065491533",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b04970d94010c1cbc278ccf_Picture6.jpg": {
+     "bytes": 22167,
+     "height": 400,
+     "sha256": "9bbf3f40d4f750db0f3e0e1e3f7da169735e9b0200db4ef1b7d247b3877c5ea1",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b049756cbfe950eeef4947b_Picture7.jpg": {
+     "bytes": 15188,
+     "height": 285,
+     "sha256": "5d205e43d873bdc4b3005e28bb27ee7cb46a35953d7c4259d80e0356f795c856",
+     "width": 765
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b049797c72490750af46531_Picture8.jpg": {
+     "bytes": 39754,
+     "height": 540,
+     "sha256": "227e0417524c04620b892301d834758802568a3e660d4fdce27d8b1e3780d156",
+     "width": 936
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b0497bb81ea144f073f91ac_Picture9.jpg": {
+     "bytes": 43989,
+     "height": 518,
+     "sha256": "8c9f2856f8ca060b9020ea83d70c9b2398e5dd526bde3cbca3e19518f4a45856",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b0497e6f972972346f581a6_Picture10.jpg": {
+     "bytes": 30288,
+     "height": 506,
+     "sha256": "2d5fd741df2413057f8268dd7eb8dda0fe12118f43a66f0f77d533f34ecca3a3",
+     "width": 960
+    },
+    "https://cdn.prod.website-files.com/6334717ca56db62653270dc5/6b0498092cca669c2fa58875_Picture11.jpg": {
+     "bytes": 36322,
+     "height": 516,
+     "sha256": "9d26e386e6a2ebe0433dde2d84ebe7e550175f22ce9a7048b2f5adba0cea7f7b",
+     "width": 960
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "publisher": "Salt Labs",
+   "raw_sha256": "4729513205d607762929778c5baa923892028042e71085963185cf904388ea33",
+   "slug": "salt-security-one-click-account-takeovers-through-mcp-oauth",
+   "spellings": [
+    "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "4e7f8b193f4b1ee7da7c1d3bb0849f11a3b82c337f2bd3bb33aae8b828f1e638",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 28850,
+        "code_blocks": 0,
+        "headings": 13,
+        "images": 12,
+        "links": 19,
+        "name": "precision",
+        "tables": 0,
+        "words": 4243
+       },
+       {
+        "chars": 28850,
+        "code_blocks": 0,
+        "headings": 13,
+        "images": 12,
+        "links": 19,
+        "name": "recall",
+        "tables": 0,
+        "words": 4243
+       },
+       {
+        "chars": 28897,
+        "code_blocks": 0,
+        "headings": 13,
+        "images": 12,
+        "links": 19,
+        "name": "raw",
+        "tables": 0,
+        "words": 4249
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "4729513205d607762929778c5baa923892028042e71085963185cf904388ea33",
+     "reason": "",
+     "result": "stored",
+     "slug": "salt-security-one-click-account-takeovers-through-mcp-oauth",
+     "utc": "2026-12-13T14:54:25+00:00"
+    },
+    "attribution": {
+     "authors": [
+      "Research Team"
+     ],
+     "publisher": "Salt Labs",
+     "reason": "maintainer-stated attribution from overrides.json",
+     "result": "applied",
+     "utc": "2026-12-13T14:55:53+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+     "http": 200,
+     "kind": "article",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 30185,
+     "title": "One-Click Account Takeovers Through MCP OAuth",
+     "utc": "2026-12-13T14:53:51+00:00"
+    },
+    "images": {
+     "bytes": 377353,
+     "reason": "12 of 12 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-12-13T14:57:34+00:00"
+    },
+    "pdf": {
+     "bytes": 562918,
+     "file": "archived-references/pdf/2026-ai/salt-security-one-click-account-takeovers-through-mcp-oauth.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T15:00:53+00:00"
+    },
+    "render": {
+     "chars": 31141,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/salt-security-one-click-account-takeovers-through-mcp-oauth.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T14:54:26+00:00"
+    }
+   },
+   "title": "One-Click Account Takeovers Through MCP OAuth"
   },
   "https://sambuz.com/doc/p-r-e-p-a-r-e-i-n-t-r-o-d-u-c-i-n-g-n-o-v-e-l-e-x-p-l-o-i-presentation-910240": {
    "also_at": [],
@@ -326360,6 +326830,7 @@
    },
    "first_seen_utc": "2026-11-29T19:56:32+00:00",
    "grade": "research",
+   "kind": "article",
    "language": "en",
    "published": "2026-11-09",
    "publisher": "Guardio Labs",

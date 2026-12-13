@@ -63,7 +63,7 @@ JSON.
 
 ## The vocabulary
 
-380 tags, across 2560 documents that carry a digest.
+380 tags, across 2562 documents that carry a digest.
 
 | Tag | Documents | OWASP |
 |---|---|---|
@@ -74,7 +74,7 @@ JSON.
 | `activex` | 13 | — |
 | `adversarial-image` | 1 | — |
 | `ai` | 14 | — |
-| `ai-agent` | 145 | — |
+| `ai-agent` | 147 | — |
 | `ai-agents` | 0 | — |
 | `ai-assisted-research` | 3 | — |
 | `algorithmic-complexity` | 39 | A04:2021 |
@@ -87,8 +87,8 @@ JSON.
 | `argument-injection` | 7 | A03:2021 |
 | `aslr` | 1 | — |
 | `aspnet` | 57 | — |
-| `attack-chain` | 322 | — |
-| `auth-bypass` | 446 | A01:2021 |
+| `attack-chain` | 324 | — |
+| `auth-bypass` | 448 | A01:2021 |
 | `authentication` | 6 | — |
 | `authorization-bypass` | 2 | — |
 | `autofill` | 5 | — |
@@ -115,7 +115,7 @@ JSON.
 | `cache-poisoning` | 119 | — |
 | `callback-injection` | 1 | — |
 | `captcha-bypass` | 5 | A04:2021 |
-| `case-study` | 351 | — |
+| `case-study` | 353 | — |
 | `cdn` | 64 | — |
 | `certificate-transparency` | 2 | — |
 | `certificate-validation` | 2 | — |
@@ -148,7 +148,7 @@ JSON.
 | `crypto` | 33 | A02:2021 |
 | `csp` | 91 | A05:2021 |
 | `csp-bypass` | 2 | — |
-| `csrf` | 175 | A01:2021 |
+| `csrf` | 177 | A01:2021 |
 | `css` | 80 | — |
 | `css-injection` | 43 | A03:2021 |
 | `csti` | 6 | A03:2021 |
@@ -299,7 +299,7 @@ JSON.
 | `npm` | 1 | — |
 | `ntlm` | 5 | — |
 | `null-byte` | 1 | — |
-| `oauth` | 103 | A07:2021 |
+| `oauth` | 105 | A07:2021 |
 | `obfuscation` | 1 | — |
 | `object-injection` | 4 | — |
 | `oidc` | 1 | — |
@@ -416,7 +416,7 @@ JSON.
 | `unicode` | 51 | — |
 | `uninitialized-memory` | 1 | — |
 | `uri-scheme` | 14 | — |
-| `url-parsing` | 138 | — |
+| `url-parsing` | 139 | — |
 | `url-spoofing` | 12 | — |
 | `use-after-free` | 9 | — |
 | `user-enumeration` | 10 | A04:2021 |
