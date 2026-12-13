@@ -63,7 +63,7 @@ JSON.
 
 ## The vocabulary
 
-380 tags, across 2562 documents that carry a digest.
+380 tags, across 2566 documents that carry a digest.
 
 | Tag | Documents | OWASP |
 |---|---|---|
@@ -86,8 +86,8 @@ JSON.
 | `arbitrary-file-read` | 0 | — |
 | `argument-injection` | 7 | A03:2021 |
 | `aslr` | 1 | — |
-| `aspnet` | 57 | — |
-| `attack-chain` | 324 | — |
+| `aspnet` | 59 | — |
+| `attack-chain` | 327 | — |
 | `auth-bypass` | 448 | A01:2021 |
 | `authentication` | 6 | — |
 | `authorization-bypass` | 2 | — |
@@ -110,12 +110,12 @@ JSON.
 | `bug-bounty` | 170 | — |
 | `build-system` | 1 | — |
 | `c` | 1 | — |
-| `cache` | 82 | — |
+| `cache` | 84 | — |
 | `cache-deception` | 12 | — |
 | `cache-poisoning` | 119 | — |
 | `callback-injection` | 1 | — |
 | `captcha-bypass` | 5 | A04:2021 |
-| `case-study` | 353 | — |
+| `case-study` | 354 | — |
 | `cdn` | 64 | — |
 | `certificate-transparency` | 2 | — |
 | `certificate-validation` | 2 | — |
@@ -131,7 +131,7 @@ JSON.
 | `cloudflare` | 18 | — |
 | `code-audit` | 3 | — |
 | `code-coverage` | 1 | — |
-| `code-injection` | 15 | — |
+| `code-injection` | 16 | — |
 | `code-review` | 3 | — |
 | `coercion` | 1 | — |
 | `command-and-control` | 5 | — |
@@ -152,7 +152,7 @@ JSON.
 | `css` | 80 | — |
 | `css-injection` | 43 | A03:2021 |
 | `csti` | 6 | A03:2021 |
-| `cve` | 275 | — |
+| `cve` | 279 | — |
 | `data-breach` | 5 | — |
 | `data-exfiltration` | 24 | — |
 | `database` | 80 | — |
@@ -227,8 +227,8 @@ JSON.
 | `htaccess` | 1 | — |
 | `html-injection` | 8 | — |
 | `html5` | 2 | — |
-| `http` | 264 | — |
-| `http2` | 37 | — |
+| `http` | 266 | — |
+| `http2` | 39 | — |
 | `http3` | 15 | — |
 | `https` | 109 | A02:2021 |
 | `iam` | 8 | — |
@@ -238,7 +238,7 @@ JSON.
 | `image-processing` | 1 | — |
 | `imagemagick` | 4 | — |
 | `incident-response` | 1 | — |
-| `info-leak` | 711 | — |
+| `info-leak` | 713 | — |
 | `information-flow` | 1 | — |
 | `injection` | 146 | A03:2021 |
 | `input-validation` | 3 | — |
@@ -284,7 +284,7 @@ JSON.
 | `message-protocol` | 3 | — |
 | `methodology` | 22 | — |
 | `mime` | 44 | A05:2021 |
-| `mitigation` | 196 | — |
+| `mitigation` | 197 | — |
 | `mobile-web` | 2 | — |
 | `mongodb` | 6 | — |
 | `mssql` | 14 | — |
@@ -312,7 +312,7 @@ JSON.
 | `password-manager` | 5 | — |
 | `patch-bypass` | 6 | — |
 | `patch-diffing` | 6 | — |
-| `path-traversal` | 109 | A01:2021 |
+| `path-traversal` | 110 | A01:2021 |
 | `pdf` | 36 | — |
 | `perl` | 4 | — |
 | `persistence` | 5 | — |
@@ -340,7 +340,7 @@ JSON.
 | `rag` | 5 | — |
 | `rails` | 19 | — |
 | `rbac` | 1 | — |
-| `rce` | 476 | — |
+| `rce` | 480 | — |
 | `react` | 9 | — |
 | `redirect` | 6 | — |
 | `redis` | 6 | — |
@@ -416,7 +416,7 @@ JSON.
 | `unicode` | 51 | — |
 | `uninitialized-memory` | 1 | — |
 | `uri-scheme` | 14 | — |
-| `url-parsing` | 139 | — |
+| `url-parsing` | 140 | — |
 | `url-spoofing` | 12 | — |
 | `use-after-free` | 9 | — |
 | `user-enumeration` | 10 | A04:2021 |

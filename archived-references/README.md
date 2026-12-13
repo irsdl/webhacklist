@@ -18,11 +18,11 @@ Curating the year lists themselves is a separate job. This folder is generated
 by `tools/references/refs.py` from those lists and never edits them.
 
 
-2668 reference(s) archived across 20 year list(s). 2506 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
+2672 reference(s) archived across 20 year list(s). 2510 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
 
 Three more lists complete the picture: [document-gaps.md](document-gaps.md) is everything we WANT and do not have, [excluded.md](excluded.md) is everything the archive deliberately keeps no document for, with the reason, and [store-gaps.md](store-gaps.md) is the archived references whose stored bytes have since gone missing.
 
-## 2026-ai (675)
+## 2026-ai (679)
 
 | Reference | Kind | Publisher | Year | Grade | Cited |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [CVE-2026-106173 Deep Dive: FortiSIEM gRPC Path Traversal, File Write, and RCE](md/2026-ai/cve-2026-106173-deep-dive-fortisiem-grpc-path-traversal-file-write-rce.md) | advisory | Horizon3.ai | 2026 | research | 1 |
 | [CVE-2026-108082: Symfony ReDoS. One request. Seconds of CPU](md/2026-ai/2026-cybersec-notes-cve-2026-108082-symfony-redos-one-request-seconds-cpu.md) | advisory | CyberSec Notes | 2026 | research | 1 |
 | [CVE-2026-108097: Drupal Field UI Callback RCE Lab](md/2026-ai/cve-2026-108097-deep-dive-turning-drupal-field-ui-callback-rce.md) | advisory | Fortbridge | 2026 | research | 1 |
+| [CVE-2026-142748: Microsoft .NET Framework RCE Analysis \| Blog](md/2026-ai/vulncheck-cve-2026-142748-microsoft-net-framework-rce-analysis-blog.md) | advisory | VulnCheck |  | research | 1 |
 | [CVE-2026-21589 - Arbitrary File Access Vulnerability impacts Multiple Products \| Atlassian Support](md/2026-ai/confluence-atlassian-com-cve-2026-21589-arbitrary-file-access-support.md) | advisory | Atlassian |  | research | 1 |
 | [CVE-2026-32740: RCE in a PIE Next.js sharp/libheif Stack](md/2026-ai/2026-fortbridge-cve-2026-32740-rce-pie-next-js-sharp-libheif-stack.md) | advisory | Fortbridge | 2026 | research | 1 |
 | [CVE-2026-34197 ActiveMQ RCE via Jolokia API](md/2026-ai/2026-horizon3-cve-2026-34197-activemq-rce-jolokia-api.md) | advisory | Horizon3 | 2026 | research | 1 |
@@ -291,6 +292,8 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [I rendered 1,418 Unicode confusable pairs across 230 fonts. Most aren’t confusable to the eye.](md/2026-ai/paultendo-github-io-i-rendered-1-418-unicode-confusable-pairs-across-230-eye.md) | article | paultendo.github.io |  | research | 2 |
 | [I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion](md/2026-ai/quarkslab-i-ll-have-raw-json-please-leaking-langchain-assistant-coercion.md) | article | Quarkslab | 2026 | research | 1 |
 | [iframe sandbox bypass, cross-origin drag-and-drop, unvalidated postMessage origin, cookie bomb to account takeover](md/2026-ai/medium-iframe-sandbox-bypass-cross-origin-drag-drop-unvalidated-takeover.md) | article | Medium |  | research | 1 |
+| [iis2bleed (CVE-2026-145705): How an http.sys crash became RCE on IIS](md/2026-ai/2026-equixly-iis2bleed-cve-2026-145705-how-http-sys-crash-became-rce-iis.md) | article | Equixly | 2026 | research | 1 |
+| [iis2bleed (CVE-2026-145705): HTTP/2 range over-read in http.sys](md/2026-ai/2026-iis2bleed-iis2bleed-cve-2026-145705-http-2-range-over-read-http-sys.md) | article | HWG Sababa / Equixly | 2026 | research | 1 |
 | [ImageMagick: From Arbitrary File Read to RCE In Every Policy](md/2026-ai/2026-pwn-ai-imagemagick-arbitrary-file-read-rce-every-policy.md) | article | PWN.AI | 2026 | research | 1 |
 | [improve option sanitising revision/url](md/2026-ai/2026-github-improve-option-sanitising-revision-url.md) | article | GitHub | 2026 | records | 1 |
 | [Instagram account takeover via Meta Pixel script abuse](md/2026-ai/2026-youssef-sammouda-sam0-personal-blog-instagram-account-takeover-meta-abuse.md) | article | Youssef Sammouda (sam0) personal blog | 2026 | research | 1 |
@@ -421,6 +424,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Salesforce Apex Predator: Breaking Salesforce Sites](md/2026-ai/reco-salesforce-apex-predator-breaking-salesforce-sites.md) | article | Reco |  | research | 1 |
 | [Sandcastles, Not Sandboxes: How One Architectural Flaw Exposed Seven Products](md/2026-ai/2026-cyera-research-sandcastles-not-sandboxes-how-one-architectural-products.md) | article | Cyera Research | 2026 | research | 1 |
 | [Scalable Vector Grief](md/2026-ai/2026-portswigger-scalable-vector-grief.md) | article | PortSwigger | 2026 | research | 1 |
+| [Scaling a coordinated response to critical vulnerabilities](md/2026-ai/openai-scaling-coordinated-response-critical-vulnerabilities.md) | article | OpenAI |  | research | 1 |
 | [Scaling Adaptive Prompt Injection Attacks with Agent Swarms](md/2026-ai/google-deepmind-scaling-adaptive-prompt-injection-attacks-agent-swarms.md) | article | Google DeepMind | 2026 | research | 1 |
 | [sckit: A New Go Implant Framework for Supply Chain Worms](md/2026-ai/2026-safedep-real-time-open-source-software-supply-chain-security-sckit-worms.md) | article | SafeDep | 2026 | research | 1 |
 | [SearchLeak: Parameter-to-Prompt injection in Microsoft Copilot](md/2026-ai/2026-varonis-threat-labs-searchleak-parameter-prompt-injection-microsoft-copilot.md) | article | Varonis Threat Labs | 2026 | research | 1 |
@@ -3068,6 +3072,7 @@ each one is re-runnable.
 | <https://www.rolandczerny.com/papers/asiaccs_24.pdf> | not yet acquired |
 | <https://www.sensepost.com/blog/html> | This malformed generic SensePost URL is retained as a footnote beside the complete ActiveX Repurposing disclosure, which is archived from the author-linked Carnal0wnage article. |
 | <https://www.sensepost.com/research/reDuh/SensePost_2008.tgz> | The TGZ is the companion reDuh tool package retained in the 2008 list. The author-hosted reDuh research page is independently cited and archived, so the package is not treated as a missing article. |
+| <https://www.slcyber.io/research/nemesiis-writeup> | not yet acquired |
 | <https://www.slideshare.net/BenHayak/blackhat-eu-same-origin-method-execution> | not yet acquired |
 | <https://www.synacktiv.com/en/publications/github-actions-exploitation-introduction> | not yet acquired |
 | <https://www.synacktiv.com/en/publications/php-filter-chains-file-read-from-error-based-oracle> | not yet acquired |

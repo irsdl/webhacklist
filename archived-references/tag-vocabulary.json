@@ -220,10 +220,10 @@
    "documents": 1
   },
   "aspnet": {
-   "documents": 57
+   "documents": 59
   },
   "attack-chain": {
-   "documents": 324
+   "documents": 327
   },
   "auth-bypass": {
    "documents": 448
@@ -292,7 +292,7 @@
    "documents": 1
   },
   "cache": {
-   "documents": 82
+   "documents": 84
   },
   "cache-deception": {
    "documents": 12
@@ -307,7 +307,7 @@
    "documents": 5
   },
   "case-study": {
-   "documents": 353
+   "documents": 354
   },
   "cdn": {
    "documents": 64
@@ -355,7 +355,7 @@
    "documents": 1
   },
   "code-injection": {
-   "documents": 15
+   "documents": 16
   },
   "code-review": {
    "documents": 3
@@ -418,7 +418,7 @@
    "documents": 6
   },
   "cve": {
-   "documents": 275
+   "documents": 279
   },
   "data-breach": {
    "documents": 5
@@ -643,10 +643,10 @@
    "documents": 2
   },
   "http": {
-   "documents": 264
+   "documents": 266
   },
   "http2": {
-   "documents": 37
+   "documents": 39
   },
   "http3": {
    "documents": 15
@@ -676,7 +676,7 @@
    "documents": 1
   },
   "info-leak": {
-   "documents": 711
+   "documents": 713
   },
   "information-flow": {
    "documents": 1
@@ -814,7 +814,7 @@
    "documents": 44
   },
   "mitigation": {
-   "documents": 196
+   "documents": 197
   },
   "mobile-web": {
    "documents": 2
@@ -898,7 +898,7 @@
    "documents": 6
   },
   "path-traversal": {
-   "documents": 109
+   "documents": 110
   },
   "pdf": {
    "documents": 36
@@ -982,7 +982,7 @@
    "documents": 1
   },
   "rce": {
-   "documents": 476
+   "documents": 480
   },
   "react": {
    "documents": 9
@@ -1210,7 +1210,7 @@
    "documents": 14
   },
   "url-parsing": {
-   "documents": 139
+   "documents": 140
   },
   "url-spoofing": {
    "documents": 12
@@ -1303,5 +1303,5 @@
    "documents": 3
   }
  },
- "updated": "2026-12-13T15:01:06+00:00"
+ "updated": "2026-12-13T15:36:25+00:00"
 }

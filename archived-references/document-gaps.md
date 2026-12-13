@@ -42,7 +42,7 @@ Hand a file to the tool with `refs.py acquire --only <url>` after dropping it in
 or fix the route and re-run.
 
 
-700 reference(s) unresolved. 442 of them already have their raw bytes stored.
+701 reference(s) unresolved. 442 of them already have their raw bytes stored.
 
 ## http://0me.me/demo/IIS/IIS5.1_Authentication_Bypass.pdf
 
@@ -1835,6 +1835,14 @@ or fix the route and re-run.
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2024.md:136`
+
+## https://www.slcyber.io/research/nemesiis-writeup
+
+- Outcome: `?` (no bytes stored)
+- Kind: article
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:527`
 
 ## https://www.slideshare.net/BenHayak/blackhat-eu-same-origin-method-execution
 

@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-13T15:01:05+00:00",
+ "updated": "2026-12-13T15:37:06+00:00",
  "urls": {
   "https://0day.click/parser-diff-talk-oc25": {
    "also_at": [],
@@ -113944,6 +113944,164 @@
    },
    "title": "Analysis and Vulnerabilities in zkLogin"
   },
+  "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis": {
+   "also_at": [],
+   "authors": [
+    "Alessio Dalla Piazza"
+   ],
+   "cited_by": [
+    "2026-ai.md:526"
+   ],
+   "cited_title": "Research article",
+   "content_gap": "",
+   "content_sha256": "df81688c0614062ff2cf545c069bedccc86bef19209f425874c5638cae95b842",
+   "decision": {
+    "at": "2026-12-13",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "df81688c0614062ff2cf545c069bedccc86bef19209f425874c5638cae95b842",
+    "tags": [
+     "http",
+     "http2",
+     "info-leak",
+     "attack-chain",
+     "cache",
+     "rce",
+     "cve"
+    ],
+    "text": "Alessio Dalla Piazza explains how a crash in HTTP.sys range processing led the joint team to a server-memory disclosure. The article follows the IIS cache behavior that can place protected configuration next to a public file and reports separate lab outcomes for disclosure and conditional code execution."
+   },
+   "first_seen_utc": "2026-12-13T15:28:34+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 23091,
+    "title": "iis2bleed (CVE-2026-145705): How an http.sys crash became RCE on IIS | Equixly"
+   },
+   "images": {
+    "https://equixly.com/_img/assets/blog/covers/2026-12-08-iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis-2880.webp": {
+     "bytes": 49001,
+     "height": 483,
+     "sha256": "94f7fc463828e9d39d777e6bdb175d37c3f5e57f87143f6cc1b8eafab237f1c1",
+     "width": 1100
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-12-08",
+   "publisher": "Equixly",
+   "raw_sha256": "b30e15d6b7fbd868cf802a3675bac2676855a09201591da69331f8267bf547ea",
+   "slug": "2026-equixly-iis2bleed-cve-2026-145705-how-http-sys-crash-became-rce-iis",
+   "spellings": [
+    "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "df81688c0614062ff2cf545c069bedccc86bef19209f425874c5638cae95b842",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 20441,
+        "code_blocks": 5,
+        "headings": 18,
+        "images": 7,
+        "links": 19,
+        "name": "precision",
+        "tables": 18,
+        "words": 3028
+       },
+       {
+        "chars": 20458,
+        "code_blocks": 5,
+        "headings": 18,
+        "images": 7,
+        "links": 19,
+        "name": "recall",
+        "tables": 18,
+        "words": 3031
+       },
+       {
+        "chars": 20539,
+        "code_blocks": 5,
+        "headings": 18,
+        "images": 7,
+        "links": 19,
+        "name": "raw",
+        "tables": 18,
+        "words": 3043
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "b30e15d6b7fbd868cf802a3675bac2676855a09201591da69331f8267bf547ea",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-equixly-iis2bleed-cve-2026-145705-how-http-sys-crash-became-rce-iis",
+     "utc": "2026-12-13T15:29:42+00:00"
+    },
+    "attribution": {
+     "authors": [
+      "Alessio Dalla Piazza"
+     ],
+     "publisher": "Equixly",
+     "reason": "maintainer-stated attribution from overrides.json",
+     "result": "applied",
+     "utc": "2026-12-13T15:34:23+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/",
+     "http": 200,
+     "kind": "article",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 23091,
+     "title": "iis2bleed (CVE-2026-145705): How an http.sys crash became RCE on IIS | Equixly",
+     "utc": "2026-12-13T15:28:48+00:00"
+    },
+    "images": {
+     "bytes": 49001,
+     "reason": "1 of 1 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-12-13T15:35:05+00:00"
+    },
+    "pdf": {
+     "bytes": 240192,
+     "file": "archived-references/pdf/2026-ai/2026-equixly-iis2bleed-cve-2026-145705-how-http-sys-crash-became-rce-iis.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T15:36:40+00:00"
+    },
+    "render": {
+     "chars": 20254,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-equixly-iis2bleed-cve-2026-145705-how-http-sys-crash-became-rce-iis.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T15:29:44+00:00"
+    }
+   },
+   "title": "iis2bleed (CVE-2026-145705): How an http.sys crash became RCE on IIS"
+  },
   "https://ermetic.com/blog/azure/emojideploy-smile-your-azure-web-service-just-got-rced": {
    "also_at": [],
    "authors": [
@@ -187716,6 +187874,154 @@
     }
    ]
   },
+  "https://iis2bleed.com/": {
+   "also_at": [],
+   "authors": [
+    "Pietro Foroni",
+    "Daniele Farronato",
+    "Alessio Dalla Piazza"
+   ],
+   "cited_by": [
+    "2026-ai.md:526"
+   ],
+   "cited_title": "iis2bleed: HTTP/2 over-read in http.sys leaks IIS machineKey",
+   "content_gap": "",
+   "content_sha256": "ef77c7546ba012987dd262aa31903fcb3f7146b1a49da0736f7331d7e91b97db",
+   "decision": {
+    "at": "2026-12-13",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "ef77c7546ba012987dd262aa31903fcb3f7146b1a49da0736f7331d7e91b97db",
+    "tags": [
+     "http",
+     "http2",
+     "info-leak",
+     "attack-chain",
+     "cache",
+     "rce",
+     "cve"
+    ],
+    "text": "The joint team analyzes an HTTP.sys range-response count mismatch that can return bytes beyond a cached file over HTTP/2 or HTTP/3. Lab cases show how IIS cache placement exposes protected configuration or page data, while code execution depends on an explicit machine key and other site conditions."
+   },
+   "first_seen_utc": "2026-12-13T15:28:34+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://iis2bleed.com/",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 31752,
+    "title": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey"
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-12-08",
+   "publisher": "HWG Sababa / Equixly",
+   "raw_sha256": "3383082f798fc5bc5006fd5a2ea8a053254a5cc5e419e78e76fd0bd97a2f584c",
+   "slug": "2026-iis2bleed-iis2bleed-cve-2026-145705-http-2-range-over-read-http-sys",
+   "spellings": [
+    "https://iis2bleed.com/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "ef77c7546ba012987dd262aa31903fcb3f7146b1a49da0736f7331d7e91b97db",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 33139,
+        "code_blocks": 13,
+        "headings": 48,
+        "images": 0,
+        "links": 11,
+        "name": "precision",
+        "tables": 42,
+        "words": 5046
+       },
+       {
+        "chars": 34145,
+        "code_blocks": 13,
+        "headings": 49,
+        "images": 3,
+        "links": 19,
+        "name": "recall",
+        "tables": 42,
+        "words": 5125
+       },
+       {
+        "chars": 34225,
+        "code_blocks": 13,
+        "headings": 49,
+        "images": 3,
+        "links": 19,
+        "name": "raw",
+        "tables": 42,
+        "words": 5134
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "3383082f798fc5bc5006fd5a2ea8a053254a5cc5e419e78e76fd0bd97a2f584c",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-iis2bleed-iis2bleed-cve-2026-145705-http-2-range-over-read-http-sys",
+     "utc": "2026-12-13T15:30:05+00:00"
+    },
+    "attribution": {
+     "authors": [
+      "Pietro Foroni",
+      "Daniele Farronato",
+      "Alessio Dalla Piazza"
+     ],
+     "publisher": "HWG Sababa / Equixly",
+     "reason": "maintainer-stated attribution from overrides.json",
+     "result": "applied",
+     "utc": "2026-12-13T15:34:23+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://iis2bleed.com/",
+     "http": 200,
+     "kind": "article",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 31752,
+     "title": "iis2bleed (CVE-2026-145705): HTTP/2 over-read in http.sys leaks IIS machineKey",
+     "utc": "2026-12-13T15:28:41+00:00"
+    },
+    "pdf": {
+     "bytes": 341755,
+     "file": "archived-references/pdf/2026-ai/2026-iis2bleed-iis2bleed-cve-2026-145705-http-2-range-over-read-http-sys.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T15:36:48+00:00"
+    },
+    "render": {
+     "chars": 35400,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-iis2bleed-iis2bleed-cve-2026-145705-http-2-range-over-read-http-sys.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T15:30:07+00:00"
+    }
+   },
+   "title": "iis2bleed (CVE-2026-145705): HTTP/2 range over-read in http.sys"
+  },
   "https://ilia.ws/archives/145-Network-Scanning-with-HTTP-without-JavaScript.html": {
    "also_at": [],
    "cited_by": [
@@ -261236,7 +261542,7 @@
     "Shuyang Wang"
    ],
    "cited_by": [
-    "2026-ai.md:526"
+    "2026-ai.md:528"
    ],
    "cited_title": "Earlier MCP OAuth analysis",
    "content_gap": "",
@@ -262643,6 +262949,173 @@
      "url": "https://www.youtube.com/watch?v=mroq9eHFOIU"
     }
    ]
+  },
+  "https://openai.com/index/vulnerability-response-with-ai": {
+   "also_at": [],
+   "authors": [
+    "OpenAI"
+   ],
+   "cited_by": [
+    "2026-ai.md:527"
+   ],
+   "cited_title": "Joint scope analysis",
+   "content_gap": "",
+   "content_sha256": "405ac386fd51a81c69638b7e4433a3e6bdc22e9a7df3d612a4f23a266eb8fe1d",
+   "decision": {
+    "at": "2026-12-13",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "405ac386fd51a81c69638b7e4433a3e6bdc22e9a7df3d612a4f23a266eb8fe1d",
+    "tags": [
+     "aspnet",
+     "rce",
+     "mitigation",
+     "case-study",
+     "cve"
+    ],
+    "text": "OpenAI describes joint work with Searchlight Cyber after Adam Kues discovered NemesIIS. Controlled tests found different preconditions on Exchange and SharePoint, informing the disclosure and temporary protections while Microsoft prepared updates."
+   },
+   "first_seen_utc": "2026-12-13T15:28:34+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://openai.com/index/vulnerability-response-with-ai/",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 7725,
+    "title": "Scaling a coordinated response to critical vulnerabilities | OpenAI"
+   },
+   "images": {
+    "https://images.ctfassets.net/kftzwdyauwt9/1DVDSBI8O2Y05Yv20X7ej7/313cbfc8f72d2a083190a20a0a6a4dda/openai-and-aws-expand-partnership-at-re-invent-cover.png?w=3840&q=90&fm=webp": {
+     "bytes": 26664,
+     "height": 1080,
+     "sha256": "1fdc219b1d151f49906baeec56ee1f92e107ee04e0e7c37503bef944d0591cb2",
+     "width": 1080
+    },
+    "https://images.ctfassets.net/kftzwdyauwt9/5wDtbOaMHJ2NEE0g0RzKDz/e84ec68c58680cf5003d755ba417a421/cover.png?w=3840&q=90&fm=webp": {
+     "bytes": 14058,
+     "height": 1080,
+     "sha256": "8335b5fe7331ff591eab8a46d045abd00c084cc9b654ac179e989669e5a6e1f4",
+     "width": 1080
+    },
+    "https://images.ctfassets.net/kftzwdyauwt9/Y0ZjSM8rBgj7Z3F9cncxV/06cf367b11a162c8180823d0bdff0daf/joint-statement-openai-anthropic-cryptography-cover.png?w=3840&q=90&fm=webp": {
+     "bytes": 16086,
+     "height": 1080,
+     "sha256": "4380c71f3f7cc4cae2129f8a8a6e5f2f28d33de69f64a5e7204d5fa4e80532fe",
+     "width": 1080
+    }
+   },
+   "kind": "article",
+   "language": "en-US",
+   "licence": "unknown",
+   "publisher": "OpenAI",
+   "raw_sha256": "27c954daa3cf43ad3533802723d09005839773fa59c6e05aec61184020270a88",
+   "slug": "openai-scaling-coordinated-response-critical-vulnerabilities",
+   "spellings": [
+    "https://openai.com/index/vulnerability-response-with-ai/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "405ac386fd51a81c69638b7e4433a3e6bdc22e9a7df3d612a4f23a266eb8fe1d",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 7319,
+        "code_blocks": 0,
+        "headings": 2,
+        "images": 3,
+        "links": 12,
+        "name": "precision",
+        "tables": 0,
+        "words": 935
+       },
+       {
+        "chars": 7319,
+        "code_blocks": 0,
+        "headings": 2,
+        "images": 3,
+        "links": 12,
+        "name": "recall",
+        "tables": 0,
+        "words": 935
+       },
+       {
+        "chars": 7388,
+        "code_blocks": 0,
+        "headings": 2,
+        "images": 3,
+        "links": 12,
+        "name": "raw",
+        "tables": 0,
+        "words": 944
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "27c954daa3cf43ad3533802723d09005839773fa59c6e05aec61184020270a88",
+     "reason": "",
+     "result": "stored",
+     "slug": "openai-scaling-coordinated-response-critical-vulnerabilities",
+     "utc": "2026-12-13T15:31:20+00:00"
+    },
+    "attribution": {
+     "authors": [
+      "OpenAI"
+     ],
+     "publisher": "OpenAI",
+     "reason": "maintainer-stated attribution from overrides.json",
+     "result": "applied",
+     "utc": "2026-12-13T15:34:23+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://openai.com/index/vulnerability-response-with-ai/",
+     "http": 200,
+     "kind": "article",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 7725,
+     "title": "Scaling a coordinated response to critical vulnerabilities | OpenAI",
+     "utc": "2026-12-13T15:29:12+00:00"
+    },
+    "images": {
+     "bytes": 56808,
+     "reason": "3 of 3 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-12-13T15:35:40+00:00"
+    },
+    "pdf": {
+     "bytes": 129225,
+     "file": "archived-references/pdf/2026-ai/openai-scaling-coordinated-response-critical-vulnerabilities.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T15:37:06+00:00"
+    },
+    "render": {
+     "chars": 9302,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/openai-scaling-coordinated-response-critical-vulnerabilities.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T15:31:21+00:00"
+    }
+   },
+   "title": "Scaling a coordinated response to critical vulnerabilities"
   },
   "https://opencode.ai/docs/skills": {
    "also_at": [],
@@ -276878,7 +277351,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:529"
+    "2026-ai.md:531"
    ],
    "cited_title": "DOM Invader v3",
    "content_gap": "",
@@ -279589,7 +280062,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:527"
+    "2026-ai.md:529"
    ],
    "cited_title": "HyperText Mischief Language",
    "content_gap": "",
@@ -281272,7 +281745,7 @@
     "Zakhar Fedotkin"
    ],
    "cited_by": [
-    "2026-ai.md:530"
+    "2026-ai.md:532"
    ],
    "cited_title": "Pwned as intended: weaponizing documentation at scale",
    "content_gap": "",
@@ -281372,7 +281845,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:528"
+    "2026-ai.md:530"
    ],
    "cited_title": "Racing past HTTPS-First",
    "content_gap": "",
@@ -302397,7 +302870,7 @@
     "Research Team"
    ],
    "cited_by": [
-    "2026-ai.md:526"
+    "2026-ai.md:528"
    ],
    "cited_title": "Registered Is Not Trusted: One-Click Account Takeovers Through MCP OAuth",
    "content_gap": "",
@@ -332333,6 +332806,44 @@
     }
    },
    "title": "More Critical Bugs in Adobe Experience Manager: Pre-Auth RCE"
+  },
+  "https://slcyber.io/research/nemesiis-writeup": {
+   "also_at": [],
+   "cited_by": [
+    "2026-ai.md:527"
+   ],
+   "cited_title": "NemesIIS: The Path to RCE in Microsoft IIS",
+   "first_seen_utc": "2026-12-13T15:28:34+00:00",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://www.slcyber.io/research/nemesiis-writeup",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 36173,
+    "title": "NemesIIS: The Path to RCE in Microsoft IIS"
+   },
+   "kind": "article",
+   "spellings": [
+    "https://www.slcyber.io/research/nemesiis-writeup"
+   ],
+   "steps": {
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://www.slcyber.io/research/nemesiis-writeup",
+     "http": 200,
+     "kind": "article",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 36173,
+     "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+     "utc": "2026-12-13T15:28:56+00:00"
+    }
+   }
   },
   "https://slcyber.io/research/out-of-bounds-out-of-sandbox-rce-goja": {
    "also_at": [],
@@ -398429,6 +398940,157 @@
     }
    },
    "title": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key"
+  },
+  "https://vulncheck.com/blog/cve-2026-142748-nemesiis": {
+   "also_at": [],
+   "cited_by": [
+    "2026-ai.md:527"
+   ],
+   "cited_title": "Independent analysis",
+   "content_gap": "",
+   "content_sha256": "cfb7688763274bd68dd5467a865c41405568c54c09ff946f4413dd78af6e7f79",
+   "decision": {
+    "at": "2026-12-13",
+    "by": "rule:default",
+    "class": "research",
+    "outcome": "archive",
+    "reason": "carries technique"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "cfb7688763274bd68dd5467a865c41405568c54c09ff946f4413dd78af6e7f79",
+    "tags": [
+     "aspnet",
+     "path-traversal",
+     "code-injection",
+     "url-parsing",
+     "attack-chain",
+     "rce",
+     "cve"
+    ],
+    "text": "VulnCheck independently analyzes the ASP.NET runtime compilation sink in NemesIIS and the path checks that can let request data affect generated source. It describes a constrained lab proof, a broader cookieless-session route, tested deployment conditions and defensive observations."
+   },
+   "first_seen_utc": "2026-12-13T15:28:34+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 15449,
+    "title": "CVE-2026-142748: Microsoft .NET Framework RCE Analysis | Blog | VulnCheck"
+   },
+   "images": {
+    "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis/image1.png": {
+     "bytes": 65642,
+     "height": 310,
+     "sha256": "5812aa0e549ae75d6f5d56b89e3d32e68c966f05fd4470487857a52dbeba1b27",
+     "width": 1100
+    },
+    "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis/image2.png": {
+     "bytes": 76723,
+     "height": 339,
+     "sha256": "cdc16bc7e959cf67f44d45f5815e39c02ad20e3a958c44546c6ea7868310147a",
+     "width": 1100
+    }
+   },
+   "kind": "advisory",
+   "language": "en",
+   "licence": "unknown",
+   "publisher": "VulnCheck",
+   "raw_sha256": "4785a0aa343c0de2b8b68586f6799994dc8e2d508bf462a22daf685ad1068ecd",
+   "slug": "vulncheck-cve-2026-142748-microsoft-net-framework-rce-analysis-blog",
+   "spellings": [
+    "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "cfb7688763274bd68dd5467a865c41405568c54c09ff946f4413dd78af6e7f79",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 15515,
+        "code_blocks": 8,
+        "headings": 0,
+        "images": 2,
+        "links": 15,
+        "name": "precision",
+        "tables": 11,
+        "words": 2074
+       },
+       {
+        "chars": 16660,
+        "code_blocks": 8,
+        "headings": 2,
+        "images": 4,
+        "links": 23,
+        "name": "recall",
+        "tables": 11,
+        "words": 2176
+       },
+       {
+        "chars": 16735,
+        "code_blocks": 8,
+        "headings": 2,
+        "images": 4,
+        "links": 23,
+        "name": "raw",
+        "tables": 11,
+        "words": 2186
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "4785a0aa343c0de2b8b68586f6799994dc8e2d508bf462a22daf685ad1068ecd",
+     "reason": "",
+     "result": "stored",
+     "slug": "vulncheck-cve-2026-142748-microsoft-net-framework-rce-analysis-blog",
+     "utc": "2026-12-13T15:30:54+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis",
+     "http": 200,
+     "kind": "advisory",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 15449,
+     "title": "CVE-2026-142748: Microsoft .NET Framework RCE Analysis | Blog | VulnCheck",
+     "utc": "2026-12-13T15:29:04+00:00"
+    },
+    "images": {
+     "bytes": 142365,
+     "reason": "2 of 2 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-12-13T15:35:21+00:00"
+    },
+    "pdf": {
+     "bytes": 306659,
+     "file": "archived-references/pdf/2026-ai/vulncheck-cve-2026-142748-microsoft-net-framework-rce-analysis-blog.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T15:36:57+00:00"
+    },
+    "render": {
+     "chars": 17594,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/vulncheck-cve-2026-142748-microsoft-net-framework-rce-analysis-blog.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T15:30:56+00:00"
+    }
+   },
+   "title": "CVE-2026-142748: Microsoft .NET Framework RCE Analysis | Blog"
   },
   "https://vulncheck.com/blog/juniper-cve-2023-36845": {
    "also_at": [],

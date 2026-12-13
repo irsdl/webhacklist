@@ -43,6 +43,27 @@
   "author_copies": [],
   "canonical_sources": [],
   "decisions": {
+    "https://iis2bleed.com/": {
+      "authors": ["Pietro Foroni", "Daniele Farronato", "Alessio Dalla Piazza"],
+      "publisher": "HWG Sababa / Equixly",
+      "class": "research",
+      "outcome": "archive",
+      "reason": "The research site credits Foroni with discovery and Farronato and Dalla Piazza with the joint escalation; extractor metadata repeats their names."
+    },
+    "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/": {
+      "authors": ["Alessio Dalla Piazza"],
+      "publisher": "Equixly",
+      "class": "research",
+      "outcome": "archive",
+      "reason": "The Equixly article explicitly names Alessio Dalla Piazza in its authors section."
+    },
+    "https://openai.com/index/vulnerability-response-with-ai/": {
+      "authors": ["OpenAI"],
+      "publisher": "OpenAI",
+      "class": "research",
+      "outcome": "archive",
+      "reason": "The joint-scope article names OpenAI as author while crediting Adam Kues and Searchlight Cyber for discovery."
+    },
     "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth": {
       "authors": ["Research Team"],
       "publisher": "Salt Labs",

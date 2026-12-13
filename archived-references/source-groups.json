@@ -20,9 +20,9 @@
     "2023.md": "83f82614ce8d467954a51bf578c224ab1f0aed1de9d880a712aba78ab03ae8b9",
     "2024.md": "c39db0c58c1debd0cd23c0209b0d464351e281bf436045a978b61803914b2c67",
     "2025.md": "7a1475dee12f9695e24d3abc648e38b92e954c23f5c3cb4c9d052b6576500973",
-    "2026-ai.md": "536cb6e10c5e12ae05b58c88644c6bf1013d8b6a5eafebebe61c0a511b4b9cdd",
-    "archived-references/manifest.json": "189dd84b646c1c2ceee067fa5a6601088b49b11df174bf902c803b464ff0355b",
-    "tools/references/related-sources.json": "29a0517b3b7c10679f42f6e0147b15deef66a38dd584f56fbf99f9fa8c9395e8",
+    "2026-ai.md": "3688310669279b36ead52d2c95e53243617345f4f16adb3e1aefb21d430ffb54",
+    "archived-references/manifest.json": "27b772fff91d4e19e0b739cf3bce7a15f8a6ff7613744074bcb74f79770a24d0",
+    "tools/references/related-sources.json": "4a7baeae550f0a2de9cc8c006217a668fed2d2236fb2801d259a6a7708fd778c",
     "website/archive-years.json": "c1b0aca0452b92d92d3b924a4a6ad1a42bdc81b23e4aefa8620c0477c7a9f1f3"
   },
   "groups": {
@@ -77897,12 +77897,104 @@
         }
       ]
     },
+    "research-3f7c2e53c085ee589c38": {
+      "id": "research-3f7c2e53c085ee589c38",
+      "identity": "https://iis2bleed.com/",
+      "main": "source-3f7c2e53c085ee589c38",
+      "citations": [
+        "2026-ai.md:526"
+      ],
+      "sources": [
+        {
+          "id": "source-3f7c2e53c085ee589c38",
+          "label": "iis2bleed: HTTP/2 over-read in http.sys leaks IIS machineKey",
+          "url": "https://iis2bleed.com/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:526"
+          ]
+        },
+        {
+          "id": "source-2c5f3671041f2da358f4",
+          "label": "Research article",
+          "url": "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "reviewed-relationship",
+          "evidence": [
+            "https://iis2bleed.com/",
+            "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/"
+          ],
+          "reason": "Alessio Dalla Piazza's article explains the joint discovery and IIS consequence while directing readers to the team's fuller technical site."
+        }
+      ],
+      "review": {
+        "checked": "2026-12-13"
+      }
+    },
+    "research-5034bc1c77a321b53312": {
+      "id": "research-5034bc1c77a321b53312",
+      "identity": "https://www.slcyber.io/research/nemesiis-writeup",
+      "main": "source-5034bc1c77a321b53312",
+      "citations": [
+        "2026-ai.md:527"
+      ],
+      "sources": [
+        {
+          "id": "source-5034bc1c77a321b53312",
+          "label": "NemesIIS: The Path to RCE in Microsoft IIS",
+          "url": "https://www.slcyber.io/research/nemesiis-writeup",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:527"
+          ]
+        },
+        {
+          "id": "source-230c6d83c228cc99d579",
+          "label": "Independent root-cause analysis",
+          "url": "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis",
+          "relation": "analysis",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "reviewed-relationship",
+          "evidence": [
+            "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis",
+            "https://www.slcyber.io/research/nemesiis-writeup"
+          ],
+          "reason": "VulnCheck published its own root-cause analysis and tested a related chain on 8 December, before Searchlight released the full technical write-up."
+        },
+        {
+          "id": "source-ed1489c8631c87b39cf4",
+          "label": "Joint scope analysis",
+          "url": "https://openai.com/index/vulnerability-response-with-ai/",
+          "relation": "analysis",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "reviewed-relationship",
+          "evidence": [
+            "https://openai.com/index/vulnerability-response-with-ai/",
+            "https://www.slcyber.io/research/nemesiis"
+          ],
+          "reason": "OpenAI describes its joint testing with Searchlight of affected products and mitigation options, while crediting Adam Kues with the discovery."
+        }
+      ],
+      "review": {
+        "checked": "2026-12-13"
+      }
+    },
     "research-2f14226a6fcf655f586e": {
       "id": "research-2f14226a6fcf655f586e",
       "identity": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
       "main": "source-2f14226a6fcf655f586e",
       "citations": [
-        "2026-ai.md:526"
+        "2026-ai.md:528"
       ],
       "sources": [
         {
@@ -77914,7 +78006,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:526"
+            "2026-ai.md:528"
           ]
         },
         {
@@ -77941,7 +78033,7 @@
       "identity": "https://portswigger.net/research/hypertext-mischief-language",
       "main": "source-8c1700e5b042e9dc9644",
       "citations": [
-        "2026-ai.md:527"
+        "2026-ai.md:529"
       ],
       "sources": [
         {
@@ -77953,7 +78045,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:527"
+            "2026-ai.md:529"
           ]
         }
       ]
@@ -77963,7 +78055,7 @@
       "identity": "https://portswigger.net/research/racing-past-https-first",
       "main": "source-1a14ee282a69dc3fc3ed",
       "citations": [
-        "2026-ai.md:528"
+        "2026-ai.md:530"
       ],
       "sources": [
         {
@@ -77975,7 +78067,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:528"
+            "2026-ai.md:530"
           ]
         }
       ]
@@ -77985,7 +78077,7 @@
       "identity": "https://portswigger.net/research/dom-invader-v3",
       "main": "source-feea5ae229664415dc1d",
       "citations": [
-        "2026-ai.md:529"
+        "2026-ai.md:531"
       ],
       "sources": [
         {
@@ -77997,7 +78089,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:529"
+            "2026-ai.md:531"
           ]
         }
       ]
@@ -78007,7 +78099,7 @@
       "identity": "https://portswigger.net/research/pwned-as-intended",
       "main": "source-8527323b3e8551f3efe7",
       "citations": [
-        "2026-ai.md:530"
+        "2026-ai.md:532"
       ],
       "sources": [
         {
@@ -78019,7 +78111,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:530"
+            "2026-ai.md:532"
           ]
         }
       ]

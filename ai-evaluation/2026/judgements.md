@@ -290,6 +290,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [I'll Have a Raw JSON, Please: Leaking a LangChain Assistant Through Format Coercion](<https://blog.quarkslab.com/ill-have-a-raw-json-please-leaking-a-langchain-assistant-through-format-coercion.html>) | Added |
 | [Identifying Logical Vulnerabilities in QUIC Implementations](<https://www.ndss-symposium.org/wp-content/uploads/2026-s1777-paper.pdf>) [Related source](<https://zenodo.org/records/17015304>) [Related source](<https://github.com/k4ra5u/MerCuriuzz>) | Not added |
 | [iframe sandbox bypass, cross-origin drag-and-drop, unvalidated postMessage origin, cookie bomb to account takeover](<https://medium.com/@renwa/iframe-sandbox-bypass-cross-origin-drag-drop-unvalidated-postmessage-origin-cookie-bomb-to-21357a4d94f5>) [Related source](<https://gist.github.com/RenwaX23/fadb7ae19b8fca7232cf689b4543b8d1>) | Added |
+| [iis2bleed: HTTP/2 over-read in http.sys leaks IIS machineKey](<https://iis2bleed.com/>) [Related source](<https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/>) | Added |
 | [ImageMagick: From Arbitrary File Read to RCE In Every Policy](<https://pwn.ai/blog/imagemagick-from-arbitrary-file-read-to-rce-in-every-policy-zeroday>) | Added |
 | [Incorrect tokenization of bad URLs enables CSS sanitizer bypass](<https://github.com/rgrove/crass/security/advisories/GHSA-pq4g-8rxf-4g29>) | Added |
 | [Indirect Prompt Injection remains a fundamental security challenge for AI](<https://brave.com/blog/indirect-prompt-injection/>) | Not added |
@@ -349,6 +350,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [n8n GSuiteAdmin prototype-pollution RCE write-up](<https://simonkoeck.com/writeups/n8n-gsuiteadmin-prototype-pollution-rce>) | Not added |
 | [Narrow Grants, Wide Engines: Reaching Native Database Attack Surface from Minimal SQL Roles](<https://depthfirst.com/research/narrow-grants-wide-engines>) | Added |
 | [Navigating Lax Load Balancers: When an Intersection Gets You Inside](<https://blog.doyensec.com/2026/05/25/cloudsectidbits-elbaph-alb.html>) [Related source](<https://github.com/doyensec/elbaph>) [Related source](<https://github.com/doyensec/cloudsec-tidbits/tree/main/lab-elbaph>) | Added |
+| [NemesIIS: The Path to RCE in Microsoft IIS](<https://www.slcyber.io/research/nemesiis-writeup>) [Related source](<https://www.vulncheck.com/blog/cve-2026-142748-nemesiis>) [Related source](<https://openai.com/index/vulnerability-response-with-ai/>) | Added |
 | [Nested APP Authentication — Undocumented Risk and Conditional Access Bypass](<https://troopers.de/troopers26/talks/ezcteq/>) [Related source](<https://troopers.de/downloads/troopers26/TR26_Nested_APP_Authentication_EZCTEQ.pdf>) | Added |
 | [Network-Level Prompt and Trait Leakage in Local Research Agents](<https://www.usenix.org/conference/usenixsecurity26/presentation/jeong>) | Not added |
 | [Never Trust the Output: Data Pollution in AI Agents and MCP](<https://blog.slonser.info/posts/smugglle-ai-ouputs/>) | Added |

@@ -15,6 +15,43 @@
     }
   ],
   "groups": {
+    "https://iis2bleed.com/": {
+      "sources": [
+        {
+          "url": "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/",
+          "kind": "article",
+          "relation": "same-work",
+          "label": "Research article",
+          "preservation": "archive",
+          "reason": "Alessio Dalla Piazza's article explains the joint discovery and IIS consequence while directing readers to the team's fuller technical site.",
+          "evidence": ["https://iis2bleed.com/", "https://equixly.com/blog/2026/12/08/iis2bleed-cve-2026-145705-how-an-http-sys-crash-became-rce-on-iis/"]
+        }
+      ],
+      "review": {"checked": "2026-12-13"}
+    },
+    "https://www.slcyber.io/research/nemesiis-writeup": {
+      "sources": [
+        {
+          "url": "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis",
+          "kind": "article",
+          "relation": "analysis",
+          "label": "Independent root-cause analysis",
+          "preservation": "archive",
+          "reason": "VulnCheck published its own root-cause analysis and tested a related chain on 8 December, before Searchlight released the full technical write-up.",
+          "evidence": ["https://www.vulncheck.com/blog/cve-2026-142748-nemesiis", "https://www.slcyber.io/research/nemesiis-writeup"]
+        },
+        {
+          "url": "https://openai.com/index/vulnerability-response-with-ai/",
+          "kind": "article",
+          "relation": "analysis",
+          "label": "Joint scope analysis",
+          "preservation": "archive",
+          "reason": "OpenAI describes its joint testing with Searchlight of affected products and mitigation options, while crediting Adam Kues with the discovery.",
+          "evidence": ["https://openai.com/index/vulnerability-response-with-ai/", "https://www.slcyber.io/research/nemesiis"]
+        }
+      ],
+      "review": {"checked": "2026-12-13"}
+    },
     "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth": {
       "sources": [
         {
