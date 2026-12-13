@@ -166,7 +166,7 @@
    "documents": 85
   },
   "access-control": {
-   "documents": 21
+   "documents": 22
   },
   "account-takeover": {
    "documents": 14
@@ -220,13 +220,13 @@
    "documents": 1
   },
   "aspnet": {
-   "documents": 59
+   "documents": 60
   },
   "attack-chain": {
    "documents": 327
   },
   "auth-bypass": {
-   "documents": 448
+   "documents": 449
   },
   "authentication": {
    "documents": 6
@@ -418,7 +418,7 @@
    "documents": 6
   },
   "cve": {
-   "documents": 279
+   "documents": 280
   },
   "data-breach": {
    "documents": 5
@@ -493,7 +493,7 @@
    "documents": 143
   },
   "dotnet": {
-   "documents": 82
+   "documents": 83
   },
   "drupal": {
    "documents": 15
@@ -883,7 +883,7 @@
    "documents": 1
   },
   "parser-differential": {
-   "documents": 266
+   "documents": 267
   },
   "passkeys": {
    "documents": 13
@@ -943,7 +943,7 @@
    "documents": 10
   },
   "prior-art-extension": {
-   "documents": 61
+   "documents": 62
   },
   "privacy": {
    "documents": 28
@@ -1210,7 +1210,7 @@
    "documents": 14
   },
   "url-parsing": {
-   "documents": 140
+   "documents": 141
   },
   "url-spoofing": {
    "documents": 12
@@ -1303,5 +1303,5 @@
    "documents": 3
   }
  },
- "updated": "2026-12-13T15:36:25+00:00"
+ "updated": "2026-12-13T15:46:11+00:00"
 }

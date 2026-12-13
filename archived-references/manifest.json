@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-13T15:37:06+00:00",
+ "updated": "2026-12-13T15:46:21+00:00",
  "urls": {
   "https://0day.click/parser-diff-talk-oc25": {
    "also_at": [],
@@ -114101,6 +114101,160 @@
     }
    },
    "title": "iis2bleed (CVE-2026-145705): How an http.sys crash became RCE on IIS"
+  },
+  "https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules": {
+   "also_at": [],
+   "authors": [
+    "Alessio Dalla Piazza"
+   ],
+   "cited_by": [
+    "2026-ai.md:527"
+   ],
+   "cited_title": "Follow-up patch analysis",
+   "content_gap": "",
+   "content_sha256": "961858e270b07a1bb0db0ac9fe0596fe689b1e4d660e66560fdf4ec6f19a4606",
+   "decision": {
+    "at": "2026-12-13",
+    "authors": [
+     "Alessio Dalla Piazza"
+    ],
+    "by": "maintainer",
+    "class": "research",
+    "outcome": "archive",
+    "publisher": "Equixly",
+    "reason": "The Equixly article explicitly names Alessio Dalla Piazza in its authors section."
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "961858e270b07a1bb0db0ac9fe0596fe689b1e4d660e66560fdf4ec6f19a4606",
+    "tags": [
+     "auth-bypass",
+     "url-parsing",
+     "parser-differential",
+     "aspnet",
+     "dotnet",
+     "access-control",
+     "cve",
+     "prior-art-extension"
+    ],
+    "text": "Equixly independently examines the later IIS patch for a path interpretation flaw linked to NemesIIS and reproduces the authorization bypass in a lab. Its analysis identifies the changed URL-cleaning logic and reports narrower conditions for reaching protected content, separating this bypass from the additional conditions for code execution."
+   },
+   "first_seen_utc": "2026-12-13T15:44:14+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules/",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 25175,
+    "title": "CVE-2026-105519: An IIS path trick that walks past ASP.NET access rules | Equixly"
+   },
+   "images": {
+    "https://equixly.com/_img/assets/blog/covers/2026-12-11-cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules-2880.webp": {
+     "bytes": 46245,
+     "height": 618,
+     "sha256": "fe591fb6a812276fe9277834d2c04a9294f390fca3ab2aace0ea3b365f78c031",
+     "width": 1100
+    }
+   },
+   "kind": "advisory",
+   "language": "en",
+   "licence": "unknown",
+   "published": "2026-12-11",
+   "publisher": "Equixly",
+   "raw_sha256": "29232f3e97d14f81167ee65c44f7ece8537c071472d4ace706ba5d08fde4ccae",
+   "slug": "2026-equixly-cve-2026-105519-iis-path-trick-that-walks-past-asp-net-access-rules",
+   "spellings": [
+    "https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "961858e270b07a1bb0db0ac9fe0596fe689b1e4d660e66560fdf4ec6f19a4606",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 24742,
+        "code_blocks": 3,
+        "headings": 22,
+        "images": 8,
+        "links": 40,
+        "name": "precision",
+        "tables": 40,
+        "words": 3308
+       },
+       {
+        "chars": 24759,
+        "code_blocks": 3,
+        "headings": 22,
+        "images": 8,
+        "links": 40,
+        "name": "recall",
+        "tables": 40,
+        "words": 3311
+       },
+       {
+        "chars": 24843,
+        "code_blocks": 3,
+        "headings": 22,
+        "images": 8,
+        "links": 40,
+        "name": "raw",
+        "tables": 40,
+        "words": 3324
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "29232f3e97d14f81167ee65c44f7ece8537c071472d4ace706ba5d08fde4ccae",
+     "reason": "",
+     "result": "stored",
+     "slug": "2026-equixly-cve-2026-105519-iis-path-trick-that-walks-past-asp-net-access-rules",
+     "utc": "2026-12-13T15:44:45+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules/",
+     "http": 200,
+     "kind": "advisory",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 25175,
+     "title": "CVE-2026-105519: An IIS path trick that walks past ASP.NET access rules | Equixly",
+     "utc": "2026-12-13T15:44:22+00:00"
+    },
+    "images": {
+     "bytes": 46245,
+     "reason": "1 of 1 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-12-13T15:45:18+00:00"
+    },
+    "pdf": {
+     "bytes": 295419,
+     "file": "archived-references/pdf/2026-ai/2026-equixly-cve-2026-105519-iis-path-trick-that-walks-past-asp-net-access-rules.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T15:46:21+00:00"
+    },
+    "render": {
+     "chars": 24607,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/2026-equixly-cve-2026-105519-iis-path-trick-that-walks-past-asp-net-access-rules.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T15:44:46+00:00"
+    }
+   },
+   "title": "CVE-2026-105519: An IIS path trick that walks past ASP.NET access rules"
   },
   "https://ermetic.com/blog/azure/emojideploy-smile-your-azure-web-service-just-got-rced": {
    "also_at": [],

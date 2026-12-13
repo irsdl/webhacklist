@@ -18,11 +18,11 @@ Curating the year lists themselves is a separate job. This folder is generated
 by `tools/references/refs.py` from those lists and never edits them.
 
 
-2672 reference(s) archived across 20 year list(s). 2510 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
+2673 reference(s) archived across 20 year list(s). 2511 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
 
 Three more lists complete the picture: [document-gaps.md](document-gaps.md) is everything we WANT and do not have, [excluded.md](excluded.md) is everything the archive deliberately keeps no document for, with the reason, and [store-gaps.md](store-gaps.md) is the archived references whose stored bytes have since gone missing.
 
-## 2026-ai (679)
+## 2026-ai (680)
 
 | Reference | Kind | Publisher | Year | Grade | Cited |
 |---|---|---|---|---|---|
@@ -37,6 +37,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [CSS property and URL allowlists can be bypassed via CSS nesting in stylesheets](md/2026-ai/2026-sanitize-project-css-property-url-allowlists-can-be-bypassed-stylesheets.md) | advisory | Sanitize project | 2026 | records | 1 |
 | [CVE-2025-40780: Cache poisoning due to weak PRNG](md/2026-ai/kb-isc-org-cve-2025-40780-cache-poisoning-due-weak-prng.md) | advisory | kb.isc.org |  | research | 1 |
 | [CVE-2026-102489: Zammad Session Leak to RCE](md/2026-ai/cve-2026-102489-zammad-session-leak-rce.md) | advisory | Horizon3.ai | 2026 | research | 1 |
+| [CVE-2026-105519: An IIS path trick that walks past ASP.NET access rules](md/2026-ai/2026-equixly-cve-2026-105519-iis-path-trick-that-walks-past-asp-net-access-rules.md) | advisory | Equixly | 2026 | research | 1 |
 | [CVE-2026-106173 Deep Dive: FortiSIEM gRPC Path Traversal, File Write, and RCE](md/2026-ai/cve-2026-106173-deep-dive-fortisiem-grpc-path-traversal-file-write-rce.md) | advisory | Horizon3.ai | 2026 | research | 1 |
 | [CVE-2026-108082: Symfony ReDoS. One request. Seconds of CPU](md/2026-ai/2026-cybersec-notes-cve-2026-108082-symfony-redos-one-request-seconds-cpu.md) | advisory | CyberSec Notes | 2026 | research | 1 |
 | [CVE-2026-108097: Drupal Field UI Callback RCE Lab](md/2026-ai/cve-2026-108097-deep-dive-turning-drupal-field-ui-callback-rce.md) | advisory | Fortbridge | 2026 | research | 1 |

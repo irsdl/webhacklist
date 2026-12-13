@@ -63,12 +63,12 @@ JSON.
 
 ## The vocabulary
 
-380 tags, across 2566 documents that carry a digest.
+380 tags, across 2567 documents that carry a digest.
 
 | Tag | Documents | OWASP |
 |---|---|---|
 | `abuse-of-functionality` | 85 | A04:2021 |
-| `access-control` | 21 | — |
+| `access-control` | 22 | — |
 | `account-takeover` | 14 | — |
 | `active-directory` | 1 | — |
 | `activex` | 13 | — |
@@ -86,9 +86,9 @@ JSON.
 | `arbitrary-file-read` | 0 | — |
 | `argument-injection` | 7 | A03:2021 |
 | `aslr` | 1 | — |
-| `aspnet` | 59 | — |
+| `aspnet` | 60 | — |
 | `attack-chain` | 327 | — |
-| `auth-bypass` | 448 | A01:2021 |
+| `auth-bypass` | 449 | A01:2021 |
 | `authentication` | 6 | — |
 | `authorization-bypass` | 2 | — |
 | `autofill` | 5 | — |
@@ -152,7 +152,7 @@ JSON.
 | `css` | 80 | — |
 | `css-injection` | 43 | A03:2021 |
 | `csti` | 6 | A03:2021 |
-| `cve` | 279 | — |
+| `cve` | 280 | — |
 | `data-breach` | 5 | — |
 | `data-exfiltration` | 24 | — |
 | `database` | 80 | — |
@@ -177,7 +177,7 @@ JSON.
 | `domain-takeover` | 6 | — |
 | `dompurify` | 3 | — |
 | `dos` | 143 | — |
-| `dotnet` | 82 | — |
+| `dotnet` | 83 | — |
 | `drupal` | 15 | — |
 | `dynamic-analysis` | 102 | — |
 | `e2ee` | 1 | — |
@@ -307,7 +307,7 @@ JSON.
 | `openid` | 35 | A07:2021 |
 | `origin-validation` | 15 | — |
 | `padding-oracle` | 1 | — |
-| `parser-differential` | 266 | — |
+| `parser-differential` | 267 | — |
 | `passkeys` | 13 | A07:2021 |
 | `password-manager` | 5 | — |
 | `patch-bypass` | 6 | — |
@@ -327,7 +327,7 @@ JSON.
 | `postscript` | 1 | — |
 | `powershell` | 1 | — |
 | `predictable-token` | 10 | A02:2021 |
-| `prior-art-extension` | 61 | — |
+| `prior-art-extension` | 62 | — |
 | `privacy` | 28 | — |
 | `privilege-escalation` | 153 | A01:2021 |
 | `prng` | 3 | — |
@@ -416,7 +416,7 @@ JSON.
 | `unicode` | 51 | — |
 | `uninitialized-memory` | 1 | — |
 | `uri-scheme` | 14 | — |
-| `url-parsing` | 140 | — |
+| `url-parsing` | 141 | — |
 | `url-spoofing` | 12 | — |
 | `use-after-free` | 9 | — |
 | `user-enumeration` | 10 | A04:2021 |

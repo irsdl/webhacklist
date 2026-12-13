@@ -20,9 +20,9 @@
     "2023.md": "83f82614ce8d467954a51bf578c224ab1f0aed1de9d880a712aba78ab03ae8b9",
     "2024.md": "c39db0c58c1debd0cd23c0209b0d464351e281bf436045a978b61803914b2c67",
     "2025.md": "7a1475dee12f9695e24d3abc648e38b92e954c23f5c3cb4c9d052b6576500973",
-    "2026-ai.md": "3688310669279b36ead52d2c95e53243617345f4f16adb3e1aefb21d430ffb54",
-    "archived-references/manifest.json": "27b772fff91d4e19e0b739cf3bce7a15f8a6ff7613744074bcb74f79770a24d0",
-    "tools/references/related-sources.json": "4a7baeae550f0a2de9cc8c006217a668fed2d2236fb2801d259a6a7708fd778c",
+    "2026-ai.md": "7a2d1a6d7593c9ea60d08324dbe25f780330af6f0757df165d6d46728db713da",
+    "archived-references/manifest.json": "5a8a23c7ee600b859d3c0e1121fef33a7bced556bf065c0f409c41fe6f28104b",
+    "tools/references/related-sources.json": "dbc352b4c905d11ec0b892ae2d0e3f984eca45f6dd5ef1ee5606571b4661c329",
     "website/archive-years.json": "c1b0aca0452b92d92d3b924a4a6ad1a42bdc81b23e4aefa8620c0477c7a9f1f3"
   },
   "groups": {
@@ -77983,6 +77983,20 @@
             "https://www.slcyber.io/research/nemesiis"
           ],
           "reason": "OpenAI describes its joint testing with Searchlight of affected products and mitigation options, while crediting Adam Kues with the discovery."
+        },
+        {
+          "id": "source-889d26bc98c59f2d677e",
+          "label": "Follow-up patch analysis",
+          "url": "https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules/",
+          "relation": "follow-up",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "reviewed-relationship",
+          "evidence": [
+            "https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules/",
+            "https://www.slcyber.io/research/nemesiis-writeup"
+          ],
+          "reason": "Equixly independently diffed the subsequent IIS update and reproduced the related authorization bypass, adding lab-specific conditions while crediting Searchlight's earlier discovery."
         }
       ],
       "review": {

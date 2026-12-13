@@ -48,6 +48,15 @@
           "preservation": "archive",
           "reason": "OpenAI describes its joint testing with Searchlight of affected products and mitigation options, while crediting Adam Kues with the discovery.",
           "evidence": ["https://openai.com/index/vulnerability-response-with-ai/", "https://www.slcyber.io/research/nemesiis"]
+        },
+        {
+          "url": "https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules/",
+          "kind": "article",
+          "relation": "follow-up",
+          "label": "Follow-up patch analysis",
+          "preservation": "archive",
+          "reason": "Equixly independently diffed the subsequent IIS update and reproduced the related authorization bypass, adding lab-specific conditions while crediting Searchlight's earlier discovery.",
+          "evidence": ["https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules/", "https://www.slcyber.io/research/nemesiis-writeup"]
         }
       ],
       "review": {"checked": "2026-12-13"}

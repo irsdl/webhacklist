@@ -57,6 +57,13 @@
       "outcome": "archive",
       "reason": "The Equixly article explicitly names Alessio Dalla Piazza in its authors section."
     },
+    "https://equixly.com/blog/2026/12/11/cve-2026-105519-an-iis-path-trick-that-walks-past-asp-net-access-rules/": {
+      "authors": ["Alessio Dalla Piazza"],
+      "publisher": "Equixly",
+      "class": "research",
+      "outcome": "archive",
+      "reason": "The Equixly article explicitly names Alessio Dalla Piazza in its authors section."
+    },
     "https://openai.com/index/vulnerability-response-with-ai/": {
       "authors": ["OpenAI"],
       "publisher": "OpenAI",
