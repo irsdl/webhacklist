@@ -20,9 +20,9 @@
     "2023.md": "83f82614ce8d467954a51bf578c224ab1f0aed1de9d880a712aba78ab03ae8b9",
     "2024.md": "c39db0c58c1debd0cd23c0209b0d464351e281bf436045a978b61803914b2c67",
     "2025.md": "7a1475dee12f9695e24d3abc648e38b92e954c23f5c3cb4c9d052b6576500973",
-    "2026-ai.md": "7a2d1a6d7593c9ea60d08324dbe25f780330af6f0757df165d6d46728db713da",
-    "archived-references/manifest.json": "5a8a23c7ee600b859d3c0e1121fef33a7bced556bf065c0f409c41fe6f28104b",
-    "tools/references/related-sources.json": "dbc352b4c905d11ec0b892ae2d0e3f984eca45f6dd5ef1ee5606571b4661c329",
+    "2026-ai.md": "9f2f3331342cb93d357ecc1354d0257f2843cf317bca6c654485e67121dd8683",
+    "archived-references/manifest.json": "231bf38d8aba74d746c922220a45c0e0295bfcd554fba33b52a898087cc20005",
+    "tools/references/related-sources.json": "86da29383d5c46eca4f93859db83faebb54a1b0f38f5caf59105e17e3767d6ac",
     "website/archive-years.json": "c1b0aca0452b92d92d3b924a4a6ad1a42bdc81b23e4aefa8620c0477c7a9f1f3"
   },
   "groups": {
@@ -77897,12 +77897,138 @@
         }
       ]
     },
+    "research-617f492fbc36ef39798e": {
+      "id": "research-617f492fbc36ef39798e",
+      "identity": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/",
+      "main": "source-617f492fbc36ef39798e",
+      "citations": [
+        "2026-ai.md:526"
+      ],
+      "sources": [
+        {
+          "id": "source-617f492fbc36ef39798e",
+          "label": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:526"
+          ],
+          "sequence": 3
+        },
+        {
+          "id": "source-8f2742c59e29525dc608",
+          "label": "Part 1",
+          "url": "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/",
+          "relation": "part",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "reviewed-relationship",
+          "evidence": [
+            "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/",
+            "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/"
+          ],
+          "sequence": 1,
+          "reason": "The first article is the earlier account-boundary part of this explicitly numbered research series."
+        },
+        {
+          "id": "source-e5554d3aba4db2980c0c",
+          "label": "Part 2",
+          "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+          "relation": "part",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "reviewed-relationship",
+          "evidence": [
+            "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+            "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/"
+          ],
+          "sequence": 2,
+          "reason": "The second article documents the calendar and browser-boundary findings in this research series."
+        },
+        {
+          "id": "source-5eae94c9cd8c9c508a7c",
+          "label": "Earlier ONLYOFFICE study",
+          "url": "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/",
+          "relation": "background",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "reviewed-relationship",
+          "evidence": [
+            "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/",
+            "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/"
+          ],
+          "reason": "The same researcher previously documented editor-token and document-conversion trust boundaries in standalone ONLYOFFICE; this earlier article helps separate them from Zimbra's integration findings."
+        }
+      ],
+      "review": {
+        "checked": "2026-12-13"
+      }
+    },
+    "research-e5554d3aba4db2980c0c": {
+      "id": "research-e5554d3aba4db2980c0c",
+      "identity": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+      "main": "source-e5554d3aba4db2980c0c",
+      "citations": [
+        "2026-ai.md:527"
+      ],
+      "sources": [
+        {
+          "id": "source-e5554d3aba4db2980c0c",
+          "label": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+          "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:527"
+          ],
+          "sequence": 2
+        },
+        {
+          "id": "source-8f2742c59e29525dc608",
+          "label": "Part 1",
+          "url": "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/",
+          "relation": "part",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "reviewed-relationship",
+          "evidence": [
+            "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+            "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/"
+          ],
+          "sequence": 1,
+          "reason": "The earlier first article documents the series' account and mailbox boundaries, which Part 2 explicitly builds on."
+        },
+        {
+          "id": "source-617f492fbc36ef39798e",
+          "label": "Part 3",
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/",
+          "relation": "part",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "reviewed-relationship",
+          "evidence": [
+            "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+            "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/"
+          ],
+          "sequence": 3,
+          "reason": "The third article continues the same assessment with distinct document-service findings."
+        }
+      ],
+      "review": {
+        "checked": "2026-12-13"
+      }
+    },
     "research-3f7c2e53c085ee589c38": {
       "id": "research-3f7c2e53c085ee589c38",
       "identity": "https://iis2bleed.com/",
       "main": "source-3f7c2e53c085ee589c38",
       "citations": [
-        "2026-ai.md:526"
+        "2026-ai.md:528"
       ],
       "sources": [
         {
@@ -77914,7 +78040,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:526"
+            "2026-ai.md:528"
           ]
         },
         {
@@ -77941,7 +78067,7 @@
       "identity": "https://www.slcyber.io/research/nemesiis-writeup",
       "main": "source-5034bc1c77a321b53312",
       "citations": [
-        "2026-ai.md:527"
+        "2026-ai.md:529"
       ],
       "sources": [
         {
@@ -77953,7 +78079,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:527"
+            "2026-ai.md:529"
           ]
         },
         {
@@ -78008,7 +78134,7 @@
       "identity": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
       "main": "source-2f14226a6fcf655f586e",
       "citations": [
-        "2026-ai.md:528"
+        "2026-ai.md:530"
       ],
       "sources": [
         {
@@ -78020,7 +78146,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:528"
+            "2026-ai.md:530"
           ]
         },
         {
@@ -78047,7 +78173,7 @@
       "identity": "https://portswigger.net/research/hypertext-mischief-language",
       "main": "source-8c1700e5b042e9dc9644",
       "citations": [
-        "2026-ai.md:529"
+        "2026-ai.md:531"
       ],
       "sources": [
         {
@@ -78059,7 +78185,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:529"
+            "2026-ai.md:531"
           ]
         }
       ]
@@ -78069,7 +78195,7 @@
       "identity": "https://portswigger.net/research/racing-past-https-first",
       "main": "source-1a14ee282a69dc3fc3ed",
       "citations": [
-        "2026-ai.md:530"
+        "2026-ai.md:532"
       ],
       "sources": [
         {
@@ -78081,7 +78207,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:530"
+            "2026-ai.md:532"
           ]
         }
       ]
@@ -78091,7 +78217,7 @@
       "identity": "https://portswigger.net/research/dom-invader-v3",
       "main": "source-feea5ae229664415dc1d",
       "citations": [
-        "2026-ai.md:531"
+        "2026-ai.md:533"
       ],
       "sources": [
         {
@@ -78103,7 +78229,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:531"
+            "2026-ai.md:533"
           ]
         }
       ]
@@ -78113,7 +78239,7 @@
       "identity": "https://portswigger.net/research/pwned-as-intended",
       "main": "source-8527323b3e8551f3efe7",
       "citations": [
-        "2026-ai.md:532"
+        "2026-ai.md:534"
       ],
       "sources": [
         {
@@ -78125,7 +78251,7 @@
           "preservation": "archive",
           "basis": "list-citation",
           "evidence": [
-            "2026-ai.md:532"
+            "2026-ai.md:534"
           ]
         }
       ]

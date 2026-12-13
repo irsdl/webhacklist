@@ -63,12 +63,12 @@ JSON.
 
 ## The vocabulary
 
-380 tags, across 2567 documents that carry a digest.
+381 tags, across 2570 documents that carry a digest.
 
 | Tag | Documents | OWASP |
 |---|---|---|
 | `abuse-of-functionality` | 85 | A04:2021 |
-| `access-control` | 22 | — |
+| `access-control` | 25 | — |
 | `account-takeover` | 14 | — |
 | `active-directory` | 1 | — |
 | `activex` | 13 | — |
@@ -87,8 +87,8 @@ JSON.
 | `argument-injection` | 7 | A03:2021 |
 | `aslr` | 1 | — |
 | `aspnet` | 60 | — |
-| `attack-chain` | 327 | — |
-| `auth-bypass` | 449 | A01:2021 |
+| `attack-chain` | 328 | — |
+| `auth-bypass` | 450 | A01:2021 |
 | `authentication` | 6 | — |
 | `authorization-bypass` | 2 | — |
 | `autofill` | 5 | — |
@@ -143,7 +143,7 @@ JSON.
 | `corb` | 1 | — |
 | `cors` | 34 | A01:2021 |
 | `credential-exposure` | 6 | — |
-| `credential-theft` | 24 | — |
+| `credential-theft` | 25 | — |
 | `cross-tenant` | 7 | — |
 | `crypto` | 33 | A02:2021 |
 | `csp` | 91 | A05:2021 |
@@ -152,7 +152,7 @@ JSON.
 | `css` | 80 | — |
 | `css-injection` | 43 | A03:2021 |
 | `csti` | 6 | A03:2021 |
-| `cve` | 280 | — |
+| `cve` | 283 | — |
 | `data-breach` | 5 | — |
 | `data-exfiltration` | 24 | — |
 | `database` | 80 | — |
@@ -184,7 +184,7 @@ JSON.
 | `egress` | 2 | — |
 | `elasticsearch` | 3 | — |
 | `electron` | 20 | — |
-| `email` | 66 | — |
+| `email` | 68 | — |
 | `embedded-device` | 12 | — |
 | `encoding` | 95 | — |
 | `entra` | 4 | — |
@@ -196,7 +196,7 @@ JSON.
 | `express` | 9 | — |
 | `file-read` | 23 | — |
 | `file-upload` | 112 | — |
-| `file-write` | 40 | — |
+| `file-write` | 41 | — |
 | `filesystem` | 1 | — |
 | `filter-bypass` | 331 | A05:2021 |
 | `firefox` | 5 | — |
@@ -240,7 +240,7 @@ JSON.
 | `incident-response` | 1 | — |
 | `info-leak` | 713 | — |
 | `information-flow` | 1 | — |
-| `injection` | 146 | A03:2021 |
+| `injection` | 147 | A03:2021 |
 | `input-validation` | 3 | — |
 | `insecure-default` | 2 | — |
 | `insecure-defaults` | 1 | — |
@@ -256,7 +256,7 @@ JSON.
 | `jenkins` | 3 | — |
 | `jit` | 2 | — |
 | `joomla` | 6 | — |
-| `jwt` | 26 | A07:2021 |
+| `jwt` | 27 | A07:2021 |
 | `key-management` | 1 | — |
 | `key-recovery` | 4 | — |
 | `key-reuse` | 1 | — |
@@ -315,7 +315,7 @@ JSON.
 | `path-traversal` | 110 | A01:2021 |
 | `pdf` | 36 | — |
 | `perl` | 4 | — |
-| `persistence` | 5 | — |
+| `persistence` | 6 | — |
 | `phishing` | 60 | A04:2021 |
 | `php` | 168 | — |
 | `pki` | 2 | — |
@@ -339,8 +339,9 @@ JSON.
 | `race-condition` | 49 | A04:2021 |
 | `rag` | 5 | — |
 | `rails` | 19 | — |
+| `rate-limiting` | 1 | — |
 | `rbac` | 1 | — |
-| `rce` | 480 | — |
+| `rce` | 481 | — |
 | `react` | 9 | — |
 | `redirect` | 6 | — |
 | `redis` | 6 | — |
@@ -386,7 +387,7 @@ JSON.
 | `spring` | 18 | — |
 | `sqli` | 80 | A03:2021 |
 | `sso` | 78 | A07:2021 |
-| `ssrf` | 128 | A10:2021 |
+| `ssrf` | 129 | A10:2021 |
 | `ssti` | 35 | A03:2021 |
 | `state-machine` | 1 | — |
 | `static-analysis` | 95 | — |
@@ -443,7 +444,7 @@ JSON.
 | `xml` | 12 | — |
 | `xsleak` | 81 | — |
 | `xslt` | 1 | — |
-| `xss` | 470 | A03:2021 |
+| `xss` | 471 | A03:2021 |
 | `xssi` | 1 | — |
 | `xxe` | 49 | A03:2021 |
 | `yaml` | 3 | — |
@@ -493,7 +494,7 @@ A document earns these from the techniques it is already tagged with; nobody tag
 
 ### Used exactly once
 
-Review these before reusing them: `active-directory`, `adversarial-image`, `ambient-light-sensor`, `aslr`, `backup`, `blind-xss`, `browser-exploitation`, `build-system`, `c`, `callback-injection`, `cloud-storage`, `code-coverage`, `coercion`, `corb`, `deception`, `deobfuscation`, `differential-fuzzing`, `e2ee`, `exploit-validation`, `filesystem`, `forensics`, `fullscreen`, `gadget-discovery`, `git`, `htaccess`, `image-processing`, `incident-response`, `information-flow`, `insecure-defaults`, `ipc`, `key-management`, `key-reuse`, `keyboard-lock`, `logic-bug`, `magento`, `malware-analysis`, `mercurial`, `native-messaging`, `npm`, `null-byte`, `obfuscation`, `oidc`, `padding-oracle`, `post-exploitation`, `postscript`, `powershell`, `provenance`, `rbac`, `reproduction`, `secret-scanning`, `session-forgery`, `session-hijacking`, `sharepoint`, `smtp-smuggling`, `state-machine`, `subresource-integrity`, `test-runner`, `twig`, `uninitialized-memory`, `visual-grounding`, `web-cache`, `web-skimming`, `xslt`, `xssi`
+Review these before reusing them: `active-directory`, `adversarial-image`, `ambient-light-sensor`, `aslr`, `backup`, `blind-xss`, `browser-exploitation`, `build-system`, `c`, `callback-injection`, `cloud-storage`, `code-coverage`, `coercion`, `corb`, `deception`, `deobfuscation`, `differential-fuzzing`, `e2ee`, `exploit-validation`, `filesystem`, `forensics`, `fullscreen`, `gadget-discovery`, `git`, `htaccess`, `image-processing`, `incident-response`, `information-flow`, `insecure-defaults`, `ipc`, `key-management`, `key-reuse`, `keyboard-lock`, `logic-bug`, `magento`, `malware-analysis`, `mercurial`, `native-messaging`, `npm`, `null-byte`, `obfuscation`, `oidc`, `padding-oracle`, `post-exploitation`, `postscript`, `powershell`, `provenance`, `rate-limiting`, `rbac`, `reproduction`, `secret-scanning`, `session-forgery`, `session-hijacking`, `sharepoint`, `smtp-smuggling`, `state-machine`, `subresource-integrity`, `test-runner`, `twig`, `uninitialized-memory`, `visual-grounding`, `web-cache`, `web-skimming`, `xslt`, `xssi`
 
 ### Carried, but on no document
 

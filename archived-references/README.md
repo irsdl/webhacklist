@@ -18,11 +18,11 @@ Curating the year lists themselves is a separate job. This folder is generated
 by `tools/references/refs.py` from those lists and never edits them.
 
 
-2673 reference(s) archived across 20 year list(s). 2511 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
+2676 reference(s) archived across 20 year list(s). 2514 carry technique and 162 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
 
 Three more lists complete the picture: [document-gaps.md](document-gaps.md) is everything we WANT and do not have, [excluded.md](excluded.md) is everything the archive deliberately keeps no document for, with the reason, and [store-gaps.md](store-gaps.md) is the archived references whose stored bytes have since gone missing.
 
-## 2026-ai (680)
+## 2026-ai (683)
 
 | Reference | Kind | Publisher | Year | Grade | Cited |
 |---|---|---|---|---|---|
@@ -143,6 +143,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Breaking into Google's GFile for $100k](md/2026-ai/google-bug-hunters-breaking-google-s-gfile-100k.md) | article | Google Bug Hunters | 2026 | research | 1 |
 | [Breaking LiteLLM: From Auth Bypass to Cloud Compromise](md/2026-ai/2026-wiz-io-breaking-litellm-auth-bypass-cloud-compromise.md) | article | wiz.io | 2026 | research | 1 |
 | [Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker](md/2026-ai/usenix-security-2026-breaking-boundaries-analyzing-quic-frame-packet-attacker.md) | article | USENIX Security 2026 |  | research | 1 |
+| [Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)](md/2026-ai/rapid7-breaking-document-service-boundary-ssrf-remote-code-execution-zimbra-3.md) | article | Rapid7 |  | research | 2 |
 | [Breaking the Paperclip: When Agent Configuration Becomes a Vulnerability](md/2026-ai/2026-oasis-security-breaking-paperclip-when-agent-configuration-vulnerability.md) | article | Oasis Security | 2026 | research | 1 |
 | [Brotli2Shell: Beyond Node(2Shell) and HTTP(2Shell)](md/2026-ai/2026-jfrog-brotli2shell-beyond-node-2shell-http-2shell.md) | article | JFrog | 2026 | research | 1 |
 | [BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views](md/2026-ai/arxiv-browsesafe-benchmarking-prompt-injection-detection-across-web-views.md) | article | arXiv | 2026 | research | 1 |
@@ -252,6 +253,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Fortinet Privileged Access Agent: Any Site Could Control Your Proxy and Watch Your Tab](md/2026-ai/2026-am-i-being-pwned-fortinet-privileged-access-agent-any-site-could-tab.md) | article | Am I Being Pwned? | 2026 | research | 1 |
 | [From Approval to Execution: Reconstruction-Aware Repair Analysis for LLM-Agent Software](md/2026-ai/arxiv-org-approval-execution-reconstruction-aware-repair-analysis-llm-software.md) | article | arXiv | 2026 | research | 1 |
 | [From Arbitrary File Read to Shell: Yet Another RCE in Telerik](md/2026-ai/2026-tanto-security-arbitrary-file-read-shell-yet-another-rce-telerik.md) | article | Tanto Security | 2026 | research | 1 |
+| [From One Account to Every Mailbox: Breaking Zimbra's Identity Boundaries (Part 1)](md/2026-ai/rapid7-one-account-every-mailbox-breaking-zimbra-s-identity-boundaries-part-1.md) | article | Rapid7 |  | research | 2 |
 | [From Padding Oracle to Shell: Unauthenticated RCE in Telerik UI for ASP.NET AJAX](md/2026-ai/2026-tanto-security-padding-oracle-shell-unauthenticated-rce-telerik-ui-ajax.md) | article | Tanto Security | 2026 | research | 2 |
 | [From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)](md/2026-ai/2026-embrace-the-red-select-sysadmin-sql-copilot-cve-2026-65669.md) | article | Embrace The Red | 2026 | research | 1 |
 | [From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)](md/2026-ai/rapid7-view-only-access-container-root-five-vulnerabilities-onlyoffice-fixed.md) | article | Rapid7 | 2026 | research | 1 |
@@ -503,6 +505,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Unauthenticated RCE in Taskcluster web-server via GraphQL filter argument (sift $where)](md/2026-ai/hackerone-unauthenticated-rce-taskcluster-web-server-graphql-filter-where.md) | article | HackerOne |  | research | 1 |
 | [Unauthenticated remote code execution vulnerability in GeoServer](md/2026-ai/2026-eye-research-unauthenticated-remote-code-execution-vulnerability-geoserver.md) | article | Eye Research | 2026 | research | 1 |
 | [Unauthenticated SQL injection in GLPI](md/2026-ai/2026-mobeta-unauthenticated-sql-injection-glpi.md) | article | Mobeta | 2026 | research | 1 |
+| [Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)](md/2026-ai/rapid7-untrusted-email-browser-authority-calendar-forgery-stored-xss-zimbra-2.md) | article | Rapid7 |  | research | 2 |
 | [Upcoming Talk: Pass-the-Passkey Family of Attacks at Black Hat USA 26](md/2026-ai/2026-dsinternals-upcoming-talk-pass-passkey-family-attacks-black-hat-usa-26.md) | article | DSInternals | 2026 | research | 1 |
 | [URLQuery: When a web address becomes a program](md/2026-ai/2026-fide-ai-urlquery-when-web-address-becomes-program.md) | article | Fide AI | 2026 | research | 1 |
 | [uXSS on Samsung Browser (CVE-2025-58485 · SVE-2025-1879)](md/2026-ai/2026-voorivex-uxss-samsung-browser-cve-2025-58485-sve-2025-1879.md) | article | Voorivex | 2026 | research | 1 |

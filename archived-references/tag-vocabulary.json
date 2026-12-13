@@ -166,7 +166,7 @@
    "documents": 85
   },
   "access-control": {
-   "documents": 22
+   "documents": 25
   },
   "account-takeover": {
    "documents": 14
@@ -223,10 +223,10 @@
    "documents": 60
   },
   "attack-chain": {
-   "documents": 327
+   "documents": 328
   },
   "auth-bypass": {
-   "documents": 449
+   "documents": 450
   },
   "authentication": {
    "documents": 6
@@ -391,7 +391,7 @@
    "documents": 6
   },
   "credential-theft": {
-   "documents": 24
+   "documents": 25
   },
   "cross-tenant": {
    "documents": 7
@@ -418,7 +418,7 @@
    "documents": 6
   },
   "cve": {
-   "documents": 280
+   "documents": 283
   },
   "data-breach": {
    "documents": 5
@@ -514,7 +514,7 @@
    "documents": 20
   },
   "email": {
-   "documents": 66
+   "documents": 68
   },
   "embedded-device": {
    "documents": 12
@@ -550,7 +550,7 @@
    "documents": 112
   },
   "file-write": {
-   "documents": 40
+   "documents": 41
   },
   "filesystem": {
    "documents": 1
@@ -682,7 +682,7 @@
    "documents": 1
   },
   "injection": {
-   "documents": 146
+   "documents": 147
   },
   "input-validation": {
    "documents": 3
@@ -730,7 +730,7 @@
    "documents": 6
   },
   "jwt": {
-   "documents": 26
+   "documents": 27
   },
   "key-management": {
    "documents": 1
@@ -907,7 +907,7 @@
    "documents": 4
   },
   "persistence": {
-   "documents": 5
+   "documents": 6
   },
   "phishing": {
    "documents": 60
@@ -978,11 +978,14 @@
   "rails": {
    "documents": 19
   },
+  "rate-limiting": {
+   "documents": 1
+  },
   "rbac": {
    "documents": 1
   },
   "rce": {
-   "documents": 480
+   "documents": 481
   },
   "react": {
    "documents": 9
@@ -1120,7 +1123,7 @@
    "documents": 78
   },
   "ssrf": {
-   "documents": 128
+   "documents": 129
   },
   "ssti": {
    "documents": 35
@@ -1291,7 +1294,7 @@
    "documents": 1
   },
   "xss": {
-   "documents": 470
+   "documents": 471
   },
   "xssi": {
    "documents": 1
@@ -1303,5 +1306,5 @@
    "documents": 3
   }
  },
- "updated": "2026-12-13T15:46:11+00:00"
+ "updated": "2026-12-13T16:07:46+00:00"
 }

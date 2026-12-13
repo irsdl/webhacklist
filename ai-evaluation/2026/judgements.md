@@ -90,6 +90,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Breaking SameSite=Strict in Chrome](<https://lab.ctbb.show/writeups/breaking-samesite-strict-in-chrome>) | Not added |
 | [Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker](<https://www.usenix.org/conference/usenixsecurity26/presentation/erinola>) [Related source](<https://www.usenix.org/system/files/usenixsecurity26-erinola.pdf>) [Related source](<https://zenodo.org/records/20280317>) | Added |
 | [Breaking the Control Plane: Exploiting MCP Servers in AI Workflows](<https://troopers.de/downloads/troopers26/TR26_Breaking_the_Control_Plane_F3XCER.pdf>) [Related source](<https://youtu.be/DAbyi6MZR9w>) [Related source](<https://github.com/plutosecurity/MCPwnfluence>) [Related source](<https://pluto.security/blog/mcp-bug-nginx-security-vulnerability-cvss-9-8/>) | Not added |
+| [Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)](<https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/>) | Added |
 | [Brotli2Shell: Beyond Node(2Shell) and HTTP(2Shell)](<https://research.jfrog.com/post/brotli2shell-beyond-node2shell-and-http2shell/>) [Related source](<https://www.imperva.com/blog/node2shell-from-brotli-data-to-remote-code-execution/>) [Related source](<https://nodejs.org/en/blog/vulnerability/october-2026-security-releases>) | Added |
 | [BrowserGate: LinkedIn's browser-extension scanning system](<https://browsergate.eu/how-it-works/>) | Added |
 | [BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views](<https://arxiv.org/abs/2610.17457v1>) | Added |
@@ -574,6 +575,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Unauthenticated RCE in Taskcluster via a GraphQL filter reaching sift's `$where`](<https://hackerone.com/reports/3782701>) | Added |
 | [Unauthenticated SQL injection in GLPI](<https://mobeta.fr/blog/glpi-unauth-sqli/>) | Added |
 | [unstructured CVE-2026-104250: Stored XSS in Document HTML](<https://safeguard.sh/resources/blog/unstructured-cve-2026-104250-stored-xss-document-html>) | Not added |
+| [Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)](<https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/>) | Added |
 | [Using cookies to hack into a tech college's admission system](<https://eaton-works.com/2026/03/09/skcet-hack/>) | Not added |
 | [uXSS on Samsung Browser (CVE-2025-58485 · SVE-2025-1879)](<https://blog.voorivex.team/uxss-on-samsung-browser-cve-2025-58485-sve-2025-1879>) | Added |
 | [Vault Raider: Stealthy UI-based Attacks Against Password Managers in Desktop Environments](<https://www.ndss-symposium.org/wp-content/uploads/2026-s1067-paper.pdf>) [Related source](<https://zenodo.org/records/16996391>) | Not added |

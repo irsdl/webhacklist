@@ -43,6 +43,29 @@
   "author_copies": [],
   "canonical_sources": [],
   "decisions": {
+    "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/": {
+      "authors": ["Jonah Burgess"],
+      "publisher": "Rapid7",
+      "class": "research",
+      "outcome": "archive",
+      "reason": "The article credits Jonah Burgess for the assessment; its first-part title is correctly extracted."
+    },
+    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/": {
+      "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+      "authors": ["Jonah Burgess"],
+      "publisher": "Rapid7",
+      "class": "research",
+      "outcome": "archive",
+      "reason": "The article credits Jonah Burgess; the extractor selected the site name instead of the article title."
+    },
+    "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/": {
+      "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+      "authors": ["Jonah Burgess"],
+      "publisher": "Rapid7",
+      "class": "research",
+      "outcome": "archive",
+      "reason": "The article credits Jonah Burgess; the extractor selected the site name instead of the article title."
+    },
     "https://iis2bleed.com/": {
       "authors": ["Pietro Foroni", "Daniele Farronato", "Alessio Dalla Piazza"],
       "publisher": "HWG Sababa / Equixly",

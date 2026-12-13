@@ -1842,7 +1842,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:527`
+- Cited at: `2026-ai.md:529`
 
 ## https://www.slideshare.net/BenHayak/blackhat-eu-same-origin-method-execution
 

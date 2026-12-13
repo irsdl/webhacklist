@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "updated": "2026-12-13T15:46:21+00:00",
+ "updated": "2026-12-13T16:08:27+00:00",
  "urls": {
   "https://0day.click/parser-diff-talk-oc25": {
    "also_at": [],
@@ -113950,7 +113950,7 @@
     "Alessio Dalla Piazza"
    ],
    "cited_by": [
-    "2026-ai.md:526"
+    "2026-ai.md:528"
    ],
    "cited_title": "Research article",
    "content_gap": "",
@@ -114108,7 +114108,7 @@
     "Alessio Dalla Piazza"
    ],
    "cited_by": [
-    "2026-ai.md:527"
+    "2026-ai.md:529"
    ],
    "cited_title": "Follow-up patch analysis",
    "content_gap": "",
@@ -188036,7 +188036,7 @@
     "Alessio Dalla Piazza"
    ],
    "cited_by": [
-    "2026-ai.md:526"
+    "2026-ai.md:528"
    ],
    "cited_title": "iis2bleed: HTTP/2 over-read in http.sys leaks IIS machineKey",
    "content_gap": "",
@@ -261696,7 +261696,7 @@
     "Shuyang Wang"
    ],
    "cited_by": [
-    "2026-ai.md:528"
+    "2026-ai.md:530"
    ],
    "cited_title": "Earlier MCP OAuth analysis",
    "content_gap": "",
@@ -263110,7 +263110,7 @@
     "OpenAI"
    ],
    "cited_by": [
-    "2026-ai.md:527"
+    "2026-ai.md:529"
    ],
    "cited_title": "Joint scope analysis",
    "content_gap": "",
@@ -277505,7 +277505,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:531"
+    "2026-ai.md:533"
    ],
    "cited_title": "DOM Invader v3",
    "content_gap": "",
@@ -280216,7 +280216,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:529"
+    "2026-ai.md:531"
    ],
    "cited_title": "HyperText Mischief Language",
    "content_gap": "",
@@ -281899,7 +281899,7 @@
     "Zakhar Fedotkin"
    ],
    "cited_by": [
-    "2026-ai.md:532"
+    "2026-ai.md:534"
    ],
    "cited_title": "Pwned as intended: weaponizing documentation at scale",
    "content_gap": "",
@@ -281999,7 +281999,7 @@
     "Gareth Heyes"
    ],
    "cited_by": [
-    "2026-ai.md:530"
+    "2026-ai.md:532"
    ],
    "cited_title": "Racing past HTTPS-First",
    "content_gap": "",
@@ -292677,6 +292677,437 @@
    },
    "title": "XSS Vulnerabilities in Multiple iFrame Busters Affecting Top Tier Sites"
   },
+  "https://rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1": {
+   "also_at": [],
+   "authors": [
+    "Jonah Burgess"
+   ],
+   "cited_by": [
+    "2026-ai.md:526",
+    "2026-ai.md:527"
+   ],
+   "cited_title": "Part 1",
+   "content_gap": "",
+   "content_sha256": "5f70daa63b02f2dc6b75ae630da6c14478941c831cfc8548b0509f63f7863726",
+   "decision": {
+    "at": "2026-12-13",
+    "authors": [
+     "Jonah Burgess"
+    ],
+    "by": "maintainer",
+    "class": "research",
+    "outcome": "archive",
+    "publisher": "Rapid7",
+    "reason": "The article credits Jonah Burgess for the assessment; its first-part title is correctly extracted."
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "5f70daa63b02f2dc6b75ae630da6c14478941c831cfc8548b0509f63f7863726",
+    "tags": [
+     "auth-bypass",
+     "access-control",
+     "email",
+     "rate-limiting",
+     "credential-theft",
+     "cve"
+    ],
+    "text": "Rapid7 analyzes several Zimbra account and mailbox boundary failures, including an authentication rate-limit bypass, message impersonation, cross-user mailbox access and a forwarding restriction bypass. The article connects the independent findings to persistence and recovery in a mail-server setting."
+   },
+   "first_seen_utc": "2026-12-13T15:58:48+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 49873,
+    "title": "From One Account to Every Mailbox: Breaking Zimbra's Identity Boundaries (Part 1)"
+   },
+   "images": {
+    "https://www.rapid7.com/cdn/images/blt1d90e93b661c8be7/6ace75e898f3c84ac1b7a0fe/ceo-sent-folder.png": {
+     "bytes": 45967,
+     "height": 473,
+     "sha256": "1d98f56733528fbec9aca471b2f5d784edfd41309b1587df758388567e0ed437",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/blt285b64f2abbe7687/6ace844f3ac0959d85981e11/moderns-filter-view.png": {
+     "bytes": 29210,
+     "height": 549,
+     "sha256": "fed69553446d0554ff9648d5904f43254ef565c5dfbcb850fd3835c5fcb0791e",
+     "width": 1036
+    },
+    "https://www.rapid7.com/cdn/images/blt3899a1f9401eb5d8/6ace84716ac96c1aa6a0da34/zimbra-classic-view.png": {
+     "bytes": 51713,
+     "height": 496,
+     "sha256": "1d17ad99eb1276981ebd6d310693b12ad03e6f0685c2de98ee881cf5113f5749",
+     "width": 946
+    },
+    "https://www.rapid7.com/cdn/images/blt8588b087315e6331/6ace841b8f4f8c70626be564/notification-delivered.png": {
+     "bytes": 53713,
+     "height": 479,
+     "sha256": "0d4d7e4f93599d0603e6aeeea5dbf061f0a19a2d063e3e619dab3a1f6e476cc8",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/blt9b3b08c41c29d6b5/6ace73e77963af071b6cce49/metasploit-module.png": {
+     "bytes": 81713,
+     "height": 376,
+     "sha256": "691370758d363edd83e610a0b185ca71c49641547ea2a302e5e06af1567687ac",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/blta116a910c643b388/6ace75b53ccf1a35186e01b8/forged-ceo-communications.png": {
+     "bytes": 62835,
+     "height": 478,
+     "sha256": "21284f8727ca49f34cbef4fabef2797c0762ee56e3fa5a81d3ab6f85d3dfa7fe",
+     "width": 1100
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-em.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-mdr.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-rapid7-labs.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-vedb.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "publisher": "Rapid7",
+   "raw_sha256": "7a2207461a49254f012172f7fe24a11cd2baa6bcaa5bb8a830bfaee8e793fc83",
+   "slug": "rapid7-one-account-every-mailbox-breaking-zimbra-s-identity-boundaries-part-1",
+   "spellings": [
+    "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "5f70daa63b02f2dc6b75ae630da6c14478941c831cfc8548b0509f63f7863726",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 40030,
+        "code_blocks": 18,
+        "headings": 48,
+        "images": 10,
+        "links": 43,
+        "name": "precision",
+        "tables": 14,
+        "words": 4522
+       },
+       {
+        "chars": 40030,
+        "code_blocks": 18,
+        "headings": 48,
+        "images": 10,
+        "links": 43,
+        "name": "recall",
+        "tables": 14,
+        "words": 4522
+       },
+       {
+        "chars": 40113,
+        "code_blocks": 18,
+        "headings": 48,
+        "images": 10,
+        "links": 43,
+        "name": "raw",
+        "tables": 14,
+        "words": 4534
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "7a2207461a49254f012172f7fe24a11cd2baa6bcaa5bb8a830bfaee8e793fc83",
+     "reason": "",
+     "result": "stored",
+     "slug": "rapid7-one-account-every-mailbox-breaking-zimbra-s-identity-boundaries-part-1",
+     "utc": "2026-12-13T16:02:04+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/",
+     "http": 200,
+     "kind": "article",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 49873,
+     "title": "From One Account to Every Mailbox: Breaking Zimbra's Identity Boundaries (Part 1)",
+     "utc": "2026-12-13T15:59:08+00:00"
+    },
+    "images": {
+     "bytes": 325151,
+     "reason": "6 of 10 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-12-13T16:04:20+00:00"
+    },
+    "pdf": {
+     "bytes": 659260,
+     "file": "archived-references/pdf/2026-ai/rapid7-one-account-every-mailbox-breaking-zimbra-s-identity-boundaries-part-1.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T16:07:56+00:00"
+    },
+    "render": {
+     "chars": 42307,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/rapid7-one-account-every-mailbox-breaking-zimbra-s-identity-boundaries-part-1.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T16:02:05+00:00"
+    }
+   },
+   "title": "From One Account to Every Mailbox: Breaking Zimbra's Identity Boundaries (Part 1)"
+  },
+  "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2": {
+   "also_at": [],
+   "authors": [
+    "Jonah Burgess"
+   ],
+   "cited_by": [
+    "2026-ai.md:526",
+    "2026-ai.md:527"
+   ],
+   "cited_title": "Part 2",
+   "content_gap": "",
+   "content_sha256": "189cfdfb104eced2d9a6ea2d1d13e4cc5d0191736b41bdbf917c1332987b7b69",
+   "decision": {
+    "at": "2026-12-13",
+    "authors": [
+     "Jonah Burgess"
+    ],
+    "by": "maintainer",
+    "class": "research",
+    "outcome": "archive",
+    "publisher": "Rapid7",
+    "reason": "The article credits Jonah Burgess; the extractor selected the site name instead of the article title.",
+    "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "189cfdfb104eced2d9a6ea2d1d13e4cc5d0191736b41bdbf917c1332987b7b69",
+    "tags": [
+     "xss",
+     "email",
+     "access-control",
+     "injection",
+     "persistence",
+     "cve"
+    ],
+    "text": "Rapid7 documents how untrusted calendar messages and share metadata can cross trust boundaries in Zimbra, producing forged events, stored cross-site scripting and persistent mailbox delegation. The article separates the underlying findings, patch status and recovery implications."
+   },
+   "first_seen_utc": "2026-12-13T15:58:48+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 61981,
+    "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)"
+   },
+   "images": {
+    "https://www.rapid7.com/cdn/images/blt25b3f9ba3c79d8d4/6b0d754c80e54151ee47bb4a/part-2-figure-03-organizer-calendar-unchanged.png": {
+     "bytes": 22268,
+     "height": 524,
+     "sha256": "2d12f49b85f3be34508e55a2b07eb62d90a07d35ea617bf6715fa42e278b91fa",
+     "width": 475
+    },
+    "https://www.rapid7.com/cdn/images/blt314002de8b36b286/6b0d754ce56da399f6092d48/part-2-figure-07-claimed-organizer-calendar.png": {
+     "bytes": 21815,
+     "height": 433,
+     "sha256": "c3db20b879f851ef852533c56f37afbb928520ecfb5fcfb39c46c255e0b328ca",
+     "width": 732
+    },
+    "https://www.rapid7.com/cdn/images/blt4e146e0da62363cc/6b0d754cc5d7794798ae2197/part-2-figure-05-organizer-forged-decline.png": {
+     "bytes": 25320,
+     "height": 533,
+     "sha256": "a6c951069ff0d2e4b6cf4fbb3f8603dbb4718874a6cd25deefd4beefcdad9222",
+     "width": 473
+    },
+    "https://www.rapid7.com/cdn/images/blt5f8a0ca86d56cf62/6b0d754c247fd252868a69c9/part-2-figure-01-meeting-before-cancellation.png": {
+     "bytes": 26576,
+     "height": 597,
+     "sha256": "c59f665075cf6552e2071e71390cc6e3492207afcb8b7950a78d29d1bf9ac9b2",
+     "width": 467
+    },
+    "https://www.rapid7.com/cdn/images/blt66d5c74de132f3f4/6b0d754ce4fef3d332ff229b/part-2-figure-09-scheduler-xss.png": {
+     "bytes": 15051,
+     "height": 287,
+     "sha256": "64ae91a222202eb6ad089d53d8047861ebcdd3004661b7920060ef09ff6a4eee",
+     "width": 624
+    },
+    "https://www.rapid7.com/cdn/images/blt93b25ae266fd8cf6/6b0d754cdae41d6a28c78199/part-2-figure-02-forged-cancellation-message.png": {
+     "bytes": 21730,
+     "height": 346,
+     "sha256": "d24f71188c5427f7458880510c5d5b2f2558de3f8d5acb1d11f9efe8c2f0f184",
+     "width": 709
+    },
+    "https://www.rapid7.com/cdn/images/blt99316a002d3bd919/6b0d754c0ad6ef0dc7d33c5a/part-2-figure-08-counter-xss.png": {
+     "bytes": 48842,
+     "height": 525,
+     "sha256": "1afd014c9124a37c3e94a2614d229ae8d483ea6a05c0b65a2f8e8af2c157e8d8",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/bltb97d608d806dab73/6b0d754c5648e3e8614217be/part-2-figure-11-modern-share-xss.png": {
+     "bytes": 27332,
+     "height": 503,
+     "sha256": "dcb50e46a29a5180f95fbc2665a52ddb4fddfe89e775a1b338eb033514de1d01",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/bltcdf0e886cfb2b371/6b0d754c175b8edd164aee62/part-2-figure-04-organizer-before-forged-reply.png": {
+     "bytes": 23200,
+     "height": 479,
+     "sha256": "067bc2de00c7d63e2dc9058247742a0fc2241fefe9f59cac5f8d5c42c8548401",
+     "width": 452
+    },
+    "https://www.rapid7.com/cdn/images/bltd96db62db850c485/6b0d754c60c81c60e73f8ced/part-2-figure-10-classic-share-xss.png": {
+     "bytes": 36643,
+     "height": 499,
+     "sha256": "05ddc16b097e17a9baa69096f28a52912de5b2eb62fc13c8e0575c209a1d137b",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/blte351317cc90bdf57/6b0d754d389323ccd9ea322d/part-2-figure-13-loginas-hidden-from-delegates.png": {
+     "bytes": 76273,
+     "height": 785,
+     "sha256": "fb05c980608a0ab120b49118404370b9d70c1bd35749b1e58a9779eb2748b51d",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/bltfa8f8bab7c3809c0/6b0d754c4474742ae5003846/part-2-figure-06-phantom-meeting-recipient-calendar.png": {
+     "bytes": 32461,
+     "height": 454,
+     "sha256": "a165591a6fa98dc234bbedcba616fc5fca6b2cc9d4c8e416d2d43c28b624d602",
+     "width": 726
+    },
+    "https://www.rapid7.com/cdn/images/bltff2a7c2f21fcda4f/6b0edae0907b6a980a136570/part-2-figure-12-mailbox-delegation.png": {
+     "bytes": 93829,
+     "height": 1012,
+     "sha256": "6ddc4b5615adf26517fc25c462657802247db95dbada6603890e5a3a09db1a73",
+     "width": 1100
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-em.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-mdr.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-rapid7-labs.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-vedb.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "publisher": "Rapid7",
+   "raw_sha256": "cbc0d03d75ce5fea3063f21c7d968d566f24ef1bed28c136d75fac03051b5c36",
+   "slug": "rapid7-untrusted-email-browser-authority-calendar-forgery-stored-xss-zimbra-2",
+   "spellings": [
+    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "189cfdfb104eced2d9a6ea2d1d13e4cc5d0191736b41bdbf917c1332987b7b69",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 55808,
+        "code_blocks": 28,
+        "headings": 51,
+        "images": 17,
+        "links": 76,
+        "name": "precision",
+        "tables": 30,
+        "words": 6282
+       },
+       {
+        "chars": 55808,
+        "code_blocks": 28,
+        "headings": 51,
+        "images": 17,
+        "links": 76,
+        "name": "recall",
+        "tables": 30,
+        "words": 6282
+       },
+       {
+        "chars": 55898,
+        "code_blocks": 28,
+        "headings": 51,
+        "images": 17,
+        "links": 76,
+        "name": "raw",
+        "tables": 30,
+        "words": 6296
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "cbc0d03d75ce5fea3063f21c7d968d566f24ef1bed28c136d75fac03051b5c36",
+     "reason": "",
+     "result": "stored",
+     "slug": "rapid7-untrusted-email-browser-authority-calendar-forgery-stored-xss-zimbra-2",
+     "utc": "2026-12-13T16:02:34+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+     "http": 200,
+     "kind": "article",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 61981,
+     "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)",
+     "utc": "2026-12-13T15:59:18+00:00"
+    },
+    "images": {
+     "bytes": 471340,
+     "reason": "13 of 17 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-12-13T16:05:53+00:00"
+    },
+    "pdf": {
+     "bytes": 902378,
+     "file": "archived-references/pdf/2026-ai/rapid7-untrusted-email-browser-authority-calendar-forgery-stored-xss-zimbra-2.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T16:08:04+00:00"
+    },
+    "render": {
+     "chars": 58145,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/rapid7-untrusted-email-browser-authority-calendar-forgery-stored-xss-zimbra-2.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T16:02:36+00:00"
+    }
+   },
+   "title": "Untrusted Email to Browser Authority: Calendar Forgery and Stored XSS in Zimbra (Part 2)"
+  },
   "https://rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed": {
    "also_at": [],
    "authors": [
@@ -292789,7 +293220,7 @@
      "bytes": 16576,
      "reason": "1 of 5 image(s) preserved",
      "result": "stored",
-     "utc": "2026-11-27T20:11:06+00:00"
+     "utc": "2026-12-13T16:05:56+00:00"
     },
     "pdf": {
      "bytes": 245920,
@@ -292797,7 +293228,7 @@
      "renderer": 5,
      "result": "rendered",
      "source": "markdown",
-     "utc": "2026-11-27T20:12:23+00:00"
+     "utc": "2026-12-13T16:08:11+00:00"
     },
     "render": {
      "chars": 31272,
@@ -292940,7 +293371,7 @@
      "bytes": 246611,
      "reason": "4 of 8 image(s) preserved",
      "result": "stored",
-     "utc": "2026-11-27T20:09:24+00:00"
+     "utc": "2026-12-13T16:06:00+00:00"
     },
     "pdf": {
      "bytes": 714930,
@@ -292948,7 +293379,7 @@
      "renderer": 5,
      "result": "rendered",
      "source": "markdown",
-     "utc": "2026-11-27T20:11:16+00:00"
+     "utc": "2026-12-13T16:08:19+00:00"
     },
     "render": {
      "chars": 57699,
@@ -292960,6 +293391,196 @@
     }
    },
    "title": "From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)"
+  },
+  "https://rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3": {
+   "also_at": [],
+   "authors": [
+    "Jonah Burgess"
+   ],
+   "cited_by": [
+    "2026-ai.md:526",
+    "2026-ai.md:527"
+   ],
+   "cited_title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+   "content_gap": "",
+   "content_sha256": "352fd912d1632c3063bf4cf5dc1a5b1394d763efcbecbd73659fbeef77d81bef",
+   "decision": {
+    "at": "2026-12-13",
+    "authors": [
+     "Jonah Burgess"
+    ],
+    "by": "maintainer",
+    "class": "research",
+    "outcome": "archive",
+    "publisher": "Rapid7",
+    "reason": "The article credits Jonah Burgess; the extractor selected the site name instead of the article title.",
+    "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)"
+   },
+   "depth": "full",
+   "depth_reason": "default",
+   "digest": {
+    "at": "2026-12-13",
+    "by": "webseclist-review/1",
+    "of": "352fd912d1632c3063bf4cf5dc1a5b1394d763efcbecbd73659fbeef77d81bef",
+    "tags": [
+     "ssrf",
+     "file-write",
+     "rce",
+     "access-control",
+     "jwt",
+     "attack-chain",
+     "cve"
+    ],
+    "text": "Rapid7 studies Zimbra external-account and document-service boundaries, covering server-side request forgery and document operations that can lead to file writes or code execution. It distinguishes an earlier reported SSRF from the other findings and traces their different access requirements."
+   },
+   "first_seen_utc": "2026-12-13T15:58:48+00:00",
+   "grade": "research",
+   "health": {
+    "evidence": "http 200",
+    "final_url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/",
+    "http": 200,
+    "redirect_chain": [],
+    "snapshot": "",
+    "source": "probe",
+    "status": "ok",
+    "text_length": 61822,
+    "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)"
+   },
+   "images": {
+    "https://www.rapid7.com/cdn/images/blt17e81555990abde5/6b1a98ddafae8d013bda3fde/part-3-figure-03-converter-library-load.png": {
+     "bytes": 90068,
+     "height": 928,
+     "sha256": "89da0ac363142a45dd0ef99fd3e91da2d44b0bf386957f81b1af89be3ae48c33",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/blt4c30aa9b78d96a6a/6b1a98dd9b1a11fa002ae233/part-3-figure-01-editor-token-flow.png": {
+     "bytes": 98329,
+     "height": 880,
+     "sha256": "5c0736d148d61b9a30e10ca93f092cc73abb5a1417311461a05e5ff2114e11a0",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/blt5cdb91de4236e2fa/6b1a98dd2428473b0f2c1075/part-3-figure-02-ssrf-response-flow.png": {
+     "bytes": 57925,
+     "height": 809,
+     "sha256": "99cfdf5e4039f3b9e992c7d847a452ec6cf0ea6f80a5d0f9a545686e2909593d",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/blt8c0208814443cef8/6b1a98dd047e2e2ae837d825/part-3-figure-05-docbuilder-rce-alert.png": {
+     "bytes": 38334,
+     "height": 668,
+     "sha256": "d1981d71c2c1cb8b4b76e1d59527c61a9b9e80f163d22af738dd6ba2c1579991",
+     "width": 1100
+    },
+    "https://www.rapid7.com/cdn/images/bltfe06d9ac548604c4/6b1a98dd5d71f170d0588e27/part-3-figure-02-public-editor-identifier.png": {
+     "bytes": 80718,
+     "height": 792,
+     "sha256": "af8b6e2cf03a46d3082d03d3ada7ab2b60213d78792a5599308777f01d533b57",
+     "width": 1100
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-em.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-mdr.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-rapid7-labs.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    },
+    "https://www.rapid7.com/explore-more-icons/icon-vedb.svg": {
+     "reason": "SVG is a script host and is never rasterised"
+    }
+   },
+   "kind": "article",
+   "language": "en",
+   "licence": "unknown",
+   "publisher": "Rapid7",
+   "raw_sha256": "2b7e815b542868569b2fbcb41a9feaf60b0350403c08456559e261de96a9875b",
+   "slug": "rapid7-breaking-document-service-boundary-ssrf-remote-code-execution-zimbra-3",
+   "spellings": [
+    "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/"
+   ],
+   "steps": {
+    "acquire": {
+     "content_sha256": "352fd912d1632c3063bf4cf5dc1a5b1394d763efcbecbd73659fbeef77d81bef",
+     "extraction": {
+      "candidates": [
+       {
+        "chars": 48530,
+        "code_blocks": 40,
+        "headings": 39,
+        "images": 9,
+        "links": 60,
+        "name": "precision",
+        "tables": 6,
+        "words": 5498
+       },
+       {
+        "chars": 48530,
+        "code_blocks": 40,
+        "headings": 39,
+        "images": 9,
+        "links": 60,
+        "name": "recall",
+        "tables": 6,
+        "words": 5498
+       },
+       {
+        "chars": 48621,
+        "code_blocks": 40,
+        "headings": 39,
+        "images": 9,
+        "links": 60,
+        "name": "raw",
+        "tables": 6,
+        "words": 5511
+       }
+      ],
+      "chosen": "precision",
+      "why": "precision kept the code blocks and most of the text"
+     },
+     "raw_sha256": "2b7e815b542868569b2fbcb41a9feaf60b0350403c08456559e261de96a9875b",
+     "reason": "",
+     "result": "stored",
+     "slug": "rapid7-breaking-document-service-boundary-ssrf-remote-code-execution-zimbra-3",
+     "utc": "2026-12-13T16:03:05+00:00"
+    },
+    "check": {
+     "evidence": "http 200",
+     "final_url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/",
+     "http": 200,
+     "kind": "article",
+     "redirect_chain": [],
+     "snapshot": "",
+     "source": "probe",
+     "status": "ok",
+     "text_length": 61822,
+     "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
+     "utc": "2026-12-13T15:58:58+00:00"
+    },
+    "images": {
+     "bytes": 365374,
+     "reason": "5 of 9 image(s) preserved",
+     "result": "stored",
+     "utc": "2026-12-13T16:06:51+00:00"
+    },
+    "pdf": {
+     "bytes": 782654,
+     "file": "archived-references/pdf/2026-ai/rapid7-breaking-document-service-boundary-ssrf-remote-code-execution-zimbra-3.pdf",
+     "renderer": 5,
+     "result": "rendered",
+     "source": "markdown",
+     "utc": "2026-12-13T16:08:27+00:00"
+    },
+    "render": {
+     "chars": 50829,
+     "depth": "full",
+     "file": "archived-references/md/2026-ai/rapid7-breaking-document-service-boundary-ssrf-remote-code-execution-zimbra-3.md",
+     "result": "ok",
+     "translation_file": "",
+     "utc": "2026-12-13T16:03:07+00:00"
+    }
+   },
+   "title": "Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)"
   },
   "https://rapid7.com/db/modules/exploit/multi/http/struts_code_exec_classloader": {
    "also_at": [],
@@ -303024,7 +303645,7 @@
     "Research Team"
    ],
    "cited_by": [
-    "2026-ai.md:528"
+    "2026-ai.md:530"
    ],
    "cited_title": "Registered Is Not Trusted: One-Click Account Takeovers Through MCP OAuth",
    "content_gap": "",
@@ -332964,7 +333585,7 @@
   "https://slcyber.io/research/nemesiis-writeup": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:527"
+    "2026-ai.md:529"
    ],
    "cited_title": "NemesIIS: The Path to RCE in Microsoft IIS",
    "first_seen_utc": "2026-12-13T15:28:34+00:00",
@@ -399098,7 +399719,7 @@
   "https://vulncheck.com/blog/cve-2026-142748-nemesiis": {
    "also_at": [],
    "cited_by": [
-    "2026-ai.md:527"
+    "2026-ai.md:529"
    ],
    "cited_title": "Independent analysis",
    "content_gap": "",

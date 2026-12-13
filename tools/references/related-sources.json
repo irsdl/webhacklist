@@ -15,6 +15,65 @@
     }
   ],
   "groups": {
+    "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/": {
+      "sources": [
+        {
+          "url": "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/",
+          "kind": "article",
+          "relation": "part",
+          "sequence": 1,
+          "label": "Part 1",
+          "preservation": "archive",
+          "reason": "The earlier first article documents the series' account and mailbox boundaries, which Part 2 explicitly builds on.",
+          "evidence": ["https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/", "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/"]
+        },
+        {
+          "url": "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/",
+          "kind": "article",
+          "relation": "part",
+          "sequence": 3,
+          "label": "Part 3",
+          "preservation": "archive",
+          "reason": "The third article continues the same assessment with distinct document-service findings.",
+          "evidence": ["https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/", "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/"]
+        }
+      ],
+      "review": {"checked": "2026-12-13"}
+    },
+    "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/": {
+      "sources": [
+        {
+          "url": "https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/",
+          "kind": "article",
+          "relation": "part",
+          "sequence": 1,
+          "label": "Part 1",
+          "preservation": "archive",
+          "reason": "The first article is the earlier account-boundary part of this explicitly numbered research series.",
+          "evidence": ["https://www.rapid7.com/blog/post/ve-breaking-zimbra-identity-boundaries-part-1/", "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/"]
+        },
+        {
+          "url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
+          "kind": "article",
+          "relation": "part",
+          "sequence": 2,
+          "label": "Part 2",
+          "preservation": "archive",
+          "reason": "The second article documents the calendar and browser-boundary findings in this research series.",
+          "evidence": ["https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/", "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/"]
+        },
+        {
+          "url": "https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/",
+          "kind": "article",
+          "relation": "background",
+          "label": "Earlier ONLYOFFICE study",
+          "preservation": "archive",
+          "reason": "The same researcher previously documented editor-token and document-conversion trust boundaries in standalone ONLYOFFICE; this earlier article helps separate them from Zimbra's integration findings.",
+          "evidence": ["https://www.rapid7.com/blog/post/ve-from-view-only-access-to-container-root-five-vulnerabilities-in-onlyoffice-docs-fixed/", "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/"]
+        }
+      ],
+      "review": {"checked": "2026-12-13"}
+    },
     "https://iis2bleed.com/": {
       "sources": [
         {

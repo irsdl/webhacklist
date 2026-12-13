@@ -2258,7 +2258,9 @@
       "https://portswigger.net/research/pwned-as-intended": "2026-ai-r-55e34029b35653ff20e7e7fe",
       "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth": "2026-ai-r-abca8494fc36c98f03c1ed29",
       "https://iis2bleed.com": "2026-ai-r-2c26faf95ac2310fff49aaaa",
-      "https://www.slcyber.io/research/nemesiis-writeup": "2026-ai-r-a42b4400c6b6cf600074f9ce"
+      "https://www.slcyber.io/research/nemesiis-writeup": "2026-ai-r-a42b4400c6b6cf600074f9ce",
+      "https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3": "2026-ai-r-906bccf2abdae626c8e0bf9f",
+      "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2": "2026-ai-r-f7381d7a3a3a8ce5e406077f"
     }
   },
   "disambiguators": {
