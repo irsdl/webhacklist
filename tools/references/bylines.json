@@ -516,6 +516,210 @@
       "confidence": "high",
       "reviewed_utc": "2026-10-29T12:19:39+00:00"
     },
+    "https://arxiv.org/abs/2612.13248": {
+      "authors": [
+        "Kevin Röbert",
+        "Janik Noel Schug",
+        "August See",
+        "Hannes Federrath",
+        "Mathias Fischer"
+      ],
+      "evidence": "Authors: Kevin Röbert, Janik Noel Schug, August See, Hannes Federrath, Mathias Fischer.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.13578": {
+      "authors": [
+        "Gianluca De Stefano",
+        "Aleksei Stafeev",
+        "Prerak Mittal",
+        "Tim Recktenwald",
+        "Davide Bombelli",
+        "Andrea Lanzi",
+        "Giancarlo Pellegrino"
+      ],
+      "evidence": "Authors: Gianluca De Stefano, Aleksei Stafeev, Prerak Mittal, Tim Recktenwald, Davide Bombelli, Andrea Lanzi, Giancarlo Pellegrino.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.14246": {
+      "authors": [
+        "Xinlong Xu",
+        "Leiming Yan"
+      ],
+      "evidence": "Authors: Xinlong Xu, Leiming Yan.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.15320": {
+      "authors": [
+        "Amir Mukeri",
+        "Ramesh Dhanalakota",
+        "Himanshu Gupta",
+        "Rakesh Mishra"
+      ],
+      "evidence": "Authors: Amir Mukeri, Ramesh Dhanalakota, Himanshu Gupta, Rakesh Mishra.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.15715": {
+      "authors": [
+        "Hyejun Jeong",
+        "Peter Snyder",
+        "Yan Zhu",
+        "Hamed Haddadi",
+        "Ali Shahin Shamsabadi"
+      ],
+      "evidence": "Authors: Hyejun Jeong, Peter Snyder, Yan Zhu, Hamed Haddadi, Ali Shahin Shamsabadi.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.15937": {
+      "authors": [
+        "Yining Tang",
+        "Tianle Chen",
+        "Jike Zhong",
+        "Huamin Jin",
+        "Shuai Wang"
+      ],
+      "evidence": "Authors: Yining Tang, Tianle Chen, Jike Zhong, Huamin Jin, Shuai Wang.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.16868": {
+      "authors": [
+        "Kim Anh-Do Thi",
+        "Amber Bennoui",
+        "Thanh M. Truong-Le",
+        "Hoang-Ly Nguyen",
+        "Thai-Minh Truong",
+        "Thanh-Cong Nguyen",
+        "Duc-Ly Vu"
+      ],
+      "evidence": "Authors: Kim Anh-Do Thi, Amber Bennoui, Thanh M. Truong-Le, Hoang-Ly Nguyen, Thai-Minh Truong, Thanh-Cong Nguyen, Duc-Ly Vu.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.17952": {
+      "authors": [
+        "Ruofan Liu",
+        "Yun Lin",
+        "Jin Song Dong"
+      ],
+      "evidence": "Authors: Ruofan Liu, Yun Lin, Jin Song Dong.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.19981": {
+      "authors": [
+        "Yue Guo",
+        "Harish Karthikeyan",
+        "Leo de Castro",
+        "Antigoni Polychroniadou",
+        "Larry Ray Voss",
+        "Jeremy Wimmer",
+        "Brenden Lane",
+        "Zack Anderson",
+        "Sumitra Ganesh"
+      ],
+      "evidence": "Authors: Yue Guo, Harish Karthikeyan, Leo de Castro, Antigoni Polychroniadou, Larry Ray Voss, Jeremy Wimmer, Brenden Lane, Zack Anderson, Sumitra Ganesh.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.21982": {
+      "authors": [
+        "Tobias Wienand",
+        "Anirban Chakraborty",
+        "Flavio Toffalini"
+      ],
+      "evidence": "Authors: Tobias Wienand, Anirban Chakraborty, Flavio Toffalini.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.29645": {
+      "authors": [
+        "Xuelin Li",
+        "Abhishek Pillai",
+        "Samir Kumar Nayak",
+        "Yuan Chen",
+        "Samyak Shrimali",
+        "Sanjana Somayajula",
+        "Michael Fu",
+        "Kris Murphy",
+        "Nicola Sessions"
+      ],
+      "evidence": "Authors: Xuelin Li, Abhishek Pillai, Samir Kumar Nayak, Yuan Chen, Samyak Shrimali, Sanjana Somayajula, Michael Fu, Kris Murphy, Nicola Sessions.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.30492": {
+      "authors": [
+        "Jaeho Bae",
+        "Chaeyoung Moon",
+        "Yuseok Jeon",
+        "Seongil Wi"
+      ],
+      "evidence": "Authors: Jaeho Bae, Chaeyoung Moon, Yuseok Jeon, Seongil Wi.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.33442": {
+      "authors": [
+        "Rabimba Karanjai",
+        "Yang Lu",
+        "Wujie Xiong",
+        "David Yu",
+        "Lei Xu",
+        "Weidong Shi"
+      ],
+      "evidence": "Authors: Rabimba Karanjai, Yang Lu, Wujie Xiong, David Yu, Lei Xu, Weidong Shi.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.34533": {
+      "authors": [
+        "Georgios Koutidis",
+        "Nikolaos Kekatos",
+        "Theodoros Nestoridis",
+        "Alexios Lekidis",
+        "Panagiotis Katsaros",
+        "Tom Nianios"
+      ],
+      "evidence": "Authors: Georgios Koutidis, Nikolaos Kekatos, Theodoros Nestoridis, Alexios Lekidis, Panagiotis Katsaros, Tom Nianios.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.36273": {
+      "authors": [
+        "Duong-Tien Tran",
+        "Phat T. Tran-Truong",
+        "Xuan-Bach Le",
+        "Duc-Ly Vu"
+      ],
+      "evidence": "Authors: Duong-Tien Tran, Phat T. Tran-Truong, Xuan-Bach Le, Duc-Ly Vu.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.36512": {
+      "authors": [
+        "Mohammed Alshaalan",
+        "Miguel R. D. Rodrigues"
+      ],
+      "evidence": "Authors: Mohammed Alshaalan, Miguel R. D. Rodrigues.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
+    "https://arxiv.org/abs/2612.41225": {
+      "authors": [
+        "Hussain Billah",
+        "Murad Hossain Sarker",
+        "Nasrullah Masud",
+        "Mahmudul Hasan"
+      ],
+      "evidence": "Authors: Hussain Billah, Murad Hossain Sarker, Nasrullah Masud, Mahmudul Hasan.",
+      "confidence": "high",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
+    },
     "https://assetnote.io/resources/research/chaining-three-bugs-to-access-all-your-servicenow-data": {
       "authors": [
         "Adam Kues"
@@ -1214,6 +1418,12 @@
       "evidence": "The reviewed archived document did not contain a supported individual byline.",
       "confidence": "",
       "reviewed_utc": "2026-10-02T18:54:37+00:00"
+    },
+    "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox": {
+      "authors": [],
+      "evidence": "The reviewed archived text names no individual author.",
+      "confidence": "",
+      "reviewed_utc": "2026-12-26T13:58:35+00:00"
     },
     "https://blog.washingtonpost.com/securityfix/2006/01/account_hijackings_force_livej.html": {
       "authors": [

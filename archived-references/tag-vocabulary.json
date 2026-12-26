@@ -166,7 +166,7 @@
    "documents": 85
   },
   "access-control": {
-   "documents": 25
+   "documents": 26
   },
   "account-takeover": {
    "documents": 14
@@ -181,10 +181,10 @@
    "documents": 1
   },
   "ai": {
-   "documents": 14
+   "documents": 15
   },
   "ai-agent": {
-   "documents": 147
+   "documents": 156
   },
   "ai-agents": {
    "documents": 0
@@ -223,13 +223,13 @@
    "documents": 60
   },
   "attack-chain": {
-   "documents": 328
+   "documents": 330
   },
   "auth-bypass": {
    "documents": 450
   },
   "authentication": {
-   "documents": 6
+   "documents": 8
   },
   "authorization-bypass": {
    "documents": 2
@@ -250,7 +250,7 @@
    "documents": 2
   },
   "benchmark": {
-   "documents": 8
+   "documents": 11
   },
   "binary-planting": {
    "documents": 3
@@ -262,22 +262,22 @@
    "documents": 8
   },
   "browser": {
-   "documents": 55
+   "documents": 60
   },
   "browser-api": {
    "documents": 2
   },
   "browser-automation": {
-   "documents": 13
+   "documents": 15
   },
   "browser-exploitation": {
    "documents": 1
   },
   "browser-extension": {
-   "documents": 104
+   "documents": 105
   },
   "browser-fingerprinting": {
-   "documents": 41
+   "documents": 42
   },
   "browser-history": {
    "documents": 3
@@ -307,7 +307,7 @@
    "documents": 5
   },
   "case-study": {
-   "documents": 354
+   "documents": 356
   },
   "cdn": {
    "documents": 64
@@ -361,7 +361,7 @@
    "documents": 3
   },
   "coercion": {
-   "documents": 1
+   "documents": 2
   },
   "command-and-control": {
    "documents": 5
@@ -373,7 +373,7 @@
    "documents": 4
   },
   "configuration": {
-   "documents": 11
+   "documents": 12
   },
   "content-type": {
    "documents": 46
@@ -397,7 +397,7 @@
    "documents": 7
   },
   "crypto": {
-   "documents": 33
+   "documents": 36
   },
   "csp": {
    "documents": 91
@@ -424,7 +424,7 @@
    "documents": 5
   },
   "data-exfiltration": {
-   "documents": 24
+   "documents": 25
   },
   "database": {
    "documents": 80
@@ -442,7 +442,7 @@
    "documents": 3
   },
   "defence": {
-   "documents": 67
+   "documents": 69
   },
   "deobfuscation": {
    "documents": 1
@@ -454,13 +454,13 @@
    "documents": 119
   },
   "desktop-app": {
-   "documents": 14
+   "documents": 15
   },
   "desync": {
    "documents": 44
   },
   "detection": {
-   "documents": 153
+   "documents": 156
   },
   "differential-fuzzing": {
    "documents": 1
@@ -478,7 +478,7 @@
    "documents": 10
   },
   "dom": {
-   "documents": 153
+   "documents": 154
   },
   "dom-clobbering": {
    "documents": 18
@@ -499,7 +499,7 @@
    "documents": 15
   },
   "dynamic-analysis": {
-   "documents": 102
+   "documents": 106
   },
   "e2ee": {
    "documents": 1
@@ -529,13 +529,13 @@
    "documents": 4
   },
   "evaluation": {
-   "documents": 5
+   "documents": 9
   },
   "evasion": {
-   "documents": 6
+   "documents": 7
   },
   "exploit-development": {
-   "documents": 3
+   "documents": 4
   },
   "exploit-validation": {
    "documents": 1
@@ -556,7 +556,7 @@
    "documents": 1
   },
   "filter-bypass": {
-   "documents": 331
+   "documents": 332
   },
   "firefox": {
    "documents": 5
@@ -571,7 +571,7 @@
    "documents": 1
   },
   "formal-analysis": {
-   "documents": 36
+   "documents": 41
   },
   "format-string": {
    "documents": 2
@@ -583,7 +583,7 @@
    "documents": 1
   },
   "fuzzing": {
-   "documents": 74
+   "documents": 75
   },
   "gadget-chain": {
    "documents": 121
@@ -613,7 +613,7 @@
    "documents": 18
   },
   "graph": {
-   "documents": 3
+   "documents": 4
   },
   "graphql": {
    "documents": 17
@@ -643,13 +643,13 @@
    "documents": 2
   },
   "http": {
-   "documents": 266
+   "documents": 267
   },
   "http2": {
    "documents": 39
   },
   "http3": {
-   "documents": 15
+   "documents": 16
   },
   "https": {
    "documents": 109
@@ -658,7 +658,7 @@
    "documents": 8
   },
   "identity": {
-   "documents": 41
+   "documents": 44
   },
   "idor": {
    "documents": 30
@@ -673,13 +673,13 @@
    "documents": 4
   },
   "incident-response": {
-   "documents": 1
+   "documents": 2
   },
   "info-leak": {
-   "documents": 713
+   "documents": 714
   },
   "information-flow": {
-   "documents": 1
+   "documents": 3
   },
   "injection": {
    "documents": 147
@@ -703,7 +703,7 @@
    "documents": 19
   },
   "ipc": {
-   "documents": 1
+   "documents": 2
   },
   "jailbreak": {
    "documents": 4
@@ -712,7 +712,7 @@
    "documents": 139
   },
   "javascript": {
-   "documents": 438
+   "documents": 441
   },
   "javascript-bridge": {
    "documents": 3
@@ -733,7 +733,7 @@
    "documents": 27
   },
   "key-management": {
-   "documents": 1
+   "documents": 2
   },
   "key-recovery": {
    "documents": 4
@@ -751,7 +751,7 @@
    "documents": 2
   },
   "large-scale-scan": {
-   "documents": 140
+   "documents": 141
   },
   "lfi": {
    "documents": 39
@@ -760,10 +760,10 @@
    "documents": 2
   },
   "linux": {
-   "documents": 2
+   "documents": 3
   },
   "llm": {
-   "documents": 84
+   "documents": 87
   },
   "llvm": {
    "documents": 2
@@ -781,7 +781,7 @@
    "documents": 1
   },
   "malware": {
-   "documents": 6
+   "documents": 7
   },
   "malware-analysis": {
    "documents": 1
@@ -790,10 +790,10 @@
    "documents": 12
   },
   "mcp": {
-   "documents": 17
+   "documents": 18
   },
   "measurement-study": {
-   "documents": 270
+   "documents": 276
   },
   "memory-corruption": {
    "documents": 51
@@ -859,7 +859,7 @@
    "documents": 1
   },
   "oauth": {
-   "documents": 105
+   "documents": 107
   },
   "obfuscation": {
    "documents": 1
@@ -895,7 +895,7 @@
    "documents": 6
   },
   "patch-diffing": {
-   "documents": 6
+   "documents": 7
   },
   "path-traversal": {
    "documents": 110
@@ -916,7 +916,7 @@
    "documents": 168
   },
   "pki": {
-   "documents": 2
+   "documents": 3
   },
   "policy-bypass": {
    "documents": 6
@@ -943,10 +943,10 @@
    "documents": 10
   },
   "prior-art-extension": {
-   "documents": 62
+   "documents": 63
   },
   "privacy": {
-   "documents": 28
+   "documents": 32
   },
   "privilege-escalation": {
    "documents": 153
@@ -955,16 +955,16 @@
    "documents": 3
   },
   "prompt-injection": {
-   "documents": 100
+   "documents": 106
   },
   "prototype-pollution": {
    "documents": 36
   },
   "provenance": {
-   "documents": 1
+   "documents": 4
   },
   "proxy": {
-   "documents": 104
+   "documents": 105
   },
   "python": {
    "documents": 51
@@ -973,7 +973,7 @@
    "documents": 49
   },
   "rag": {
-   "documents": 5
+   "documents": 6
   },
   "rails": {
    "documents": 19
@@ -985,7 +985,7 @@
    "documents": 1
   },
   "rce": {
-   "documents": 481
+   "documents": 482
   },
   "react": {
    "documents": 9
@@ -1006,7 +1006,7 @@
    "documents": 3
   },
   "reproduction": {
-   "documents": 1
+   "documents": 2
   },
   "request-smuggling": {
    "documents": 66
@@ -1015,7 +1015,7 @@
    "documents": 20
   },
   "rest-api": {
-   "documents": 60
+   "documents": 61
   },
   "reverse-engineering": {
    "documents": 4
@@ -1036,16 +1036,16 @@
    "documents": 26
   },
   "sandbox": {
-   "documents": 2
+   "documents": 3
   },
   "sandbox-escape": {
-   "documents": 116
+   "documents": 117
   },
   "sanitizer-bypass": {
    "documents": 101
   },
   "scanner": {
-   "documents": 7
+   "documents": 9
   },
   "scanner-bypass": {
    "documents": 2
@@ -1081,13 +1081,13 @@
    "documents": 1
   },
   "side-channel": {
-   "documents": 238
+   "documents": 239
   },
   "signature-replay": {
    "documents": 2
   },
   "signature-verification": {
-   "documents": 6
+   "documents": 8
   },
   "skills": {
    "documents": 2
@@ -1120,7 +1120,7 @@
    "documents": 80
   },
   "sso": {
-   "documents": 78
+   "documents": 79
   },
   "ssrf": {
    "documents": 129
@@ -1129,10 +1129,10 @@
    "documents": 35
   },
   "state-machine": {
-   "documents": 1
+   "documents": 2
   },
   "static-analysis": {
-   "documents": 95
+   "documents": 96
   },
   "steganography": {
    "documents": 2
@@ -1150,7 +1150,7 @@
    "documents": 2
   },
   "supply-chain": {
-   "documents": 106
+   "documents": 107
   },
   "survey": {
    "documents": 20
@@ -1171,7 +1171,7 @@
    "documents": 104
   },
   "tls": {
-   "documents": 130
+   "documents": 131
   },
   "toctou": {
    "documents": 19
@@ -1180,13 +1180,13 @@
    "documents": 5
   },
   "tool-use": {
-   "documents": 3
+   "documents": 5
   },
   "tooling": {
    "documents": 417
   },
   "trust-boundary": {
-   "documents": 15
+   "documents": 19
   },
   "twig": {
    "documents": 1
@@ -1240,10 +1240,10 @@
    "documents": 2
   },
   "vulnerability-research": {
-   "documents": 5
+   "documents": 6
   },
   "vulnerability-scanning": {
-   "documents": 2
+   "documents": 3
   },
   "waf": {
    "documents": 17
@@ -1294,7 +1294,7 @@
    "documents": 1
   },
   "xss": {
-   "documents": 471
+   "documents": 472
   },
   "xssi": {
    "documents": 1
@@ -1306,5 +1306,5 @@
    "documents": 3
   }
  },
- "updated": "2026-12-13T16:07:46+00:00"
+ "updated": "2026-12-26T14:05:31+00:00"
 }

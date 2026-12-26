@@ -20,10 +20,10 @@
     "2023.md": "83f82614ce8d467954a51bf578c224ab1f0aed1de9d880a712aba78ab03ae8b9",
     "2024.md": "c39db0c58c1debd0cd23c0209b0d464351e281bf436045a978b61803914b2c67",
     "2025.md": "7a1475dee12f9695e24d3abc648e38b92e954c23f5c3cb4c9d052b6576500973",
-    "2026-ai.md": "9f2f3331342cb93d357ecc1354d0257f2843cf317bca6c654485e67121dd8683",
-    "archived-references/manifest.json": "231bf38d8aba74d746c922220a45c0e0295bfcd554fba33b52a898087cc20005",
+    "2026-ai.md": "f1378649d19d7d1f104f048299fd17e14b54af2a3f614ac997e5d923314f440f",
+    "archived-references/manifest.json": "0b5b337092ae72b7fa7aab640f2d05eddf2a129a8da95fd40aed60427d8a6831",
     "tools/references/related-sources.json": "86da29383d5c46eca4f93859db83faebb54a1b0f38f5caf59105e17e3767d6ac",
-    "website/archive-years.json": "c1b0aca0452b92d92d3b924a4a6ad1a42bdc81b23e4aefa8620c0477c7a9f1f3"
+    "website/archive-years.json": "cb0b1ae7ec82e28df76411bf056a1b27c971ed430b5449e3028ced08a41af8a0"
   },
   "groups": {
     "research-2c0873796e82a32b0e57": {
@@ -78123,6 +78123,30 @@
             "https://www.slcyber.io/research/nemesiis-writeup"
           ],
           "reason": "Equixly independently diffed the subsequent IIS update and reproduced the related authorization bypass, adding lab-specific conditions while crediting Searchlight's earlier discovery."
+        },
+        {
+          "id": "source-4ce6cf4477fcf1ce2dae",
+          "label": "Exploitation aftermath",
+          "url": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation",
+          "relation": "related",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:529"
+          ]
+        },
+        {
+          "id": "source-9d41c86346801cdf0fe3",
+          "label": "First 34 hours",
+          "url": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
+          "relation": "related",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:529"
+          ]
         }
       ],
       "review": {
@@ -78252,6 +78276,1056 @@
           "basis": "list-citation",
           "evidence": [
             "2026-ai.md:534"
+          ]
+        }
+      ]
+    },
+    "research-1eaaf2896c7927eaaf33": {
+      "id": "research-1eaaf2896c7927eaaf33",
+      "identity": "https://arxiv.org/abs/2612.09713",
+      "main": "source-1eaaf2896c7927eaaf33",
+      "citations": [
+        "2026-ai.md:535"
+      ],
+      "sources": [
+        {
+          "id": "source-1eaaf2896c7927eaaf33",
+          "label": "Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots",
+          "url": "https://arxiv.org/abs/2612.09713",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:535"
+          ]
+        },
+        {
+          "id": "source-d63e9e2d81b93d972b9f",
+          "label": "Code and data",
+          "url": "https://github.com/mrc-lakera/eggshell",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:535"
+          ]
+        }
+      ]
+    },
+    "research-7a5132ba5007199ee000": {
+      "id": "research-7a5132ba5007199ee000",
+      "identity": "https://snyk.io/blog/secret-validation-credential-leak/",
+      "main": "source-7a5132ba5007199ee000",
+      "citations": [
+        "2026-ai.md:536"
+      ],
+      "sources": [
+        {
+          "id": "source-7a5132ba5007199ee000",
+          "label": "Secret Validation Can Leak the Secret It's Checking",
+          "url": "https://snyk.io/blog/secret-validation-credential-leak/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:536"
+          ]
+        }
+      ]
+    },
+    "research-d096b7f63fb3bfc7daef": {
+      "id": "research-d096b7f63fb3bfc7daef",
+      "identity": "https://arxiv.org/abs/2612.13578",
+      "main": "source-d096b7f63fb3bfc7daef",
+      "citations": [
+        "2026-ai.md:537"
+      ],
+      "sources": [
+        {
+          "id": "source-d096b7f63fb3bfc7daef",
+          "label": "Rethinking LLM-based Web Vulnerability Scanning with Bounded Agency",
+          "url": "https://arxiv.org/abs/2612.13578",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:537"
+          ]
+        }
+      ]
+    },
+    "research-2769672b959151dc4af3": {
+      "id": "research-2769672b959151dc4af3",
+      "identity": "https://arxiv.org/abs/2612.13248",
+      "main": "source-2769672b959151dc4af3",
+      "citations": [
+        "2026-ai.md:538"
+      ],
+      "sources": [
+        {
+          "id": "source-2769672b959151dc4af3",
+          "label": "UPPIT: Unlinkable Single Sign-On with Pairwise Pseudonyms and Threshold Support",
+          "url": "https://arxiv.org/abs/2612.13248",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:538"
+          ]
+        },
+        {
+          "id": "source-337cf9dd7f80d003c358",
+          "label": "Implementation",
+          "url": "https://github.com/UHH-ISS/UPPIT-SSO",
+          "relation": "related",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:538"
+          ]
+        }
+      ]
+    },
+    "research-7808a7e93c07a7b961f4": {
+      "id": "research-7808a7e93c07a7b961f4",
+      "identity": "https://arxiv.org/abs/2612.15715",
+      "main": "source-7808a7e93c07a7b961f4",
+      "citations": [
+        "2026-ai.md:539"
+      ],
+      "sources": [
+        {
+          "id": "source-7808a7e93c07a7b961f4",
+          "label": "What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security",
+          "url": "https://arxiv.org/abs/2612.15715",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:539"
+          ]
+        },
+        {
+          "id": "source-aad4b36460dca1d39ef5",
+          "label": "Artifact",
+          "url": "https://anonymous.4open.science/r/ProvDOM-2233",
+          "relation": "related",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:539"
+          ]
+        }
+      ]
+    },
+    "research-b16880349228e5567a63": {
+      "id": "research-b16880349228e5567a63",
+      "identity": "https://arxiv.org/abs/2612.14246",
+      "main": "source-b16880349228e5567a63",
+      "citations": [
+        "2026-ai.md:540"
+      ],
+      "sources": [
+        {
+          "id": "source-b16880349228e5567a63",
+          "label": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+          "url": "https://arxiv.org/abs/2612.14246",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:540"
+          ]
+        }
+      ]
+    },
+    "research-bac9f31d4a94abe25032": {
+      "id": "research-bac9f31d4a94abe25032",
+      "identity": "https://arxiv.org/abs/2612.15320",
+      "main": "source-bac9f31d4a94abe25032",
+      "citations": [
+        "2026-ai.md:541"
+      ],
+      "sources": [
+        {
+          "id": "source-bac9f31d4a94abe25032",
+          "label": "Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes",
+          "url": "https://arxiv.org/abs/2612.15320",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:541"
+          ]
+        }
+      ]
+    },
+    "research-c3b5525e79ad43a1f9f3": {
+      "id": "research-c3b5525e79ad43a1f9f3",
+      "identity": "https://arxiv.org/abs/2612.15937",
+      "main": "source-c3b5525e79ad43a1f9f3",
+      "citations": [
+        "2026-ai.md:542"
+      ],
+      "sources": [
+        {
+          "id": "source-c3b5525e79ad43a1f9f3",
+          "label": "SpecDrill: Conformance Testing for QUIC Migration and Path Validation",
+          "url": "https://arxiv.org/abs/2612.15937",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:542"
+          ]
+        }
+      ]
+    },
+    "research-8a0e5f52cc73e032ed5a": {
+      "id": "research-8a0e5f52cc73e032ed5a",
+      "identity": "https://arxiv.org/abs/2612.16868",
+      "main": "source-8a0e5f52cc73e032ed5a",
+      "citations": [
+        "2026-ai.md:543"
+      ],
+      "sources": [
+        {
+          "id": "source-8a0e5f52cc73e032ed5a",
+          "label": "Characterizing Malicious MCP Server Packages: Observable Signals and Security Scanner",
+          "url": "https://arxiv.org/abs/2612.16868",
+          "relation": "same-work",
+          "kind": "tool",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:543"
+          ]
+        },
+        {
+          "id": "source-73c153aff8532020fa5b",
+          "label": "Replication artifact",
+          "url": "https://anonymous.4open.science/r/mcp-security-artifact-1512/",
+          "relation": "related",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:543"
+          ]
+        }
+      ]
+    },
+    "research-a2b0ca01c051fb1d3dd4": {
+      "id": "research-a2b0ca01c051fb1d3dd4",
+      "identity": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "main": "source-a2b0ca01c051fb1d3dd4",
+      "citations": [
+        "2026-ai.md:544"
+      ],
+      "sources": [
+        {
+          "id": "source-a2b0ca01c051fb1d3dd4",
+          "label": "Unpatched critical vulnerabilities in orjson",
+          "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:544"
+          ]
+        },
+        {
+          "id": "source-7882ff0be9d18d084892",
+          "label": "Temporary mitigation fork",
+          "url": "https://github.com/trailofbits/meteorjson",
+          "relation": "related",
+          "kind": "advisory",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:544"
+          ]
+        }
+      ]
+    },
+    "research-ef85f3562cd20fb90410": {
+      "id": "research-ef85f3562cd20fb90410",
+      "identity": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "main": "source-ef85f3562cd20fb90410",
+      "citations": [
+        "2026-ai.md:545"
+      ],
+      "sources": [
+        {
+          "id": "source-ef85f3562cd20fb90410",
+          "label": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
+          "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:545"
+          ]
+        },
+        {
+          "id": "source-1b1ea39e0ae236321090",
+          "label": "Conference slides",
+          "url": "https://i.blackhat.com/BH-EU-26/Presentations%20and%20Whitepapers/BHEU26-Zveare-God-Mode-at-the-Border-Slides-REV02.pdf",
+          "relation": "same-work",
+          "kind": "slides",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:545"
+          ]
+        }
+      ]
+    },
+    "research-a4d12f70c865386d78f9": {
+      "id": "research-a4d12f70c865386d78f9",
+      "identity": "https://trufflesecurity.com/blog/one-docker-image-exposed-226-openai-credentials",
+      "main": "source-a4d12f70c865386d78f9",
+      "citations": [
+        "2026-ai.md:546"
+      ],
+      "sources": [
+        {
+          "id": "source-a4d12f70c865386d78f9",
+          "label": "One Docker Image Exposed 226 OpenAI Credentials. 177 Still Worked Four Weeks Later.",
+          "url": "https://trufflesecurity.com/blog/one-docker-image-exposed-226-openai-credentials",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:546"
+          ]
+        }
+      ]
+    },
+    "research-a4834d164e9f019cd22a": {
+      "id": "research-a4834d164e9f019cd22a",
+      "identity": "https://arxiv.org/abs/2612.17952",
+      "main": "source-a4834d164e9f019cd22a",
+      "citations": [
+        "2026-ai.md:547"
+      ],
+      "sources": [
+        {
+          "id": "source-a4834d164e9f019cd22a",
+          "label": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+          "url": "https://arxiv.org/abs/2612.17952",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:547"
+          ]
+        }
+      ]
+    },
+    "research-908c36a10635ba06c439": {
+      "id": "research-908c36a10635ba06c439",
+      "identity": "https://arxiv.org/abs/2612.19981",
+      "main": "source-908c36a10635ba06c439",
+      "citations": [
+        "2026-ai.md:548"
+      ],
+      "sources": [
+        {
+          "id": "source-908c36a10635ba06c439",
+          "label": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
+          "url": "https://arxiv.org/abs/2612.19981",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:548"
+          ]
+        }
+      ]
+    },
+    "research-5e767241e256f551560c": {
+      "id": "research-5e767241e256f551560c",
+      "identity": "https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134",
+      "main": "source-5e767241e256f551560c",
+      "citations": [
+        "2026-ai.md:549"
+      ],
+      "sources": [
+        {
+          "id": "source-5e767241e256f551560c",
+          "label": "One extra file turns AWS HealthOmics MCP linting into code execution",
+          "url": "https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:549"
+          ]
+        },
+        {
+          "id": "source-b63fde73a860b004b21d",
+          "label": "Advisory",
+          "url": "https://github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp",
+          "relation": "same-work",
+          "kind": "advisory",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:549"
+          ]
+        }
+      ]
+    },
+    "research-754d193f2dfd4bb42c2f": {
+      "id": "research-754d193f2dfd4bb42c2f",
+      "identity": "https://site.guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands",
+      "main": "source-754d193f2dfd4bb42c2f",
+      "citations": [
+        "2026-ai.md:550"
+      ],
+      "sources": [
+        {
+          "id": "source-754d193f2dfd4bb42c2f",
+          "label": "“SoftSeal” — Microsoft 365 flaw let phishers forge brands",
+          "url": "https://site.guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:550"
+          ]
+        },
+        {
+          "id": "source-43bcab9e6436bc2061bf",
+          "label": "Microsoft advisory",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/ADV260002",
+          "relation": "same-work",
+          "kind": "advisory",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:550"
+          ]
+        }
+      ]
+    },
+    "research-7e70937bf29dbc10380e": {
+      "id": "research-7e70937bf29dbc10380e",
+      "identity": "https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html",
+      "main": "source-7e70937bf29dbc10380e",
+      "citations": [
+        "2026-ai.md:551"
+      ],
+      "sources": [
+        {
+          "id": "source-7e70937bf29dbc10380e",
+          "label": "LinkPi ENC1: You're live... as root",
+          "url": "https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:551"
+          ]
+        }
+      ]
+    },
+    "research-e52325055e68144e000b": {
+      "id": "research-e52325055e68144e000b",
+      "identity": "https://arxiv.org/abs/2612.22537",
+      "main": "source-e52325055e68144e000b",
+      "citations": [
+        "2026-ai.md:552"
+      ],
+      "sources": [
+        {
+          "id": "source-e52325055e68144e000b",
+          "label": "Optimal Authentication Against Budgeted Attacks",
+          "url": "https://arxiv.org/abs/2612.22537",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:552"
+          ]
+        }
+      ]
+    },
+    "research-dd5861b583a4bfdad160": {
+      "id": "research-dd5861b583a4bfdad160",
+      "identity": "https://engage.checkpoint.com/cpr-multi-agent-security-research/items/white-paper--zero-trust-is-not-enough-for-ai-security",
+      "main": "source-dd5861b583a4bfdad160",
+      "citations": [
+        "2026-ai.md:553"
+      ],
+      "sources": [
+        {
+          "id": "source-dd5861b583a4bfdad160",
+          "label": "Zero Trust Is Not Enough for AI Security: A Framework for Understanding How Trusted Agents Fail Together",
+          "url": "https://engage.checkpoint.com/cpr-multi-agent-security-research/items/white-paper--zero-trust-is-not-enough-for-ai-security",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:553"
+          ]
+        },
+        {
+          "id": "source-3be09d02e30d9d5628ec",
+          "label": "Research summary",
+          "url": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
+          "relation": "related",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:553"
+          ]
+        }
+      ]
+    },
+    "research-a39bac50e2c8573b6dc8": {
+      "id": "research-a39bac50e2c8573b6dc8",
+      "identity": "https://oracle24shell.com/",
+      "main": "source-a39bac50e2c8573b6dc8",
+      "citations": [
+        "2026-ai.md:554"
+      ],
+      "sources": [
+        {
+          "id": "source-a39bac50e2c8573b6dc8",
+          "label": "Oracle24Shell",
+          "url": "https://oracle24shell.com/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:554"
+          ]
+        }
+      ]
+    },
+    "research-056d808934c08cfa060f": {
+      "id": "research-056d808934c08cfa060f",
+      "identity": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "main": "source-056d808934c08cfa060f",
+      "citations": [
+        "2026-ai.md:555"
+      ],
+      "sources": [
+        {
+          "id": "source-056d808934c08cfa060f",
+          "label": "Bro, your AI is leaking: two vulnerabilities in the Odysseus AI workspace",
+          "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:555"
+          ]
+        },
+        {
+          "id": "source-64b55bfa8a9b75681bd5",
+          "label": "Prompt-injection advisory",
+          "url": "https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-hgm4-3pg8-wf52",
+          "relation": "same-work",
+          "kind": "advisory",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:555"
+          ]
+        },
+        {
+          "id": "source-cd122f2d60a941894731",
+          "label": "Stored-XSS advisory",
+          "url": "https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-fhqp-jwrr-q4p5",
+          "relation": "same-work",
+          "kind": "advisory",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:555"
+          ]
+        }
+      ]
+    },
+    "research-43b16443c849bf479c26": {
+      "id": "research-43b16443c849bf479c26",
+      "identity": "https://portswigger.net/research/response-header-injection",
+      "main": "source-43b16443c849bf479c26",
+      "citations": [
+        "2026-ai.md:556"
+      ],
+      "sources": [
+        {
+          "id": "source-43b16443c849bf479c26",
+          "label": "What damage can you do with response header injection?",
+          "url": "https://portswigger.net/research/response-header-injection",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:556"
+          ]
+        },
+        {
+          "id": "source-bf39b300a482a219ce9f",
+          "label": "Tools and demonstrations",
+          "url": "https://github.com/hackvertor/response-header-injection",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:556"
+          ]
+        },
+        {
+          "id": "source-308cd8630f5915cbb251",
+          "label": "Frag",
+          "url": "https://github.com/hackvertor/frag",
+          "relation": "related",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:556"
+          ]
+        }
+      ]
+    },
+    "research-5fd900ee80b0a69f80a5": {
+      "id": "research-5fd900ee80b0a69f80a5",
+      "identity": "https://cognivators.com/research/mcp-server-ssrf",
+      "main": "source-5fd900ee80b0a69f80a5",
+      "citations": [
+        "2026-ai.md:557"
+      ],
+      "sources": [
+        {
+          "id": "source-5fd900ee80b0a69f80a5",
+          "label": "Six MCP servers that fetched whatever address they were handed",
+          "url": "https://cognivators.com/research/mcp-server-ssrf",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:557"
+          ]
+        }
+      ]
+    },
+    "research-e6b31fe8b000c0a827db": {
+      "id": "research-e6b31fe8b000c0a827db",
+      "identity": "https://arxiv.org/abs/2612.29645",
+      "main": "source-e6b31fe8b000c0a827db",
+      "citations": [
+        "2026-ai.md:558"
+      ],
+      "sources": [
+        {
+          "id": "source-e6b31fe8b000c0a827db",
+          "label": "NVIDIA-Labs Open Computer Agent: Secure, Scalable Computer Use",
+          "url": "https://arxiv.org/abs/2612.29645",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:558"
+          ]
+        },
+        {
+          "id": "source-da30de07577f45476fc6",
+          "label": "Implementation",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "relation": "related",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:558"
+          ]
+        }
+      ]
+    },
+    "research-9cef05c45211bc6092cc": {
+      "id": "research-9cef05c45211bc6092cc",
+      "identity": "https://arxiv.org/abs/2612.21982",
+      "main": "source-9cef05c45211bc6092cc",
+      "citations": [
+        "2026-ai.md:559"
+      ],
+      "sources": [
+        {
+          "id": "source-9cef05c45211bc6092cc",
+          "label": "GPUScope: High-Frequency GPU Side Channels in the Browser via Command Queue Contention",
+          "url": "https://arxiv.org/abs/2612.21982",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:559"
+          ]
+        }
+      ]
+    },
+    "research-9dd94e8b7f52832b6b2f": {
+      "id": "research-9dd94e8b7f52832b6b2f",
+      "identity": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+      "main": "source-9dd94e8b7f52832b6b2f",
+      "citations": [
+        "2026-ai.md:560"
+      ],
+      "sources": [
+        {
+          "id": "source-9dd94e8b7f52832b6b2f",
+          "label": "Escaping the Lean web editor's sandbox",
+          "url": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:560"
+          ]
+        },
+        {
+          "id": "source-00e923f87c524a2f309d",
+          "label": "Fix",
+          "url": "https://github.com/leanprover-community/lean4web/pull/164",
+          "relation": "related",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:560"
+          ]
+        }
+      ]
+    },
+    "research-070995fc09b2f428b9a0": {
+      "id": "research-070995fc09b2f428b9a0",
+      "identity": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "main": "source-070995fc09b2f428b9a0",
+      "citations": [
+        "2026-ai.md:561"
+      ],
+      "sources": [
+        {
+          "id": "source-070995fc09b2f428b9a0",
+          "label": "Exploited&Behind: Cursor and All Major AI IDEs Are Vulnerable to Zero-Click RCE",
+          "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:561"
+          ]
+        }
+      ]
+    },
+    "research-c13a406f2feefae3c424": {
+      "id": "research-c13a406f2feefae3c424",
+      "identity": "https://www.cyera.com/research/0work-sandbox-to-host-escape-chain-in-claude-cowork",
+      "main": "source-c13a406f2feefae3c424",
+      "citations": [
+        "2026-ai.md:562"
+      ],
+      "sources": [
+        {
+          "id": "source-c13a406f2feefae3c424",
+          "label": "0Work: Sandbox-to-Host Escape Chain in Claude Cowork",
+          "url": "https://www.cyera.com/research/0work-sandbox-to-host-escape-chain-in-claude-cowork",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:562"
+          ]
+        }
+      ]
+    },
+    "research-fe6ecbc72ed517ea52bb": {
+      "id": "research-fe6ecbc72ed517ea52bb",
+      "identity": "https://arxiv.org/abs/2612.33442",
+      "main": "source-fe6ecbc72ed517ea52bb",
+      "citations": [
+        "2026-ai.md:563"
+      ],
+      "sources": [
+        {
+          "id": "source-fe6ecbc72ed517ea52bb",
+          "label": "Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants",
+          "url": "https://arxiv.org/abs/2612.33442",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:563"
+          ]
+        }
+      ]
+    },
+    "research-ec64892b2cf81e8e9bd7": {
+      "id": "research-ec64892b2cf81e8e9bd7",
+      "identity": "https://arxiv.org/abs/2612.34533",
+      "main": "source-ec64892b2cf81e8e9bd7",
+      "citations": [
+        "2026-ai.md:564"
+      ],
+      "sources": [
+        {
+          "id": "source-ec64892b2cf81e8e9bd7",
+          "label": "Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection",
+          "url": "https://arxiv.org/abs/2612.34533",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:564"
+          ]
+        }
+      ]
+    },
+    "research-d3d2bf013a346acb73d1": {
+      "id": "research-d3d2bf013a346acb73d1",
+      "identity": "https://habr.com/ru/articles/1122940/",
+      "main": "source-d3d2bf013a346acb73d1",
+      "citations": [
+        "2026-ai.md:565"
+      ],
+      "sources": [
+        {
+          "id": "source-d3d2bf013a346acb73d1",
+          "label": "Защита URL-анализатора на Node.js и Playwright от SSRF, DNS rebinding и zip-bomb",
+          "url": "https://habr.com/ru/articles/1122940/",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:565"
+          ]
+        }
+      ]
+    },
+    "research-0ffe9d7fc3bd82f4f3cf": {
+      "id": "research-0ffe9d7fc3bd82f4f3cf",
+      "identity": "https://portswigger.net/research/xss-golfing-with-ai",
+      "main": "source-0ffe9d7fc3bd82f4f3cf",
+      "citations": [
+        "2026-ai.md:566"
+      ],
+      "sources": [
+        {
+          "id": "source-0ffe9d7fc3bd82f4f3cf",
+          "label": "XSS golfing with AI",
+          "url": "https://portswigger.net/research/xss-golfing-with-ai",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:566"
+          ]
+        }
+      ]
+    },
+    "research-b4a556fcc4b89fa1dfa5": {
+      "id": "research-b4a556fcc4b89fa1dfa5",
+      "identity": "https://arxiv.org/abs/2612.36273",
+      "main": "source-b4a556fcc4b89fa1dfa5",
+      "citations": [
+        "2026-ai.md:567"
+      ],
+      "sources": [
+        {
+          "id": "source-b4a556fcc4b89fa1dfa5",
+          "label": "Caught, Missed, or Mislabeled? An Audit of Dynamic Chrome Extension Analysis",
+          "url": "https://arxiv.org/abs/2612.36273",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:567"
+          ]
+        }
+      ]
+    },
+    "research-86f6894541e58d2e751b": {
+      "id": "research-86f6894541e58d2e751b",
+      "identity": "https://arxiv.org/abs/2612.36512",
+      "main": "source-86f6894541e58d2e751b",
+      "citations": [
+        "2026-ai.md:568"
+      ],
+      "sources": [
+        {
+          "id": "source-86f6894541e58d2e751b",
+          "label": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+          "url": "https://arxiv.org/abs/2612.36512",
+          "relation": "same-work",
+          "kind": "tool",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:568"
+          ]
+        },
+        {
+          "id": "source-e7468ede62839e5fbfbe",
+          "label": "Code and data",
+          "url": "https://github.com/cpdonline/cpd-online-agents",
+          "relation": "same-work",
+          "kind": "code",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:568"
+          ]
+        }
+      ]
+    },
+    "research-03b00f37f2bb77ef5277": {
+      "id": "research-03b00f37f2bb77ef5277",
+      "identity": "https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages",
+      "main": "source-03b00f37f2bb77ef5277",
+      "citations": [
+        "2026-ai.md:569"
+      ],
+      "sources": [
+        {
+          "id": "source-03b00f37f2bb77ef5277",
+          "label": "“PartyLine” — The card-skimming crew behind PaperCut",
+          "url": "https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:569"
+          ]
+        }
+      ]
+    },
+    "research-2d979847e692b47179b2": {
+      "id": "research-2d979847e692b47179b2",
+      "identity": "https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway",
+      "main": "source-2d979847e692b47179b2",
+      "citations": [
+        "2026-ai.md:570"
+      ],
+      "sources": [
+        {
+          "id": "source-2d979847e692b47179b2",
+          "label": "Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud's API gateway",
+          "url": "https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:570"
+          ]
+        }
+      ]
+    },
+    "research-416caddb99e8702ae7b2": {
+      "id": "research-416caddb99e8702ae7b2",
+      "identity": "https://arxiv.org/abs/2612.40277",
+      "main": "source-416caddb99e8702ae7b2",
+      "citations": [
+        "2026-ai.md:571"
+      ],
+      "sources": [
+        {
+          "id": "source-416caddb99e8702ae7b2",
+          "label": "Improving Attacks on Agents with Adversarial Decision Support",
+          "url": "https://arxiv.org/abs/2612.40277",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:571"
+          ]
+        }
+      ]
+    },
+    "research-b9f4ea2c67e8ce8c9c6d": {
+      "id": "research-b9f4ea2c67e8ce8c9c6d",
+      "identity": "https://arxiv.org/abs/2612.30492",
+      "main": "source-b9f4ea2c67e8ce8c9c6d",
+      "citations": [
+        "2026-ai.md:572"
+      ],
+      "sources": [
+        {
+          "id": "source-b9f4ea2c67e8ce8c9c6d",
+          "label": "ADTT: Identifying JavaScript Trackers via Interaction Simulation and Dynamic Taint Tracking",
+          "url": "https://arxiv.org/abs/2612.30492",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:572"
+          ]
+        }
+      ]
+    },
+    "research-80b9f8498eb6731cb89f": {
+      "id": "research-80b9f8498eb6731cb89f",
+      "identity": "https://arxiv.org/abs/2612.41225",
+      "main": "source-80b9f8498eb6731cb89f",
+      "citations": [
+        "2026-ai.md:573"
+      ],
+      "sources": [
+        {
+          "id": "source-80b9f8498eb6731cb89f",
+          "label": "Post-quantum migration of a deployed quantum-computing web platform",
+          "url": "https://arxiv.org/abs/2612.41225",
+          "relation": "same-work",
+          "kind": "article",
+          "preservation": "archive",
+          "basis": "list-citation",
+          "evidence": [
+            "2026-ai.md:573"
           ]
         }
       ]
