@@ -10909,6 +10909,28 @@
       "published": "2026-09-29",
       "language": "en",
       "reason": "Earlier same-work written disclosure; separately credited from the later full article."
+    },
+    "https://github.com/Sec-AI-research/WebSpotter": {
+      "outcome": "archive",
+      "class": "research",
+      "title": "WebSpotter (Artifact)",
+      "authors": [],
+      "publisher": "Sec-AI-research",
+      "language": "en",
+      "reason": "The reviewed repository is the artifact for the WebSpotter paper; the citation label 'Artifact' is a source role rather than the repository's title. No separate individual repository byline was stated."
+    },
+    "https://xlab.tencent.com/en/uploads/2026/ai_browser_crawler/AI%20Web%20Crawler%20Security%20White%20Paper.pdf": {
+      "outcome": "archive",
+      "class": "research",
+      "title": "AI Web Crawler Security White Paper (Whitepaper)",
+      "authors": [
+        "Guancheng Li",
+        "Zheng Wang"
+      ],
+      "publisher": "Tencent Xuanwu Lab",
+      "published": "2026-02-02",
+      "language": "en",
+      "reason": "The reviewed PDF title page states the full title and authors; the citation's 'White paper' text is a format label. The qualifier keeps this source distinct from its landing page."
     }
   },
   "mirror_sources": [],

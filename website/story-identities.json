@@ -2299,7 +2299,26 @@
       "https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway": "2026-ai-r-7f282996132a916fc992f8e7",
       "https://arxiv.org/abs/2612.40277": "2026-ai-r-db591c8290f1c0f3c1fce60b",
       "https://arxiv.org/abs/2612.30492": "2026-ai-r-3a27aa1a83ba2a64cdd8649d",
-      "https://arxiv.org/abs/2612.41225": "2026-ai-r-fe8fb04d95cc76a7df215b8b"
+      "https://arxiv.org/abs/2612.41225": "2026-ai-r-fe8fb04d95cc76a7df215b8b",
+      "https://xlab.tencent.com/en/2026/02/02/ai-browser-crawler-whitepaper": "2026-ai-r-624451799176c08fc8193186",
+      "https://arxiv.org/abs/2605.05509": "2026-ai-r-a0813f88204cddca3c02b1a8",
+      "https://arxiv.org/abs/2610.36108": "2026-ai-r-4ba642a0cebfb9d1eaf7801c",
+      "https://www.ndss-symposium.org/ndss-paper/dom-xss-detection-via-webpage-interaction-fuzzing-and-url-component-synthesis": "2026-ai-r-b45186e2fc1329c399b3b823",
+      "https://www.usenix.org/conference/usenixsecurity26/presentation/ahmed": "2026-ai-r-68a40e26248794578619e8ee",
+      "https://www.usenix.org/conference/usenixsecurity26/presentation/beer": "2026-ai-r-30d396db3feb00d4977da31f",
+      "https://www.ndss-symposium.org/ndss-paper/cross-boundary-mobile-tracking-exploring-java-to-javascript-information-diffusion-in-webviews": "2026-ai-r-8d1fa792c7e95d8384e7e916",
+      "https://www.usenix.org/conference/usenixsecurity26/presentation/peng-yihao": "2026-ai-r-8248e7854c64f404304feec5",
+      "https://arxiv.org/abs/2601.00205": "2026-ai-r-91c0b1bcb3d93d348147adf9",
+      "https://arxiv.org/abs/2605.06279": "2026-ai-r-64f2f0528b35f4b85685e74b",
+      "https://arxiv.org/abs/2608.22652": "2026-ai-r-4145cfd713e96ce358201a6e",
+      "https://pluto.security/blog/cvss-10-in-bytedance": "2026-ai-r-0060676ae1b5974aafcd38d4",
+      "https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell": "2026-ai-r-97eb9eab84af91056b481f45",
+      "https://lava.security/blog/ansible-galaxy-zero-day-breach": "2026-ai-r-9cbde8d1c9d525a8e068a108",
+      "https://github.com/polterguy/magic/security/advisories/GHSA-8vh7-wgwx-9pgf": "2026-ai-r-aeade5ebeefa2ef700fa5836",
+      "https://www.vulncheck.com/advisories/crush-before-1.2.0-argument-injection-via-glob-expanded-git-grep-o-flag": "2026-ai-r-9193c55cd57a96e5fb9ceea9",
+      "https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.47.1795936102": "2026-ai-r-456d55f4d9b2658b9d8728bf",
+      "https://act.security/resources/pickbucket-s3-vulnerability": "2026-ai-r-530c017b8bcb02052123ceac",
+      "https://www.ndss-symposium.org/ndss-paper/achieving-interpretable-dl-based-web-attack-detection-through-malicious-payload-localization": "2026-ai-r-838e028cdc96caa90ff40aa9"
     }
   },
   "disambiguators": {

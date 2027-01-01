@@ -18,23 +18,29 @@ Curating the year lists themselves is a separate job. This folder is generated
 by `tools/references/refs.py` from those lists and never edits them.
 
 
-2709 reference(s) archived across 20 year list(s). 2541 carry technique and 168 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
+2763 reference(s) archived across 20 year list(s). 2570 carry technique and 193 are a record ABOUT a product rather than research - a CVE row, a vendor advisory, release notes, a stub. Each reference is filed under the year list that cites it.
 
 Three more lists complete the picture: [document-gaps.md](document-gaps.md) is everything we WANT and do not have, [excluded.md](excluded.md) is everything the archive deliberately keeps no document for, with the reason, and [store-gaps.md](store-gaps.md) is the archived references whose stored bytes have since gone missing.
 
-## 2026-ai (716)
+## 2026-ai (770)
 
 | Reference | Kind | Publisher | Year | Grade | Cited |
 |---|---|---|---|---|---|
+| [Argo CD: Network policies securing repo-server are not installed by default leading to RCE](md/2026-ai/2026-github-advisory-database-argo-cd-network-policies-securing-repo-server-rce.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [Astro has Full-Read SSRF in error rendering via Host: header injection](md/2026-ai/2026-github-advisory-database-astro-has-full-read-ssrf-error-injection.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Better Auth: OAuth state accepted as a Magic Link and replayed as an OAuth Proxy profile](md/2026-ai/2026-better-auth-project-better-auth-oauth-state-accepted-as-magic-link-profile.md) | advisory | Better Auth project | 2026 | research | 1 |
 | [better-auth: OAuth Proxy lets an attacker sign in as another user](md/2026-ai/2026-better-auth-project-better-auth-oauth-proxy-lets-attacker-sign-as-user.md) | advisory | Better Auth project | 2026 | research | 1 |
+| [Cache poisoning in @sveltejs/adapter-vercel](md/2026-ai/2026-github-advisory-database-cache-poisoning-sveltejs-adapter-vercel.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Cache poisoning/XSS via color scheme cookies](md/2026-ai/2026-github-advisory-database-cache-poisoning-xss-color-scheme-cookies.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Claude Code has a Workspace Trust Dialog Bypass via Repo-Controlled Settings File](md/2026-ai/2026-github-advisory-database-claude-code-has-workspace-trust-dialog-file.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Code generation gadget after prototype pollution](md/2026-ai/2026-protobuf-js-code-generation-gadget-after-prototype-pollution.md) | advisory | protobuf.js | 2026 | records | 1 |
 | [Code injection in pbjs static output from crafted schema names](md/2026-ai/2026-protobuf-js-code-injection-pbjs-static-output-crafted-schema-names.md) | advisory | protobuf.js | 2026 | records | 1 |
 | [Command Execution via Rmd Syntax Highlighting in Vim < 9.2.1178](md/2026-ai/2026-vim-project-command-execution-rmd-syntax-highlighting-vim-9-2-1178.md) | advisory | Vim project | 2026 | records | 1 |
+| [ContainerProcessProxy._enforce_prohibited_ids Bypass](md/2026-ai/2026-github-advisory-database-containerprocessproxy-enforce-prohibited-bypass.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Cross-site OpenCode server upgrade request can install arbitrary packages for npm-based installations](md/2026-ai/2026-github-advisory-database-cross-site-opencode-server-upgrade-installations.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [Crush before 1.2.0 Argument Injection via Glob-Expanded git grep -O Flag](md/2026-ai/vulncheck-crush-before-1-2-0-argument-injection-glob-expanded-git-grep-o-flag.md) | advisory | VulnCheck |  | research | 1 |
 | [CSS property and URL allowlists can be bypassed via CSS nesting in stylesheets](md/2026-ai/2026-sanitize-project-css-property-url-allowlists-can-be-bypassed-stylesheets.md) | advisory | Sanitize project | 2026 | records | 1 |
+| [CSV Agent Prompt Injection Remote Code Execution Vulnerability](md/2026-ai/2026-github-advisory-database-csv-agent-prompt-injection-remote-vulnerability.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [CVE-2025-40780: Cache poisoning due to weak PRNG](md/2026-ai/kb-isc-org-cve-2025-40780-cache-poisoning-due-weak-prng.md) | advisory | kb.isc.org |  | research | 1 |
 | [CVE-2026-102489: Zammad Session Leak to RCE](md/2026-ai/cve-2026-102489-zammad-session-leak-rce.md) | advisory | Horizon3.ai | 2026 | research | 1 |
 | [CVE-2026-105519: An IIS path trick that walks past ASP.NET access rules](md/2026-ai/2026-equixly-cve-2026-105519-iis-path-trick-that-walks-past-asp-net-access-rules.md) | advisory | Equixly | 2026 | research | 1 |
@@ -48,23 +54,37 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [CVE-2026-6460: PostgreSQL type confusion after ALTER ... SET DATA TYPE executes arbitrary code](md/2026-ai/postgresql-cve-2026-6460-postgresql-type-confusion-after-alter-set-data-code.md) | advisory | PostgreSQL | 2026 | records | 1 |
 | [CVE-2026-85267: CloudShell WSSnatch](md/2026-ai/cymulate-cve-2026-85267-cloudshell-wssnatch.md) | advisory | Cymulate | 2026 | research | 1 |
 | [CVE-2026-87902: Critical WordPress file inclusion and conditional RCE — Robert Ressl](md/2026-ai/2026-ressl-ch-cve-2026-87902-critical-wordpress-file-inclusion-ressl.md) | advisory | Robert Ressl | 2026 | research | 1 |
+| [Denial of service and possible SSRF when using prerendering](md/2026-ai/2026-github-advisory-database-denial-service-possible-ssrf-when-prerendering.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [DOMPurify XSS via `<selectedcontent>` re-clone](md/2026-ai/2026-cure53-dompurify-xss-selectedcontent-re-clone.md) | advisory | Cure53 | 2026 | research | 2 |
 | [DOMPurify: Prototype Pollution to XSS Bypass via CUSTOM_ELEMENT_HANDLING Fallback](md/2026-ai/2026-dompurify-github-security-advisories-dompurify-prototype-fallback.md) | advisory | DOMPurify / GitHub Security Advisories | 2026 | records | 1 |
 | [DOMPurify: Prototype Pollution to XSS Bypass via CUSTOM_ELEMENT_HANDLING Fallback](md/2026-ai/2026-github-advisory-database-dompurify-prototype-pollution-xss-bypass-fallback.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Facebook React has a Denial of Service Vulnerability in React Server Components](md/2026-ai/2026-github-advisory-database-facebook-react-has-denial-service-components.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [Flowise Authenticated Command Execution and Sandbox Bypass via Puppeteer and Playwright Packages](md/2026-ai/2025-github-advisory-database-flowise-authenticated-command-execution-packages.md) | advisory | GitHub Advisory Database | 2025 | records | 1 |
+| [Flowise Parameter Override Bypass Remote Command Execution](md/2026-ai/2026-github-advisory-database-flowise-parameter-override-bypass-execution.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [FTP wildcard write callback mixup](md/2026-ai/curl-project-ftp-wildcard-write-callback-mixup.md) | advisory | curl project | 2026 | research | 1 |
+| [Gemini CLI: Remote Code Execution via workspace trust and tool allowlisting bypasses](md/2026-ai/2026-github-advisory-database-gemini-cli-remote-code-execution-bypasses.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [HAProxy HTTP/3 -> HTTP/1 Desync: Cross-Protocol Smuggling via a Standalone QUIC FIN (CVE-2026-33555)](md/2026-ai/2026-cybersec-notes-haproxy-http-3-http-1-desync-cross-protocol-smuggling-33555.md) | advisory | CyberSec Notes | 2026 | research | 1 |
 | [Heap buffer overflow in `unci` mixed-interleave decoding with unequal chroma bit depths](md/2026-ai/2026-github-advisory-database-heap-buffer-overflow-unci-mixed-interleave-depths.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Heap-Buffer-Overflow Write in Grid Tile Chroma Compositing <= 1.21.2](md/2026-ai/2026-github-advisory-database-heap-buffer-overflow-write-grid-tile-chroma-2.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [HTTP/2 memory exhaustion via cookie header size bypass and HPACK amplification](md/2026-ai/2026-github-advisory-database-http-2-memory-exhaustion-cookie-amplification.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Improper Middleware Redirect Handling Leads to SSRF](md/2026-ai/2025-github-advisory-database-improper-middleware-redirect-handling-leads-ssrf.md) | advisory | GitHub Advisory Database | 2025 | records | 1 |
 | [Incorrect tokenization of bad URLs enables CSS sanitizer bypass](md/2026-ai/2026-crass-project-incorrect-tokenization-bad-urls-enables-css-sanitizer-bypass.md) | advisory | Crass project | 2026 | records | 1 |
+| [Information leak vulnerability in firebird3 client when used with newer (>= 4) server](md/2026-ai/2026-github-advisory-database-information-leak-vulnerability-firebird3-server.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Jinja2 Template Server Side Template Injection resulting in Remote Code Execution](md/2026-ai/2026-github-advisory-database-jinja2-template-server-side-template-execution.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [Jupyter Enterprise Gateway: Kubernetes Manifest Injection in Jinja2 Template Rendering](md/2026-ai/2026-github-advisory-database-jupyter-enterprise-gateway-kubernetes-rendering.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [LiteLLM Proxy has server-side request forgery via the `user_config` request parameter](md/2026-ai/2026-github-advisory-database-litellm-proxy-has-server-side-request-parameter.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [MCP App escapes its CSP by navigating its own frame](md/2026-ai/2026-model-context-protocol-project-mcp-app-escapes-its-csp-navigating-frame.md) | advisory | Model Context Protocol project | 2026 | research | 1 |
+| [Multipart bypass using multiple content-type parts](md/2026-ai/2026-github-advisory-database-multipart-bypass-using-multiple-content-type-parts.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [NULL Pointer Dereference in PDO quoting](md/2026-ai/2025-github-advisory-database-null-pointer-dereference-pdo-quoting.md) | advisory | GitHub Advisory Database | 2025 | records | 1 |
+| [OpenAI Operator - Click on arbitrary origin by TOCTOU attack](md/2026-ai/2025-github-advisory-database-openai-operator-click-arbitrary-origin-attack.md) | advisory | GitHub Advisory Database | 2025 | records | 1 |
 | [OpenJDK Vulnerability Advisory: 2026/11/17](md/2026-ai/openjdk-org-openjdk-vulnerability-advisory-2026-11-17.md) | advisory | openjdk.org | 2026 | records | 1 |
 | [Partially overwritten session files can lead to remote code execution](md/2026-ai/2026-github-advisory-database-partially-overwritten-session-files-can-execution.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Path Traversal: 'dir/../../filename' in moment.locale](md/2026-ai/2022-github-advisory-database-path-traversal-dir-filename-moment-locale.md) | advisory | GitHub Advisory Database | 2022 | records | 1 |
+| [Possible arbitrary file read and remote code execution in Active Storage variant processing](md/2026-ai/2026-github-advisory-database-possible-arbitrary-file-read-remote-processing.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [protobuf.js: Denial of service from crafted field names in generated code](md/2026-ai/2026-github-advisory-database-protobuf-js-denial-service-crafted-field-code.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [protobuf.js: Denial of service through unbounded protobuf recursion](md/2026-ai/2026-github-advisory-database-protobuf-js-denial-service-through-recursion.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [protobuf.js: Process-wide denial of service through unsafe option paths](md/2026-ai/2026-github-advisory-database-protobuf-js-process-wide-denial-service-paths.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [protobuf.js: Prototype injection in generated message constructors](md/2026-ai/2026-github-advisory-database-protobuf-js-prototype-injection-constructors.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Public-only tokens bypass private-resource restrictions on the admin API](md/2026-ai/2026-github-advisory-database-public-only-tokens-bypass-private-resource-api.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [RAXE-2026-040: Claude Code Workspace Trust Dialog Bypass via Repository Settings (CVE-2026-33068)](md/2026-ai/2026-raxe-raxe-2026-040-claude-code-workspace-trust-dialog-bypass-33068.md) | advisory | RAXE | 2026 | research | 1 |
 | [RCE via OOM corruption](md/2026-ai/2026-github-advisory-database-rce-oom-corruption.md) | advisory | PHP Project | 2026 | records | 1 |
@@ -73,7 +93,11 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key](md/2026-ai/vulncheck-rejetto-hfs-3-2-1-session-forgery-predictable-signing-key.md) | advisory | VulnCheck |  | research | 1 |
 | [Remote code execution via pdf uploads](md/2026-ai/2026-github-advisory-database-remote-code-execution-pdf-uploads.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [Remote Code Execution: Out-of-bounds read and write in derived-item and pixel-plane handling](md/2026-ai/2026-github-advisory-database-remote-code-execution-out-bounds-read-handling.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [Security advisory: Possible leak of legacy API keys via improper cache configuration](md/2026-ai/2026-rubygems-blog-security-advisory-possible-leak-legacy-api-configuration.md) | advisory | RubyGems Blog | 2026 | research | 1 |
+| [SQL injection in pdo_firebird via NUL bytes in quoted strings](md/2026-ai/2026-github-advisory-database-sql-injection-pdo-firebird-nul-bytes-strings.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
+| [Text in a crawled web page is executed as Hyperlambda when someone asks the chatbot (unauthenticated RCE)](md/2026-ai/2026-github-advisory-database-text-crawled-web-page-executed-as-hyperlambda-rce.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [The Forgotten Bug: How a Node.js Core Design Flaw Enables HTTP Request Splitting](md/2026-ai/2026-martino-spagnuolo-forgotten-bug-how-node-js-core-design-flaw-splitting.md) | advisory | Martino Spagnuolo | 2026 | research | 1 |
+| [vLLM image EXIF Rotation & PNG tRNS Transparency Not Normalized, Causing Mismatch Between Model Input and Expectations](md/2026-ai/2026-github-advisory-database-vllm-image-exif-rotation-png-trns-expectations.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [vm2 has a Sandbox Escape](md/2026-ai/2026-github-advisory-database-vm2-has-sandbox-escape.md) | advisory | GitHub Advisory Database | 2026 | records | 1 |
 | [When Your VPN Opens Your Private Network to the Public](md/2026-ai/2026-hacktron-ai-when-your-vpn-opens-your-private-network-public.md) | advisory | Hacktron AI | 2026 | research | 1 |
 | [$15k - CSPT to full account takeover, then 2FA bypass via the prototype chain](md/2026-ai/whoareme-com-15k-cspt-full-account-takeover-then-2fa-bypass-prototype-chain.md) | article | whoareme.com | 2026 | research | 1 |
@@ -95,6 +119,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [ABSENTIA: Detecting Broken Access Control Vulnerabilities in Web Applications](md/2026-ai/absentia-detecting-broken-access-control-vulnerabilities-web-applications.md) | article | arXiv | 2026 | research | 1 |
 | [Abusing Modern Browser Features for Phishing](md/2026-ai/certitude-consulting-abusing-modern-browser-features-phishing.md) | article | certitude.consulting |  | research | 1 |
 | [Account Takeover in Facebook mobile app due to usage of cryptographically unsecure random number generator and XSS in Facebook JS SDK](md/2026-ai/2026-youssef-sammouda-sam0-personal-blog-account-takeover-facebook-mobile-sdk.md) | article | Youssef Sammouda (sam0) personal blog | 2026 | research | 2 |
+| [Achieving Interpretable DL-based Web Attack Detection through Malicious Payload Localization](md/2026-ai/ndss-symposium-achieving-interpretable-dl-based-web-attack-localization.md) | article | NDSS Symposium |  | research | 1 |
 | [Achieving the impossible: XSS in innerHTML without equals](md/2026-ai/2026-portswigger-research-achieving-impossible-xss-innerhtml-without-equals.md) | article | PortSwigger Research | 2026 | research | 2 |
 | [add function constructor in error.prepareStackTrace](md/2026-ai/2026-github-add-function-constructor-error-preparestacktrace.md) | article | GitHub | 2026 | records | 1 |
 | [Adobe Acrobat Reader CVE: Active exploitation via prototype pollution](md/2026-ai/threatlocker-com-adobe-acrobat-reader-cve-active-exploitation-pollution.md) | article | threatlocker.com |  | research | 1 |
@@ -108,6 +133,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Agentic Browsers and the Same-Origin Policy](md/2026-ai/agent-security-cs-washington-edu-agentic-browsers-same-origin-policy.md) | article | agent-security.cs.washington.edu |  | research | 1 |
 | [AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers](md/2026-ai/arxiv-agentshield-fortifying-web-applications-against-ai-agents-agentic-browsers.md) | article | arXiv | 2026 | research | 1 |
 | [AI Agents Targeted U.S. and Canadian Government Websites](md/2026-ai/2026-transluce-ai-agents-targeted-u-s-canadian-government-websites.md) | article | Transluce | 2026 | research | 1 |
+| [AI Web Crawler Security White Paper](md/2026-ai/2026-tencent-xuanwu-lab-ai-web-crawler-security-white-paper.md) | article | Tencent Xuanwu Lab | 2026 | research | 1 |
 | [Alias Equals Zone? Large-Scale and Stealthy Takeover of Domain Hosting Service via CNAME-Following Cross-Domain Verification](md/2026-ai/usenix-org-alias-equals-zone-large-scale-stealthy-takeover-domain-verification.md) | article | usenix.org |  | research | 1 |
 | [Alipay SecurityGuard SDK: 36 CVEs, 146K Hot-Patch Hooks, Weak Crypto](md/2026-ai/2026-innora-ai-security-research-alipay-securityguard-sdk-36-cves-146k-crypto.md) | article | Innora AI Security Research | 2026 | research | 1 |
 | [Almost Impossible: Java Deserialization Through Broken Crypto in OpenText Directory Services](md/2026-ai/searchlight-cyber-almost-impossible-java-deserialization-through-services.md) | article | Searchlight Cyber |  | research | 1 |
@@ -116,6 +142,8 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents](md/2026-ai/arxiv-angler-verifier-grounded-benchmarking-adaptive-attacker-web-agents.md) | article | arXiv | 2026 | research | 1 |
 | [Announcing certgrep](md/2026-ai/2025-have-i-been-squatted-announcing-certgrep.md) | article | Have I Been Squatted | 2025 | research | 1 |
 | [Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes](md/2026-ai/arxiv-org-anomalous-api-request-detection-using-llm-assisted-factorized-bayes.md) | article | arXiv.org |  | research | 1 |
+| [Ansible Galaxy Breach: Lava Finds Zero-Day in Official Registry](md/2026-ai/lava-ansible-galaxy-breach-lava-finds-zero-day-official-registry.md) | article | LAVA |  | research | 1 |
+| [Ansible Galaxy Registry Breach: Full Technical Details](md/2026-ai/lava-ansible-galaxy-registry-breach-full-technical-details.md) | article | LAVA |  | research | 1 |
 | [Anthropic Mythos Finds Rejetto HFS RCE](md/2026-ai/2026-horizon3-anthropic-mythos-finds-rejetto-hfs-rce.md) | article | Horizon3 | 2026 | research | 1 |
 | [API Keys Leaking in PNG Metadata of AI Images](md/2026-ai/truffle-security-api-keys-leaking-png-metadata-ai-images.md) | article | Truffle Security |  | research | 1 |
 | [Approve Once, Exploit Forever: The Trust Persistence Problem in AI Coding Agents](md/2026-ai/2026-mindgard-approve-once-exploit-forever-trust-persistence-problem-ai-agents.md) | article | Mindgard | 2026 | research | 1 |
@@ -144,6 +172,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Bing Images RCEs: How XBOW Found Three Critical Flaws](md/2026-ai/2026-xbow-bing-images-rces-how-xbow-found-three-critical-flaws.md) | article | XBOW | 2026 | research | 1 |
 | [Blind Enumeration of Private Card Names via Sort Oracle and ID Discovery](md/2026-ai/bugcrowd-blind-enumeration-private-card-names-sort-oracle-id-discovery.md) | article | Bugcrowd |  | research | 1 |
 | [Blind trust: stealing credentials through CSP](md/2026-ai/2026-portswigger-research-blind-trust-stealing-credentials-through-csp.md) | article | PortSwigger Research | 2026 | research | 1 |
+| [BlockMeNot: Automatic Selection of Domain and URL Blocking Granularity to Minimize Collateral Damage and Evasion](md/2026-ai/2026-usenix-blockmenot-automatic-selection-domain-url-blocking-evasion.md) | article | USENIX | 2026 | research | 1 |
 | [BlockStrap: Magento and Adobe Commerce RCE (CVE-2026-103849)](md/2026-ai/2026-sansec-blockstrap-magento-adobe-commerce-rce-cve-2026-103849.md) | article | Sansec | 2026 | research | 1 |
 | [BodySnatcher: agentic hijacking in ServiceNow](md/2026-ai/2026-appomni-bodysnatcher-agentic-hijacking-servicenow.md) | article | AppOmni | 2026 | research | 1 |
 | [Borrowing Windows Hello keys for authentication and persistence](md/2026-ai/2026-dirkjanm-io-borrowing-windows-hello-keys-authentication-persistence.md) | article | dirkjanm.io | 2026 | research | 1 |
@@ -204,12 +233,15 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Context bombs: stopping AI attackers in their tracks](md/2026-ai/2026-tracebit-context-bombs-stopping-ai-attackers-their-tracks.md) | article | Tracebit | 2026 | research | 1 |
 | [Copilot or Coconspirator - Tricking GitHub Copilot and Stealing all Your Secrets](md/2026-ai/2026-adnan-khan-security-research-copilot-coconspirator-tricking-github-secrets.md) | article | Adnan Khan - Security Research | 2026 | research | 1 |
 | [CoRedSkill: Stealthy Skill Composition Attacks via AST-Guided Injection](md/2026-ai/coredskill-stealthy-skill-composition-attacks-ast-guided-injection.md) | article | arXiv | 2026 | research | 1 |
+| [Correct Code, Vulnerable Dependencies: A Large Scale Measurement Study of LLM-Specified Library Versions](md/2026-ai/arxiv-org-correct-code-vulnerable-dependencies-large-scale-measurement-versions.md) | article | arXiv.org |  | research | 1 |
 | [Correlated Failures of AI Approval Monitors](md/2026-ai/arxiv-correlated-failures-ai-approval-monitors.md) | article | arXiv | 2026 | research | 1 |
 | [CosmosEscape: Taking Over Every Database in Azure Cosmos DB](md/2026-ai/2026-wiz-research-cosmosescape-taking-over-every-database-azure-cosmos-db.md) | article | Wiz Research | 2026 | research | 1 |
 | [Critical Bugs in Adobe Experience Manager: CVE-2025-54246 to CVE-2025-54252](md/2026-ai/slcyber-io-critical-bugs-adobe-experience-manager-cve-2025-54246-cve-2025-54252.md) | article | Searchlight Cyber |  | research | 1 |
 | [Critical Flaws in Anthropic, Google and OpenAI’s Coding Agents](md/2026-ai/2026-novee-security-critical-flaws-anthropic-google-openais-coding-agents.md) | article | Novee Security | 2026 | research | 1 |
 | [CRLF-Powered Desync Attacks: Beheading HTTP Streams](md/2026-ai/2026-portswigger-research-crlf-powered-desync-attacks-beheading-http-streams.md) | article | PortSwigger Research | 2026 | research | 1 |
 | [CRLF-Powered Desync Attacks: Beheading HTTP Streams](md/2026-ai/2026-t0xodiles-blog-crlf-powered-desync-attacks-beheading-http-streams.md) | article | t0xodile’s blog | 2026 | research | 1 |
+| [Cross-Boundary Mobile Tracking: Exploring Java-to-JavaScript Information Diffusion in WebViews](md/2026-ai/ndss-symposium-cross-boundary-mobile-tracking-exploring-java-webviews.md) | article | NDSS Symposium |  | research | 1 |
+| [Cross-Site POST Requests Without a Content-Type Header / nastystereo.com](md/2026-ai/2024-nastystereo-com-cross-site-post-requests-without-content-type-header-com.md) | article | nastystereo.com | 2024 | research | 1 |
 | [Cruising for Shells in Flowise](md/2026-ai/elttam-cruising-shells-flowise.md) | article | elttam |  | research | 1 |
 | [CSS: the bomb inside your inbox](md/2026-ai/2026-portswigger-research-css-bomb-inside-your-inbox.md) | article | PortSwigger Research | 2026 | research | 2 |
 | [CVE-2026-118660：happy-dom 服务端 SSRF 全链路分析](md/2026-ai/cve-2026-118660-happy-dom-ssrf.md) · [English](md/2026-ai/cve-2026-118660-happy-dom-ssrf_translate.md) | article | 先知社区 | 2026 | research | 1 |
@@ -233,6 +265,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Do the Math: How We Took Over ChatGPT Accounts](md/2026-ai/2026-parameter-do-math-how-we-took-over-chatgpt-accounts.md) | article | Parameter | 2026 | research | 1 |
 | [Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)](md/2026-ai/endor-labs-docker-sandboxes-vulnerability-lets-ai-agents-access-103916.md) | article | Endor Labs | 2026 | research | 1 |
 | [DOM Invader v3](md/2026-ai/2026-portswigger-research-dom-invader-v3.md) | article | PortSwigger Research | 2026 | research | 1 |
+| [DOM-XSS Detection via Webpage Interaction Fuzzing and URL Component Synthesis](md/2026-ai/dom-xss-detection-webpage-interaction-fuzzing-url-component-synthesis.md) | article |  |  | research | 1 |
 | [DOMPurify ≤3.2.6 bypass via SMIL animateTransform on Safari. Tags:Article - Article - Web](md/2026-ai/mizu-re-dompurify-3-2-6-bypass-smil-animatetransform-safari-tags-article-web.md) | article | mizu.re |  | research | 1 |
 | [Drive-By Agent Hijacking: One Website Visit, Persistent Model Poisoning](md/2026-ai/2026-cyera-research-drive-agent-hijacking-one-website-visit-poisoning.md) | article | Cyera Research | 2026 | research | 1 |
 | [Drupal core - Critical - Remote code execution - SA-CORE-2026-014](md/2026-ai/drupal-sa-core-2026-014.md) | article | Drupal.org | 2026 | research | 1 |
@@ -249,6 +282,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Escape research found a scope bypass that made Gitea's restricted tokens full admins. It's now CVE-2026-117635.](md/2026-ai/2026-escape-application-security-offensive-security-blog-escape-research-117635.md) | article | Escape - Application Security & Offensive Security Blog | 2026 | research | 1 |
 | [Escaping the Lean web editor's sandbox](md/2026-ai/2026-the-trail-of-bits-blog-escaping-lean-web-editor-s-sandbox.md) | article | The Trail of Bits Blog | 2026 | research | 1 |
 | [Escaping the OpenAI Codex sandbox, twice — Accomplish Blog](md/2026-ai/2026-accomplish-escaping-openai-codex-sandbox-twice-accomplish-blog.md) | article | Accomplish | 2026 | research | 1 |
+| [Evaluating Inference-Time Defenses Against Package Hallucination in LLM-Generated Code](md/2026-ai/arxiv-org-evaluating-inference-time-defenses-against-package-hallucination-code.md) | article | arXiv.org |  | research | 1 |
 | [EvilFontTool — Demos](md/2026-ai/doctoreww-github-io-evilfonttool-demos.md) | article | doctoreww.github.io |  | research | 1 |
 | [Exfiltrating OpenClaw Data from NVIDIA's new Sandbox](md/2026-ai/lasso-security-exfiltrating-openclaw-data-nvidia-s-new-sandbox.md) | article | Lasso Security |  | research | 1 |
 | [Exfiltration using numeric-only outputs](md/2026-ai/ikaes-exfiltration-using-numeric-only-outputs.md) | article | ikaes |  | research | 1 |
@@ -271,7 +305,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [From One Account to Every Mailbox: Breaking Zimbra's Identity Boundaries (Part 1)](md/2026-ai/rapid7-one-account-every-mailbox-breaking-zimbra-s-identity-boundaries-part-1.md) | article | Rapid7 |  | research | 2 |
 | [From Padding Oracle to Shell: Unauthenticated RCE in Telerik UI for ASP.NET AJAX](md/2026-ai/2026-tanto-security-padding-oracle-shell-unauthenticated-rce-telerik-ui-ajax.md) | article | Tanto Security | 2026 | research | 2 |
 | [From SELECT to SYSADMIN with SQL Copilot (CVE-2026-65669)](md/2026-ai/2026-embrace-the-red-select-sysadmin-sql-copilot-cve-2026-65669.md) | article | Embrace The Red | 2026 | research | 1 |
-| [From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)](md/2026-ai/rapid7-view-only-access-container-root-five-vulnerabilities-onlyoffice-fixed.md) | article | Rapid7 | 2026 | research | 1 |
+| [From view-only access to container root: five vulnerabilities in ONLYOFFICE Docs (FIXED)](md/2026-ai/rapid7-view-only-access-container-root-five-vulnerabilities-onlyoffice-fixed.md) | article | Rapid7 | 2026 | research | 2 |
 | [From: anyone@icloud.com - Spoofing Arbitrary Apple iCloud Identities](md/2026-ai/sec-consult-anyone-icloud-com-spoofing-arbitrary-apple-icloud-identities.md) | article | SEC Consult | 2026 | research | 1 |
 | [Full-SHA lock entries can accept a fork-only commit under the upstream action name](md/2026-ai/2026-github-full-sha-lock-entries-can-accept-fork-only-commit-under-name.md) | article | GitHub | 2026 | research | 1 |
 | [full_poc.php](md/2026-ai/github-gist-full-poc-php.md) | article | GitHub Gist |  | research | 1 |
@@ -284,6 +318,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [GitHub RCE Vulnerability: CVE-2026-3854](md/2026-ai/2026-wiz-research-github-rce-vulnerability-cve-2026-3854.md) | article | Wiz Research | 2026 | research | 1 |
 | [GitSpawn: A Single Flaw Lets Untrusted Repos Run Code in Claude Code, Codex, Cursor, and Grok](md/2026-ai/2026-manifold-gitspawn-single-flaw-lets-untrusted-repos-run-code-claude-grok.md) | article | Manifold | 2026 | research | 1 |
 | [Go, OpenSSL, Apple, LibreSSL, pyca, wolfSSL Name-Constraint Inconsistency in RFC 5280 Implementation](md/2026-ai/cert-cc-go-openssl-apple-libressl-pyca-wolfssl-name-constraint-implementation.md) | article | CERT/CC |  | research | 1 |
+| [Golang code review notes](md/2026-ai/elttam-com-golang-code-review-notes.md) | article | elttam.com |  | research | 1 |
 | [Golang code review notes II](md/2026-ai/elttam-golang-code-review-notes-ii.md) | article | elttam |  | research | 1 |
 | [Google API Keys Weren't Secrets. But then Gemini Changed the Rules. ◆ Truffle Security Co.](md/2026-ai/trufflesecurity-com-google-api-keys-weren-t-secrets-but-then-gemini-changed-co.md) | article | trufflesecurity.com |  | research | 1 |
 | [Google BoringSSL Name Constraints Bypass in SAN Validation Logic](md/2026-ai/cert-cc-google-boringssl-name-constraints-bypass-san-validation-logic.md) | article | CERT/CC |  | research | 1 |
@@ -315,6 +350,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [iis2bleed (CVE-2026-145705): HTTP/2 range over-read in http.sys](md/2026-ai/2026-iis2bleed-iis2bleed-cve-2026-145705-http-2-range-over-read-http-sys.md) | article | HWG Sababa / Equixly | 2026 | research | 1 |
 | [ImageMagick: From Arbitrary File Read to RCE In Every Policy](md/2026-ai/2026-pwn-ai-imagemagick-arbitrary-file-read-rce-every-policy.md) | article | PWN.AI | 2026 | research | 1 |
 | [improve option sanitising revision/url](md/2026-ai/2026-github-improve-option-sanitising-revision-url.md) | article | GitHub | 2026 | records | 1 |
+| [Improving Attacks on Agents with Adversarial Decision Support](md/2026-ai/arxiv-org-improving-attacks-agents-adversarial-decision-support.md) | article | arXiv.org |  | research | 1 |
 | [Instagram account takeover via Meta Pixel script abuse](md/2026-ai/2026-youssef-sammouda-sam0-personal-blog-instagram-account-takeover-meta-abuse.md) | article | Youssef Sammouda (sam0) personal blog | 2026 | research | 1 |
 | [Intel Brief: Caught in the Crossfire - When an AI Agent Swarm Uses Your Infrastructure to Attack](md/2026-ai/urlscan-io-intel-brief-caught-crossfire-when-ai-agent-swarm-uses-your-attack.md) | article | urlscan.io |  | research | 1 |
 | [Internxt Responsible Disclosure](md/2026-ai/pascal-scharli-internxt-responsible-disclosure.md) | article | Pascal Schärli |  | research | 1 |
@@ -329,6 +365,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Jupyter Enterprise Gateway - From Notebook to Kubernetes Cluster Admin](md/2026-ai/elttam-jupyter-enterprise-gateway-notebook-kubernetes-cluster-admin.md) | article | elttam |  | research | 1 |
 | [Keys to the Kingdom: Anonymous SQL Injection in Drupal Core (CVE-2026-9082)](md/2026-ai/searchlight-cyber-keys-kingdom-anonymous-sql-injection-drupal-core-cve-2026-9082.md) | article | Searchlight Cyber |  | research | 1 |
 | [KindaRails2Shell: how a MATLAB file reads your secrets and pops a shell on Rails](md/2026-ai/2026-ethiack-kindarails2shell-how-matlab-file-reads-your-secrets-pops-rails.md) | article | Ethiack | 2026 | research | 1 |
+| [Kintsugi: Empowering LLMs to Mitigate Web Vulnerabilities via Runtime Policy Injection](md/2026-ai/2026-usenix-kintsugi-empowering-llms-mitigate-web-vulnerabilities-injection.md) | article | USENIX | 2026 | research | 1 |
 | [Kubernetes Remote Code Execution Via Nodes/Proxy GET Permission](md/2026-ai/graham-helton-kubernetes-remote-code-execution-nodes-proxy-get-permission.md) | article | Graham Helton |  | research | 1 |
 | [KYC: Bypass age verification using generative video models](md/2026-ai/synacktiv-kyc-bypass-age-verification-using-generative-video-models.md) | article | Synacktiv |  | research | 1 |
 | [L3akCTF 2026: Squid](md/2026-ai/jorian-woltjer-l3akctf-2026-squid.md) | article | Jorian Woltjer |  | research | 1 |
@@ -340,6 +377,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Living Off The Pipeline: Defensive Research, Weaponized (SmokedMeat / Brisket)](md/2026-ai/boost-security-labs-living-off-pipeline-defensive-research-weaponized-brisket.md) | article | Boost Security Labs |  | research | 1 |
 | [LLM Heist: Hijacking LiteLLM for Traffic Interception, Key Theft, and Tool-Call Injection](md/2026-ai/2026-embrace-the-red-llm-heist-hijacking-litellm-traffic-interception-injection.md) | article | Embrace The Red | 2026 | research | 1 |
 | [LLVM Adventures: Fuzzing Apache Modules](md/2026-ai/llvm-adventures-fuzzing-apache-modules.md) | article | ( ͡◕ _ ͡◕)👌 |  | research | 1 |
+| [Log-To-Leak: Prompt Injection Attacks on Tool-Using LLM Agents via the Model Context Protocol](md/2026-ai/arxiv-org-log-leak-prompt-injection-attacks-tool-using-llm-agents-protocol.md) | article | arXiv.org |  | research | 1 |
 | [Making HTTP header injection critical with one prompt](md/2026-ai/2026-portswigger-research-making-http-header-injection-critical-one-prompt.md) | article | PortSwigger Research | 2026 | research | 1 |
 | [Malicious Websites Can Exploit Openclaw (aka Clawdbot) To Steal Credentials](md/2026-ai/2026-zeropath-malicious-websites-can-exploit-openclaw-aka-clawdbot-credentials.md) | article | ZeroPath | 2026 | research | 1 |
 | [Melting the Flesh of PHP's Memory Hardening](md/2026-ai/melting-flesh-php-s-memory-hardening.md) | article |  |  | research | 1 |
@@ -404,7 +442,9 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [PHP2Shell CMS Exploits: WordPress, Joomla and Drupal](md/2026-ai/2026-fortbridge-php2shell-cms-exploits-wordpress-joomla-drupal.md) | article | FORTBRIDGE | 2026 | research | 1 |
 | [PHP2Shell: AI uncovers critical RCE vulnerabilities affecting 70% of the Internet](md/2026-ai/2026-wiz-io-php2shell-ai-uncovers-critical-rce-vulnerabilities-internet.md) | article | Wiz Research | 2026 | research | 1 |
 | [phpAfterShell: From Interrupted Session Writes to Remote Code Execution](md/2026-ai/2026-depthfirst-phpaftershell-interrupted-session-writes-remote-code-execution.md) | article | depthfirst | 2026 | research | 1 |
+| [PickBucket: S3 upload links can leak private files](md/2026-ai/2026-act-security-pickbucket-s3-upload-links-can-leak-private-files.md) | article | Act Security | 2026 | research | 1 |
 | [Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart](md/2026-ai/boost-security-labs-pinning-unpinnable-taking-github-actions-lockfiles-apart.md) | article | Boost Security Labs | 2026 | research | 1 |
+| [Plain Text, Plain Risks: Measuring HTTP Inclusion in Android WebViews at Scale](md/2026-ai/2026-usenix-plain-text-plain-risks-measuring-http-inclusion-android-scale.md) | article | USENIX | 2026 | research | 1 |
 | [Please use hasOwnProperty: short story of a hack](md/2026-ai/codelord-net-please-use-hasownproperty-short-story-hack.md) | article | codelord.net | 2014 | research | 1 |
 | [Poisoning Claude Code: One GitHub Issue to Break the Supply Chain](md/2026-ai/2026-gmo-flatt-security-research-poisoning-claude-code-one-github-issue-chain.md) | article | GMO Flatt Security Research | 2026 | research | 1 |
 | [PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers](md/2026-ai/arxiv-porta-systematic-discovery-vulnerabilities-identity-brokers.md) | article | arXiv | 2026 | research | 1 |
@@ -416,6 +456,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Prompt Injection Through Forensic Evidence: A Taxonomy and Proof of Concept of Anti-Forensic Attacks on LLM-Assisted Digital Investigations](md/2026-ai/arxiv-prompt-injection-through-forensic-evidence-taxonomy-proof-investigations.md) | article | arXiv | 2026 | research | 1 |
 | [Proto6: The Schema Was Not Supposed to Run](md/2026-ai/2026-cyera-research-proto6-schema-not-supposed-run.md) | article | Cyera Research | 2026 | research | 1 |
 | [Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection](md/2026-ai/arxiv-org-provenance-grounded-runtime-enforcement-agentic-soc-injection.md) | article | arXiv.org |  | research | 1 |
+| [Public "Halo2Shell" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers](md/2026-ai/2026-huntress-public-halo2shell-exploit-gives-unauthenticated-attackers-servers.md) | article | Huntress | 2026 | research | 1 |
 | [Pwned as intended: weaponizing documentation at scale](md/2026-ai/2026-portswigger-research-pwned-as-intended-weaponizing-documentation-scale.md) | article | PortSwigger Research | 2026 | research | 1 |
 | [PwnEscape: Guest-to-Host KVM Escape (CVE-2026-99999)](md/2026-ai/pwn-ai-pwnescape-guest-host-kvm-escape-cve-2026-99999.md) | article | pwn.ai |  | research | 1 |
 | [Pwning Claude Code in 8 Different Ways](md/2026-ai/2026-gmo-flatt-security-research-pwning-claude-code-8-different-ways.md) | article | GMO Flatt Security Research | 2026 | research | 1 |
@@ -516,6 +557,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Three Bugs Walk Into a PDF: Prototype Pollution, Served Cold](md/2026-ai/star-labs-three-bugs-walk-pdf-prototype-pollution-served-cold.md) | article | STAR Labs |  | research | 1 |
 | [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](md/2026-ai/arxiv-org-toast-requirement-compilation-trusted-refinement-against-injection.md) | article | arXiv.org |  | research | 1 |
 | [ToFu: Exploiting and Fuzzing the LLM-Orchestrator-Tool Trust Boundary](md/2026-ai/tofu-exploiting-fuzzing-llm-orchestrator-tool-trust-boundary.md) | article | arXiv | 2026 | research | 1 |
+| [Towards a Benchmark for Dependency Decision-Making](md/2026-ai/arxiv-org-towards-benchmark-dependency-decision-making.md) | article | arXiv.org |  | research | 1 |
 | [Trust on Reload: Securing Browser-Based End-to-End Encryption (institutional publication record)](md/2026-ai/cispa-helmholtz-center-for-information-security-trust-reload-securing-record.md) | article | CISPA Helmholtz Center for Information Security | 2026 | research | 1 |
 | [Trust Transitions in Email: When Sanitizers and CSS Engines Disagree](md/2026-ai/2026-trace37-trust-transitions-email-when-sanitizers-css-engines-disagree.md) | article | trace37 | 2026 | research | 1 |
 | [Trusted by NVIDIA, Amazon and Banks, This Extension Let Any Website Run Code on Your PC](md/2026-ai/2026-am-i-being-pwned-trusted-nvidia-amazon-banks-this-extension-let-any-pc.md) | article | Am I Being Pwned? | 2026 | research | 1 |
@@ -536,6 +578,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [uXSS on Samsung Browser (CVE-2025-58485 · SVE-2025-1879)](md/2026-ai/2026-voorivex-uxss-samsung-browser-cve-2025-58485-sve-2025-1879.md) | article | Voorivex | 2026 | research | 1 |
 | [Vaultjacking: One Captured PIN, the Entire Google Password Manager Vault](md/2026-ai/2026-phishu-vaultjacking-one-captured-pin-entire-google-password-manager-vault.md) | article | PhishU | 2026 | research | 1 |
 | [Visual Studio Copilot and SSMS Remote Code Execution CVE-2026-103572](md/2026-ai/2026-embrace-the-red-visual-studio-copilot-ssms-remote-code-execution-103572.md) | article | Embrace The Red | 2026 | research | 1 |
+| [WAAA! Web Adversaries Against Agentic Browsers](md/2026-ai/arxiv-org-waaa-web-adversaries-against-agentic-browsers.md) | article | arXiv.org |  | research | 1 |
 | [We Need to Talk About CSRF Again](md/2026-ai/2026-voorivex-team-we-need-talk-about-csrf-again.md) | article | Voorivex Team | 2026 | research | 1 |
 | [Web Agents Should Adopt the Compile-and-Execute Paradigm](md/2026-ai/arxiv-web-agents-should-adopt-compile-execute-paradigm.md) | article | arXiv | 2026 | research | 1 |
 | [Web Cache Overflow: Exploiting Imprecise Keys for Cache Degradation and Beyond](md/2026-ai/arxiv-web-cache-overflow-exploiting-imprecise-keys-cache-degradation-beyond.md) | article | arXiv |  | research | 1 |
@@ -552,6 +595,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [When Authorization Loses Its Meaning: Breaking and Fixing Third-Party Online Payments](md/2026-ai/usenix-security-2026-when-authorization-loses-its-meaning-breaking-payments.md) | article | USENIX Security 2026 |  | research | 1 |
 | [When Cache Poisoning Meets LLM Systems: Semantic Cache Poisoning and Its Countermeasures](md/2026-ai/ndss-symposium-when-cache-poisoning-meets-llm-systems-semantic-countermeasures.md) | article | NDSS Symposium |  | research | 1 |
 | [When Filenames Become Attack Surfaces: Weaponizing NASA's CFITSIO Extended Filename Syntax](md/2026-ai/doyensec-when-filenames-become-attack-surfaces-weaponizing-nasa-s-syntax.md) | article | Doyensec |  | research | 1 |
+| [When Filenames Become Attack Surfaces: Weaponizing NASA’s CFITSIO Extended Filename Syntax BSidesLuxembourg 2026](md/2026-ai/pretalx-when-filenames-become-attack-surfaces-weaponizing-nasas-cfitsio-2026.md) | article | pretalx |  | research | 1 |
 | [When Flaws Cascade: Understanding Vulnerabilities and Exploitation Chains in JavaScript Engines](md/2026-ai/arxiv-when-flaws-cascade-understanding-vulnerabilities-exploitation-engines.md) | article | arXiv | 2026 | research | 1 |
 | [When HTTP 402 Meets the Blockchain: Risks on Emerging x402 Payments](md/2026-ai/usenix-org-when-http-402-meets-blockchain-risks-emerging-x402-payments.md) | article | USENIX |  | research | 1 |
 | [When LLM Gateways Go Wrong: Findings from LiteLLM](md/2026-ai/2026-check-point-research-when-llm-gateways-go-wrong-findings-litellm.md) | article | Check Point Research | 2026 | research | 1 |
@@ -579,6 +623,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Zero-Click RCE in Figma Desktop](md/2026-ai/2026-critical-thinking-zero-click-rce-figma-desktop.md) | article | Critical Thinking | 2026 | research | 1 |
 | [zkLogin: when ZKP is not enough](md/2026-ai/2026-brave-zklogin-when-zkp-not-enough.md) | article | Brave | 2026 | research | 1 |
 | [Начинаем в багбаунти: 10 неочевидных уязвимостей S3-интеграций в веб-приложениях](md/2026-ai/2026-positive-technologies-habr-10-s3.md) · [English](md/2026-ai/2026-positive-technologies-habr-10-s3_translate.md) | article | Positive Technologies / Habr | 2026 | research | 1 |
+| [“SoftSeal” – Microsoft 365 flaw let phishers forge brands](md/2026-ai/site-guard-io-softseal-microsoft-365-flaw-let-phishers-forge-brands.md) | article | site.guard.io |  | research | 1 |
 | [4EverAble2Shell: N-central Axis and privileged-helper chain](md/2026-ai/mspnightmare-cves-4everable2shell-n-central-axis-privileged-helper-chain.md) | code | MSPNightmare/CVEs |  | research | 1 |
 | [Able2Shell: N-central session confusion and exploit chains](md/2026-ai/mspnightmare-cves-able2shell-n-central-session-confusion-exploit-chains.md) | code | MSPNightmare/CVEs |  | research | 1 |
 | [Agent2Shell: N-central Agent and Probe exploit chains](md/2026-ai/mspnightmare-cves-agent2shell-n-central-agent-probe-exploit-chains.md) | code | MSPNightmare/CVEs |  | research | 1 |
@@ -603,6 +648,9 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [LWRed — Salesforce LWR Reconnaissance Tool](md/2026-ai/github-lwred-salesforce-lwr-reconnaissance-tool.md) | code | GitHub |  | research | 1 |
 | [Pathrunner: Getting Started](md/2026-ai/datadog-pathfinding-cloud-pathrunner-getting-started.md) | code | Datadog Pathfinding.cloud |  | research | 1 |
 | [php2shell-scanner documentation](md/2026-ai/assetnote-php2shell-scanner-documentation.md) | code | Assetnote | 2026 | research | 1 |
+| [Release v0.1.47 · BloopAI/vibe-kanban](md/2026-ai/github-release-v0-1-47-bloopai-vibe-kanban.md) | code | GitHub |  | records | 1 |
+| [Release v0.1.48 · BloopAI/vibe-kanban](md/2026-ai/github-release-v0-1-48-bloopai-vibe-kanban.md) | code | GitHub |  | records | 1 |
+| [Release v24.5.17](md/2026-ai/github-release-v24-5-17.md) | code | GitHub |  | records | 1 |
 | [ROP for the Web — Compression Dictionary Transport Research Labs](md/2026-ai/github-rop-web-compression-dictionary-transport-research-labs.md) | code | GitHub |  | research | 1 |
 | [SekaiCTF 2026: Filtered Reality — Solution](md/2026-ai/project-sekai-sekaictf-2026-filtered-reality-solution.md) | code | Project Sekai |  | research | 1 |
 | [tac_plus Pre-Authentication Format-String Vulnerability (Advisory)](md/2026-ai/elttam-tac-plus-pre-authentication-format-string-vulnerability-advisory.md) | code | elttam | 2026 | research | 1 |
@@ -611,6 +659,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [wunderwuzzi23/scratch: system_prompts/sql-copilot-in-ssms-may-2026.txt](md/2026-ai/github-wunderwuzzi23-scratch-system-prompts-sql-copilot-ssms-may-2026-txt.md) | code | GitHub |  | research | 1 |
 | [Absentia](md/2026-ai/github-avduarte333-absentia.md) | repo | GitHub |  | research | 1 |
 | [aqlmap](md/2026-ai/anvil-secure-aqlmap.md) | repo | Anvil Secure |  | research | 1 |
+| [Artifacts](md/2026-ai/github-jgru-prompt-injection-through-forensic-evidence.md) | repo | GitHub |  | research | 1 |
 | [AutoFail: Breaking Web Boundaries using Android's Autofill Framework](md/2026-ai/github-secpriv-autofail.md) | repo | GitHub |  | research | 1 |
 | [BUIzz](md/2026-ai/github-websec-lab-buizz.md) | repo | GitHub |  | research | 1 |
 | [BusyBee Generation Test — OWASP Untrust Constrained Application](md/2026-ai/github-busybee-generation-test-owasp-untrust-constrained-application.md) | repo | GitHub |  | research | 1 |
@@ -644,6 +693,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [PoC](md/2026-ai/github-zack-eth-claude-code-audited.md) | repo | GitHub |  | research | 1 |
 | [PoC and lab](md/2026-ai/github-fortbridge-uk-libheif-grid-nextjs-rce.md) | repo | GitHub |  | research | 1 |
 | [PoCs](md/2026-ai/github-califio-publications.md) | repo | GitHub |  | records | 1 |
+| [PoCs](md/2026-ai/github-califio-publications-2.md) | repo | GitHub |  | research | 1 |
 | [PoCs](md/2026-ai/github-yardenporat353-whenagenticgluemeltspocs.md) | repo | GitHub |  | research | 1 |
 | [RCEKit: proof-backed RCE detection and confirmation](md/2026-ai/github-kabiri-labs-rcekit.md) | repo | GitHub |  | research | 1 |
 | [Scanner](md/2026-ai/github-t0xodile-crlf-powered-desync-scanner.md) | repo | GitHub |  | research | 1 |
@@ -661,9 +711,11 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Tool](md/2026-ai/github-portswigger-http-terminator.md) | repo | GitHub |  | research | 1 |
 | [Tool and data](md/2026-ai/github-paultendo-confusable-vision.md) | repo | GitHub |  | research | 1 |
 | [Toolkit](md/2026-ai/github-turtlesec-software-crlf-desyncs.md) | repo | GitHub |  | research | 1 |
+| [Tools and demonstrations](md/2026-ai/github-hackvertor-response-header-injection.md) | repo | GitHub |  | research | 1 |
 | [Web Cache Overflow: Exploiting Imprecise Keys for Cache Degradation and Beyond (Code)](md/2026-ai/github-web-cache-overflow-exploiting-imprecise-keys-cache-degradation-code.md) | repo | GitHub |  | research | 1 |
 | [WebMirage](md/2026-ai/github-moontea0416-webmirage.md) | repo | GitHub |  | research | 1 |
 | [WebRelayX](md/2026-ai/github-seccoregmbh-webrelayx.md) | repo | GitHub |  | research | 1 |
+| [WebSpotter (Artifact)](md/2026-ai/sec-ai-research-webspotter-artifact.md) | repo | Sec-AI-research |  | research | 1 |
 | [WordPress, ImageMagick and libheif unci RCE](md/2026-ai/github-fortbridge-uk-libheif-unci-wordpress-rce.md) | repo | GitHub |  | research | 1 |
 | [X402SCOPE](md/2026-ai/hexhive-epfl-x402scope.md) | repo | HexHive, EPFL |  | research | 1 |
 | [yaml merge confusion](md/2026-ai/github-darkforge-labs-yaml-merge-confusion.md) | repo | GitHub |  | research | 1 |
@@ -673,6 +725,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [8 Out of 10 Banks in Belgium HATE This One Weird eID RCE](md/2026-ai/def-con-8-out-10-banks-belgium-hate-this-one-weird-eid-rce.md) | whitepaper | DEF CON |  | research | 1 |
 | [A Formal Analysis of Agent Payment Protocols](md/2026-ai/formal-analysis-agent-payment-protocols.md) | whitepaper | arXiv | 2026 | research | 1 |
 | [Agentic Browsers and the Same-Origin Policy (Paper)](md/2026-ai/agentic-browsers-same-origin-policy-paper.md) | whitepaper |  |  | research | 1 |
+| [AI Web Crawler Security White Paper (Whitepaper)](md/2026-ai/tencent-xuanwu-lab-ai-web-crawler-security-white-paper-whitepaper.md) | whitepaper | Tencent Xuanwu Lab |  | research | 1 |
 | [Analyzing the WebRTC Ecosystem and Breaking Authentication in DTLS-SRTP (Paper)](md/2026-ai/analyzing-webrtc-ecosystem-breaking-authentication-dtls-srtp-paper.md) | whitepaper |  |  | research | 1 |
 | [ArangoDB UDF Security Advisory](md/2026-ai/anvil-secure-arangodb-udf-security-advisory.md) | whitepaper | Anvil Secure |  | research | 1 |
 | [Are your Sites Truly Isolated? Automatically Detecting Logic Bugs in Site Isolation Implementations](md/2026-ai/your-sites-truly-isolated-automatically-detecting-logic-bugs-implementations.md) | whitepaper |  |  | research | 1 |
@@ -688,6 +741,7 @@ Three more lists complete the picture: [document-gaps.md](document-gaps.md) is e
 | [Can AI do novel security research? Meet the HTTP Terminator (Whitepaper)](md/2026-ai/can-ai-do-novel-security-research-meet-http-terminator-whitepaper.md) | whitepaper |  |  | research | 1 |
 | [Cast Attack: A New Threat Posed by Ghost Bits in Java](md/2026-ai/cast-attack-new-threat-posed-ghost-bits-java.md) | whitepaper |  |  | research | 1 |
 | [ChatMate: Remote Prompt Execution on AI Assistants through Sandbox Escaping](md/2026-ai/chatmate-remote-prompt-execution-ai-assistants-through-sandbox-escaping.md) | whitepaper |  |  | research | 1 |
+| [compression-dictionary-transport/docs/ROP for the Web.pdf at 1938adc4faf858a2e61ee9232a35afe028cd726c](md/2026-ai/github-compression-dictionary-1938adc4faf858a2e61ee9232a35afe028cd726c.md) | whitepaper | GitHub |  | research | 1 |
 | [CRLF-Powered Desync Attacks: Beheading HTTP Streams (Slides)](md/2026-ai/crlf-powered-desync-attacks-beheading-http-streams-slides.md) | whitepaper |  |  | research | 1 |
 | [CSS: the bomb inside your inbox (Slides)](md/2026-ai/css-bomb-inside-your-inbox-slides.md) | whitepaper |  |  | research | 1 |
 | [CSS: the bomb inside your inbox (Whitepaper)](md/2026-ai/css-bomb-inside-your-inbox-whitepaper.md) | whitepaper |  |  | research | 1 |
@@ -2906,14 +2960,15 @@ each one is re-runnable.
 | <http://www.webappsec.org/lists/websecurity/archive/2009-04/msghtml> | This is a malformed companion URL beside the complete URL Spoofing vulnerability disclosure. The valid msg00047.html message is archived from its near-publication 10 June 2009 capture. |
 | <http://www.xs-sniper.com/nmcfeters/URI_Use_and_Abuse.pdf> | not yet acquired |
 | <https://about.gitlab.com/releases/2024/09/17/patch-release-gitlab-17-3-3-released/> | http 0 on acquisition |
+| <https://anonymous.4open.science/r/ProvDOM-2233> | not yet acquired |
+| <https://anonymous.4open.science/r/mcp-security-artifact-1512/> | not yet acquired |
 | <https://arxiv.org/abs/2612.09713> | http 0 on acquisition |
 | <https://arxiv.org/abs/2612.22537> | http 0 on acquisition |
-| <https://arxiv.org/abs/2612.40277> | http 0 on acquisition |
 | <https://arxiv.org/pdf/2508.20282v1> | The complete v1 HTML and this exact original publisher PDF are archived together under https://arxiv.org/abs/2508.20282v1. |
 | <https://auth0.com/blog/2015/03/31/critical-vulnerabilities-in-json-web-token-libraries/> | http 0 on acquisition |
 | <https://bit.ly/Singularity_Defcon27> | extraction produced 176 characters, below the floor |
 | <https://blackhat.com/eu-25/briefings/schedule/#ormageddon-leaking-more-than-you-joined-for-49161> | extraction produced 86 characters, below the floor |
-| <https://blackhat.com/us-26/briefings/schedule/index.html#one-key-to-rule-them-all-taking-over-a-flagship-cloud-service-53889> | http 403 on acquisition |
+| <https://blackhat.com/us-26/briefings/schedule/index.html#one-key-to-rule-them-all-taking-over-a-flagship-cloud-service-53889> | http 0 on acquisition |
 | <https://blog.assetnote.io/2021/01/13/blind-ssrf-chains/> | not yet acquired |
 | <https://blog.flatt.tech/entry/kindarails2shell_rails> | http 0 on acquisition |
 | <https://blog.orange.tw/2019/01/hacking-jenkins-part-1-play-with-dynamic-routing.html> | unreadable over plain HTTP and no browser DOM stored |
@@ -2922,7 +2977,6 @@ each one is re-runnable.
 | <https://blog.orange.tw/2022/10/proxyrelay-a-new-attack-surface-on-ms-exchange-part-4.html> | not yet acquired |
 | <https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html> | http 0 on acquisition |
 | <https://blog.raphael.karger.is/articles/2026-08/bh-2026> | http 0 on acquisition |
-| <https://blog.rubygems.org/2026/07/22/security-advisory-legacy-api-key-leak.html> | http 0 on acquisition |
 | <https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/> | http 0 on acquisition |
 | <https://blogs.akamai.com/2020/08/black-hat-presentation---web-cache-entanglement.html> | http 403 on acquisition |
 | <https://bugzilla.mozilla.org/show_bug.cgi?id=665814> | not yet acquired |
@@ -2955,64 +3009,53 @@ each one is re-runnable.
 | <https://github.com/0xacb/recollapse/blob/main/slides/nahamcon_2022_eu_till_recollapse.pdf> | the URL served a web page rather than a whitepaper, and that page extracted to only 121 characters |
 | <https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/BLOGPOST.md> | raw.githubusercontent.com answered http 0 for docs/BLOGPOST.md |
 | <https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/RESEARCH-LOG.md> | raw.githubusercontent.com answered http 404 for docs/RESEARCH-LOG.md |
-| <https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/ROP%20for%20the%20Web.pdf> | http 0 fetching the whitepaper |
-| <https://github.com/FirebirdSQL/firebird/security/advisories/GHSA-mfpr-9886-xjhg> | the GitHub API answered http 0 |
-| <https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-3hjv-c53m-58jj> | the GitHub API answered http 0 |
-| <https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-5w3r-f6gm-c25w> | the GitHub API answered http 0 |
-| <https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-cvrr-qhgw-2mm6> | the GitHub API answered http 0 |
 | <https://github.com/IOActive/XDiFF> | Research tool companion to the separately archived whitepaper; kept as an outbound code link. |
 | <https://github.com/ImageMagick/ImageMagick/discussions/2779> | not yet acquired |
+| <https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell> | repository: the GitHub API answered http 0 |
+| <https://github.com/NVIDIA/NOCA> | not yet acquired |
 | <https://github.com/SAML-Toolkits/ruby-saml/security/advisories/GHSA-jw9c-mfg7-9rx2> | not yet acquired |
+| <https://github.com/UHH-ISS/UPPIT-SSO> | not yet acquired |
+| <https://github.com/XuanwuLab/SEChrome> | repository: the GitHub API answered http 0 |
 | <https://github.com/advisories/GHSA-c65p-x677-fgj6> | the advisory API has no published record for GHSA-c65p-x677-fgj6 |
 | <https://github.com/advisories/GHSA-c95f-27gx-6vq9?ref=labs.watchtowr.com> | not yet acquired |
+| <https://github.com/advisories/GHSA-p68p-fq8j-3639> | the advisory API has no published record for GHSA-p68p-fq8j-3639 |
 | <https://github.com/advisories/GHSA-rm76-4mrf-v9r8> | the advisory API has no published record for GHSA-rm76-4mrf-v9r8 |
 | <https://github.com/advisories/GHSA-wpqr-jcpx-745r> | the advisory API has no published record for GHSA-wpqr-jcpx-745r |
 | <https://github.com/alibaba/fastjson/wiki/security_update_20200601> | not yet acquired |
 | <https://github.com/apache/logging-log4net/issues/154> | not yet acquired |
-| <https://github.com/argoproj/argo-helm/security/advisories/GHSA-47m3-95c7-g2g8> | the GitHub API answered http 0 |
-| <https://github.com/califio/publications/tree/main/MADBugs/squidbleed> | repository: the GitHub API answered http 0 |
-| <https://github.com/coreruleset/coreruleset/security/advisories/GHSA-36fv-25j3-r2c5> | the GitHub API answered http 0 |
+| <https://github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp> | not yet acquired |
+| <https://github.com/charmbracelet/crush/commit/5ca538c16ce7f57c8a0cfa7cc4f3a06f5e6e7da6> | http 0 on acquisition |
+| <https://github.com/cpdonline/cpd-online-agents> | not yet acquired |
 | <https://github.com/cr0hn/slowjson> | repository: the GitHub API answered http 0 |
 | <https://github.com/craftcms/cms/security/advisories/GHSA-2p6p-9rc9-62j9> | not yet acquired |
 | <https://github.com/elttam/publications/blob/master/slides/Primitives%20for%20Security%20Audits%20-%20Lessons%20from%20Jakarta%20Mail%20-%20For%20Dist.pdf> | the URL served a web page rather than a whitepaper, and that page extracted to only 165 characters |
-| <https://github.com/envoyproxy/envoy/security/advisories/GHSA-22m2-hvr2-xqc8> | the GitHub API answered http 0 |
 | <https://github.com/excalidraw/excalidraw/security/advisories/GHSA-m64q-4jqh-f72f> | not yet acquired |
 | <https://github.com/fail2ban/fail2ban/security/advisories/GHSA-m985-3f3v-cwmm?ref=labs.watchtowr.com> | not yet acquired |
-| <https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g> | the GitHub API answered http 0 |
-| <https://github.com/google/security-research/security/advisories/GHSA-mp56-7vrw-qxvf> | the GitHub API answered http 0 |
-| <https://github.com/hackvertor/response-header-injection> | repository: the GitHub API answered http 0 |
+| <https://github.com/hackvertor/frag> | not yet acquired |
 | <https://github.com/haskell/security-advisories/blob/0ca84023348231a44fac0ee943cca5437ef711a5/advisories/hackage/process/HSEC-2024-0003.md> | not yet acquired |
 | <https://github.com/irsdl/IIS-ShortName-Scanner/blob/master/presentation/Steelcon-2023-Beyond_Microsoft_IIS_Short_File_Name_Disclosure.pdf> | http 503 fetching the whitepaper |
-| <https://github.com/jgru/prompt-injection-through-forensic-evidence/> | repository: the GitHub API answered http 0 |
-| <https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-cfw7-6c5v-2wjq> | the GitHub API answered http 0 |
-| <https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-chq7-94j8-cj28> | the GitHub API answered http 0 |
+| <https://github.com/leanprover-community/lean4web/pull/164> | not yet acquired |
 | <https://github.com/microsoft/vscode/issues/319593> | the GitHub API answered http 0 |
 | <https://github.com/mozilla/pdf.js/pull/18015#issuecomment-2124596367> | not yet acquired |
+| <https://github.com/mrc-lakera/eggshell> | not yet acquired |
 | <https://github.com/netty/netty/pull/3748> | not yet acquired |
 | <https://github.com/netty/netty/security/advisories/GHSA-wm47-8v5p-wjpj> | not yet acquired |
+| <https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-fhqp-jwrr-q4p5> | not yet acquired |
+| <https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-hgm4-3pg8-wf52> | not yet acquired |
 | <https://github.com/owasp-modsecurity/ModSecurity/issues/2514> | not yet acquired |
 | <https://github.com/php/php-src/security/advisories/GHSA-3qgc-jrrr-25jv> | not yet acquired |
-| <https://github.com/php/php-src/security/advisories/GHSA-8xr5-qppj-gvwj> | the GitHub API answered http 0 |
 | <https://github.com/php/php-src/security/advisories/GHSA-pc52-254m-w9w7> | not yet acquired |
-| <https://github.com/php/php-src/security/advisories/GHSA-w476-322c-wpvm> | the GitHub API answered http 0 |
 | <https://github.com/pixee/compaction-laundering> | repository: the GitHub API answered http 0 |
-| <https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-2pr8-phx7-x9h3> | the GitHub API answered http 0 |
-| <https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-685m-2w69-288q> | the GitHub API answered http 0 |
-| <https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-fx83-v9x8-x52w> | the GitHub API answered http 0 |
-| <https://github.com/rails/rails/security/advisories/GHSA-xr9x-r78c-5hrm> | the GitHub API answered http 0 |
 | <https://github.com/rubygems/rubygems.org/security/advisories/GHSA-9j48-x3c3-mrp2> | the GitHub API answered http 0 |
 | <https://github.com/rust-lang/rust/security/advisories/GHSA-q455-m56c-85mh> | not yet acquired |
 | <https://github.com/secYOUre/illusoryTLS/blob/master/doc/adg-illusoryTLS-design.txt> | not yet acquired |
 | <https://github.com/spring-projects/spring-data-couchbase/issues/564> | not yet acquired |
-| <https://github.com/sveltejs/kit/security/advisories/GHSA-9pq4-5hcf-288c> | the GitHub API answered http 0 |
-| <https://github.com/sveltejs/kit/security/advisories/GHSA-j62c-4x62-9r35> | the GitHub API answered http 0 |
 | <https://github.com/thezdi/presentations/blob/main/2024_OffensiveCon/Exchange_OffensiveCon24.pdf> | not yet acquired |
+| <https://github.com/trailofbits/meteorjson> | not yet acquired |
 | <https://github.com/uBlockOrigin/uBlock-issues/issues/1794> | not yet acquired |
 | <https://github.com/uBlockOrigin/uBlock-issues/issues/1797> | not yet acquired |
-| <https://github.com/vllm-project/vllm/security/advisories/GHSA-8jr5-v98p-w75m> | the GitHub API answered http 0 |
 | <https://github.com/wakujs/waku/discussions/1823> | a GitHub discussion is only served by the GraphQL API, which needs a token this tool deliberately does not use |
 | <https://github.com/weizman/Realms-Initialization-Control> | not yet acquired |
-| <https://github.com/withastro/astro/security/advisories/GHSA-qq67-mvv5-fw3g> | the GitHub API answered http 0 |
 | <https://github.com/wojtekmaj/react-pdf/discussions/1786> | not yet acquired |
 | <https://github.com/xmldom/xmldom/security/advisories/GHSA-h6q6-9hqw-rwfv> | not yet acquired |
 | <https://githubengineering.com/githubs-csp-journey/> | extraction produced 123 characters, below the floor |
@@ -3031,14 +3074,15 @@ each one is re-runnable.
 | <https://lbherrera.github.io/lab/impossible-lab/3c7d4e13.html> | not yet acquired |
 | <https://mizu.re/post/exploring-the-dompurify-library-hunting-for-misconfigurations> | not yet acquired |
 | <https://molnarg.github.io/cve-2014-0521/> | not yet acquired |
+| <https://msrc.microsoft.com/update-guide/vulnerability/ADV260002> | not yet acquired |
 | <https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65669> | Retain the vendor record as an outbound companion link; its script-rendered page exposed only loading placeholders, while the complete technical article and slide deck are archived separately. |
 | <https://mthbernardes.github.io/rce/2018/03/14/abusing-h2-database-alias.html> | not yet acquired |
-| <https://nastystereo.com/security/cross-site-post-without-content-type.html> | http 0 on acquisition |
 | <https://noahblog-360-cn.translate.goog/xalan-j-integer-truncation-reproduce-cve-2022-34169/?_x_tr_sch=http&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp> | http 404 on acquisition |
 | <https://nodejs.org/en/blog/vulnerability/april-2024-security-releases-2> | not yet acquired |
 | <https://opencode.ai/docs/skills/> | not yet acquired |
 | <https://oracle24shell.com/> | http 0 on acquisition |
 | <https://owasp.org/www-chapter-london/assets/slides/OWASPLondon_PostMessage_Security_in_Chrome_Extensions.pdf> | not yet acquired |
+| <https://pluto.security/blog/cvss-10-in-bytedance/> | http 0 fetching the whitepaper |
 | <https://portswigger-labs.net/css-exfiltration-38654E0E45/steal-attribute-values-checkboxes/test.html> | not yet acquired |
 | <https://portswigger-labs.net/css-exfiltration-38654E0E45/steal-first-line-safari/test.html> | not yet acquired |
 | <https://portswigger-labs.net/css-exfiltration-38654E0E45/steal-n-characters-firefox/test.html> | not yet acquired |
@@ -3056,16 +3100,15 @@ each one is re-runnable.
 | <https://portswigger.net/research/top-10-web-hacking-techniques-of-2019> | not yet acquired |
 | <https://portswigger.net/research/top-10-web-hacking-techniques-of-2024> | not yet acquired |
 | <https://portswigger.net/research/top-10-web-hacking-techniques-of-2025> | not yet acquired |
-| <https://pretalx.com/bsidesluxembourg-2026/talk/WDFHHV/> | http 0 on acquisition |
 | <https://ptswarm.com/blog/attack-arithmetic-how-an-integer-overflow-in-postgresql-libpq-leads-to-denial-of-service/> | http 0 on acquisition |
 | <https://pulsesecurity.co.nz/articles/mssql-unicode-collation-bugs?ref=decrypt.lol> | not yet acquired |
 | <https://raw.githubusercontent.com/irsdl/IIS-ShortName-Scanner/master/presentation/Steelcon-2023-Beyond_Microsoft_IIS_Short_File_Name_Disclosure.pdf> | not yet acquired |
 | <https://renwax23.github.io/X/csrf-samesite/solution.html> | not yet acquired |
 | <https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/> | http 0 on acquisition |
+| <https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/> | not yet acquired |
 | <https://sec-consult.com/vulnerability-lab/advisory/multiple-critical-vulnerabilities-in-apache-struts2/> | not yet acquired |
 | <https://securitymb.github.io/xss/3/> | not yet acquired |
 | <https://securitymb.github.io/xss/4/> | not yet acquired |
-| <https://site.guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands> | http 0 on acquisition |
 | <https://snyk.io/blog/secret-validation-credential-leak/> | http 0 on acquisition |
 | <https://soroush.me/blog/2023/08/cookieless-duodrop-iis-auth-bypass-app-pool-privesc-in-asp-net-framework-cve-2023-36899/> | not yet acquired |
 | <https://speakerdeck.com/masatokinugawa/shibuya-dot-xss-techtalk-number-13?slide=41> | http 0 fetching the slides |
@@ -3104,7 +3147,6 @@ each one is re-runnable.
 | <https://www.doyensec.com/resources/Global_AppSec_Lisbon_A_Race_To_The_Bottom.pdf> | not yet acquired |
 | <https://www.drupal.org/sa-core-2026-017> | extraction produced 228 characters, below the floor |
 | <https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134> | http 0 on acquisition |
-| <https://www.elttam.com/blog/golang-codereview> | http 0 on acquisition |
 | <https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace> | http 0 on acquisition |
 | <https://www.jianjunchen.com/publication/composition-kills-a-case-study-of-email-sender-authentication/> | not yet acquired |
 | <https://www.leavesongs.com/PENETRATION/docker-php-include-getshell.html> | not yet acquired |

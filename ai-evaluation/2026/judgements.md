@@ -30,6 +30,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [ABSENTIA: Detecting Broken Access Control Vulnerabilities in Web Applications](<https://arxiv.org/abs/2610.00977>) | Added |
 | [Abusing Modern Browser Features for Phishing](<https://certitude.consulting/blog/en/abusing-modern-browser-features-for-phishing/>) | Added |
 | [Account Takeover in Facebook mobile app due to Math.random and XSS in the Facebook JS SDK](<https://ysamm.com/uncategorized/2026/01/17/math-random-facebook-sdk.html>) | Added |
+| [Achieving Interpretable DL-based Web Attack Detection through Malicious Payload Localization](<https://www.ndss-symposium.org/ndss-paper/achieving-interpretable-dl-based-web-attack-detection-through-malicious-payload-localization/>) [Related source](<https://github.com/Sec-AI-research/WebSpotter>) | Added |
 | [Achieving the impossible: XSS in innerHTML without equals](<https://portswigger.net/research/achieving-the-impossible-xss-in-innerhtml-without-equals>) [Related source](<https://github.com/cure53/DOMPurify/security/advisories/GHSA-87xg-pxx2-7hvx>) | Added |
 | [Adbleed: partially de-anonymizing VPN users with adblock filter lists](<https://melvin.ovh/adbleed/>) | Not added |
 | [ADTT: Identifying JavaScript Trackers via Interaction Simulation and Dynamic Taint Tracking](<https://arxiv.org/abs/2612.30492>) | Added |
@@ -43,6 +44,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [AgentSeal AI-agent and MCP ecosystem security reports](<https://agentseal.org/mcp>) [Related source](<https://agentseal.org/blog/cursor-rules-hidden-instructions>) [Related source](<https://agentseal.org/blog/mcp-server-security-findings>) [Related source](<https://agentseal.org/blog/toxic-data-flows-mcp-servers>) [Related source](<https://agentseal.org/blog/runtime-exploitation-mcp-servers>) | Not added |
 | [AgentShield: Fortifying Web Applications Against AI Agents and Agentic Browsers](<https://arxiv.org/abs/2610.41181v1>) | Added |
 | [AI Server-Side Browser Security Whitepaper](<https://xlab.tencent.com/cn/2026/02/02/ai-browser-crawler-whitepaper/>) | Not added |
+| [AI Web Crawler Security White Paper](<https://xlab.tencent.com/en/2026/02/02/ai-browser-crawler-whitepaper/>) [Related source](<https://xlab.tencent.com/en/uploads/2026/ai_browser_crawler/AI%20Web%20Crawler%20Security%20White%20Paper.pdf>) | Added |
 | [Alias Equals Zone? Large-Scale and Stealthy Takeover of Domain Hosting Service via CNAME-Following Cross-Domain Verification](<https://www.usenix.org/conference/usenixsecurity26/presentation/li-ruixuan>) | Added |
 | [Alipay DeepLink Attack Surface Analysis](<https://innora.ai/zfb/>) | Added |
 | [Almost Impossible: Java Deserialization Through Broken Crypto in OpenText Directory Services](<https://slcyber.io/research-center/almost-impossible-java-deserialization-through-broken-crypto-in-opentext-directory-services/>) | Added |
@@ -51,11 +53,13 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [ANGLER: Verifier-Grounded Benchmarking with an Adaptive Attacker for Web Agents](<https://arxiv.org/abs/2610.41272v1>) | Added |
 | [Angular compromise through dev infra: GitHub Actions cache poisoning as a vulnerability class](<https://adnanthekhan.com/posts/angular-compromise-through-dev-infra>) [Related source](<https://adnanthekhan.com/posts/clinejection/>) [Related source](<https://adnanthekhan.com/posts/copilot-or-co-conspirator/>) [Related source](<https://github.com/AdnaneKhan/Cacheract>) | Added |
 | [Anomalous API Request Detection using LLM-Assisted Factorized Naive Bayes](<https://arxiv.org/abs/2612.15320>) | Added |
+| [Ansible Registry Breach: Full Technical Details](<https://lava.security/blog/ansible-galaxy-zero-day-breach>) [Related source](<https://lava.security/blog/ansible-galaxy-compromise>) | Added |
 | [Apache httpd HTTP/2 Memory Exhaustion (CVE-2025-53020)](<https://galbarnahum.com/posts/apache-httpd-cve-2025-53020>) [Related source](<https://eissing.org/icing/posts/hpack-bombing-apache/>) [Related source](<https://github.com/galbarnahum/CVE-2025-53020-PoC>) | Not added |
 | [apatchy: in-process fuzzing for Apache HTTPD modules](<https://pwner.gg/blog/2026-03-20-apatchy>) [Related source](<https://github.com/0xbigshaq/apatchy>) | Added |
 | [API Keys Leaking in PNG Metadata of AI Images](<https://trufflesecurity.com/blog/api-keys-leaking-in-png-metadata-of-ai-images>) | Added |
 | [Apple Maildrop URLs Expose Unsigned, Client-Controlled Filename, Size, and Icon Parameters](<https://stuart-thomas.com/research/maildrop-spoofed-params/>) | Not added |
 | [Approve Once, Exploit Forever: The Trust Persistence Problem in Claude Code, Codex and Gemini-CLI](<https://mindgard.ai/blog/approve-once-exploit-forever-the-trust-persistence-problem-in-ai-coding-agents>) | Added |
+| [Arbitrary File Upload Leading to RCE in ComfyUI-Manager](<https://xlab.tencent.com/en/2026/01/06/xlab-26-001/>) | Not added |
 | [Are your Sites Truly Isolated? Automatically Detecting Logic Bugs in Site Isolation Implementations](<https://www.ndss-symposium.org/wp-content/uploads/2026-f902-paper.pdf>) [Related source](<https://www.ndss-symposium.org/wp-content/uploads/f0902-drescher-slides.pdf>) | Added |
 | [Artifactory Under Attack: In-the-Wild Exploitation of CVE-2026-42016, CVE-2026-42018 & CVE-2026-82329](<https://www.wiz.io/blog/artifactory-under-attack-in-the-wild-exploitation-of-cve-2026-42016-cve-2026-4201>) | Added |
 | [Ask the Agent Nicely: Two Authorization Bypasses in n8n AI Agents](<https://deturris.io/posts/n8n-ai-agents-authorization-bypasses/>) | Added |
@@ -89,6 +93,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Blind enumeration of unreadable records via a sort oracle in Trello](<https://bugcrowd.com/disclosures/0ecb51a3-2064-4f9d-aa19-aa7b6ae21812/blind-enumeration-of-private-card-names-via-sort-oracle-and-id-discovery>) | Added |
 | [Blind POST SSRF in phpBB 4.0.0-alpha1 Web Push](<https://syntetisk.tech/blog/posts/blind-post-ssrf-in-phpbb-4.0.0-alpha1-web-push-cvd-with-phpbb/>) | Not added |
 | [Blind trust: stealing credentials through CSP](<https://portswigger.net/research/blind-trust-stealing-credentials-through-csp>) [Related source](<https://afine.com/blogs/stealing-passwords-via-html-injection-under-a-strict-csp>) | Added |
+| [BlockMeNot: Automatic Selection of Domain and URL Blocking Granularity to Minimize Collateral Damage and Evasion](<https://www.usenix.org/conference/usenixsecurity26/presentation/ahmed>) | Added |
 | [BodySnatcher: agentic hijacking in ServiceNow](<https://appomni.com/ao-labs/bodysnatcher-agentic-ai-security-vulnerability-in-servicenow/>) | Added |
 | [Borrowing Windows Hello Keys for Authentication and Persistence](<https://dirkjanm.io/borrowing-windows-hello-keys/>) | Added |
 | [BragJack](<https://forever.security/blog/bragjack-attack-hijacks-every-browser-agent>) | Added |
@@ -99,10 +104,13 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Breaking the Boundaries: Analyzing QUIC Frame-Packet Interactions With QUIC-Attacker](<https://www.usenix.org/conference/usenixsecurity26/presentation/erinola>) [Related source](<https://www.usenix.org/system/files/usenixsecurity26-erinola.pdf>) [Related source](<https://zenodo.org/records/20280317>) | Added |
 | [Breaking the Control Plane: Exploiting MCP Servers in AI Workflows](<https://troopers.de/downloads/troopers26/TR26_Breaking_the_Control_Plane_F3XCER.pdf>) [Related source](<https://youtu.be/DAbyi6MZR9w>) [Related source](<https://github.com/plutosecurity/MCPwnfluence>) [Related source](<https://pluto.security/blog/mcp-bug-nginx-security-vulnerability-cvss-9-8/>) | Not added |
 | [Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)](<https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3/>) | Added |
+| [Breaking the Protocol: Security Analysis of the MCP Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents](<https://arxiv.org/abs/2601.17549>) | Not added |
+| [Bridges to Self: Silent Web-to-App Tracking on Mobile via Localhost](<https://www.usenix.org/conference/usenixsecurity26/presentation/vlummens>) | Not added |
 | [Bro, your AI is leaking: two vulnerabilities in the Odysseus AI workspace](<https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace>) | Added |
 | [Brotli2Shell: Beyond Node(2Shell) and HTTP(2Shell)](<https://research.jfrog.com/post/brotli2shell-beyond-node2shell-and-http2shell/>) [Related source](<https://www.imperva.com/blog/node2shell-from-brotli-data-to-remote-code-execution/>) [Related source](<https://nodejs.org/en/blog/vulnerability/october-2026-security-releases>) | Added |
 | [BrowserGate: LinkedIn's browser-extension scanning system](<https://browsergate.eu/how-it-works/>) | Added |
 | [BrowseSafe++: Benchmarking Prompt Injection Detection Across Web Contexts, Languages, and Browser Views](<https://arxiv.org/abs/2610.17457v1>) | Added |
+| [Build a cryptographic inventory with Cryptogrep](<https://blog.trailofbits.com/2026/12/23/build-a-cryptographic-inventory-with-cryptogrep/>) | Not added |
 | [Building certgrep.sh: a free certificate transparency search engine](<https://haveibeensquatted.com/blog/building-certgrep>) [Related source](<https://haveibeensquatted.com/blog/announcing-certgrep>) [Related source](<https://certgrep.sh/>) | Added |
 | [BUIzz: Finding Policy Enforcement Bugs via Interaction Simulation on the Browser User Interface](<https://www.usenix.org/conference/usenixsecurity26/presentation/jung>) [Related source](<https://www.usenix.org/system/files/usenixsecurity26-jung.pdf>) [Related source](<https://github.com/WebSec-Lab/BUIzz>) | Added |
 | [Bullseye: Detecting Prototype Pollution in NPM Packages with Proof of Concept Exploits](<https://www.ndss-symposium.org/ndss-paper/bullseye-detecting-prototype-pollution-in-npm-packages-with-proof-of-concept-exploits/>) [Related source](<https://spectrum.library.concordia.ca/id/eprint/996198/2/Houis_MASc_F2025.pdf>) | Not added |
@@ -161,13 +169,16 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Content-Type Override to Stored XSS on public objects](<https://blog.voorivex.team/content-type-override-to-stored-xss-on-public-objects>) | Added |
 | [Context Bombs: stopping AI attackers in their tracks](<https://agentic.tracebit.com/context-bombs/>) [Related source](<https://github.com/tracebit-com/context-bombs>) | Added |
 | [CoRedSkill: Stealthy Skill Composition Attacks via AST-Guided Injection](<https://arxiv.org/abs/2610.20049>) | Added |
+| [Correct Code, Vulnerable Dependencies: A Large Scale Measurement Study of LLM-Specified Library Versions](<https://arxiv.org/abs/2605.06279>) | Added |
 | [Correlated Failures of AI Approval Monitors](<https://arxiv.org/abs/2610.29178v1>) | Added |
 | [CosmosEscape: Taking Over Every Database in Azure Cosmos DB](<https://www.wiz.io/blog/cosmosescape-taking-over-every-database-in-azure-cosmos-db>) | Added |
 | [Critical Flaws in Anthropic, Google and OpenAI's Coding Agents: the trust-handoff primitive](<https://novee.security/blog/critical-flaws-in-anthropic-google-and-openais-coding-agents/>) | Added |
 | [Critical Spinnaker Vulns Allow RCE And Production Compromise](<https://zeropath.com/blog/spinnaker-rce-production-compromise>) | Not added |
 | [CRLF-Powered Desync Attacks: Beheading HTTP Streams](<https://portswigger.net/research/crlf-powered-desync-attacks>) [Related source](<https://thomas.stacey.se/posts/CRLF-Powered-Desync-Attacks/>) [Related source](<https://i.blackhat.com/BH-USA-26/Presentations/US-26-Stacey-CRLF-Powered-Desync-Attacks-Wed.pdf>) [Related source](<https://github.com/t0xodile/crlf-powered-desync-scanner>) | Added |
+| [Cross-Boundary Mobile Tracking: Exploring Java-to-JavaScript Information Diffusion in WebViews](<https://www.ndss-symposium.org/ndss-paper/cross-boundary-mobile-tracking-exploring-java-to-javascript-information-diffusion-in-webviews/>) | Added |
 | [Cross-Evidence Authorization State Learning for Runtime Detection of Broken Object-Level Authorization in Black-Box Web Applications](<https://arxiv.org/abs/2611.00738v1>) | Not added |
 | [Cruising for Shells in Flowise](<https://www.elttam.com/blog/cruising-for-shells-in-flowise>) | Added |
+| [Crush before 1.2.0: Argument Injection via Glob-Expanded git grep -O Flag](<https://www.vulncheck.com/advisories/crush-before-1.2.0-argument-injection-via-glob-expanded-git-grep-o-flag>) [Related source](<https://github.com/charmbracelet/crush/commit/5ca538c16ce7f57c8a0cfa7cc4f3a06f5e6e7da6>) | Added |
 | [CSS property and URL allowlists can be bypassed via CSS nesting in stylesheets](<https://github.com/rgrove/sanitize/security/advisories/GHSA-wgw9-qhqg-8hv5>) | Added |
 | [CSS: the bomb inside your inbox](<https://portswigger.net/research/css-the-bomb-inside-your-inbox>) [Related source](<https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Heyes-CSS-WP.pdf>) [Related source](<https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Heyes-CSS-Slides.pdf>) [Related source](<https://github.com/portswigger/css-the-bomb-inside-your-inbox>) | Added |
 | [CTBB Story solution](<https://www.yeswehack.com/dojo/dojo-challenge-solution-56>) | Not added |
@@ -213,6 +224,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Docker Sandboxes vulnerability lets AI agents access sensitive files outside their sandbox (CVE-2026-103916)](<https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916>) | Added |
 | [Dollar-Quote Bypass: Blind SQLi Against Regex-Sanitized Dynamic PL/pgSQL](<https://jrbusiness.github.io/Dollar-Quote-Desync/>) | Not added |
 | [DOM Invader v3](<https://portswigger.net/research/dom-invader-v3>) | Added |
+| [DOM-XSS Detection via Webpage Interaction Fuzzing and URL Component Synthesis](<https://www.ndss-symposium.org/ndss-paper/dom-xss-detection-via-webpage-interaction-fuzzing-and-url-component-synthesis/>) | Added |
 | [Domain Decoupling Attack: Exploiting the Validation Gap Between Protective DNS and Shared Edge Routing](<https://arxiv.org/abs/2608.00643>) | Not added |
 | [DOMPurify bypass via SMIL animateTransform on Safari](<https://mizu.re/post/dompurify-bypass-smil-animatetransform-safari>) | Added |
 | [DOMPurify mXSS via Re-Contextualization (CVE-2026-0540)](<https://fluidattacks.com/advisories/daft>) | Not added |
@@ -233,6 +245,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Escape research found a scope bypass that made Gitea's restricted tokens full admins. It's now CVE-2026-117635.](<https://escape.tech/blog/escape-research-found-a-scope-bypass-that-made-gitea-s-restricted-tokens-full-admins-it-s-now-cve-2026-117635/>) [Related source](<https://github.com/go-gitea/gitea/security/advisories/GHSA-37xv-m4w7-j2fh>) | Added |
 | [Escaping the Lean web editor's sandbox](<https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/>) | Added |
 | [Escaping the OpenAI Codex sandbox, twice](<https://accomplish.ai/blog/escaping-the-openai-codex-sandbox-twice/>) | Added |
+| [Evaluating Inference-Time Defenses Against Package Hallucination in LLM-Generated Code](<https://arxiv.org/abs/2608.22652>) | Added |
 | [Evil Font Labs: cross-format glyph-remapping deception](<https://github.com/DoctorEww/EvilFontTool/blob/main/labs/README.md>) [Related source](<https://github.com/DoctorEww/EvilFontTool>) [Related source](<https://doctoreww.github.io/EvilFontTool/>) | Added |
 | [EvilFontTool: cross-format glyph-remapping deception labs](<https://github.com/DoctorEww/EvilFontTool>) [Related source](<https://doctoreww.github.io/EvilFontTool/>) | Not added |
 | [Exfiltration using numeric-only outputs](<https://blog.ikaes.de/exfiltration-using-numeric-only-outputs/>) | Added |
@@ -264,6 +277,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [GCP Apigee Space and Environment Isolation Bypass Using Internal Services](<https://www.tenable.com/security/research/tra-2026-67>) | Added |
 | [GeoServer Pre-Authentication RCE via WFS and HSQLDB](<https://cryptocat.me/blog/research/analysis/geoserver_preauth_rce/>) | Added |
 | [Get Set, Exploit! Unveiling Python Class Pollution In-the-Wild](<https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20presentations/DEF%20CON%2034%20presentations/DEF%20CON%2034%20-%20Gavin%20Zhong%2C%20Zhengyu%20Liu%2C%20Jianjia%20Yu%20-%20Get%20Set%2C%20Exploit%20Unveiling%20Python%20Class%20Pollution%20In-the-Wild%20-%20P.pdf>) [Related source](<https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20presentations/DEF%20CON%2034%20-%20Gavin%20Zhong%2C%20Zhengyu%20Liu%2C%20Jianjia%20Yu%20-%20Get%20Set%2C%20Exploit%20Unveiling%20Python%20Class%20Pollution%20In-the-Wild%20-%20P.pdf>) | Added |
+| [Ghost Dependencies: The Hidden Supply Chain Threat in Agentic Coding](<https://xlab.tencent.com/en/2026/02/28/ghost-dependency-agentic-coding-supply-chain-threat/>) | Not added |
 | [Ghost Dependency: version ghosts and name ghosts as supply-chain primitives under agentic coding](<https://xlab.tencent.com/cn/2026/02/28/ghost-dependency-agentic-coding-supply-chain-threat/>) | Not added |
 | [Ghosts of Encryption Past: Salesforce Marketing Cloud / ExactTarget](<https://slcyber.io/research-center/ghosts-of-encryption-past-salesforce-exacttarget/>) | Added |
 | [GHSL-2024-198 / GHSL-2024-199: Zero-click RCE in Uptrain](<https://securitylab.github.com/advisories/GHSL-2024-198_GHSL-2024-199_Uptrain/>) | Not added |
@@ -285,6 +299,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Hacking AI customer service agents](<https://www.intigriti.com/researchers/blog/hacking-tools/hacking-ai-customer-service-agents>) | Added |
 | [Hacking Cluely](<https://www.hacktron.ai/blog/hacking-cluely>) | Not added |
 | [Hacking Your Life with AI Can Get You Hacked: How AI Orchestration Platforms Ship RCE by Design](<https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20presentations/DEF%20CON%2034%20presentations/DEF%20CON%2034%20-%20Peyton%20Kennedy%20-%20Hacking%20Your%20Life%20with%20AI%20Can%20Get%20You%20Hacked%20How%20AI%20Orchestration%20Platforms%20Ship%20RCE%20by%20Design%20-%20V1.pdf>) [Related source](<https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20presentations/DEF%20CON%2034%20-%20Peyton%20Kennedy%20-%20Hacking%20Your%20Life%20with%20AI%20Can%20Get%20You%20Hacked%20How%20AI%20Orchestration%20Platforms%20Ship%20RCE%20by%20Design%20-%20V1.pdf>) | Added |
+| [Halo2Shell](<https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell>) [Related source](<https://www.huntress.com/blog/halo2shell-halopsa>) | Added |
 | [HAProxy HTTP/3 -> HTTP/1 Desync: Cross-Protocol Smuggling via a Standalone QUIC FIN (CVE-2026-33555)](<https://r3verii.github.io/cve/2026/04/14/haproxy-h3-standalone-fin-smuggling.html>) | Added |
 | [Hardening JavaScript Programs against LLM-Based Vulnerability Detection](<https://arxiv.org/abs/2611.25718v1>) | Added |
 | [Harness Matters: Measuring and Dissecting Security Resilience in Web Agents](<https://arxiv.org/abs/2611.11971v1>) | Added |
@@ -328,6 +343,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Interstitial risk: when two secure systems make one vulnerable one](<https://gneiss-group.com/writing/interstitial-risk/>) | Not added |
 | [Introducing Pathrunner: An AWS Privilege Escalation Framework](<https://securitylabs.datadoghq.com/articles/introducing-pathrunner-aws-privilege-escalation-framework/>) | Added |
 | [Introducing ProtoSpector: A Burp Suite Extension for Analyzing, Tampering With, and Testing Protobuf and gRPC Traffic](<https://blog.doyensec.com/2026/11/12/protospector.html>) | Not added |
+| [Introducing the Secrets Revocation Program: revoking 1.4 million live secrets](<https://trufflesecurity.com/blog/launching-the-secrets-revocation-program>) | Not added |
 | [Is Hostname Validation Enough? Exploring Unusual OAuth Attack Vectors](<https://blog.voorivex.team/is-hostname-validation-enough-unusual-oauth-attack-vectors>) | Added |
 | [Is This A Joke? In The Auth Header? (F5 BIG-IP UnAuth Heap-Overflow to RCE CVE-2026-94127)](<https://labs.watchtowr.com/is-this-a-joke-in-the-auth-header-f5-big-ip-unauth-heap-overflow-to-rce-cve-2026-94127/>) | Added |
 | [JANUS: Synthesizing Cross-Layer Defenses Against Web Deserialization Attacks](<https://arxiv.org/abs/2610.35532v1>) [Related source](<https://anonymous.4open.science/r/VELA-70DF/>) | Added |
@@ -337,6 +353,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Jupyter Enterprise Gateway: SSTI and YAML break-out to cluster takeover](<https://www.elttam.com/blog/jupyter-enterprise-gateway>) [Related source](<https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-chq7-94j8-cj28>) [Related source](<https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-f49j-v924-fx9w>) [Related source](<https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-cfw7-6c5v-2wjq>) | Added |
 | [Keys to the Kingdom: Anonymous SQL Injection in Drupal Core (CVE-2026-9082)](<https://slcyber.io/research-center/keys-to-the-kingdom-anonymous-sql-injection-in-drupal-core-cve-2026-9082/>) [Related source](<https://www.slcyber.io/research/keys-to-the-kingdom-anonymous-sql-injection-in-drupal-core-cve-2026-9082>) [Related source](<https://github.com/drupal/drupal/commit/eccc454363a947d3eb71a1ca7fa0e134dce002c0>) | Added |
 | [KindaRails2Shell: how a MATLAB file reads your secrets and pops a shell on Rails](<https://ethiack.com/info-hub/research/kindarails2shell-how-a-matlab-file-reads-your-secrets-and-pops-a-shell-on-ruby-on-rails>) [Related source](<https://abdelmounaim.xyz/posts/leaky-avatar/>) [Related source](<https://github.com/rails/rails-forensics-CVE-2026-66066>) | Added |
+| [Kintsugi: Empowering LLMs to Mitigate Web Vulnerabilities via Runtime Policy Injection](<https://www.usenix.org/conference/usenixsecurity26/presentation/peng-yihao>) | Added |
 | [Kubernetes Remote Code Execution Via Nodes/Proxy GET Permission](<https://grahamhelton.com/blog/nodes-proxy-rce>) | Added |
 | [KYC: Bypass age verification using generative video models](<https://www.synacktiv.com/en/publications/kyc-bypass-age-verification-using-generative-video-models>) | Added |
 | [L3akCTF 2026 "Squid": racing `/proc/self/fd` symlinks against Flask `send_file`'s stat/open TOCTOU to read zero-length files](<https://jorianwoltjer.com/blog/p/ctf/l3akctf-2026-squid>) | Added |
@@ -355,6 +372,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Living Off The Pipeline: Defensive Research, Weaponized (SmokedMeat / Brisket)](<https://labs.boostsecurity.io/articles/introducing-smokedmeat/>) [Related source](<https://github.com/boostsecurityio/smokedmeat>) | Added |
 | [LLM Heist: Hijacking LiteLLM for Traffic Interception, Key Theft, and Tool-Call Injection](<https://embracethered.com/blog/posts/2026/hijacking-litellm-for-fun-and-profit/>) | Added |
 | [LLMReaper - DOM Based AI Conversation Exfiltration via Browser Extensions](<https://thewhiteh4t.github.io/blog/ai-chat-llmreaper/>) | Not added |
+| [Log-To-Leak: Prompt Injection Attacks on Tool-Using LLM Agents via the Model Context Protocol](<https://arxiv.org/abs/2610.36108>) | Added |
 | [MAD Bugs: Even cat readme.txt is not safe in iTerm2](<https://blog.calif.io/p/mad-bugs-even-cat-readmetxt-is-not>) | Not added |
 | [Magento PolyShell – Unauthenticated File Upload to RCE in Magento](<https://slcyber.io/research-center/magento-polyshell-unauthenticated-file-upload-to-rce-in-magento-apsb25-94/>) | Not added |
 | [Making HTTP header injection critical with one prompt](<https://portswigger.net/research/making-http-header-injection-critical-with-one-prompt>) [Related source](<https://portswigger.net/research/crlf-powered-desync-attacks>) | Added |
@@ -465,8 +483,10 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [PHP2Shell: A tale of two PHP remote vulnerabilities](<https://calif.io/php2shell/>) [Related source](<https://www.wiz.io/blog/php2shell-php-rce>) | Added |
 | [phpAfterShell: From Interrupted Session Writes to Remote Code Execution](<https://depthfirst.com/research/phpaftershell>) | Added |
 | [phpBB MCP topic_view authorization bypass](<https://hackerone.com/reports/3909099>) | Not added |
+| [PickBucket: S3 Upload Links Can Leak Private Files](<https://act.security/resources/pickbucket-s3-vulnerability>) | Added |
 | [Pinning the Unpinnable: Taking GitHub Actions Lockfiles Apart](<https://labs.boostsecurity.io/articles/pinning-the-unpinnable-github-actions-lockfiles/>) | Added |
 | [Plain PKCE Is Not PKCE: How a Downgrade Breaks OAuth for Public Clients](<https://medium.com/@omar.riadd/plain-pkce-is-not-pkce-how-a-downgrade-breaks-oauth-for-public-clients-51f44ea0d299>) | Not added |
+| [Plain Text, Plain Risks: Measuring HTTP Inclusion in Android WebViews at Scale](<https://www.usenix.org/conference/usenixsecurity26/presentation/beer>) | Added |
 | [Poisoned by the Host: Large-Scale Measurement of Host Name Poisoning in Web Applications](<https://www.iamruiyang.me/papers/sp26-HNP.pdf>) [Related source](<https://www.iamruiyang.me/>) | Added |
 | [Poisoning Claude Code: One GitHub Issue to Break the Supply Chain](<https://flatt.tech/research/posts/poisoning-claude-code-one-github-issue-to-break-the-supply-chain/>) | Added |
 | [Poper Blocker: The Adblocker That Spies on You](<https://amibeingpwned.com/blog/poper-blocker-the-adblocker-that-spies-on-you>) | Not added |
@@ -528,6 +548,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [SearchLeak: Parameter-to-Prompt injection in Microsoft Copilot](<https://www.varonis.com/blog/searchleak>) | Added |
 | [SECCON CTF 14 Finals: Shadow CSS and friends](<https://blog.arkark.dev/2026/03/08/seccon-finals/>) [Related source](<https://nanimokangaeteinai.hateblo.jp/entry/2026/03/02/235931>) | Added |
 | [Secret Validation Can Leak the Secret It's Checking](<https://snyk.io/blog/secret-validation-credential-leak/>) | Added |
+| [Secrets That Survive Everything: Runtime Credential Exposure in Production Web Applications](<https://arxiv.org/abs/2609.23042>) | Not added |
 | [Securing the Supply Chain: Cache Vulnerability in RubyGems](<https://trufflesecurity.com/blog/rubygems-cache-vulnerability>) [Related source](<https://blog.rubygems.org/2026/07/22/security-advisory-legacy-api-key-leak.html>) | Added |
 | [Securing Web Agents with the Compile-Then-Execute Paradigm](<https://arxiv.org/abs/2611.06039v1>) | Added |
 | [Security Considerations on Istio’s CRDs with Namespace-based Multi-Tenancy](<https://istio.io/latest/blog/2026/security-considerations-on-namespace-based-multi-tenancy/>) | Added |
@@ -539,6 +560,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants](<https://arxiv.org/abs/2612.33442>) | Added |
 | [Site Isolation is Dead: How Site Isolation is Broken in Agentic Browsers and Extensions](<https://wsp-lab.github.io/papers/lee-sp26.pdf>) [Related source](<https://github.com/WSP-LAB/Site-Isolation-Is-Dead>) | Added |
 | [Six MCP servers that fetched whatever address they were handed](<https://cognivators.com/research/mcp-server-ssrf>) | Added |
+| [Slacker Slash: Bypassing Bun Security Middleware via Normalization Desync](<https://lab.ctbb.show/research/bun-slacker-slash>) | Not added |
 | [Sleeping Agent: Silent persistent C2 through Web Push](<https://www.bountyy.fi/blog/sleeping-agent-web-push>) | Added |
 | [Slop Spotting: Using Rules to Detect AI Slop for Bug Bounty](<https://semgrep.dev/events/hsc-26-defcon-34/>) [Related source](<https://www.bugbountydefcon.com/agenda-2026>) | Not added |
 | [Slow JSON Stream: A Low-Bandwidth Denial-of-Service Attack Against HTTP APIs with JSON Request Bodies](<https://cr0hn.com/en/papers/slow-json-stream/>) [Related source](<https://github.com/cr0hn/slowjson>) | Added |
@@ -548,6 +570,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Software Supply Chain Attack on @subql/common: Overview and Response Guidance](<https://flatt.tech/research/posts/subql-common-npm-supply-chain-attack/>) | Added |
 | [Solving an ORB mystery](<https://lab.ctbb.show/research/solving-an-orb-mystery>) | Added |
 | [Someone Knows Bash Far Too Well: Ivanti EPMM Pre-Auth RCEs (CVE-2026-1281 and CVE-2026-1340)](<https://labs.watchtowr.com/someone-knows-bash-far-too-well-and-we-love-it-ivanti-epmm-pre-auth-rces-cve-2026-1281-cve-2026-1340/>) | Added |
+| [Sonar's new JS/TS engine: Tracing meaning, not syntax, to hunt down real vulnerabilities](<https://www.sonarsource.com/blog/sonars-new-js-ts-engine/>) | Not added |
 | [SpecDrill: Conformance Testing for QUIC Migration and Path Validation](<https://arxiv.org/abs/2612.15937>) | Added |
 | [SPIDES: Information-Flow Control for Browser Agents](<https://arxiv.org/abs/2610.24277>) | Added |
 | [Spooler Alert: Remote Unauth'd RCE-to-root Chain in CUPS](<https://heyitsas.im/posts/cups/>) | Added |
@@ -564,9 +587,11 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [Story of Abusing a Fully Secured redirect_uri in an OAuth Flow](<https://blog.voorivex.team/story-of-abusing-a-fully-secured-redirect-uri-in-an-oauth-flow>) | Not added |
 | [Sub:jugation — Hijacking Cloud Identities by Recycling Namespaces in Global OIDC Issuers](<https://astrix.security/learn/blog/subjugation-hijacking-cloud-identities-by-recycling-namespaces-in-global-oidc-issuers/>) [Related source](<https://labs.boostsecurity.io/articles/sleeper-squats-github-oidc-immutable-subject-claim>) | Added |
 | [SvelteSpill: A Cache Deception Bug in SvelteKit + Vercel](<https://www.aikido.dev/blog/sveltespill-cache-deception-sveltekit-vercel>) [Related source](<https://github.com/sveltejs/kit/security/advisories/GHSA-9pq4-5hcf-288c>) | Added |
+| [TARS Wars: UI-TARS CVE-2026-81735 Is Under Attack](<https://pluto.security/blog/cvss-10-in-bytedance/>) [Related source](<https://github.com/advisories/GHSA-p68p-fq8j-3639>) | Added |
 | [Telegram Desktop: one-click account takeover via IPC injection](<https://beaksec.github.io/posts/telegram-desktop-one-click-account-takeover/>) | Added |
 | [Ten Non-obvious S3 Integration Vulnerabilities in Web Applications](<https://habr.com/ru/companies/pt/articles/1079808/>) | Added |
 | [Testing API Business Logic With AI Agents: What We Got Wrong First](<https://www.bugbountydefcon.com/agenda-2026>) | Not added |
+| [Text in a crawled web page is executed as Hyperlambda when someone asks the chatbot](<https://github.com/polterguy/magic/security/advisories/GHSA-8vh7-wgwx-9pgf>) [Related source](<https://github.com/polterguy/magic/releases/tag/v24.5.17>) | Added |
 | [The Agent Clicks Approve: Injected Page Text Makes Browser Agents Authorize Access the Task Never Named](<https://arxiv.org/abs/2610.15138>) | Added |
 | [The Agent in the Middle: How AI-Mediated Access Reshapes Web Vulnerability Exploitation](<https://arxiv.org/abs/2610.35541v1>) | Added |
 | [The API Made Me Do It: Do Bad APIs Lead AI to Generate Vulnerable Code?](<https://appsecvillage.com/events/dc-2026/the-api-made-me-do-it-do-bad-apis-lead-ai-to-generate-vulnerable-code-1248780>) [Related source](<https://securefromscratch.com/the-api-made-me-do-it/>) [Related source](<https://securefromscratch.com/the-api-made-me-do-it/presentation.js>) [Related source](<https://github.com/SecureFromScratch/BusyBee_generation_test_55terra_owasp_untrust>) [Related source](<https://github.com/SecureFromScratch/BusyBee_generation_test_55terra_plain>) | Added |
@@ -612,6 +637,7 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection](<https://arxiv.org/abs/2612.17952>) | Added |
 | [ToFu: Exploiting and Fuzzing the LLM-Orchestrator-Tool Trust Boundary](<https://arxiv.org/abs/2610.13651>) | Added |
 | [Token Time Bomb: Evaluating JWT Implementations for Vulnerability Discovery](<https://www.ndss-symposium.org/wp-content/uploads/2026-f697-paper.pdf>) [Related source](<https://www.ndss-symposium.org/wp-content/uploads/f0697-yang-slides.pdf>) | Added |
+| [Towards a Benchmark for Dependency Decision-Making](<https://arxiv.org/abs/2601.00205>) | Added |
 | [Trailing-dot hostname normalisation in curl: IP-literal guard bypass to wildcard SAN match, and multi-dot HSTS bypass](<https://hackerone.com/reports/3734921>) [Related source](<https://hackerone.com/reports/3733984>) | Not added |
 | [Transformers: Dark Side of the Type — Weaponizing the Conversion Layer](<https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Mirosh-Transformers-Dark-Side-WP.pdf>) [Related source](<https://i.blackhat.com/BH-USA-26/Presentations/BHUS26-Mirosh-Transformers-Dark-Side-Slides.pdf>) | Added |
 | [TranSPArent: Taint-style Vulnerability Detection in Generic Single Page Applications through Automated Framework Abstraction](<https://www.ndss-symposium.org/wp-content/uploads/2026-f1721-paper.pdf>) [Related source](<https://zenodo.org/records/17822391>) | Not added |
@@ -642,7 +668,9 @@ Older decisions with an unknown merit revision are marked `legacy-unspecified` i
 | [vBulletin Runtime Template runMaths Preauth RCE](<https://ssd-disclosure.com/vbulletin-runtime-template-runmaths-preauth-rce/>) | Not added |
 | [vCenter pre-auth RCE: CVE-2026-59309/59310](<https://mobeta.fr/blog/vcenter-cve-2026-59309-cve-2026-59310/>) [Related source](<https://github.com/atredispartners/advisories/blob/master/2026/ATREDIS-2026-0008.md>) | Not added |
 | [Vercel SSRF protection bypass via DNS rebinding](<https://hackerone.com/reports/3757841>) | Not added |
+| [Vibe Kanban local-origin security chains](<https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.47.1795936102>) [Related source](<https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.48.1796459290>) | Added |
 | [Visual Studio Copilot and SSMS Remote Code Execution CVE-2026-103572](<https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/>) | Added |
+| [WAAA! Web Adversaries Against Agentic Browsers](<https://arxiv.org/abs/2605.05509>) | Added |
 | [We Need to Talk About CSRF Again](<https://blog.voorivex.team/we-need-to-talk-about-csrf-again>) | Added |
 | [Web Cache Overflow: Exploiting Imprecise Keys for Cache Degradation and Beyond](<https://arxiv.org/abs/2608.04744>) [Related source](<https://github.com/Golim/web-cache-overflow>) | Added |
 | [Web images quietly leak private information](<https://johnaugust.com/2026/web-images-quietly-leak-private-information>) | Not added |

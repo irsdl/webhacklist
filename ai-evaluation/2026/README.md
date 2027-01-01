@@ -725,3 +725,31 @@ bounded indexed search rather than a claim of complete X coverage.
 | [Escape research found a scope bypass that made Gitea's restricted tokens full admins. It's now CVE-2026-117635.](https://escape.tech/blog/escape-research-found-a-scope-bypass-that-made-gitea-s-restricted-tokens-full-admins-it-s-now-cve-2026-117635/) | Added |
 | [When investigating novel 0-days leads to the discovery of novel 0-days](https://blog.sicuranext.com/when-investigating-novel-0-days-leads-to-the-discovery-of-novel-0-days/) | Not added |
 | [World’s Largest Brands Infected With Malware Via Optimizely](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/) | Added |
+| [AI Web Crawler Security White Paper](https://xlab.tencent.com/en/2026/02/02/ai-browser-crawler-whitepaper/) | Added |
+| [WAAA! Web Adversaries Against Agentic Browsers](https://arxiv.org/abs/2605.05509) | Added |
+| [Log-To-Leak: Prompt Injection Attacks on Tool-Using LLM Agents via the Model Context Protocol](https://arxiv.org/abs/2610.36108) | Added |
+| [DOM-XSS Detection via Webpage Interaction Fuzzing and URL Component Synthesis](https://www.ndss-symposium.org/ndss-paper/dom-xss-detection-via-webpage-interaction-fuzzing-and-url-component-synthesis/) | Added |
+| [BlockMeNot: Automatic Selection of Domain and URL Blocking Granularity to Minimize Collateral Damage and Evasion](https://www.usenix.org/conference/usenixsecurity26/presentation/ahmed) | Added |
+| [Plain Text, Plain Risks: Measuring HTTP Inclusion in Android WebViews at Scale](https://www.usenix.org/conference/usenixsecurity26/presentation/beer) | Added |
+| [Cross-Boundary Mobile Tracking: Exploring Java-to-JavaScript Information Diffusion in WebViews](https://www.ndss-symposium.org/ndss-paper/cross-boundary-mobile-tracking-exploring-java-to-javascript-information-diffusion-in-webviews/) | Added |
+| [Kintsugi: Empowering LLMs to Mitigate Web Vulnerabilities via Runtime Policy Injection](https://www.usenix.org/conference/usenixsecurity26/presentation/peng-yihao) | Added |
+| [Towards a Benchmark for Dependency Decision-Making](https://arxiv.org/abs/2601.00205) | Added |
+| [Correct Code, Vulnerable Dependencies: A Large Scale Measurement Study of LLM-Specified Library Versions](https://arxiv.org/abs/2605.06279) | Added |
+| [Evaluating Inference-Time Defenses Against Package Hallucination in LLM-Generated Code](https://arxiv.org/abs/2608.22652) | Added |
+| [TARS Wars: UI-TARS CVE-2026-81735 Is Under Attack](https://pluto.security/blog/cvss-10-in-bytedance/) | Added |
+| [Halo2Shell](https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell) | Added |
+| [Ansible Registry Breach: Full Technical Details](https://lava.security/blog/ansible-galaxy-zero-day-breach) | Added |
+| [Text in a crawled web page is executed as Hyperlambda when someone asks the chatbot](https://github.com/polterguy/magic/security/advisories/GHSA-8vh7-wgwx-9pgf) | Added |
+| [Crush before 1.2.0: Argument Injection via Glob-Expanded git grep -O Flag](https://www.vulncheck.com/advisories/crush-before-1.2.0-argument-injection-via-glob-expanded-git-grep-o-flag) | Added |
+| [Vibe Kanban local-origin security chains](https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.47.1795936102) | Added |
+| [PickBucket: S3 Upload Links Can Leak Private Files](https://act.security/resources/pickbucket-s3-vulnerability) | Added |
+| [Achieving Interpretable DL-based Web Attack Detection through Malicious Payload Localization](https://www.ndss-symposium.org/ndss-paper/achieving-interpretable-dl-based-web-attack-detection-through-malicious-payload-localization/) | Added |
+| [Breaking the Protocol: Security Analysis of the MCP Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents](https://arxiv.org/abs/2601.17549) | Not added |
+| [Ghost Dependencies: The Hidden Supply Chain Threat in Agentic Coding](https://xlab.tencent.com/en/2026/02/28/ghost-dependency-agentic-coding-supply-chain-threat/) | Not added |
+| [Arbitrary File Upload Leading to RCE in ComfyUI-Manager](https://xlab.tencent.com/en/2026/01/06/xlab-26-001/) | Not added |
+| [Slacker Slash: Bypassing Bun Security Middleware via Normalization Desync](https://lab.ctbb.show/research/bun-slacker-slash) | Not added |
+| [Sonar's new JS/TS engine: Tracing meaning, not syntax, to hunt down real vulnerabilities](https://www.sonarsource.com/blog/sonars-new-js-ts-engine/) | Not added |
+| [Introducing the Secrets Revocation Program: revoking 1.4 million live secrets](https://trufflesecurity.com/blog/launching-the-secrets-revocation-program) | Not added |
+| [Build a cryptographic inventory with Cryptogrep](https://blog.trailofbits.com/2026/12/23/build-a-cryptographic-inventory-with-cryptogrep/) | Not added |
+| [Secrets That Survive Everything: Runtime Credential Exposure in Production Web Applications](https://arxiv.org/abs/2609.23042) | Not added |
+| [Bridges to Self: Silent Web-to-App Tracking on Mobile via Localhost](https://www.usenix.org/conference/usenixsecurity26/presentation/vlummens) | Not added |

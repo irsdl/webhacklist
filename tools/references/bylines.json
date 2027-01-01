@@ -421,6 +421,17 @@
       "confidence": "high",
       "reviewed_utc": "2026-08-11T17:18:41+00:00"
     },
+    "https://arxiv.org/abs/2601.00205": {
+      "authors": [
+        "Tanmay Singla",
+        "Berk Çakar",
+        "Paschal Amusuo",
+        "James C. Davis"
+      ],
+      "evidence": "The archived paper title block lists Tanmay Singla, Berk Çakar, Paschal Amusuo, and James C. Davis.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
     "https://arxiv.org/abs/2603.12277": {
       "authors": [
         "Charles Ye",
@@ -430,6 +441,29 @@
       "evidence": "Authors:Charles Ye, Jasmine Cui, Dylan Hadfield-Menell",
       "confidence": "high",
       "reviewed_utc": "2026-08-11T17:18:41+00:00"
+    },
+    "https://arxiv.org/abs/2605.05509": {
+      "authors": [
+        "Sohom Datta",
+        "Alex Nahapetyan",
+        "William Enck",
+        "Alexandros Kapravelos"
+      ],
+      "evidence": "The archived paper title block lists Sohom Datta, Alex Nahapetyan, William Enck, and Alexandros Kapravelos.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
+    "https://arxiv.org/abs/2605.06279": {
+      "authors": [
+        "Chengjie Wang",
+        "Jingzheng Wu",
+        "Xiang Ling",
+        "Tianyue Luo",
+        "Chen Zhao"
+      ],
+      "evidence": "The archived paper title block lists Chengjie Wang, Jingzheng Wu, Xiang Ling, Tianyue Luo, and Chen Zhao.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
     },
     "https://arxiv.org/abs/2605.22333": {
       "authors": [
@@ -453,6 +487,19 @@
       "evidence": "Authors: David Hofer, Edoardo Debenedetti, Florian Tramèr",
       "confidence": "high",
       "reviewed_utc": "2026-10-02T00:24:04+00:00"
+    },
+    "https://arxiv.org/abs/2608.22652": {
+      "authors": [
+        "Alberick Euraste Djire",
+        "Iyiola E. Olatunji",
+        "Melissa Tessa",
+        "Earl T. Barr",
+        "Jacques Klein",
+        "Tegawendé F. Bissyandé"
+      ],
+      "evidence": "The archived paper title block lists Alberick Euraste Djire, Iyiola E. Olatunji, Melissa Tessa, Earl T. Barr, Jacques Klein, and Tegawendé F. Bissyandé.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
     },
     "https://arxiv.org/abs/2610.09264": {
       "authors": [
@@ -505,6 +552,17 @@
       "evidence": "Ruozhao Yang, Minglang Li, Jiongchi Yu, Xinfeng Li, Xiaofei Xie",
       "confidence": "high",
       "reviewed_utc": "2026-10-29T12:19:39+00:00"
+    },
+    "https://arxiv.org/abs/2610.36108": {
+      "authors": [
+        "Yuepeng Hu",
+        "Chongyu Fan",
+        "Sirat Samyoun",
+        "Jian Du"
+      ],
+      "evidence": "The archived paper title block lists Yuepeng Hu, Chongyu Fan, Sirat Samyoun, and Jian Du.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
     },
     "https://arxiv.org/abs/2610.37474v1": {
       "authors": [
@@ -2428,6 +2486,18 @@
       "confidence": "",
       "reviewed_utc": "2026-10-03T00:53:35+00:00"
     },
+    "https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.47.1795936102": {
+      "authors": [],
+      "evidence": "The reviewed release record names the project and reporting researchers but does not state an individual article byline.",
+      "confidence": "",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
+    "https://github.com/BloopAI/vibe-kanban/releases/tag/v0.1.48.1796459290": {
+      "authors": [],
+      "evidence": "The reviewed release record does not state an individual article byline.",
+      "confidence": "",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
     "https://github.com/OpenSecurityResearch/clipcaptcha": {
       "authors": [
         "Gursev Singh Kalra"
@@ -2470,6 +2540,14 @@
       "evidence": "The reviewed advisory contains no supported individual byline.",
       "confidence": "",
       "reviewed_utc": "2026-10-02T18:06:17+00:00"
+    },
+    "https://github.com/polterguy/magic/security/advisories/GHSA-8vh7-wgwx-9pgf": {
+      "authors": [
+        "Daniel Criado Redondo"
+      ],
+      "evidence": "The archived advisory's credit section names Daniel Criado Redondo as the reporter and researcher for the issue.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
     },
     "https://github.com/rgrove/crass/security/advisories/GHSA-pq4g-8rxf-4g29": {
       "authors": [],
@@ -3639,6 +3717,24 @@
       "confidence": "medium",
       "reviewed_utc": "2026-10-02T02:39:53+00:00"
     },
+    "https://lava.security/blog/ansible-galaxy-compromise": {
+      "authors": [
+        "Shaul Rachmani",
+        "Michael Katchinskiy"
+      ],
+      "evidence": "The archived article byline names Shaul Rachmani and Michael Katchinskiy.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
+    "https://lava.security/blog/ansible-galaxy-zero-day-breach": {
+      "authors": [
+        "Shaul Rachmani",
+        "Michael Katchinskiy"
+      ],
+      "evidence": "The archived full technical report byline names Shaul Rachmani and Michael Katchinskiy.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
     "https://lcamtuf.coredump.cx/cross_site_cooking.txt": {
       "authors": [
         "Michal Zalewski"
@@ -4129,6 +4225,21 @@
       "confidence": "high",
       "reviewed_utc": "2026-08-11T17:18:41+00:00"
     },
+    "https://ndss-symposium.org/ndss-paper/achieving-interpretable-dl-based-web-attack-detection-through-malicious-payload-localization": {
+      "authors": [
+        "Peiyang Li",
+        "Fukun Mei",
+        "Ye Wang",
+        "Zhuotao Liu",
+        "Ke Xu",
+        "Chao Shen",
+        "Qian Wang",
+        "Qi Li"
+      ],
+      "evidence": "The archived NDSS paper title block lists Peiyang Li, Fukun Mei, Ye Wang, Zhuotao Liu, Ke Xu, Chao Shen, Qian Wang, and Qi Li.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
     "https://ndss-symposium.org/ndss-paper/auto-draft-206": {
       "authors": [
         "Feras Al Kassar",
@@ -4215,6 +4326,20 @@
       "confidence": "high",
       "reviewed_utc": "2026-08-11T17:18:41+00:00"
     },
+    "https://ndss-symposium.org/ndss-paper/cross-boundary-mobile-tracking-exploring-java-to-javascript-information-diffusion-in-webviews": {
+      "authors": [
+        "Sohom Datta",
+        "Michalis Diamantaris",
+        "Ahsan Zafar",
+        "Junhua Su",
+        "Anupam Das",
+        "Jason Polakis",
+        "Alexandros Kapravelos"
+      ],
+      "evidence": "The archived NDSS paper title block lists Sohom Datta, Michalis Diamantaris, Ahsan Zafar, Junhua Su, Anupam Das, Jason Polakis, and Alexandros Kapravelos.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
     "https://ndss-symposium.org/ndss-paper/cross-origin-web-attacks-via-http-2-server-push-and-signed-http-exchange": {
       "authors": [
         "Pinji Chen",
@@ -4259,6 +4384,19 @@
       "evidence": "Soheil Khodayari (CISPA Helmholtz Center for Information Security), Kai Glauber (Saarland University), Giancarlo Pellegrino",
       "confidence": "high",
       "reviewed_utc": "2026-08-11T17:18:41+00:00"
+    },
+    "https://ndss-symposium.org/ndss-paper/dom-xss-detection-via-webpage-interaction-fuzzing-and-url-component-synthesis": {
+      "authors": [
+        "Nuno Sabino",
+        "Darion Cassel",
+        "Rui Abreu",
+        "Pedro Adão",
+        "Lujo Bauer",
+        "Limin Jia"
+      ],
+      "evidence": "The archived paper title block lists Nuno Sabino, Darion Cassel, Rui Abreu, Pedro Adão, Lujo Bauer, and Limin Jia.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
     },
     "https://ndss-symposium.org/ndss-paper/evocrawl-exploring-web-application-code-and-state-using-evolutionary-search": {
       "authors": [
@@ -7490,6 +7628,29 @@
       "confidence": "high",
       "reviewed_utc": "2026-08-11T17:18:41+00:00"
     },
+    "https://usenix.org/conference/usenixsecurity26/presentation/ahmed": {
+      "authors": [
+        "Daud Ahmed",
+        "Srdjan Matic",
+        "Platon Kotzias",
+        "Emiliano Carlesi",
+        "Juan Caballero"
+      ],
+      "evidence": "The archived USENIX paper title block lists Daud Ahmed, Srdjan Matic, Platon Kotzias, Emiliano Carlesi, and Juan Caballero.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
+    "https://usenix.org/conference/usenixsecurity26/presentation/beer": {
+      "authors": [
+        "Philipp Beer",
+        "Sebastian Roth",
+        "Martina Lindorfer",
+        "Marco Squarcina"
+      ],
+      "evidence": "The archived USENIX paper title block lists Philipp Beer, Sebastian Roth, Martina Lindorfer, and Marco Squarcina.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
+    },
     "https://usenix.org/conference/usenixsecurity26/presentation/li-ruixuan": {
       "authors": [
         "Ruixuan Li",
@@ -7501,6 +7662,19 @@
       "evidence": "Ruixuan Li, *Tsinghua University;* Xingyu Zhao, *Zhejiang Gongshang University;* Yunyi Zhang and Baojun Liu, *Tsinghua University;* Jun Shao",
       "confidence": "high",
       "reviewed_utc": "2026-08-11T17:18:41+00:00"
+    },
+    "https://usenix.org/conference/usenixsecurity26/presentation/peng-yihao": {
+      "authors": [
+        "Yihao Peng",
+        "Zizhen Zhu",
+        "Jiatian Hu",
+        "Jiaxu Wang",
+        "Hai Wan",
+        "Xibin Zhao"
+      ],
+      "evidence": "The archived USENIX paper title block lists Yihao Peng, Zizhen Zhu, Jiatian Hu, Jiaxu Wang, Hai Wan, and Xibin Zhao.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
     },
     "https://usenix.org/conference/woot12/workshop-program/presentation/bhargavan": {
       "authors": [
@@ -7655,6 +7829,14 @@
       "evidence": "Seyed Ali Mirheidari University of Trento & Splunk Inc. Matteo Golinelli University of Trento Kaan Onarlioglu Akamai Technologies Engin Kirda",
       "confidence": "high",
       "reviewed_utc": "2026-08-11T17:18:41+00:00"
+    },
+    "https://vulncheck.com/advisories/crush-before-1.2.0-argument-injection-via-glob-expanded-git-grep-o-flag": {
+      "authors": [
+        "Zachariah Mithani"
+      ],
+      "evidence": "The archived advisory credits Zachariah Mithani of AploSec with the vulnerability research.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
     },
     "https://vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-key": {
       "authors": [],
@@ -7870,6 +8052,15 @@
       "evidence": "Abeer Alhuzali, Rigel Gjomemo, Birhanu Eshete, and V.N. Venkatakrishnan",
       "confidence": "high",
       "reviewed_utc": "2026-08-11T17:18:41+00:00"
+    },
+    "https://xlab.tencent.com/en/uploads/2026/ai_browser_crawler/AI%20Web%20Crawler%20Security%20White%20Paper.pdf": {
+      "authors": [
+        "Guancheng Li",
+        "Zheng Wang"
+      ],
+      "evidence": "The archived white paper title page names Guancheng Li and Zheng Wang of Tencent Xuanwu Lab.",
+      "confidence": "high",
+      "reviewed_utc": "2027-01-01T09:36:03+00:00"
     },
     "https://xs-sniper.com/blog/2007/09/24/stealing-pictures-with-picasa": {
       "authors": [

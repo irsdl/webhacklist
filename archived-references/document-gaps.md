@@ -42,7 +42,7 @@ Hand a file to the tool with `refs.py acquire --only <url>` after dropping it in
 or fix the route and re-run.
 
 
-710 reference(s) unresolved. 441 of them already have their raw bytes stored.
+699 reference(s) unresolved. 444 of them already have their raw bytes stored.
 
 ## http://blog.detectify.com/post/100600514143/hostile-subdomain-takeover-using-heroku-github-desk
 
@@ -468,6 +468,22 @@ or fix the route and re-run.
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2007.md:51`
 
+## https://anonymous.4open.science/r/ProvDOM-2233
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:548`
+
+## https://anonymous.4open.science/r/mcp-security-artifact-1512/
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:552`
+
 ## https://blog.assetnote.io/2021/01/13/blind-ssrf-chains/
 
 - Outcome: `?`
@@ -636,6 +652,14 @@ or fix the route and re-run.
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2020.md:12`
 
+## https://github.com/NVIDIA/NOCA
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:567`
+
 ## https://github.com/SAML-Toolkits/ruby-saml/security/advisories/GHSA-jw9c-mfg7-9rx2
 
 - Outcome: `?` (no bytes stored)
@@ -643,6 +667,14 @@ or fix the route and re-run.
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2024.md:74`
+
+## https://github.com/UHH-ISS/UPPIT-SSO
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:547`
 
 ## https://github.com/advisories/GHSA-c95f-27gx-6vq9?ref=labs.watchtowr.com
 
@@ -668,6 +700,22 @@ or fix the route and re-run.
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2024.md:79`
 
+## https://github.com/awslabs/mcp/security/advisories/GHSA-4h8f-6284-fpxp
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:558`
+
+## https://github.com/cpdonline/cpd-online-agents
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:577`
+
 ## https://github.com/craftcms/cms/security/advisories/GHSA-2p6p-9rc9-62j9
 
 - Outcome: `?` (no bytes stored)
@@ -692,6 +740,14 @@ or fix the route and re-run.
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2024.md:158`
 
+## https://github.com/hackvertor/frag
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:565`
+
 ## https://github.com/haskell/security-advisories/blob/0ca84023348231a44fac0ee943cca5437ef711a5/advisories/hackage/process/HSEC-2024-0003.md
 
 - Outcome: `?` (no bytes stored)
@@ -700,6 +756,14 @@ or fix the route and re-run.
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2024.md:99`
 
+## https://github.com/leanprover-community/lean4web/pull/164
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:569`
+
 ## https://github.com/mozilla/pdf.js/pull/18015#issuecomment-2124596367
 
 - Outcome: `?` (no bytes stored)
@@ -707,6 +771,14 @@ or fix the route and re-run.
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2024.md:11`
+
+## https://github.com/mrc-lakera/eggshell
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:544`
 
 ## https://github.com/netty/netty/pull/3748
 
@@ -723,6 +795,22 @@ or fix the route and re-run.
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2021.md:6`
+
+## https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-fhqp-jwrr-q4p5
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:564`
+
+## https://github.com/odysseus-dev/odysseus/security/advisories/GHSA-hgm4-3pg8-wf52
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:564`
 
 ## https://github.com/owasp-modsecurity/ModSecurity/issues/2514
 
@@ -779,6 +867,14 @@ or fix the route and re-run.
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2024.md:106`
+
+## https://github.com/trailofbits/meteorjson
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:553`
 
 ## https://github.com/uBlockOrigin/uBlock-issues/issues/1794
 
@@ -875,6 +971,14 @@ or fix the route and re-run.
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2014.md:38`
+
+## https://msrc.microsoft.com/update-guide/vulnerability/ADV260002
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:559`
 
 ## https://mthbernardes.github.io/rce/2018/03/14/abusing-h2-database-alias.html
 
@@ -1051,6 +1155,14 @@ or fix the route and re-run.
 - Reason: not yet acquired
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2020.md:43`
+
+## https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/
+
+- Outcome: `?` (no bytes stored)
+- Kind: unknown
+- Reason: not yet acquired
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:562`
 
 ## https://sec-consult.com/vulnerability-lab/advisory/multiple-critical-vulnerabilities-in-apache-struts2/
 
@@ -2954,7 +3066,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: faulty capture: both code listings are absent - the file ends on "Exploit code (prints out the flag after a couple minutes):" with nothing after it, and refers to a server.js that was never published; the stored source shows both were GitHub gist embeds that the capture route dropped, and a superscript exponent was also lost (reported 2026-08-15)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2019.md:24`, `2026-ai.md:142`
+- Cited at: `2019.md:24`, `2026-ai.md:151`
 
 ## https://blog.voorivex.team/cloudflare-image-proxy-as-a-cspt-gadget-a-cross-origin-cspt-exploit
 
@@ -2970,7 +3082,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: faulty capture: the opening paragraphs are missing, so the body starts mid-argument on a back-reference with no antecedent ("That is why a small postMessage challenge on Twitter caught my eye ... the exact confusion I had been abusing in the wild"); re-acquire (reported 2026-08-15)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:92`
+- Cited at: `2026-ai.md:101`
 
 ## https://blog.wired.com/27bstroke6/2008/05/man-allegedly-b.html
 
@@ -3146,7 +3258,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: faulty capture: seven fenced code blocks are published empty, including the newline-sled payload and the Kubernetes Job example - the known HTML-comment-wrapped-listing class sanitise.py and extract_html.py were fixed for; re-extract offline with acquire --force (reported 2026-08-15)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:157`
+- Cited at: `2026-ai.md:166`
 
 ## https://fabianmonrose.github.io/papers/morton18.pdf
 
@@ -3266,7 +3378,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: faulty capture: the report's comment thread - which is the document for a disclosed HackerOne report - came through as empty entries (a reporter link followed by a lone "."), leaving about 700 characters of technique; recapture (reported 2026-08-15)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:158`
+- Cited at: `2026-ai.md:167`
 
 ## https://hackerone.com/reports/3688064
 
@@ -3274,7 +3386,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: faulty capture: the full public HackerOne report body is unavailable; preserve its separately cited Node.js fix and regression test, and recover the report body when accessible (reported 2026-09-13)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:314`
+- Cited at: `2026-ai.md:323`
 
 ## https://hal.inria.fr/hal-01652021
 
@@ -3290,7 +3402,7 @@ or fix the route and re-run.
 - Kind: whitepaper
 - Reason: faulty capture: ti/tt ligatures render as wrong characters inside words ("virtualiza?on", "Founda9ons", "Ques%ons", "AXack", "AcLons"). Poppler was tried on 2026-08-15 and reproduced the SAME forms, so the fault is the source PDF's own ToUnicode table rather than our extraction; a re-render cannot fix it and rewriting quoted source text is not allowed - needs the publisher's corrected PDF or OCR (reported 2026-08-15)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:257`
+- Cited at: `2026-ai.md:266`
 
 ## https://i.blackhat.com/USA-20/Wednesday/us-20-Klein-HTTP-Request-Smuggling-In-2020-New-Variants-New-Defenses-And-New-Challenges.pdf
 
@@ -3506,7 +3618,7 @@ or fix the route and re-run.
 - Kind: whitepaper
 - Reason: faulty capture: only 46 of the deck's 110 pages are present (the stored PDF declares /Count 110; the document ends mid-talk at "## Page 46", before the payoff its own agenda promises). Poppler was tried on 2026-08-15 and returned NO text at all - the PDF is image-only, so pdf-text and acquire --force cannot help; needs pdf-pages and a reader, or OCR (reported 2026-08-15)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:264`
+- Cited at: `2026-ai.md:273`
 
 ## https://media.defcon.org/DEF%20CON%2034/DEF%20CON%2034%20presentations/DEF%20CON%2034%20-%20Ji%27an%20Zhou%2C%20Lei%20Lu%20-%20One%20Chain%20to%20Own%20Them%20All%20-%20Breaking%20AI%20Infrastructures%20-%20azraelxuemo%20v3.pdf
 
@@ -3514,7 +3626,7 @@ or fix the route and re-run.
 - Kind: whitepaper
 - Reason: faulty capture: the 143-slide deck yielded only title text - 148 of 351 non-blank lines are a bare page number and slide headings stand with nothing under them, because the substance is in screenshots the text layer does not carry; needs pdf-pages and a reader, or OCR (reported 2026-08-15)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:254`
+- Cited at: `2026-ai.md:263`
 
 ## https://medium.com/@renwa/client-side-path-traversal-cspt-bug-bounty-reports-and-techniques-8ee6cd2e7ca1
 
@@ -3562,7 +3674,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: faulty capture: the HTML listing the argument depends on published EMPTY (lines 138-140 are a blank html fence) with a second empty promise at line 146, and none of the three figures the prose calls for were preserved; re-acquire the article (reported 2026-08-15)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2022.md:53`, `2026-ai.md:79`
+- Cited at: `2022.md:53`, `2026-ai.md:88`
 
 ## https://pastebin.com/f7ac1cced
 
@@ -3762,7 +3874,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: faulty capture: fifteen explanatory SVG figures were refused by the current image-preservation route; preserve figures through an approved inert conversion and regenerate the PDF (reported 2026-09-18)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:142`, `2026-ai.md:447`
+- Cited at: `2026-ai.md:151`, `2026-ai.md:456`
 
 ## https://teamusec.de/publications/conf-ccs-fahlhmsbf12/
 
@@ -3778,7 +3890,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: faulty capture: the capture is the pre-talk teaser and Black Hat abstract, not the write-up - 1,902 characters with no case studies, payloads or code; a live re-fetch on 2026-08-15 returned byte-identical bytes (raw_sha256 unchanged), so the author has not published the write-up at this URL - watch the post, and meanwhile the research is archived from the PortSwigger article and the Black Hat slides cited alongside it (reported 2026-08-15)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:46`
+- Cited at: `2026-ai.md:55`
 
 ## https://tinyurl.com/5w6koqj
 
@@ -4682,7 +4794,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: faulty capture: extraction truncated several code examples containing comment-like delimiters; recover a faithful inert source capture and regenerate Markdown/PDF (reported 2026-09-18)
 - What would fix it: The recorded fault names its own remedy - follow it, then `refs.py acquire --faulty-captures` (or `wayback --faulty-captures`) and clear `content_gap`.
-- Cited at: `2026-ai.md:38`
+- Cited at: `2026-ai.md:47`
 
 ## https://www.yeswehack.com/learn-bug-bounty/server-side-template-injection-exploitation
 
@@ -4786,7 +4898,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 403 on acquisition
 - What would fix it: The fetch was refused. Try the browser ladder, or a capture.
-- Cited at: `2026-ai.md:373`
+- Cited at: `2026-ai.md:382`
 
 ## http://www.adambarth.com/papers/2008/barth-jackson-mitchell-b.pdf
 
@@ -4810,7 +4922,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:535`
+- Cited at: `2026-ai.md:544`
 
 ## https://arxiv.org/abs/2612.22537
 
@@ -4818,15 +4930,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:552`
-
-## https://arxiv.org/abs/2612.40277
-
-- Outcome: `failed` (no bytes stored)
-- Kind: article
-- Reason: http 0 on acquisition
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:571`
+- Cited at: `2026-ai.md:561`
 
 ## https://auth0.com/blog/2015/03/31/critical-vulnerabilities-in-json-web-token-libraries/
 
@@ -4840,9 +4944,9 @@ or fix the route and re-run.
 
 - Outcome: `failed` (no bytes stored)
 - Kind: article
-- Reason: http 403 on acquisition
-- What would fix it: The fetch was refused. Try the browser ladder, or a capture.
-- Cited at: `2026-ai.md:337`
+- Reason: http 0 on acquisition
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:346`
 
 ## https://blog.flatt.tech/entry/kindarails2shell_rails
 
@@ -4850,7 +4954,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:149`
+- Cited at: `2026-ai.md:158`
 
 ## https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
 
@@ -4858,7 +4962,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:551`
+- Cited at: `2026-ai.md:560`
 
 ## https://blog.raphael.karger.is/articles/2026-08/bh-2026
 
@@ -4866,15 +4970,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:285`
-
-## https://blog.rubygems.org/2026/07/22/security-advisory-legacy-api-key-leak.html
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: http 0 on acquisition
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:342`
+- Cited at: `2026-ai.md:294`
 
 ## https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/
 
@@ -4882,7 +4978,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:544`
+- Cited at: `2026-ai.md:553`
 
 ## https://blogs.akamai.com/2020/08/black-hat-presentation---web-cache-entanglement.html
 
@@ -4898,7 +4994,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:557`
+- Cited at: `2026-ai.md:566`
 
 ## https://demo.ripstech.com/projects/shopware_5.3.3
 
@@ -4914,7 +5010,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:545`
+- Cited at: `2026-ai.md:554`
 
 ## https://engage.checkpoint.com/cpr-multi-agent-security-research/items/white-paper--zero-trust-is-not-enough-for-ai-security
 
@@ -4922,7 +5018,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:553`
+- Cited at: `2026-ai.md:562`
 
 ## https://github.blog/changelog/2026-04-23-immutable-subject-claims-for-github-actions-oidc-tokens/
 
@@ -4930,7 +5026,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:192`
+- Cited at: `2026-ai.md:201`
 
 ## https://github.blog/security/securing-the-git-push-pipeline-responding-to-a-critical-remote-code-execution-vulnerability/
 
@@ -4938,7 +5034,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:304`
+- Cited at: `2026-ai.md:313`
 
 ## https://github.com/0xacb/recollapse/blob/main/slides/bsideslisbon_2022_till_recollapse.pdf
 
@@ -4962,7 +5058,7 @@ or fix the route and re-run.
 - Kind: code
 - Reason: raw.githubusercontent.com answered http 0 for docs/BLOGPOST.md
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:356`
+- Cited at: `2026-ai.md:365`
 
 ## https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/RESEARCH-LOG.md
 
@@ -4970,47 +5066,23 @@ or fix the route and re-run.
 - Kind: code
 - Reason: raw.githubusercontent.com answered http 404 for docs/RESEARCH-LOG.md
 - What would fix it: The fetch was refused. Try the browser ladder, or a capture.
-- Cited at: `2026-ai.md:356`
+- Cited at: `2026-ai.md:365`
 
-## https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/ROP%20for%20the%20Web.pdf
-
-- Outcome: `failed` (no bytes stored)
-- Kind: whitepaper
-- Reason: http 0 fetching the whitepaper
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:356`
-
-## https://github.com/FirebirdSQL/firebird/security/advisories/GHSA-mfpr-9886-xjhg
+## https://github.com/MSPNightmare/CVEs/tree/main/0-Days/Halo/Halo2Shell
 
 - Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:326`
+- Kind: unknown
+- Reason: repository: the GitHub API answered http 0
+- What would fix it: The clone failed. Check the URL is a repository rather than a GitHub page.
+- Cited at: `2026-ai.md:598`
 
-## https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-3hjv-c53m-58jj
+## https://github.com/XuanwuLab/SEChrome
 
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:151`
-
-## https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-5w3r-f6gm-c25w
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:151`
-
-## https://github.com/FlowiseAI/Flowise/security/advisories/GHSA-cvrr-qhgw-2mm6
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:151`
+- Outcome: `failed`
+- Kind: unknown
+- Reason: repository: the GitHub API answered http 0
+- What would fix it: The clone failed. Check the URL is a repository rather than a GitHub page.
+- Cited at: `2026-ai.md:586`
 
 ## https://github.com/advisories/GHSA-c65p-x677-fgj6
 
@@ -5018,7 +5090,15 @@ or fix the route and re-run.
 - Kind: advisory
 - Reason: the advisory API has no published record for GHSA-c65p-x677-fgj6
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:252`
+- Cited at: `2026-ai.md:261`
+
+## https://github.com/advisories/GHSA-p68p-fq8j-3639
+
+- Outcome: `failed` (no bytes stored)
+- Kind: unknown
+- Reason: the advisory API has no published record for GHSA-p68p-fq8j-3639
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:597`
 
 ## https://github.com/advisories/GHSA-rm76-4mrf-v9r8
 
@@ -5026,7 +5106,7 @@ or fix the route and re-run.
 - Kind: advisory
 - Reason: the advisory API has no published record for GHSA-rm76-4mrf-v9r8
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:252`
+- Cited at: `2026-ai.md:261`
 
 ## https://github.com/advisories/GHSA-wpqr-jcpx-745r
 
@@ -5034,31 +5114,15 @@ or fix the route and re-run.
 - Kind: advisory
 - Reason: the advisory API has no published record for GHSA-wpqr-jcpx-745r
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:310`
+- Cited at: `2026-ai.md:319`
 
-## https://github.com/argoproj/argo-helm/security/advisories/GHSA-47m3-95c7-g2g8
+## https://github.com/charmbracelet/crush/commit/5ca538c16ce7f57c8a0cfa7cc4f3a06f5e6e7da6
 
 - Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
+- Kind: unknown
+- Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:286`
-
-## https://github.com/califio/publications/tree/main/MADBugs/squidbleed
-
-- Outcome: `failed` (no bytes stored)
-- Kind: code
-- Reason: repository: the GitHub API answered http 0
-- What would fix it: The clone failed. Check the URL is a repository rather than a GitHub page.
-- Cited at: `2026-ai.md:131`
-
-## https://github.com/coreruleset/coreruleset/security/advisories/GHSA-36fv-25j3-r2c5
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:333`
+- Cited at: `2026-ai.md:601`
 
 ## https://github.com/cr0hn/slowjson
 
@@ -5066,7 +5130,7 @@ or fix the route and re-run.
 - Kind: repo
 - Reason: repository: the GitHub API answered http 0
 - What would fix it: The clone failed. Check the URL is a repository rather than a GitHub page.
-- Cited at: `2026-ai.md:37`
+- Cited at: `2026-ai.md:46`
 
 ## https://github.com/elttam/publications/blob/master/slides/Primitives%20for%20Security%20Audits%20-%20Lessons%20from%20Jakarta%20Mail%20-%20For%20Dist.pdf
 
@@ -5076,38 +5140,6 @@ or fix the route and re-run.
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2025.md:115`
 
-## https://github.com/envoyproxy/envoy/security/advisories/GHSA-22m2-hvr2-xqc8
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:47`
-
-## https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:315`
-
-## https://github.com/google/security-research/security/advisories/GHSA-mp56-7vrw-qxvf
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:248`
-
-## https://github.com/hackvertor/response-header-injection
-
-- Outcome: `failed` (no bytes stored)
-- Kind: repo
-- Reason: repository: the GitHub API answered http 0
-- What would fix it: The clone failed. Check the URL is a repository rather than a GitHub page.
-- Cited at: `2026-ai.md:556`
-
 ## https://github.com/irsdl/IIS-ShortName-Scanner/blob/master/presentation/Steelcon-2023-Beyond_Microsoft_IIS_Short_File_Name_Disclosure.pdf
 
 - Outcome: `failed` (no bytes stored)
@@ -5116,53 +5148,13 @@ or fix the route and re-run.
 - What would fix it: The host errored. Retry later, or use a capture.
 - Cited at: `2023.md:56`
 
-## https://github.com/jgru/prompt-injection-through-forensic-evidence/
-
-- Outcome: `failed` (no bytes stored)
-- Kind: repo
-- Reason: repository: the GitHub API answered http 0
-- What would fix it: The clone failed. Check the URL is a repository rather than a GitHub page.
-- Cited at: `2026-ai.md:400`
-
-## https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-cfw7-6c5v-2wjq
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:340`
-
-## https://github.com/jupyter-server/enterprise_gateway/security/advisories/GHSA-chq7-94j8-cj28
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:340`
-
 ## https://github.com/microsoft/vscode/issues/319593
 
 - Outcome: `failed` (no bytes stored)
 - Kind: article
 - Reason: the GitHub API answered http 0
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:88`
-
-## https://github.com/php/php-src/security/advisories/GHSA-8xr5-qppj-gvwj
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:326`
-
-## https://github.com/php/php-src/security/advisories/GHSA-w476-322c-wpvm
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:326`
+- Cited at: `2026-ai.md:97`
 
 ## https://github.com/pixee/compaction-laundering
 
@@ -5170,39 +5162,7 @@ or fix the route and re-run.
 - Kind: repo
 - Reason: repository: the GitHub API answered http 0
 - What would fix it: The clone failed. Check the URL is a repository rather than a GitHub page.
-- Cited at: `2026-ai.md:403`
-
-## https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-2pr8-phx7-x9h3
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:323`
-
-## https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-685m-2w69-288q
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:323`
-
-## https://github.com/protobufjs/protobuf.js/security/advisories/GHSA-fx83-v9x8-x52w
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:323`
-
-## https://github.com/rails/rails/security/advisories/GHSA-xr9x-r78c-5hrm
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:149`
+- Cited at: `2026-ai.md:412`
 
 ## https://github.com/rubygems/rubygems.org/security/advisories/GHSA-9j48-x3c3-mrp2
 
@@ -5210,31 +5170,7 @@ or fix the route and re-run.
 - Kind: advisory
 - Reason: the GitHub API answered http 0
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:342`
-
-## https://github.com/sveltejs/kit/security/advisories/GHSA-9pq4-5hcf-288c
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:375`
-
-## https://github.com/sveltejs/kit/security/advisories/GHSA-j62c-4x62-9r35
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:153`
-
-## https://github.com/vllm-project/vllm/security/advisories/GHSA-8jr5-v98p-w75m
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:252`
+- Cited at: `2026-ai.md:351`
 
 ## https://github.com/wakujs/waku/discussions/1823
 
@@ -5244,21 +5180,13 @@ or fix the route and re-run.
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2025.md:74`
 
-## https://github.com/withastro/astro/security/advisories/GHSA-qq67-mvv5-fw3g
-
-- Outcome: `failed` (no bytes stored)
-- Kind: advisory
-- Reason: the GitHub API answered http 0
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:366`
-
 ## https://guard.io/labs/partyline---the-card-skimming-crew-behind-papercut-on-300-payment-pages
 
 - Outcome: `failed` (no bytes stored)
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:569`
+- Cited at: `2026-ai.md:578`
 
 ## https://habr.com/ru/articles/1122940/
 
@@ -5266,7 +5194,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:565`
+- Cited at: `2026-ai.md:574`
 
 ## https://i.blackhat.com/BH-EU-26/Presentations%20and%20Whitepapers/BHEU26-Zveare-God-Mode-at-the-Border-Slides-REV02.pdf
 
@@ -5274,7 +5202,7 @@ or fix the route and re-run.
 - Kind: whitepaper
 - Reason: http 0 fetching the whitepaper
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:545`
+- Cited at: `2026-ai.md:554`
 
 ## https://labs.trace37.com/blog/dompurify-evolutionary-fuzzer-part1/
 
@@ -5282,15 +5210,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:372`
-
-## https://nastystereo.com/security/cross-site-post-without-content-type.html
-
-- Outcome: `failed` (no bytes stored)
-- Kind: article
-- Reason: http 0 on acquisition
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:91`
+- Cited at: `2026-ai.md:381`
 
 ## https://noahblog-360-cn.translate.goog/xalan-j-integer-truncation-reproduce-cve-2022-34169/?_x_tr_sch=http&_x_tr_sl=auto&_x_tr_tl=en&_x_tr_hl=de&_x_tr_pto=wapp
 
@@ -5306,7 +5226,15 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:554`
+- Cited at: `2026-ai.md:563`
+
+## https://pluto.security/blog/cvss-10-in-bytedance/
+
+- Outcome: `failed`
+- Kind: unknown
+- Reason: http 0 fetching the whitepaper
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:597`
 
 ## https://portswigger.net/research/response-header-injection
 
@@ -5314,15 +5242,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:556`
-
-## https://pretalx.com/bsidesluxembourg-2026/talk/WDFHHV/
-
-- Outcome: `failed` (no bytes stored)
-- Kind: article
-- Reason: http 0 on acquisition
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:327`
+- Cited at: `2026-ai.md:565`
 
 ## https://ptswarm.com/blog/attack-arithmetic-how-an-integer-overflow-in-postgresql-libpq-leads-to-denial-of-service/
 
@@ -5330,7 +5250,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:326`
+- Cited at: `2026-ai.md:335`
 
 ## https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/
 
@@ -5338,15 +5258,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:529`
-
-## https://site.guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands
-
-- Outcome: `failed` (no bytes stored)
-- Kind: article
-- Reason: http 0 on acquisition
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:550`
+- Cited at: `2026-ai.md:538`
 
 ## https://snyk.io/blog/secret-validation-credential-leak/
 
@@ -5354,7 +5266,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:536`
+- Cited at: `2026-ai.md:545`
 
 ## https://speakerdeck.com/masatokinugawa/shibuya-dot-xss-techtalk-number-13?slide=41
 
@@ -5362,7 +5274,7 @@ or fix the route and re-run.
 - Kind: slides
 - Reason: http 0 fetching the slides
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:350`
+- Cited at: `2026-ai.md:359`
 
 ## https://sqli.blog-demo.flatt.training/
 
@@ -5386,7 +5298,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:546`
+- Cited at: `2026-ai.md:555`
 
 ## https://turtlesec.io/blog/posts/crlf-powered-desync-attacks/
 
@@ -5394,7 +5306,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:46`
+- Cited at: `2026-ai.md:55`
 
 ## https://unit42.paloaltonetworks.com/passwordless-authentication/
 
@@ -5402,7 +5314,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:306`
+- Cited at: `2026-ai.md:315`
 
 ## https://www.ambionics.io/blog/iconv-cve-2024-2961-p1
 
@@ -5442,7 +5354,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:306`
+- Cited at: `2026-ai.md:315`
 
 ## https://www.cyera.com/research/0work-sandbox-to-host-escape-chain-in-claude-cowork
 
@@ -5450,7 +5362,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:562`
+- Cited at: `2026-ai.md:571`
 
 ## https://www.doyensec.com/resources/BSides-Luxembourg-2026-CFITSIO-EFS.pdf
 
@@ -5458,7 +5370,7 @@ or fix the route and re-run.
 - Kind: whitepaper
 - Reason: http 0 fetching the whitepaper
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:327`
+- Cited at: `2026-ai.md:336`
 
 ## https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134
 
@@ -5466,15 +5378,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:549`
-
-## https://www.elttam.com/blog/golang-codereview
-
-- Outcome: `failed` (no bytes stored)
-- Kind: article
-- Reason: http 0 on acquisition
-- What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:322`
+- Cited at: `2026-ai.md:558`
 
 ## https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace
 
@@ -5482,7 +5386,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:555`
+- Cited at: `2026-ai.md:564`
 
 ## https://www.nds.rub.de/research/publications/PrivateCloudCCSW15/
 
@@ -5498,7 +5402,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:354`
+- Cited at: `2026-ai.md:363`
 
 ## https://www.owasp.org/images/6/6a/OWASPLondon20161124_JSON_Hijacking_Gareth_Heyes.pdf
 
@@ -5514,7 +5418,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:504`
+- Cited at: `2026-ai.md:513`
 
 ## https://www.slcyber.io/research/nemesiis-writeup
 
@@ -5522,7 +5426,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:529`
+- Cited at: `2026-ai.md:538`
 
 ## https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway
 
@@ -5530,7 +5434,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:570`
+- Cited at: `2026-ai.md:579`
 
 ## https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation
 
@@ -5538,7 +5442,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:529`
+- Cited at: `2026-ai.md:538`
 
 ## https://x.com/AmirMSafari/status/2020569860472750512
 
@@ -5546,7 +5450,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:359`
+- Cited at: `2026-ai.md:368`
 
 ## https://zenodo.org/records/20280317
 
@@ -5554,7 +5458,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:39`
+- Cited at: `2026-ai.md:48`
 
 ## https://zhero-web-sec.github.io/ctf-intigriti-0825/
 
@@ -5562,7 +5466,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: http 0 on acquisition
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:307`
+- Cited at: `2026-ai.md:316`
 
 ## https://karmainsecurity.com/pocs/discuz_rce.zip
 
@@ -5570,7 +5474,7 @@ or fix the route and re-run.
 - Kind: executable
 - Reason: policy: an executable or archive is never downloaded; it is recorded at its own URL and the technique is archived from the write-up that describes it
 - What would fix it: Unknown cause. Read the reason and decide.
-- Cited at: `2026-ai.md:132`
+- Cited at: `2026-ai.md:141`
 
 ## https://bit.ly/Singularity_Defcon27
 
@@ -5642,7 +5546,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: extraction produced 228 characters, below the floor
 - What would fix it: The page is built by JavaScript and the browser ladder could not settle it. Try saving the page by hand and importing it.
-- Cited at: `2026-ai.md:484`
+- Cited at: `2026-ai.md:493`
 
 ## https://zenodo.org/records/20762298
 
@@ -5650,7 +5554,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: extraction produced 34 characters, below the floor
 - What would fix it: The page is built by JavaScript and the browser ladder could not settle it. Try saving the page by hand and importing it.
-- Cited at: `2026-ai.md:169`
+- Cited at: `2026-ai.md:178`
 
 ## https://blog.orange.tw/2019/01/hacking-jenkins-part-1-play-with-dynamic-routing.html
 
@@ -5700,6 +5604,14 @@ or fix the route and re-run.
 - What would fix it: Unknown cause. Read the reason and decide.
 - Cited at: `2025.md:102`
 
+## https://github.com/Alevsk/compression-dictionary-transport/blob/1938adc4faf858a2e61ee9232a35afe028cd726c/docs/ROP%20for%20the%20Web.pdf
+
+- Outcome: `stored`
+- Kind: whitepaper
+- Reason: the citation points at a page about this whitepaper rather than the file itself
+- What would fix it: Unknown cause. Read the reason and decide.
+- Cited at: `2026-ai.md:365`
+
 ## https://www.usenix.org/conference/hotbots-07/ghost-browser-analysis-web-based-malware
 
 - Outcome: `stored`
@@ -5714,7 +5626,7 @@ or fix the route and re-run.
 - Kind: article
 - Reason: the converted document is a stub rather than a document
 - What would fix it: The page really is that short, or the useful part is behind something. Worth a look only if the citation matters: otherwise leave it as a record.
-- Cited at: `2026-ai.md:37`
+- Cited at: `2026-ai.md:46`
 
 ## https://portswigger-labs.net/bypassing-csp-with-dangling-iframes/attacker.php
 
